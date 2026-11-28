@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "edition": {
-  "id": "2026-11-27-1300",
-  "label": "FRIDAY 27 NOVEMBER 2026 · AFTERNOON UPDATE",
-  "published": "2026-11-27T13:15:00-07:00",
-  "next": "SAT 10:00 AM PT"
+  "id": "2026-11-28-1000",
+  "label": "SATURDAY 28 NOVEMBER 2026",
+  "published": "2026-11-28T10:00:00-08:00",
+  "next": "MON 10:00 AM PT"
  },
  "lead": "crowdstrike-zscaler-43-9b",
  "stories": [
