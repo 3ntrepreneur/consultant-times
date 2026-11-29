@@ -1,6 +1,6 @@
 {
- "last_run": "2026-11-28T10:00:00-08:00",
+ "last_run": "2026-11-29T10:00:00-08:00",
  "result": "ok",
- "edition": "2026-11-28-1000",
- "note": "Sat 28 Nov 10:00 carry-forward refresh. No new items: every WebFetch (22 feeds/pages incl. consultancy.org, consulting.ca, GlobeNewswire, TechCrunch, Fortune, BC gov, Dive feeds, Fed, FTC, Newswire.ca, PR Newswire) failed with PROVENANCE_REQUIRED (fetch permission prompt unanswered). WebSearch returned only undated listing pages, so no candidate could be read or verified; no headline-only items added. Lead and cards remain from Nov 23-26 (72h rule not met, stale). Gmail: no reader suggestions. Careers board not re-verified (1 posting, no closing date). All pages remain at 10+. Next: MON 10:00 AM PT (How It Works weekly run)."
+ "edition": "2026-11-29-1000",
+ "note": "Sun 29 Nov 10:00 carry-forward refresh. No new items: all 10 core feed/page fetches (consultancy.org, consulting.ca, GlobeNewswire M&A, TechCrunch, Fortune, Accounting Today, BC gov, Newswire.ca, FTC, Fed) failed with PROVENANCE_REQUIRED (fetch permission prompt unanswered); 3 WebSearches returned only undated listing pages, so no candidate could be read or verified and no headline-only items were added. Lead and cards remain from Nov 23-26 (stale, 72h rule not met). Gmail: no reader suggestions. Careers board not re-verified. All pages remain at 10+. Next: MON 10:00 AM PT (How It Works weekly run)."
 }

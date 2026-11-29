@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "edition": {
-  "id": "2026-11-28-1000",
-  "label": "SATURDAY 28 NOVEMBER 2026",
-  "published": "2026-11-28T10:00:00-08:00",
+  "id": "2026-11-29-1000",
+  "label": "SUNDAY 29 NOVEMBER 2026",
+  "published": "2026-11-29T10:00:00-08:00",
   "next": "MON 10:00 AM PT"
  },
  "lead": "crowdstrike-zscaler-43-9b",
