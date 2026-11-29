@@ -1,6 +1,6 @@
 {
- "last_run": "2026-11-29T10:00:00-08:00",
+ "last_run": "2026-11-29T10:05:00-08:00",
  "result": "ok",
- "edition": "2026-11-29-1000",
- "note": "Sun 29 Nov 10:00 carry-forward refresh. No new items: all 10 core feed/page fetches (consultancy.org, consulting.ca, GlobeNewswire M&A, TechCrunch, Fortune, Accounting Today, BC gov, Newswire.ca, FTC, Fed) failed with PROVENANCE_REQUIRED (fetch permission prompt unanswered); 3 WebSearches returned only undated listing pages, so no candidate could be read or verified and no headline-only items were added. Lead and cards remain from Nov 23-26 (stale, 72h rule not met). Gmail: no reader suggestions. Careers board not re-verified. All pages remain at 10+. Next: MON 10:00 AM PT (How It Works weekly run)."
+ "edition": "2026-11-29-1002",
+ "note": "Sun 29 Nov manual refresh after fetch fix. Only consultancy.org and techcrunch.com fetched; 14 other core feeds (GlobeNewswire, Fortune, Newswire.ca, BC gov, PR Newswire, consulting.ca, Accounting Today, FTC, Fed, SEC, VentureBeat, Crunchbase) and consultancy-me/.lat articles still failed with PROVENANCE_REQUIRED. Added 3 read TechCrunch stories (OpenAI v Apple lead, Anthropic Claude complaints, Sakana Sawara) and 1 Big Move. No desk-by-desk refresh, careers board or Gmail suggestions (none). Pages remain 10+. Next: MON 10:00 AM PT."
 }
