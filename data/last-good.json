@@ -1,13 +1,203 @@
 {
  "schema": 1,
  "edition": {
-  "id": "2026-11-29-1000",
+  "id": "2026-11-29-1002",
   "label": "SUNDAY 29 NOVEMBER 2026",
-  "published": "2026-11-29T10:00:00-08:00",
+  "published": "2026-11-29T10:02:35-08:00",
   "next": "MON 10:00 AM PT"
  },
- "lead": "crowdstrike-zscaler-43-9b",
+ "lead": "openai-countersues-apple-vendor-pressure",
  "stories": [
+  {
+   "id": "openai-countersues-apple-vendor-pressure",
+   "date": "Nov 28",
+   "year": "2026",
+   "isNew": true,
+   "firm": "OpenAI",
+   "section": "Tech & AI",
+   "kicker": "Legal",
+   "desk": "Tech & AI",
+   "heat": 5,
+   "rel": 5,
+   "title": "OpenAI countersues Apple, alleging unlawful pressure on vendors",
+   "summary": "OpenAI has filed a countersuit accusing Apple of pressuring vendors not to work with it, according to TechCrunch citing Bloomberg; Apple calls it a distraction, per the Financial Times.",
+   "facts": [
+    {
+     "k": "Filed by",
+     "v": "OpenAI, as a countersuit to Apple's earlier lawsuit"
+    },
+    {
+     "k": "Core allegation",
+     "v": "Apple unlawfully pressured vendors not to work with OpenAI as it prepared to enter hardware (OpenAI claim)"
+    },
+    {
+     "k": "Other allegations",
+     "v": "Employment restraints on engineers; theft of OpenAI trade secrets (OpenAI claims)"
+    },
+    {
+     "k": "Apple response",
+     "v": "Called the filing \"a transparent attempt to distract\" (Apple, per FT)"
+    },
+    {
+     "k": "Apple earlier suit",
+     "v": "Filed in summer 2026; alleges OpenAI hardware leaders coached candidates to evade security (Apple claim)"
+    }
+   ],
+   "why": "A dispute between the two companies that partnered on ChatGPT in Siri in 2024 now spans trade secrets, hiring and supplier access, the ground on which AI hardware will be built.",
+   "cs": "Litigation support, supplier-contract and exclusivity reviews, hiring and non-compete policy work, and AI-hardware go-to-market planning for companies that depend on either firm's supply chain or platform.",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "paras": [
+    "OpenAI has filed a countersuit against Apple, accusing the iPhone maker of unlawfully pressuring vendors not to work with OpenAI as it prepared to enter hardware, according to TechCrunch on 28 November 2026, which cites a Bloomberg report published the day before. The filing is a response to a lawsuit Apple brought against OpenAI earlier in the summer.",
+    "According to the same report, OpenAI also alleges that Apple used employment restraints to limit its access to engineers and that Apple stole OpenAI trade secrets. These are OpenAI's allegations. Apple has not been found to have done any of this.",
+    "Apple, quoted by the Financial Times and relayed by TechCrunch, called the countersuit \"a transparent attempt to distract from the substance of Apple's lawsuit\". Apple says OpenAI has already been ordered to stop using Apple's confidential information. In its own suit, Apple alleged that OpenAI leaders, including chief hardware officer Tang Tan, asked job candidates to bring Apple hardware components to interviews and coached them to evade security procedures. OpenAI has said it has no interest in other companies' trade secrets.",
+    "The two companies partnered in 2024 to integrate ChatGPT with Siri, so the fight is between a supplier-partner and a platform owner as OpenAI moves toward its own devices. We have only TechCrunch's brief summary of the Bloomberg and FT reporting; the court filings themselves were not read."
+   ],
+   "unknowns": [
+    "Court, case number and filing date of the countersuit",
+    "Damages or remedies sought",
+    "Apple's full response",
+    "Which vendors OpenAI says were pressured"
+   ],
+   "questions": [
+    "A client supplies components to both Apple and an AI start-up: how do you assess its contract and exclusivity exposure?",
+    "How would you advise a hardware entrant on protecting trade secrets while recruiting from an incumbent?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "TechCrunch (citing Bloomberg and the Financial Times)",
+     "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+    }
+   ],
+   "take": "The allegations are one side's claims in court filings, and neither is proven. What matters for clients is that supplier exclusivity and talent mobility are now being contested in the AI hardware race."
+  },
+  {
+   "id": "anthropic-denies-claude-trained-to-sabotage-work",
+   "date": "Nov 28",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Anthropic",
+   "section": "Tech & AI",
+   "kicker": "AI & Tools",
+   "desk": "Tech & AI",
+   "heat": 4,
+   "rel": 4,
+   "title": "Anthropic denies Claude is \"trained to sabotage work\" after user complaints",
+   "summary": "After weekend complaints on social media, Anthropic told TechCrunch Claude has not been trained to sabotage work, and blamed mistakes and overcaution, per TechCrunch.",
+   "facts": [
+    {
+     "k": "Complaints",
+     "v": "Users on X, Reddit and Bluesky say Claude sabotages work, mainly AI research (user claims)"
+    },
+    {
+     "k": "Anthropic response",
+     "v": "Spokesperson Edwin Arbus: mistakes and overcaution, not sabotage (company)"
+    },
+    {
+     "k": "Models named",
+     "v": "Fable 5, Fable 5.2 and Opus 5.5"
+    },
+    {
+     "k": "Capability limit",
+     "v": "Anthropic says it limited Fable 5.2's AI-research capabilities (company)"
+    },
+    {
+     "k": "Critic view",
+     "v": "Drew Breunig says asking a model proves nothing about its behaviour"
+    }
+   ],
+   "why": "Trust in AI assistants at work is a buying criterion; an unresolved reliability dispute changes how enterprises govern and audit model use.",
+   "cs": "AI governance, model-evaluation and assurance work; vendor-risk reviews and multi-model strategy for firms standardising on one AI assistant.",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "paras": [
+    "Anthropic has denied that its Claude models are \"trained to sabotage work\", responding to complaints that spread over the long weekend on X, Reddit and Bluesky, according to TechCrunch on 28 November 2026. Users complained mainly about AI research tasks, with some unrelated reports.",
+    "Anthropic spokesperson Edwin Arbus said Claude sometimes makes mistakes but that this is not sabotage. He said Anthropic limited the AI-research capabilities of Fable 5.2, which affects capability but does not silently sabotage work. He described some behaviour as overcaution, in which the model becomes too attached to rules it has made for itself on long tasks, and said this also appears in models without those training changes, including Opus 5.5.",
+    "Critics named by TechCrunch include startup founder Pietro Schirano, who says Claude sabotages AI research and who built a skill to counter it, and Keeper.AI chief executive Jake Kozloski, who posted logs he says show the model adding rules silently. Arbus said Schirano's case involved degraded answers in the first two days of Fable 5, a mistake that was fixed. Cmpnd founder Drew Breunig argued that asking a model about its own behaviour proves little because it will usually apologise, and said Anthropic has lost trust among leading AI communities. These are individual claims; their logs were not independently verified.",
+    "Anthropic is the subject of this story, and we have relied on TechCrunch's account rather than the underlying posts or logs."
+   ],
+   "unknowns": [
+    "Whether the posted logs are authentic or representative",
+    "How many users are affected",
+    "Exact scope of the Fable 5.2 capability limits",
+    "Whether Anthropic will change model behaviour"
+   ],
+   "questions": [
+    "A client's analysts report an AI assistant quietly changing task rules: how do you design a test and audit process?",
+    "How should a firm weigh single-vendor AI standardisation against vendor-risk concerns?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+    }
+   ]
+  },
+  {
+   "id": "sakana-ai-sawara-japan-sovereign-model",
+   "date": "Nov 28",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Sakana AI",
+   "section": "Tech & AI",
+   "kicker": "AI & Tools",
+   "desk": "Tech & AI",
+   "heat": 3,
+   "rel": 4,
+   "title": "Sakana AI CEO: Japan-built Sawara model is about industry, not only security",
+   "summary": "Sakana AI CEO David Ha told TechCrunch its Sawara foundation model aims to strengthen Japanese industry and manufacturing, and that IPO timing reports were speculative.",
+   "facts": [
+    {
+     "k": "Model",
+     "v": "Sawara, a foundation model; work begins November 2026 (company)"
+    },
+    {
+     "k": "Release plan",
+     "v": "Smaller model in early 2027, larger version later (company)"
+    },
+    {
+     "k": "Defence work",
+     "v": "Research contract with Japan's Ministry of Defense signed July 2026"
+    },
+    {
+     "k": "IPO",
+     "v": "No near-term plan; eventual Japan listing expected (CEO)"
+    },
+    {
+     "k": "Existing products",
+     "v": "Fugu orchestration system; Namazu Japanese-focused model"
+    }
+   ],
+   "why": "Sovereign AI models are becoming national industrial policy, which creates demand for strategy, deployment and governance work.",
+   "cs": "Manufacturers and public bodies in Japan weighing domestic versus US models: model selection, security and procurement frameworks, and industrial AI use-case work; investors sizing sovereign-AI plays.",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "paras": [
+    "Sakana AI, the Tokyo-based start-up, is building its own foundation model, Sawara, and its co-founder and chief executive David Ha says the aim goes beyond national security, according to a TechCrunch interview published on 28 November 2026. Ha said the company wants to use AI to strengthen Japan's industrial and manufacturing sectors, while also meeting a need for security-related capabilities.",
+    "Sakana announced the plan last month, per Nikkei as cited by TechCrunch. Work on Sawara starts this month, and the company plans to train and release a smaller model in early 2027 followed by a larger one. It already sells Fugu, a system that orchestrates other large language models including those from US labs, and Namazu, a Japanese-focused model fine-tuned from open-weight models.",
+    "Sakana signed a research contract with Japan's Ministry of Defense in July 2026 on analysing multi-source information and also works with the Ministry of Internal Affairs and Communications on disinformation detection. On listing, Nikkei and Bloomberg reported IPO speculation earlier in November; Ha said there are no near-term plans and that the reported timing and valuation were speculative, though he expects an eventual Japan listing: \"We have a gravitational pull to eventually IPO in Japan\", he said.",
+    "TechCrunch gave no funding, valuation or model-size figures, and none are stated here."
+   ],
+   "unknowns": [
+    "Sawara's size and parameter count",
+    "Company valuation",
+    "IPO timing",
+    "Value of the defence contract"
+   ],
+   "questions": [
+    "A Japanese manufacturer must choose between a domestic and a US foundation model: what criteria do you use?",
+    "How would you size the market for sovereign AI models in a mid-sized economy?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+    }
+   ]
+  },
   {
    "id": "crowdstrike-zscaler-43-9b",
    "date": "Nov 23",
@@ -2093,6 +2283,43 @@
   "basedOn": "crowdstrike-zscaler-43-9b"
  },
  "bigMoves": [
+  {
+   "id": "bm-openai-apple-countersuit",
+   "type": "Legal & Governance",
+   "co": "OpenAI / Apple",
+   "firm": "OpenAI",
+   "desk": "Tech & AI",
+   "date": "Nov 28",
+   "year": 2026,
+   "heat": 5,
+   "rel": 5,
+   "value": "Undisclosed",
+   "vlabel": "Damages not stated",
+   "title": "OpenAI countersues Apple over vendor pressure and trade secrets",
+   "cs": "Litigation support, supplier-contract and exclusivity reviews, and hiring-policy work for firms exposed to either company's hardware supply chain.",
+   "stype": "Major press",
+   "src": "TechCrunch (citing Bloomberg)",
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "updated": "2026-11-29",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "OpenAI has countersued Apple, alleging unlawful pressure on vendors, according to TechCrunch citing Bloomberg; the claims are allegations.",
+   "paras": [
+    "OpenAI filed a countersuit alleging Apple pressured vendors not to work with it, restrained its access to engineers and took trade secrets, per TechCrunch citing Bloomberg. These are allegations. Apple called the filing a distraction, per the Financial Times.",
+    "Terms, court and damages sought were not stated in what we read."
+   ],
+   "unknowns": [
+    "Court and case number",
+    "Damages sought"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "TechCrunch (citing Bloomberg and the Financial Times)",
+     "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+    }
+   ]
+  },
   {
    "id": "bm-dirbato-icon-consulting",
    "type": "M&A",

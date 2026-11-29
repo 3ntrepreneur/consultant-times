@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "edition": {
-  "id": "2026-11-29-1002",
+  "id": "2026-11-29-1157",
   "label": "SUNDAY 29 NOVEMBER 2026",
-  "published": "2026-11-29T10:02:35-08:00",
+  "published": "2026-11-29T11:57:15-08:00",
   "next": "MON 10:00 AM PT"
  },
  "lead": "openai-countersues-apple-vendor-pressure",
@@ -71,6 +71,70 @@
     }
    ],
    "take": "The allegations are one side's claims in court filings, and neither is proven. What matters for clients is that supplier exclusivity and talent mobility are now being contested in the AI hardware race."
+  },
+  {
+   "id": "google-data-center-pauses-belgium-virginia",
+   "date": "Nov 29",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Google",
+   "section": "Tech & AI",
+   "kicker": "AI & Tools",
+   "desk": "Tech & AI",
+   "heat": 4,
+   "rel": 5,
+   "title": "Google pauses data centre builds in Belgium and Virginia in one week",
+   "summary": "Wallonia ordered about 300 workers off Google's Farciennes site and a Virginia judge voided county approvals, according to Fortune, exposing local siting risk for AI capacity.",
+   "facts": [
+    {
+     "k": "Belgium",
+     "v": "About 300 construction workers ordered to stop at Farciennes on 26 Nov (Wallonia, per Fortune)"
+    },
+    {
+     "k": "Belgian dispute",
+     "v": "Amended permit revoked in August over water demand; Google appealed and says its original permit stands"
+    },
+    {
+     "k": "Virginia",
+     "v": "Judge ruled 23 Nov that Botetourt County supervisors broke the state FOIA law; new public hearing ordered"
+    },
+    {
+     "k": "Commitment",
+     "v": "Part of a EUR5 billion Belgian investment (Google, per Fortune)"
+    },
+    {
+     "k": "Next steps",
+     "v": "Belgian court hearing in the new year; EU telecom ministers take up the Cloud and AI Development Act on 1 Dec"
+    }
+   ],
+   "why": "Local permits, water and public-meeting law are now gating factors for AI data-centre capacity on both sides of the Atlantic.",
+   "cs": "Site-selection, permitting and water-risk assessments, community-engagement and regulatory strategy, and capacity re-planning for hyperscalers, utilities and developers; scenario work for companies whose AI roadmaps assume new capacity.",
+   "confidence": "Reported",
+   "readTime": "4 min",
+   "paras": [
+    "Google halted work on data centres in two places in the same week, according to Fortune on 29 November 2026. On Thursday 26 November, inspectors from Belgium's Wallonia region went onto Google's Farciennes site near Charleroi and ordered about 300 construction workers to stop. Wallonia says Google kept building after its amended permit was revoked in August; a regional spokesperson called it a \"major offence\", per the BBC as cited by Fortune. Google said work was paused \"pending additional guidance\".",
+    "The dispute turns on water. Google received a permit in 2024 for three air-cooled data centres at Farciennes, then applied to merge two into one building cooled with water from the River Sambre, part of a EUR5 billion Belgian commitment. Wallonia's planning minister overturned the amended permit in August, citing water demand and drought risk. Google appealed and says its original permit remains valid. Greenpeace Belgium filed an urgent complaint with satellite images. A court hearing is set for the new year.",
+    "In Virginia, a judge ruled on 23 November that supervisors in Botetourt County broke the state's freedom-of-information law in June 2025 when they approved a Google agreement 5-0 without discussion, according to Cardinal News as cited by Fortune. The judge voided later actions and ordered a new public hearing.",
+    "Fortune frames the two events as a transatlantic policy split: the EU's proposed Cloud and AI Development Act aims to at least triple EU data-centre capacity in five to seven years, while US federal efforts have not overridden state and local siting power. Fortune also cites Data Center Watch saying 94% of governors elected on 3 November support regulating or restricting data centres; we have not verified that figure. Treat the framing as Fortune's analysis.",
+    "How long either pause lasts is not reported, and Google's full position beyond the quoted statement was not part of what we read."
+   ],
+   "unknowns": [
+    "Duration of both pauses",
+    "Outcome of the Belgian court hearing",
+    "Whether the EU ministers' 1 December discussion changes the water provisions",
+    "Method behind the 94% governors figure"
+   ],
+   "questions": [
+    "A hyperscaler client has a 500 MW campus facing a permit challenge over water use: how do you structure the risk assessment and fallback plan?",
+    "How would you rank sites across the EU and US for AI capacity when local permitting risk is rising?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Fortune",
+     "url": "https://fortune.com/2026/11/29/google-belgium-data-center-halt-us-europe-ai-policy/"
+    }
+   ]
   },
   {
    "id": "anthropic-denies-claude-trained-to-sabotage-work",
@@ -1899,6 +1963,21 @@
   }
  ],
  "wire": [
+  {
+   "date": "Nov 25",
+   "tag": "Audit",
+   "text": "Deloitte & Touche added the most new SEC audit clients in Q3 2026, in a quarter with 110 new engagements across the market, the lowest since 2021, Accounting Today reports.",
+   "src": "Accounting Today",
+   "desk": "Consulting industry",
+   "url": "https://www.accountingtoday.com/news/deloitte-leads-in-new-sec-audit-clients-in-q3",
+   "id": "wire-deloitte-leads-new-sec-audit-clients-q3",
+   "firm": "Deloitte",
+   "confidence": "Developing",
+   "paras": [
+    "Deloitte & Touche added the most new SEC audit clients in the third quarter of 2026, according to Accounting Today on 25 November 2026. The report says there were 110 new SEC audit engagements across the market in the quarter, the lowest quarterly volume since 2021.",
+    "The text we could read did not give Deloitte's own count, peer counts or the data source; those appear to sit in a chart we did not read. For consultants, auditor switches are a lead indicator of audit-committee scrutiny, fee pressure and finance-transformation work at the companies that move."
+   ]
+  },
   {
    "date": "Nov 27",
    "tag": "Week in 60 seconds",
@@ -5685,6 +5764,75 @@
  "corrections": [],
  "policy": [
   {
+   "id": "pol-us-states-tax-prediction-markets",
+   "kicker": "Regulation",
+   "firm": "Industry",
+   "desk": "Public sector",
+   "juris": "US",
+   "date": "Nov 29",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "title": "US states weigh taxes on prediction markets as legal fight deepens",
+   "summary": "At least seven states have proposed or enacted taxes on prediction-market fees, and about 14 have sued to shut such markets, according to Fortune.",
+   "cs": "Tax and regulatory-impact modelling, compliance design for operators, state revenue-forecasting and gaming-policy advisory for governments, and legal-risk scenarios for exchanges and sportsbooks.",
+   "paras": [
+    "At least seven US states have proposed or enacted taxes on prediction markets, and about 14 have sued to shut such markets down, according to Fortune on 29 November 2026. At least 15 states have proposed regulation, per the National Conference of State Legislatures, and about half of those bills focus on tax. Bernstein projects trading volume could reach $1 trillion by 2030.",
+    "The enacted and proposed taxes differ. Kentucky enacted a 14.25% tax on operators' transaction fees, effective in January. North Carolina set 6% on net trading-fee revenue, projected at about $2 million in 2027, compared with a 23% levy on sportsbooks. New Jersey lawmakers advanced a 9% surtax in June, with a fiscal estimate of $10 million to $15 million in year one. A New York state senator proposed a 10% surcharge on net trading-fee revenue. Illinois enacted a tax of 1.75% of amounts wagered in June, but a judge blocked collection from federally regulated exchanges about four months later.",
+    "The motive is revenue. The American Gaming Association estimates prediction markets have displaced about $1.7 billion in state sports-betting tax revenue, while Pew says sports-betting taxes are under 1% of total tax revenue in most states. Fortune reports a federal appeals court sided with Kalshi against state regulators in an earlier ruling, and that whether state taxes survive could depend on how they are written. Fortune names Kalshi and Polymarket as the main platforms.",
+    "Whether the Supreme Court will take up the question and how it would define a prediction market are not known. This summary is based on one Fortune article; the underlying bills were not read."
+   ],
+   "unknowns": [
+    "Whether the US Supreme Court takes the case",
+    "Whether the Kentucky, North Carolina, New Jersey or New York taxes survive challenge",
+    "Date of the New York proposal"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Fortune",
+     "url": "https://fortune.com/2026/11/29/states-tax-prediction-markets-legal-fight/"
+    }
+   ]
+  },
+  {
+   "id": "pol-aicpa-soc2-description-criteria-feedback",
+   "kicker": "Regulation",
+   "firm": "Industry",
+   "desk": "Public sector",
+   "juris": "Global",
+   "date": "Nov 24",
+   "year": "2026",
+   "confidence": "Developing",
+   "readTime": "2 min read",
+   "title": "AICPA proposes SOC 2 changes; feedback due 15 January 2027",
+   "summary": "The AICPA has proposed updates to SOC 2 description criteria that lower the threshold for disclosing incidents, according to Accounting Today; comments close 15 January 2027.",
+   "cs": "SOC 2 readiness and gap assessments, incident-disclosure process design and AI-governance control work for service organisations and their auditors.",
+   "dates": [
+    {
+     "iso": "2027-01-15",
+     "label": "AICPA feedback deadline on proposed SOC 2 description criteria changes"
+    }
+   ],
+   "paras": [
+    "The American Institute of CPAs has proposed changes to the description criteria used for SOC 2 reports on service organisations, according to Accounting Today on 24 November 2026. Among them, the proposal lowers the threshold at which incidents must be disclosed. The headline also says the proposal adds AI disclosures.",
+    "Feedback on the proposal is due by 15 January 2027, per the same report, which links to the AICPA's own announcement. The page text we could read contained only the opening paragraph, so the exact new threshold and the form of the AI disclosure are not described here.",
+    "SOC 2 reports are what many enterprise buyers ask cloud and software vendors for, so a lower disclosure threshold would change what vendors must put in front of customers. That reading is ours; Accounting Today's excerpt does not say so."
+   ],
+   "unknowns": [
+    "The new incident-disclosure threshold",
+    "What the AI disclosures must cover",
+    "When final changes would take effect"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Accounting Today",
+     "url": "https://www.accountingtoday.com/news/proposed-soc-2-changes-lower-disclosure-threshold-add-ai-disclosures"
+    }
+   ]
+  },
+  {
    "id": "pol-uk-basel-3-1-jan-2027",
    "kicker": "Regulation",
    "firm": "Industry",
@@ -6268,6 +6416,58 @@
   }
  ],
  "deskNews": [
+  {
+   "id": "desk-retail-investors-ipo-allocations-2026",
+   "kicker": "Industry desk",
+   "firm": "Industry",
+   "desk": "Financial services",
+   "date": "Nov 29",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "lens": "Capital & M&A",
+   "title": "Companies reserve more IPO shares for retail investors",
+   "summary": "SpaceX reserved over 20% of its record offering for retail, and one academic estimates retail's share of IPOs has doubled to about 10%, according to Fortune.",
+   "cs": "IPO readiness and allocation strategy, retail-distribution and broker-platform partnerships, investor-relations design and underwriting-model work for issuers and banks.",
+   "paras": [
+    "Companies are increasingly reserving IPO shares for individual investors, according to Fortune on 29 November 2026. It says Elon Musk arranged for more than 20% of the shares sold in SpaceX's record offering this year to go to retail buyers, and that Jersey Mike's July IPO made shares available through Robinhood, Kraken and SoFi.",
+    "Fortune reports Robinhood has taken blocks in more than 50 IPOs. University of Florida professor Jay Ritter estimates retail's share of IPO shares has roughly doubled from 5% to 10%, though US issuers do not have to disclose it. Hong Kong rules can require up to 50% for retail. Fortune's argument is that retail holders stay through downturns and are often customers; Ritter says he knows of no link between retail participation and IPO success.",
+    "Oura's planned September IPO was postponed, and Robinhood appeared as an underwriter in its legal notice alongside Morgan Stanley and Goldman Sachs. This is one magazine's account; offering documents were not read."
+   ],
+   "facts": [
+    {
+     "k": "SpaceX retail allocation",
+     "v": "Over 20% of shares in its record offering (Fortune)"
+    },
+    {
+     "k": "Robinhood IPO blocks",
+     "v": "More than 50 IPOs (Fortune)"
+    },
+    {
+     "k": "Retail share of IPOs",
+     "v": "About 10%, up from about 5% (Ritter estimate)"
+    },
+    {
+     "k": "Hong Kong rule",
+     "v": "Up to 50% retail can be required"
+    }
+   ],
+   "questions": [
+    "An issuer asks whether to give retail 15% of its IPO: how do you weigh price stability, cost and distribution?",
+    "How would banks' IPO economics change if retail platforms become standard underwriters?"
+   ],
+   "unknowns": [
+    "Market-wide retail share (only one estimate)",
+    "SpaceX exact percentage beyond \"over 20%\""
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Fortune",
+     "url": "https://fortune.com/2026/11/29/rise-of-retail-investors-ipo-market-spacex-robinhood-wall-street-investment-banks/"
+    }
+   ]
+  },
   {
    "id": "desk-gallagher-uk-commercial-crime-2026",
    "kicker": "Industry desk",

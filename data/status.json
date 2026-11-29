@@ -1,6 +1,6 @@
 {
- "last_run": "2026-11-29T10:05:00-08:00",
+ "last_run": "2026-11-29T10:30:00-08:00",
  "result": "ok",
- "edition": "2026-11-29-1002",
- "note": "Sun 29 Nov manual refresh after fetch fix. Only consultancy.org and techcrunch.com fetched; 14 other core feeds (GlobeNewswire, Fortune, Newswire.ca, BC gov, PR Newswire, consulting.ca, Accounting Today, FTC, Fed, SEC, VentureBeat, Crunchbase) and consultancy-me/.lat articles still failed with PROVENANCE_REQUIRED. Added 3 read TechCrunch stories (OpenAI v Apple lead, Anthropic Claude complaints, Sakana Sawara) and 1 Big Move. No desk-by-desk refresh, careers board or Gmail suggestions (none). Pages remain 10+. Next: MON 10:00 AM PT."
+ "edition": "2026-11-29-1157",
+ "note": "Sun 29 Nov second refresh after fetch fix: all core feeds fetched OK (GlobeNewswire, Fortune, Newswire.ca, BC gov, PR Newswire, consulting.ca, Accounting Today, FTC, Fed, SEC, VentureBeat, Crunchbase). Weekend: most feeds had nothing newer than Nov 28 10:00 PT. Added from read pages: Google data-centre pauses (card), 2 policy items (state prediction-market taxes, AICPA SOC 2), 1 desk item (retail IPO allocations), 1 wire (Deloitte Q3 SEC audit clients), plus the 3 TechCrunch stories and OpenAI v Apple lead. Skipped Iran/Starlink (single WaPo-sourced claim, SpaceX denies). No Gmail suggestions. Careers board not re-verified. Next: MON 10:00 AM PT."
 }
