@@ -24,12 +24,19 @@ def clip(s, n):
     s = re.sub(r"\s+", " ", str(s or "")).strip()
     return s if len(s) <= n else s[: n - 1].rsplit(" ", 1)[0] + "…"
 CSS = "body{margin:0;background:#F4EFE3;color:#1a1a1a;font:18px/1.7 Georgia,'Times New Roman',serif}.w{max-width:720px;margin:0 auto;padding:24px 20px 60px}.top{border-bottom:2px solid #1a1a1a;padding-bottom:10px;margin-bottom:24px}.top a{font-size:26px;font-weight:700;color:#1a1a1a;text-decoration:none}.k{font:600 12px/1 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#7a1f1f}h1{font-size:36px;line-height:1.15;margin:10px 0}.cs{background:#EAE2D0;padding:12px 16px;margin:20px 0;font-size:16px}.btn{display:inline-block;background:#1a1a1a;color:#F4EFE3;padding:12px 20px;text-decoration:none;font:600 15px system-ui,sans-serif;margin:8px 0 20px}small,.m{font:14px/1.5 system-ui,sans-serif;color:#555}li{margin:6px 0;font:15px/1.5 system-ui,sans-serif}"
+def rich(p):
+    t = e(p)
+    def f(m):
+        u = m.group(2)
+        u = "%s/%s" % (BASE, u) if u.startswith("#") else u
+        return '<a href="%s">%s</a>' % (u, m.group(1))
+    return re.sub(r"\[([^\]]+)\]\((#story-[a-z0-9-]+|https://[^\s)]+)\)", f, t)
 def body_of(x):
     out = []
-    for p in x.get("paras") or []: out.append("<p>%s</p>" % e(p))
+    for p in x.get("paras") or []: out.append("<p>%s</p>" % rich(p))
     for s in x.get("sections") or []:
         out.append("<h2>%s</h2>" % e(s.get("h")))
-        for p in s.get("paras") or []: out.append("<p>%s</p>" % e(p))
+        for p in s.get("paras") or []: out.append("<p>%s</p>" % rich(p))
     if not out and (x.get("summary") or x.get("body") or x.get("text")):
         out.append("<p>%s</p>" % e(x.get("summary") or x.get("body") or x.get("text")))
     return "".join(out)

@@ -150,7 +150,7 @@ Only real postings with working https links. Include pay only if the posting sta
 - Re-check items from the last 72h against newer reports; update or correct as needed.
 
 ## 11. Friday extras
-- Add Wire item tagged "Week in 60 seconds" linking to the five top stories (internal #story- links allowed as url "https://theconsultanttimes.com/#story-ID").
+- Add Wire item tagged "Week in 60 seconds" linking to the five top stories (internal #story- links allowed as url "https://theconsultanttimes.com/#story-ID"). In `paras`, link each story with markdown-style `[Story title](#story-ID)`; the site and static pages render these as clickable links. Never paste bare github.io URLs.
 - Write a ~120-word LinkedIn post in Thomson's professional voice about the week's top story, with the article link,
   and save it as a Gmail DRAFT addressed to Thomson himself (Gmail create_draft only), subject
   "LinkedIn draft — The Consultant Times, week of YYYY-MM-DD". NEVER send it, never post anything anywhere,
