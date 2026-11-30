@@ -25,10 +25,6 @@
    "hook": "Commodity cycles and costs"
   },
   {
-   "topic": "Ports and shipping",
-   "hook": "Throughput and trade flows"
-  },
-  {
    "topic": "Semiconductors",
    "hook": "Foundry economics"
   },
@@ -87,6 +83,14 @@
   {
    "topic": "Credit unions versus banks",
    "hook": "Structure, member ownership and margins"
+  },
+  {
+   "topic": "Railways and rail leasing",
+   "hook": "Network density and operating ratio"
+  },
+  {
+   "topic": "Wireless towers and data centres",
+   "hook": "Long leases and tenant concentration"
   }
  ],
  "business": [
@@ -101,10 +105,6 @@
   {
    "topic": "Shopify",
    "hook": "Merchants, payments and take rate"
-  },
-  {
-   "topic": "Lululemon",
-   "hook": "Brand and store productivity"
   },
   {
    "topic": "Tim Hortons",
@@ -181,6 +181,14 @@
   {
    "topic": "Zara (Inditex)",
    "hook": "Fast fashion as a logistics strategy"
+  },
+  {
+   "topic": "Nike",
+   "hook": "Brand, wholesale versus direct, inventory"
+  },
+  {
+   "topic": "Costco versus Walmart",
+   "hook": "Membership fees versus margin"
   }
  ],
  "strategy": [
@@ -191,10 +199,6 @@
   {
    "topic": "Market sizing: TAM, SAM, SOM",
    "hook": "Top-down and bottom-up"
-  },
-  {
-   "topic": "BCG growth-share matrix",
-   "hook": "Portfolio decisions"
   },
   {
    "topic": "The value chain",
@@ -279,6 +283,14 @@
   {
    "topic": "Reading macro indicators",
    "hook": "Rates, inflation and what they move by sector"
+  },
+  {
+   "topic": "Scenario planning",
+   "hook": "Planning for uncertainty rather than forecasting"
+  },
+  {
+   "topic": "Platform versus pipeline",
+   "hook": "Network effects and take rates"
   }
  ]
 }
