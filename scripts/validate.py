@@ -76,6 +76,14 @@ if os.path.exists(lib):
     need(len(lids) == len(set(lids)), "duplicate ids in library.json")
     need(not (set(lids) & set(allids)), "library.json ids overlap with the edition")
 txt = json.dumps(d)
+def _paras(x):
+    for p in x.get("paras") or []: yield p
+    for s_ in x.get("sections") or []:
+        for p in s_.get("paras") or []: yield p
+for _k, _x in [("story", s) for s in S] + allitems:
+    for p in _paras(_x):
+        need("github.io" not in p, f"{_x.get('id')}: paragraph has a github.io URL; use [Title](#story-ID)")
+        need(not re.search(r"(?<!\()https?://[^\s)]+", re.sub(r"\[[^\]]*\]\([^)]*\)", "", p)), f"{_x.get('id')}: bare URL in paragraph text; use [Title](#story-ID) links")
 need("<script" not in txt.lower(), "script tag found in data")
 if errs:
     print("VALIDATION FAILED:"); [print(" -", e) for e in errs]; sys.exit(1)
