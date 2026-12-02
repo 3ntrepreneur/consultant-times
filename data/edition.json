@@ -532,6 +532,232 @@
    ]
   },
   {
+   "id": "js-held-acquires-contents-consulting",
+   "date": "Dec 2",
+   "year": "2026",
+   "isNew": true,
+   "firm": "J.S. Held",
+   "section": "Consulting industry",
+   "kicker": "Consulting",
+   "desk": "Consulting industry",
+   "heat": 2,
+   "rel": 4,
+   "title": "J.S. Held buys claims specialist Contents Consulting",
+   "summary": "J.S. Held acquired Florida-based Contents Consulting, creating a contents-claims team of more than 60 professionals, per Consulting.us; terms undisclosed.",
+   "facts": [
+    {
+     "k": "Buyer",
+     "v": "J.S. Held, 1,500+ staff"
+    },
+    {
+     "k": "Target",
+     "v": "Contents Consulting, Sanibel FL"
+    },
+    {
+     "k": "Combined team",
+     "v": "60+ professionals, about half from target"
+    },
+    {
+     "k": "Terms",
+     "v": "Not disclosed"
+    }
+   ],
+   "why": "Forensic and claims advisers keep buying niche specialists; insurers get one provider across the claim lifecycle.",
+   "cs": "Insurance claims advisory, loss valuation and dispute resolution; a signal of continued roll-up activity in forensic consulting.",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "paras": [
+    "J.S. Held, a Jericho, New York technical and forensic advisory firm with more than 1,500 staff, has acquired Contents Consulting, a Sanibel, Florida specialist in complex, high-value contents claims, according to Consulting.us on 2 December 2026. Terms were not disclosed.",
+    "Contents Consulting assesses, values and manages claims involving items such as fine art, antiques, couture, jewellery, wine and collectibles, working for insurers, independent adjusters, policyholders and legal counsel. Founder Thomas Kirkpatrick will oversee the expanded contents team, which the report says has more than 60 professionals, about half from the acquired firm. J.S. Held chief executive Lee Spirer said the combined team understands what insurance professionals and policyholders need.",
+    "The report lists a run of J.S. Held acquisitions in 2026: CMM LLP in April, Clark Seif Clark in May, Steeplechase Advisors and Element Forensic Engineering in August, and Forensic Accountants & Consultants in October. The price, closing date and exact size of the acquired team were not stated."
+   ],
+   "unknowns": [
+    "Price and closing date",
+    "Size of the acquired team"
+   ],
+   "questions": [
+    "Why would a forensic advisory firm buy a niche contents-valuation specialist?",
+    "How do roll-up acquisitions change an adviser's pricing power with insurers?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consulting.us",
+     "url": "https://www.consulting.us/news/14302/js-held-acquires-contents-claims-specialist-contents-consulting"
+    }
+   ]
+  },
+  {
+   "id": "russell-reynolds-buys-boardspan",
+   "date": "Dec 2",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Russell Reynolds Associates",
+   "section": "Consulting industry",
+   "kicker": "Consulting",
+   "desk": "Consulting industry",
+   "heat": 2,
+   "rel": 4,
+   "title": "Russell Reynolds buys board-assessment platform Boardspan",
+   "summary": "Russell Reynolds Associates acquired Boardspan, a digital board-assessment platform, adding software to a practice with 700+ engagements, per Consulting.us.",
+   "facts": [
+    {
+     "k": "Buyer",
+     "v": "Russell Reynolds Associates, 500+ consultants, 47 offices"
+    },
+    {
+     "k": "Target",
+     "v": "Boardspan, founded 2014"
+    },
+    {
+     "k": "RRA board work",
+     "v": "700+ engagements in 12 years (company)"
+    },
+    {
+     "k": "Terms",
+     "v": "Not disclosed"
+    }
+   ],
+   "why": "Advisers are packaging expertise as software to scale board and governance work.",
+   "cs": "Board effectiveness, governance advisory and succession planning; productised consulting models.",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "paras": [
+    "Russell Reynolds Associates (RRA), the New York-headquartered leadership advisory and executive search firm, has bought Boardspan, a Silicon Valley provider of digital board-assessment tools, according to Consulting.us. The article is dated 2 December 2026 and says the deal was announced on a Tuesday. Terms were not disclosed.",
+    "Boardspan, founded in 2014, runs assessments at board, committee and individual-director level, with benchmarking and analytics, and also offers CEO reviews, board skills analysis and succession planning. The report names Salesforce, American Express, Colgate-Palmolive and Roblox as clients. Founder Abby Adlerman joins RRA.",
+    "RRA says it has run more than 700 board-effectiveness engagements over 12 years, mostly consultant-led, and sees software as a faster, more standardised option. Rich Fields, who leads the practice, describes the platform as another channel for existing expertise, not a replacement, according to the report. RRA has more than 500 consultants in 47 offices.",
+    "Consulting.us's own reading is that the deal is another advisory firm buying technology rather than building it; that is the outlet's commentary, not a statement from the parties."
+   ],
+   "unknowns": [
+    "Price and terms",
+    "Closing date",
+    "Announcement date (page says Tuesday)"
+   ],
+   "questions": [
+    "How does productising a consulting service change its economics?",
+    "What would you ask before buying a 19-person software firm to scale an advisory practice?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consulting.us",
+     "url": "https://www.consulting.us/news/14299/russell-reynolds-associates-buys-boardspan-adds-digital-platform-to-its-board-effectiveness-practice"
+    }
+   ]
+  },
+  {
+   "id": "alvarez-marsal-japan-restructuring-practice",
+   "date": "Dec 2",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Alvarez & Marsal",
+   "section": "Consulting industry",
+   "kicker": "Consulting",
+   "desk": "Consulting industry",
+   "heat": 2,
+   "rel": 4,
+   "title": "Alvarez & Marsal launches Japan restructuring practice under ex-EY leader",
+   "summary": "A&M added restructuring and turnaround services in Japan, led by former EY Asia-Pacific turnaround head Christopher Mack, per Consultancy.asia.",
+   "facts": [
+    {
+     "k": "Lead",
+     "v": "Christopher Mack, ex-EY"
+    },
+    {
+     "k": "Services",
+     "v": "Turnaround, restructuring, debt advisory, distressed M&A"
+    },
+    {
+     "k": "Japan offices",
+     "v": "Tokyo and Osaka, opened a year ago"
+    },
+    {
+     "k": "Team size",
+     "v": "Not stated"
+    }
+   ],
+   "why": "Restructuring specialists are building Japanese capacity as governance reform and corporate carve-outs create work.",
+   "cs": "Turnaround, restructuring and distressed M&A advisory in Japan.",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "paras": [
+    "Alvarez & Marsal (A&M) has added financial restructuring and turnaround services in Japan, according to Consultancy.asia on 2 December 2026. The offer covers rapid operational stabilisation, restructuring and debt advisory, turnaround management, performance improvement and distressed M&A.",
+    "Christopher Mack leads the new line. The report says he has nearly three decades of experience and previously led EY's Turnaround & Restructuring Strategy practice in Japan and Asia-Pacific; earlier roles included CFO of Meridian Automotive Systems and senior finance and strategy posts at LIXIL. A&M chief executive Bryan Marsal said Japanese companies need senior, hands-on leaders who take responsibility.",
+    "The launch comes a year after A&M opened offices in Tokyo and Osaka, and A&M already offers transaction advisory, tax, corporate finance, disputes and investigations in Japan. Further investment is planned. Team size, budget and the exact launch date were not stated."
+   ],
+   "unknowns": [
+    "Team size and budget",
+    "Exact launch date"
+   ],
+   "questions": [
+    "Why would a restructuring adviser enter Japan now?",
+    "How would you hire a practice lead from a rival firm, and what risks come with it?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consultancy.asia",
+     "url": "https://www.consultancy.asia/news/6944/alvarez-marsal-expands-portfolio-in-japan-with-restructuring-services"
+    }
+   ]
+  },
+  {
+   "id": "fractal-launches-india-business-unit",
+   "date": "Dec 2",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Fractal",
+   "section": "Consulting industry",
+   "kicker": "Consulting",
+   "desk": "Tech & AI",
+   "heat": 2,
+   "rel": 4,
+   "title": "Fractal launches India business unit for enterprise AI",
+   "summary": "Fractal created a dedicated India Business Unit under Rishi Seth to move Indian enterprises from AI pilots to scale, per Consultancy.asia.",
+   "facts": [
+    {
+     "k": "Unit head",
+     "v": "Rishi Seth"
+    },
+    {
+     "k": "Fractal size",
+     "v": "6,000+ staff, founded 2000"
+    },
+    {
+     "k": "Platform",
+     "v": "Cogentiq agent-building platform"
+    },
+    {
+     "k": "Investment",
+     "v": "Not stated"
+    }
+   ],
+   "why": "AI services firms are organising by country to capture enterprise AI scale-up demand.",
+   "cs": "AI pilot-to-scale programmes, agent platform deployment and enterprise AI operating models in India.",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "paras": [
+    "Fractal, a U.S.-headquartered AI and analytics company founded in 2000 with more than 6,000 staff, has launched a dedicated India Business Unit, according to Consultancy.asia on 2 December 2026. Rishi Seth will lead it.",
+    "The unit aims to help Indian enterprises move from small AI pilots to wider deployment. Offerings include consulting and technology plus Cogentiq, Fractal's platform for building and managing AI agents. Fractal says it was selected under the IndiaAI Mission to develop a Large Reasoning Model for India and has worked with Brihanmumbai Municipal Corporation on AI health services using its Vaidya.ai platform.",
+    "Chief executive Srikanth Velamakanni said interest from Indian enterprises has grown, making this the right time for a dedicated unit. Investment, headcount and office locations for the unit were not stated."
+   ],
+   "unknowns": [
+    "Investment and headcount",
+    "Launch date"
+   ],
+   "questions": [
+    "What stops enterprises moving AI pilots into production?",
+    "How would you structure a country unit for an AI services firm?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consultancy.asia",
+     "url": "https://www.consultancy.asia/news/7004/fractal-launches-new-business-unit-for-enterprise-ai-market-in-india"
+    }
+   ]
+  },
+  {
    "id": "accenture-uae-agentic-ai-federal-workforce",
    "date": "Nov 30",
    "year": "2026",
@@ -3466,6 +3692,146 @@
     }
    ],
    "canada": true
+  },
+  {
+   "id": "bm-js-held-contents",
+   "type": "M&A",
+   "co": "J.S. Held",
+   "firm": "J.S. Held",
+   "desk": "Consulting industry",
+   "date": "Dec 2",
+   "year": 2026,
+   "heat": 2,
+   "rel": 4,
+   "value": "Undisclosed",
+   "vlabel": "terms not disclosed",
+   "title": "J.S. Held acquires Contents Consulting",
+   "cs": "Claims advisory and integration work.",
+   "stype": "Trade press",
+   "src": "Consulting.us",
+   "url": "https://www.consulting.us/news/14302/js-held-acquires-contents-claims-specialist-contents-consulting",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "J.S. Held, a Jericho, New York technical and forensic advisory firm with more than 1,500 staff, has acquired Contents Consulting, a Sanibel, Florida specialist in complex, high-value contents claims, according to Consulting.us on 2 December 2026. Terms were not disclosed.",
+   "paras": [
+    "J.S. Held, a Jericho, New York technical and forensic advisory firm with more than 1,500 staff, has acquired Contents Consulting, a Sanibel, Florida specialist in complex, high-value contents claims, according to Consulting.us on 2 December 2026. Terms were not disclosed.",
+    "Contents Consulting assesses, values and manages claims involving items such as fine art, antiques, couture, jewellery, wine and collectibles, working for insurers, independent adjusters, policyholders and legal counsel. Founder Thomas Kirkpatrick will oversee the expanded contents team, which the report says has more than 60 professionals, about half from the acquired firm. J.S. Held chief executive Lee Spirer said the combined team understands what insurance professionals and policyholders need."
+   ],
+   "unknowns": [
+    "Terms"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consulting.us",
+     "url": "https://www.consulting.us/news/14302/js-held-acquires-contents-claims-specialist-contents-consulting"
+    }
+   ]
+  },
+  {
+   "id": "bm-rra-boardspan",
+   "type": "M&A",
+   "co": "Russell Reynolds Associates",
+   "firm": "Russell Reynolds Associates",
+   "desk": "Consulting industry",
+   "date": "Dec 2",
+   "year": 2026,
+   "heat": 2,
+   "rel": 4,
+   "value": "Undisclosed",
+   "vlabel": "terms not disclosed",
+   "title": "Russell Reynolds acquires Boardspan",
+   "cs": "Productised governance advisory and integration.",
+   "stype": "Trade press",
+   "src": "Consulting.us",
+   "url": "https://www.consulting.us/news/14299/russell-reynolds-associates-buys-boardspan-adds-digital-platform-to-its-board-effectiveness-practice",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Russell Reynolds Associates (RRA), the New York-headquartered leadership advisory and executive search firm, has bought Boardspan, a Silicon Valley provider of digital board-assessment tools, according to Consulting.us. The article is dated 2 December 2026 and says the deal was announced on a Tuesday. Terms were not disclosed.",
+   "paras": [
+    "Russell Reynolds Associates (RRA), the New York-headquartered leadership advisory and executive search firm, has bought Boardspan, a Silicon Valley provider of digital board-assessment tools, according to Consulting.us. The article is dated 2 December 2026 and says the deal was announced on a Tuesday. Terms were not disclosed.",
+    "Boardspan, founded in 2014, runs assessments at board, committee and individual-director level, with benchmarking and analytics, and also offers CEO reviews, board skills analysis and succession planning. The report names Salesforce, American Express, Colgate-Palmolive and Roblox as clients. Founder Abby Adlerman joins RRA."
+   ],
+   "unknowns": [
+    "Terms"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consulting.us",
+     "url": "https://www.consulting.us/news/14299/russell-reynolds-associates-buys-boardspan-adds-digital-platform-to-its-board-effectiveness-practice"
+    }
+   ]
+  },
+  {
+   "id": "bm-am-japan",
+   "type": "Market Entry",
+   "co": "Alvarez & Marsal",
+   "firm": "Alvarez & Marsal",
+   "desk": "Consulting industry",
+   "date": "Dec 2",
+   "year": 2026,
+   "heat": 2,
+   "rel": 4,
+   "value": "n/a",
+   "vlabel": "new Japan restructuring practice",
+   "title": "Alvarez & Marsal adds restructuring services in Japan",
+   "cs": "Turnaround and distressed M&A advisory in Japan.",
+   "stype": "Trade press",
+   "src": "Consultancy.asia",
+   "url": "https://www.consultancy.asia/news/6944/alvarez-marsal-expands-portfolio-in-japan-with-restructuring-services",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Alvarez & Marsal (A&M) has added financial restructuring and turnaround services in Japan, according to Consultancy.asia on 2 December 2026. The offer covers rapid operational stabilisation, restructuring and debt advisory, turnaround management, performance improvement and distressed M&A.",
+   "paras": [
+    "Alvarez & Marsal (A&M) has added financial restructuring and turnaround services in Japan, according to Consultancy.asia on 2 December 2026. The offer covers rapid operational stabilisation, restructuring and debt advisory, turnaround management, performance improvement and distressed M&A.",
+    "Christopher Mack leads the new line. The report says he has nearly three decades of experience and previously led EY's Turnaround & Restructuring Strategy practice in Japan and Asia-Pacific; earlier roles included CFO of Meridian Automotive Systems and senior finance and strategy posts at LIXIL. A&M chief executive Bryan Marsal said Japanese companies need senior, hands-on leaders who take responsibility."
+   ],
+   "unknowns": [
+    "Team size"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consultancy.asia",
+     "url": "https://www.consultancy.asia/news/6944/alvarez-marsal-expands-portfolio-in-japan-with-restructuring-services"
+    }
+   ]
+  },
+  {
+   "id": "bm-fractal-india",
+   "type": "Market Entry",
+   "co": "Fractal",
+   "firm": "Fractal",
+   "desk": "Tech & AI",
+   "date": "Dec 2",
+   "year": 2026,
+   "heat": 2,
+   "rel": 3,
+   "value": "n/a",
+   "vlabel": "new India business unit",
+   "title": "Fractal launches India business unit for enterprise AI",
+   "cs": "Enterprise AI scale-up work in India.",
+   "stype": "Trade press",
+   "src": "Consultancy.asia",
+   "url": "https://www.consultancy.asia/news/7004/fractal-launches-new-business-unit-for-enterprise-ai-market-in-india",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Fractal, a U.S.-headquartered AI and analytics company founded in 2000 with more than 6,000 staff, has launched a dedicated India Business Unit, according to Consultancy.asia on 2 December 2026. Rishi Seth will lead it.",
+   "paras": [
+    "Fractal, a U.S.-headquartered AI and analytics company founded in 2000 with more than 6,000 staff, has launched a dedicated India Business Unit, according to Consultancy.asia on 2 December 2026. Rishi Seth will lead it.",
+    "The unit aims to help Indian enterprises move from small AI pilots to wider deployment. Offerings include consulting and technology plus Cogentiq, Fractal's platform for building and managing AI agents. Fractal says it was selected under the IndiaAI Mission to develop a Large Reasoning Model for India and has worked with Brihanmumbai Municipal Corporation on AI health services using its Vaidya.ai platform."
+   ],
+   "unknowns": [
+    "Investment"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consultancy.asia",
+     "url": "https://www.consultancy.asia/news/7004/fractal-launches-new-business-unit-for-enterprise-ai-market-in-india"
+    }
+   ]
   },
   {
    "id": "bm-misr-life-egx-ipo",
