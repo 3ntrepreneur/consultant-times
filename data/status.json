@@ -1,6 +1,7 @@
 {
- "last_run": "2026-12-01T10:00:00-08:00",
+ "last_run": "2026-12-02T10:00:00-08:00",
  "result": "ok",
- "edition": "2026-12-01-1000",
- "note": "Tue 1 Dec run. REFRESH ONLY: every WebFetch (consultancy.org, consulting.ca, Accounting Today, GlobeNewswire, Newswire.ca, BC gov, Fortune, TechCrunch, SEC, FTC, Fed, PR Newswire) failed with PROVENANCE_REQUIRED (fetch permission unanswered), and WebSearch returned only undated headlines. No new item could be read or verified, so no new stories were written and nothing was held. Front page carries the Nov 30 lead and cards (within the 72-hour fallback of 17c, stale for the 24h rule). Gmail suggestions and careers board not checked this run (no Gmail tool access). Per-page counts unchanged from the 30 Nov edition. Next: WED 10:00 AM PT."
+ "edition": "2026-12-02-1000",
+ "note": "Wed 2 Dec run. REFRESH ONLY: every WebFetch (feeds, consultancy.org, consulting.ca, Accounting Today, Fortune, TechCrunch, GlobeNewswire, PR Newswire, Newswire.ca, BC gov, SEC, Fed, FTC) failed with PROVENANCE_REQUIRED (fetch permission unanswered); WebSearch returned only undated headlines. No new item could be read or verified, so none written; nothing held. Front page keeps Nov 30 lead and cards (stale for 24h rule; 17c 72h fallback has now lapsed, no fresh verified replacement available). Gmail checked: no new suggestions. Careers board not re-verified online (only closing dates checked). Per-page counts unchanged. Next: THU 10:00 AM PT.",
+ "stale_front_page": true
 }
