@@ -506,8 +506,11 @@ const brief = (x, lab) => `<article><div class="kick" style="font-size:11px;colo
 function topThreeHTML(d){
   const pool = sortNew(poolOf(d)), best = (arr_) => arr_.slice().sort((a, b) => (scoreOf(b) - scoreOf(a)) || (dkey(b) - dkey(a)))[0];
   const top = [];
-  const a = best(pool.filter((x) => (x.kind === "desk" || x.kind === "story") && daysAgo(x) <= 4)) || pool.find((x) => x.kind === "desk" || x.kind === "story");
+  const toks = (x) => String((x.firm || x.co || "") + " " + (x.title || "")).toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length > 3 && ["industry","over","with","from","that","this","amid","into","after","says","deal"].indexOf(w) < 0);
+  const same = (x, y) => !!y && toks(x).filter((w) => toks(y).indexOf(w) >= 0).length >= 2;
   const b = best(pool.filter((x) => x.kind === "move")), c = pool.find((x) => x.kind === "pol");
+  const aPool = pool.filter((x) => (x.kind === "desk" || x.kind === "story") && !same(x, b));
+  const a = best(aPool.filter((x) => daysAgo(x) <= 4)) || aPool[0];
   if (a) top.push(brief(a, "Industry")); if (b) top.push(brief(b, "Big move")); if (c) top.push(brief(c, "Regulation"));
   return top.length ? `<section style="padding:26px 0 6px"><div class="sec-h"><div><h2>Today's three</h2><p>The one industry story, one deal and one rule change worth knowing first.</p></div></div><div class="grid3">${top.join("")}</div></section>` : "";
 }
