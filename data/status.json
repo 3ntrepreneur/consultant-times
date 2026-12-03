@@ -1,6 +1,6 @@
 {
- "last_run": "2026-12-02T10:00:00-08:00",
+ "last_run": "2026-12-03T10:00:00-08:00",
  "result": "ok",
- "edition": "2026-12-02-1000",
- "note": "Wed 2 Dec run (re-run after fetch permission was granted). Fetched core feeds (consultancy.org, consulting.ca, Accounting Today, Fortune, TechCrunch, GlobeNewswire, PR Newswire, Newswire.ca, BC gov, SEC, Fed, FTC). Read and wrote 9 new items: Millicom/Entel Peru (lead), CPCS/LEI, TD Chief AI Officer, Character.AI data sale, Eon, Amazon Ergo, Nvidia/SpaceX, Stanpac, Bombardier/MHICA; 7 matching Big Moves. Second pass added J.S. Held, Russell Reynolds/Boardspan, A&M Japan, Fractal (13 new stories total). Not read: Fed FedNow rule (fetch error). No headline-only items. TD release read from truncated page (body partly summary-derived). Gmail: no new suggestions. Careers board not re-verified online. Nothing held. Next: THU 10:00 AM PT."
+ "edition": "2026-12-03-1000",
+ "note": "Thu 3 Dec run: REFRESH ONLY, no new items. Every WebFetch/web-fetch call (GlobeNewswire, PR Newswire, Newswire.ca, TechCrunch, Fortune, BC gov, consultancy.org, consulting.ca, Accounting Today, SEC, Fed, FTC) failed with PROVENANCE_REQUIRED (permission request unanswered in an unattended run). WebSearch returned undated or stale headlines, none verifiable as newer than 2 Dec 10:00 PT, so nothing was written (RULES 17b/17c). Lead and cards kept (all from 2 Dec, within 72h). Gmail: no new suggestions. Careers board not re-verified online. Nothing held. Next: FRI 10:00 AM PT (Friday extras due)."
 }

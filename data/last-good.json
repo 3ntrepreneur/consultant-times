@@ -6,13 +6,762 @@
   "published": "2026-12-02T10:00:00-08:00",
   "next": "THU 10:00 AM PT"
  },
- "lead": "accenture-uae-agentic-ai-federal-workforce",
+ "lead": "millicom-completes-entel-peru-1714m",
  "stories": [
+  {
+   "id": "millicom-completes-entel-peru-1714m",
+   "date": "Dec 2",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Millicom",
+   "section": "Big Moves",
+   "kicker": "M&A",
+   "desk": "Media & telecom",
+   "heat": 4,
+   "rel": 5,
+   "title": "Millicom closes US$1.7bn Entel Peru deal at 5.0x EBITDA",
+   "summary": "Millicom (Tigo) completed its Entel Peru acquisition for US$1,714 million including leases, which it puts at 5.0x estimated 2026 EBITDA, taking it to 13 markets.",
+   "facts": [
+    {
+     "k": "Price",
+     "v": "US$1,714M including lease liabilities"
+    },
+    {
+     "k": "Multiple",
+     "v": "5.0x estimated 2026 EBITDA, before synergies (company)"
+    },
+    {
+     "k": "Footprint",
+     "v": "13 markets after the deal"
+    },
+    {
+     "k": "Leverage",
+     "v": "About 2.5x at year-end 2026 (company projection)"
+    }
+   ],
+   "why": "A mid-size telecom group has bought a national network at a stated multiple; integration, not the price, now decides the value.",
+   "cs": "Post-merger integration, Day-1 and transition-services design, network and IT consolidation, synergy tracking and operating-model work for a larger multi-country telecom group.",
+   "confidence": "Confirmed",
+   "readTime": "3 min",
+   "paras": [
+    "Millicom, the Luxembourg-based operator that trades as Tigo, said on 1 December that it has completed its acquisition of Entel Peru, taking the group to 13 markets. According to the company's release, the price was US$1,714 million including lease liabilities, which Millicom says is 5.0 times estimated 2026 EBITDA before synergies and integration costs. Our own arithmetic puts the implied EBITDA at roughly US$343 million (computed).",
+    "Millicom frames Peru as the link in its footprint \"from Guatemala to Chile\", in the words of chief executive Marcelo Benitez. The country has more than 34 million people and investment-grade sovereign ratings from Moody's, S&P and Fitch, according to the release. The company expects the deal to add to equity free cash flow in the first year, and says year-end 2026 leverage should be around 2.5 times, with no effect on planned shareholder distributions. These are management projections, not results.",
+    "For the company, the deal is a test of integration. Millicom employs about 19,000 people and serves more than 65 million customers, per its 30 September figures. Absorbing a new national network means separating Entel's systems from its former owner, aligning commercial and billing platforms, and capturing cost synergies that the company has not quantified in the release. Benitez describes the approach as a \"Double-E strategy\" of customer experience and efficiency.",
+    "For advisers, a completed deal moves the work from transaction support to execution: Day-1 readiness, transition services, network and IT consolidation, procurement savings and a revised operating model for a larger, more spread-out group. Telecom operators that buy in a new country usually also review their tower, fibre and data-centre assets, though Millicom has not said it plans to do so."
+   ],
+   "unknowns": [
+    "Seller of Entel Peru",
+    "Financing terms",
+    "Entel Peru's own revenue and EBITDA",
+    "Size and timing of cost synergies"
+   ],
+   "questions": [
+    "Millicom paid 5.0x EBITDA before synergies: how would you test whether that multiple was fair for Peru?",
+    "What would your first 100 days of integration look like for a telecom operator entering its 13th market?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Millicom (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/01/3413389/0/en/millicom-tigo-completes-acquisition-of-entel-peru-strengthening-its-regional-footprint-across-13-markets.html"
+    }
+   ]
+  },
+  {
+   "id": "cpcs-acquires-london-economics-international",
+   "date": "Dec 2",
+   "year": "2026",
+   "isNew": true,
+   "firm": "CPCS",
+   "section": "Consulting industry",
+   "kicker": "Consulting",
+   "desk": "Consulting industry",
+   "heat": 3,
+   "rel": 5,
+   "title": "CPCS buys Boston energy adviser London Economics International",
+   "summary": "Ottawa infrastructure consultancy CPCS has acquired Boston-based energy adviser London Economics International, creating a firm of more than 230 professionals, per Consulting.ca.",
+   "facts": [
+    {
+     "k": "Buyer",
+     "v": "CPCS (Ottawa)"
+    },
+    {
+     "k": "Target",
+     "v": "London Economics International, Boston; Toronto satellite office"
+    },
+    {
+     "k": "Combined size",
+     "v": "More than 230 professionals (company)"
+    },
+    {
+     "k": "Terms",
+     "v": "Not disclosed"
+    }
+   ],
+   "why": "Specialist consultancies are combining energy, regulatory and infrastructure advice as data centres and electrification reshape power demand.",
+   "cs": "Energy-transition strategy, regulatory economics, utility procurement design and expert-witness work; also a signal of consolidation among mid-size consultancies.",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "paras": [
+    "CPCS, an Ottawa-based infrastructure and transport consultancy, has acquired London Economics International (LEI), a Boston energy advisory firm, according to Consulting.ca on 2 December 2026. The terms were not disclosed.",
+    "LEI has a satellite office in Toronto and about 54 employees listed on LinkedIn, per the report. Its practices cover strategy and management consulting, expert testimony and litigation, regulatory economics and market design, energy transition, and procurement design and administration. Its project areas include power, renewables, transmission and distribution, storage, hydrogen, and AI and data centres.",
+    "CPCS co-chief executive Jean-Francois Arsenault said client infrastructure and energy decisions are increasingly interconnected, and that joining LEI strengthens CPCS's ability to link them. LEI president A.J. Goulding said clients want advice that connects market, regulatory, investment and implementation questions. The combined firm has more than 230 professionals and says it has served clients in over 130 countries; both firms were founded in 1996.",
+    "The deal follows CPCS's earlier purchase of Mille407, a French port and maritime adviser, which CPCS bought earlier in 2026. Two acquisitions in one year point to a mid-size Canadian firm building a broader infrastructure, energy and logistics offer, a pattern that matters to anyone who competes for utility, regulator and public-sector work."
+   ],
+   "unknowns": [
+    "Purchase price and structure",
+    "How LEI's Boston and Toronto teams will be integrated",
+    "Whether the LEI brand will continue"
+   ],
+   "questions": [
+    "Why would an infrastructure consultancy buy an energy-markets specialist, and what could go wrong in the integration?",
+    "How would you size demand for regulatory-economics advice from data-centre growth?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consulting.ca",
+     "url": "https://www.consulting.ca/news/5368/cpcs-adds-energy-advisory-firm-london-economics-international"
+    }
+   ]
+  },
+  {
+   "id": "td-names-jason-cowles-chief-ai-officer",
+   "date": "Dec 2",
+   "year": "2026",
+   "isNew": true,
+   "firm": "TD Bank Group",
+   "section": "Financial services",
+   "kicker": "Leadership",
+   "desk": "Financial services",
+   "heat": 3,
+   "rel": 4,
+   "title": "TD hires Google's Jason Cowles as Chief AI Officer",
+   "summary": "TD Bank Group named former Google AI consulting leader Jason Cowles Chief AI Officer from 4 January 2027, to lead enterprise AI strategy and responsible adoption.",
+   "facts": [
+    {
+     "k": "Start date",
+     "v": "4 January 2027"
+    },
+    {
+     "k": "Reports to",
+     "v": "Paul Whitehead, SEVP Global Corporate Services"
+    },
+    {
+     "k": "Prior role",
+     "v": "Led Google's North American AI Transformation and Consulting organization"
+    },
+    {
+     "k": "TD assets",
+     "v": "$2.1 trillion at 31 July 2026"
+    }
+   ],
+   "why": "A top-six North American bank is putting one executive in charge of AI, which usually precedes programme and governance spending.",
+   "cs": "Enterprise AI strategy, model-risk and responsible-AI governance, operating-model design and vendor selection for large banks.",
+   "confidence": "Confirmed",
+   "readTime": "2 min",
+   "paras": [
+    "TD Bank Group announced on 2 December that Jason Cowles will become its Chief AI Officer, effective 4 January 2027, according to the bank's news release. He will lead the bank's enterprise AI strategy and its approach to responsible adoption, and be based in Toronto.",
+    "The release says Cowles previously led the North American AI Transformation and Consulting organization at Google, and that he will report to Paul Whitehead, senior executive vice-president, Global Corporate Services. TD chief executive Raymond Chun said the bank is scaling AI to improve client experience, equip colleagues and increase speed and simplicity. Cowles said he was impressed by TD's AI agenda, talent and disciplined approach to implementation. (Note: parts of the release were read from a truncated page, so wording of the quotes is paraphrased.)",
+    "TD describes itself as the sixth-largest bank in North America, with $2.1 trillion in assets at 31 July 2026 and 28.2 million clients. A central AI executive, hired from a technology company's consulting arm, suggests that the bank wants to move from pilots to a single owner of cost, risk and value across its businesses.",
+    "For consultants, the pattern is familiar: when a large institution names a single accountable AI executive, programme design, vendor selection, model-risk governance and change management tend to follow. The release does not give budgets, targets or timelines, so any such work is inference, not announced fact."
+   ],
+   "unknowns": [
+    "Whether the Chief AI Officer role is new or replaces another",
+    "AI budget, targets and timelines",
+    "Which business lines move first"
+   ],
+   "questions": [
+    "If you advised TD's new Chief AI Officer, what would you want in the first 90 days?",
+    "How would you measure value from enterprise AI in a retail bank?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "TD Bank Group (Newswire.ca)",
+     "url": "https://www.newswire.ca/news-releases/td-bank-group-appoints-jason-cowles-chief-ai-officer-808561345.html"
+    }
+   ]
+  },
+  {
+   "id": "character-ai-bankruptcy-user-data-sale-10m",
+   "date": "Dec 1",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Character.AI",
+   "section": "Big Moves",
+   "kicker": "Distress",
+   "desk": "Tech & AI",
+   "heat": 4,
+   "rel": 4,
+   "title": "Bankrupt Character.AI moves to sell 21m user accounts for $10M",
+   "summary": "Character.AI, in bankruptcy, is poised to sell data on 21 million U.S. accounts for US$10 million to an anonymous bidder, while 42 state attorneys general object, per TechCrunch.",
+   "facts": [
+    {
+     "k": "Price",
+     "v": "US$10M, with US$350,000 breakup fee"
+    },
+    {
+     "k": "Accounts",
+     "v": "21 million U.S. accounts"
+    },
+    {
+     "k": "Objectors",
+     "v": "42 state attorneys general"
+    },
+    {
+     "k": "Disclosed bidder",
+     "v": "Smirks and Pangs Acquisition LLC"
+    }
+   ],
+   "why": "Data privacy now shapes how failed AI companies are wound down and what their assets are worth.",
+   "cs": "Insolvency and restructuring advice, data-asset valuation, privacy and trust-and-safety remediation, and diligence on AI companies' data rights.",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "paras": [
+    "Bankrupt chatbot company Character.AI is poised to sell data on 21 million U.S. accounts for US$10 million to an anonymous bidder, according to TechCrunch on 1 December 2026. The data reportedly includes conversations, IP addresses, location metadata and internal risk scores on some accounts.",
+    "The only disclosed bidder is Smirks and Pangs Acquisition LLC, a Delaware entity incorporated one day before Character.AI selected its bid, per the report. It offers US$10 million with a US$350,000 breakup fee if another bidder wins. The company was once valued above US$1 billion and backed by a16z.",
+    "Forty-two U.S. state attorneys general, led by North Carolina's Jeff Jackson according to TechCrunch, object to the sale. They argue a buyer would not be bound by the platform's privacy policy, and Jackson describes the data as including material on children's sexual exploitation and users' mental-health crises (his characterisation). About 2.1 million of the platform's users were teenagers, the report says.",
+    "The case shows how user data becomes the main asset in an AI start-up insolvency, and how privacy law and bankruptcy law collide. The court's decision, the identity of the buyer and the response from regulators are all still open. These are allegations and positions from the parties, not findings."
+   ],
+   "unknowns": [
+    "Court approval status and hearing dates",
+    "Who owns the bidder",
+    "Whether other bids exist"
+   ],
+   "questions": [
+    "How would you value a user-data asset that regulators are trying to block from sale?",
+    "What data-rights diligence would you run before investing in a consumer AI company?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+    }
+   ]
+  },
+  {
+   "id": "eon-raises-250m-7b-valuation",
+   "date": "Dec 1",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Eon",
+   "section": "Big Moves",
+   "kicker": "Funding",
+   "desk": "Tech & AI",
+   "heat": 3,
+   "rel": 3,
+   "title": "AI data start-up Eon raises $250M at a $7B valuation",
+   "summary": "Eon raised US$250 million at a US$7 billion valuation, led by Georgian, up from US$4 billion a year earlier, per TechCrunch.",
+   "facts": [
+    {
+     "k": "Round",
+     "v": "US$250M"
+    },
+    {
+     "k": "Valuation",
+     "v": "US$7B, up from US$4B about a year ago"
+    },
+    {
+     "k": "Lead",
+     "v": "Georgian"
+    },
+    {
+     "k": "Customers",
+     "v": "500 companies (company)"
+    }
+   ],
+   "why": "Late-stage AI funding continues at steep valuations while revenue stays undisclosed.",
+   "cs": "Commercial and financial diligence on AI start-ups, valuation reviews and go-to-market work for data-infrastructure vendors.",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "paras": [
+    "AI data start-up Eon raised US$250 million at a US$7 billion valuation, TechCrunch reported on 1 December 2026. Georgian led, with existing investors Sequoia Capital, Lightspeed Venture Partners, Greenoaks and Elad Gil also taking part.",
+    "The valuation is up from US$4 billion about a year ago, when Eon raised a US$300 million Series D. Chief executive Ofir Ehrlich said annualised run-rate revenue grew tenfold but gave no dollar figure, and the company says 500 companies use its first product, launched last year. Earlier rounds included a US$70 million Series C at a US$1.4 billion valuation in November 2024.",
+    "Ehrlich and co-founders Gonen Stein and Ron Kimchi previously built CloudEndure, which Amazon bought in 2019, reportedly for about US$200 million. The report does not say how the new money will be used or how the valuation was set.",
+    "A rise from US$1.4 billion to US$7 billion in about a year, with revenue undisclosed, is a reminder to read AI valuations as investor expectations and not as audited performance."
+   ],
+   "unknowns": [
+    "Revenue figure",
+    "Use of proceeds",
+    "Each investor's amount"
+   ],
+   "questions": [
+    "How would you sanity-check a US$7 billion valuation when revenue is not disclosed?",
+    "What would you ask a data-infrastructure start-up's customers in diligence?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
+    }
+   ]
+  },
+  {
+   "id": "amazon-ergo-open-weight-model",
+   "date": "Dec 1",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Amazon",
+   "section": "AI & Tools",
+   "kicker": "Models",
+   "desk": "Tech & AI",
+   "heat": 3,
+   "rel": 4,
+   "title": "Amazon releases Ergo, a 1.1-trillion-parameter open-weight model",
+   "summary": "Amazon released Ergo, its first in-house open-weight model, pitched at agents and enterprise data control, with company-claimed speeds above 400 tokens a second on Trainium3.",
+   "facts": [
+    {
+     "k": "Size",
+     "v": "1.1 trillion parameters"
+    },
+    {
+     "k": "Speed claim",
+     "v": "400+ tokens/s on Bedrock/Trainium3; 2,200 in turbo mode (AWS)"
+    },
+    {
+     "k": "Access",
+     "v": "Self-hosted or via Bedrock"
+    },
+    {
+     "k": "Pricing",
+     "v": "Not stated"
+    }
+   ],
+   "why": "A major cloud provider is competing on open weights and chip-tuned cost, not only on partner models.",
+   "cs": "Model-selection and total-cost-of-ownership studies, AI platform architecture and data-governance design for enterprises.",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "paras": [
+    "Amazon has released Ergo, its first internally developed open-weight AI model, according to TechCrunch on 1 December 2026. The model has 1.1 trillion parameters and is aimed at long-horizon tasks and AI agents. Companies can run it on their own infrastructure or serve it with open tools such as SGLang or vLLM.",
+    "Ron Diamant, AWS's vice-president for chips, told TechCrunch that Ergo exceeds 400 output tokens a second on Amazon Bedrock running on Trainium3, and that a turbo mode reaches 2,200 tokens a second. These are company figures, and the report does not describe how they were measured. Amazon positions Ergo as a faster or cheaper-per-task option next to Anthropic's Claude and OpenAI's GPT models on AWS.",
+    "TechCrunch ties the release to a pitch that a U.S.-built, open-weight model keeps enterprise prompts and data away from proprietary model makers. Pricing, licence terms and benchmark results are not stated.",
+    "For buyers the choice is widening: open-weight models run on a company's own cloud, so cost, data control and chip dependence become design decisions."
+   ],
+   "unknowns": [
+    "Pricing and licence terms",
+    "Independent benchmarks",
+    "Release availability by region"
+   ],
+   "questions": [
+    "How would you decide between an open-weight model and a hosted frontier model for an agent workload?",
+    "What cost metrics beyond price per token matter for enterprise AI?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-spacex-kyber-galaxy-space-chips",
+   "date": "Dec 1",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Nvidia",
+   "section": "AI & Tools",
+   "kicker": "Hardware",
+   "desk": "Tech & AI",
+   "heat": 3,
+   "rel": 3,
+   "title": "Nvidia and SpaceX unveil space-based AI computer; $19B a year implied",
+   "summary": "Nvidia's Kyber Galaxy, co-designed with SpaceX, targets orbital data centres from 2027; TechCrunch estimates the plan implies about $19B of chips a year.",
+   "facts": [
+    {
+     "k": "System",
+     "v": "72 Vera Rubin GPUs, 36 Vera CPUs, about 220 kW"
+    },
+    {
+     "k": "Availability",
+     "v": "2027 (Nvidia)"
+    },
+    {
+     "k": "Implied spend",
+     "v": "About US$19B/year (TechCrunch estimate)"
+    },
+    {
+     "k": "SpaceX debt raise",
+     "v": "US$40B (reported)"
+    }
+   ],
+   "why": "AI infrastructure demand is stretching into orbit; the plan is large, costly and unproven.",
+   "cs": "Infrastructure and capital-planning studies, regulatory-risk assessment, and energy and data-centre strategy for AI buildouts.",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "paras": [
+    "Nvidia has announced the Kyber Galaxy, a space-configured computing system co-designed with SpaceX, according to TechCrunch on 1 December 2026. It uses 72 Vera Rubin GPUs and 36 Vera CPUs, draws about 220 kW, and adds radiation shielding and fault tolerance. Nvidia expects availability in 2027.",
+    "TechCrunch's own arithmetic, citing Epoch AI estimates of about US$4 million per system, links Elon Musk's target of one gigawatt of capacity a year by the end of 2027 (about 4,500 satellites a year) to roughly US$19 billion of chips annually. SpaceX has not confirmed that figure. An FCC licence granted last week requires half the planned constellation to be launched by 2038, according to the report.",
+    "The report adds that SpaceX is raising US$40 billion in debt for GPUs, has asked for air-permit exemptions for a Texas ground data centre, and was refused a waiver of deorbit requirements by the FCC. SpaceX did not respond to TechCrunch's questions.",
+    "Orbital computing is unproven at scale. The numbers are projections and the schedule depends on launch, thermal, regulatory and financing assumptions that the report leaves open."
+   ],
+   "unknowns": [
+    "SpaceX confirmation of the $19B estimate",
+    "Launch schedule beyond 2027",
+    "Per-system price paid by SpaceX"
+   ],
+   "questions": [
+    "How would you stress-test a business case for orbital data centres?",
+    "What risks sit between a licence and a working constellation?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+    }
+   ]
+  },
+  {
+   "id": "stanpac-tariffs-niagara-350-jobs",
+   "date": "Dec 2",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Stanpac",
+   "section": "Industrials & logistics",
+   "kicker": "Workforce",
+   "desk": "Industrials & logistics",
+   "heat": 3,
+   "rel": 4,
+   "title": "Niagara packager Stanpac weighs U.S. move, 350 jobs at risk, over tariffs",
+   "summary": "Stanpac says it pays about $500,000 a week in U.S. tariffs and may move production south, putting about 350 Smithville jobs at risk, per Fortune.",
+   "facts": [
+    {
+     "k": "Jobs at risk",
+     "v": "About 350 of 520 at Smithville (reported)"
+    },
+    {
+     "k": "Tariff cost",
+     "v": "About $500,000 a week (company)"
+    },
+    {
+     "k": "Tariff rate",
+     "v": "50% on most Canadian goods (Fortune)"
+    },
+    {
+     "k": "Decision",
+     "v": "None announced"
+    }
+   ],
+   "why": "Tariffs are forcing plant-location decisions at mid-size Canadian exporters.",
+   "cs": "Footprint and location strategy, tariff-mitigation and supply-chain redesign, workforce transition and government-relations support.",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "paras": [
+    "Stanpac, a family-owned packaging maker in Niagara founded in 1949, may move production to the United States, which could eliminate about 350 of the 520 jobs at its Smithville, Ontario plant, according to Fortune on 2 December 2026.",
+    "Co-president Matt Witt told Fortune the company pays about $500,000 a week in tariffs (his figure, as reported). About 80% of what Niagara plants make goes to the U.S., and roughly three-quarters of that faces 50% tariffs, which Fortune says were raised from 25% in August 2026 under Section 338 of the Trade Act of 1930. Customers include Baskin-Robbins and Van Leeuwen.",
+    "Fortune also cites the Parliamentary Budget Officer's estimate of 185,000 jobs lost and 1.4% of real GDP over five years, and says Prime Minister Carney expects all Section 338 tariffs to be lifted in any deal. No decision on the move has been announced.",
+    "The story shows how a mid-size exporter weighs relocation against hope of a trade deal."
+   ],
+   "unknowns": [
+    "Final decision and timeline",
+    "Stanpac's revenue",
+    "Whether any government aid is available"
+   ],
+   "questions": [
+    "How would you compare relocating a plant with waiting out a tariff dispute?",
+    "What costs besides tariffs belong in a plant-location model?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Fortune",
+     "url": "https://fortune.com/2026/12/02/canadian-company-stanpac-500000-dollars-tariffs-weekly-layoffs-niagara-facility/"
+    }
+   ]
+  },
+  {
+   "id": "bombardier-completes-mhica-mississauga-acquisition",
+   "date": "Dec 1",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Bombardier",
+   "section": "Industrials & logistics",
+   "kicker": "M&A",
+   "desk": "Industrials & logistics",
+   "heat": 3,
+   "rel": 4,
+   "title": "Bombardier takes over Mississauga wing plant, 750 staff",
+   "summary": "Bombardier completed its purchase of MHI Canada Aerospace's Mississauga assets, adding about 750 employees and in-house wing production for all its jet programmes.",
+   "facts": [
+    {
+     "k": "Staff joining",
+     "v": "About 750"
+    },
+    {
+     "k": "Programmes",
+     "v": "Challenger 3500, Global 5500, Global 6500 wings"
+    },
+    {
+     "k": "Terms",
+     "v": "Confidential"
+    },
+    {
+     "k": "Site",
+     "v": "Mississauga, Ontario"
+    }
+   ],
+   "why": "Aerospace OEMs are bringing critical supplier capacity in-house to protect delivery schedules.",
+   "cs": "Vertical-integration and make-versus-buy analysis, integration planning and aerospace supply-chain resilience work.",
+   "confidence": "Confirmed",
+   "readTime": "2 min",
+   "paras": [
+    "Bombardier said on 1 December that it has completed the acquisition of the assets of MHI Canada Aerospace (MHICA) in Mississauga, Ontario, according to the company's release. About 750 employees join Bombardier as Bombardier Mississauga Aerostructures.",
+    "The site builds wings for the Challenger 3500, Global 5500 and Global 6500, so Bombardier now makes wings for all its programmes in-house. Executives David Murray and Sandra Hodgkinson commented without numerical targets, and the terms are confidential.",
+    "Bringing a key supplier site in-house reduces dependence on an outside source for a critical component. It also adds fixed cost and integration work: employees, systems and quality processes all move over together.",
+    "Price, closing date and MHICA's parent company were not stated in the release, so the financial effect cannot be assessed."
+   ],
+   "unknowns": [
+    "Price",
+    "Closing date",
+    "MHICA's parent company"
+   ],
+   "questions": [
+    "When does it make sense for an OEM to buy a critical supplier site?",
+    "What integration risks come with 750 new employees and a new plant?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Bombardier (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/01/3413361/0/en/bombardier-completes-acquisition-of-mhica-assets-in-mississauga-ontario-strengthening-aerostructures-expertise.html"
+    }
+   ]
+  },
+  {
+   "id": "js-held-acquires-contents-consulting",
+   "date": "Dec 2",
+   "year": "2026",
+   "isNew": true,
+   "firm": "J.S. Held",
+   "section": "Consulting industry",
+   "kicker": "Consulting",
+   "desk": "Consulting industry",
+   "heat": 2,
+   "rel": 4,
+   "title": "J.S. Held buys claims specialist Contents Consulting",
+   "summary": "J.S. Held acquired Florida-based Contents Consulting, creating a contents-claims team of more than 60 professionals, per Consulting.us; terms undisclosed.",
+   "facts": [
+    {
+     "k": "Buyer",
+     "v": "J.S. Held, 1,500+ staff"
+    },
+    {
+     "k": "Target",
+     "v": "Contents Consulting, Sanibel FL"
+    },
+    {
+     "k": "Combined team",
+     "v": "60+ professionals, about half from target"
+    },
+    {
+     "k": "Terms",
+     "v": "Not disclosed"
+    }
+   ],
+   "why": "Forensic and claims advisers keep buying niche specialists; insurers get one provider across the claim lifecycle.",
+   "cs": "Insurance claims advisory, loss valuation and dispute resolution; a signal of continued roll-up activity in forensic consulting.",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "paras": [
+    "J.S. Held, a Jericho, New York technical and forensic advisory firm with more than 1,500 staff, has acquired Contents Consulting, a Sanibel, Florida specialist in complex, high-value contents claims, according to Consulting.us on 2 December 2026. Terms were not disclosed.",
+    "Contents Consulting assesses, values and manages claims involving items such as fine art, antiques, couture, jewellery, wine and collectibles, working for insurers, independent adjusters, policyholders and legal counsel. Founder Thomas Kirkpatrick will oversee the expanded contents team, which the report says has more than 60 professionals, about half from the acquired firm. J.S. Held chief executive Lee Spirer said the combined team understands what insurance professionals and policyholders need.",
+    "The report lists a run of J.S. Held acquisitions in 2026: CMM LLP in April, Clark Seif Clark in May, Steeplechase Advisors and Element Forensic Engineering in August, and Forensic Accountants & Consultants in October. The price, closing date and exact size of the acquired team were not stated."
+   ],
+   "unknowns": [
+    "Price and closing date",
+    "Size of the acquired team"
+   ],
+   "questions": [
+    "Why would a forensic advisory firm buy a niche contents-valuation specialist?",
+    "How do roll-up acquisitions change an adviser's pricing power with insurers?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consulting.us",
+     "url": "https://www.consulting.us/news/14302/js-held-acquires-contents-claims-specialist-contents-consulting"
+    }
+   ]
+  },
+  {
+   "id": "russell-reynolds-buys-boardspan",
+   "date": "Dec 2",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Russell Reynolds Associates",
+   "section": "Consulting industry",
+   "kicker": "Consulting",
+   "desk": "Consulting industry",
+   "heat": 2,
+   "rel": 4,
+   "title": "Russell Reynolds buys board-assessment platform Boardspan",
+   "summary": "Russell Reynolds Associates acquired Boardspan, a digital board-assessment platform, adding software to a practice with 700+ engagements, per Consulting.us.",
+   "facts": [
+    {
+     "k": "Buyer",
+     "v": "Russell Reynolds Associates, 500+ consultants, 47 offices"
+    },
+    {
+     "k": "Target",
+     "v": "Boardspan, founded 2014"
+    },
+    {
+     "k": "RRA board work",
+     "v": "700+ engagements in 12 years (company)"
+    },
+    {
+     "k": "Terms",
+     "v": "Not disclosed"
+    }
+   ],
+   "why": "Advisers are packaging expertise as software to scale board and governance work.",
+   "cs": "Board effectiveness, governance advisory and succession planning; productised consulting models.",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "paras": [
+    "Russell Reynolds Associates (RRA), the New York-headquartered leadership advisory and executive search firm, has bought Boardspan, a Silicon Valley provider of digital board-assessment tools, according to Consulting.us. The article is dated 2 December 2026 and says the deal was announced on a Tuesday. Terms were not disclosed.",
+    "Boardspan, founded in 2014, runs assessments at board, committee and individual-director level, with benchmarking and analytics, and also offers CEO reviews, board skills analysis and succession planning. The report names Salesforce, American Express, Colgate-Palmolive and Roblox as clients. Founder Abby Adlerman joins RRA.",
+    "RRA says it has run more than 700 board-effectiveness engagements over 12 years, mostly consultant-led, and sees software as a faster, more standardised option. Rich Fields, who leads the practice, describes the platform as another channel for existing expertise, not a replacement, according to the report. RRA has more than 500 consultants in 47 offices.",
+    "Consulting.us's own reading is that the deal is another advisory firm buying technology rather than building it; that is the outlet's commentary, not a statement from the parties."
+   ],
+   "unknowns": [
+    "Price and terms",
+    "Closing date",
+    "Announcement date (page says Tuesday)"
+   ],
+   "questions": [
+    "How does productising a consulting service change its economics?",
+    "What would you ask before buying a 19-person software firm to scale an advisory practice?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consulting.us",
+     "url": "https://www.consulting.us/news/14299/russell-reynolds-associates-buys-boardspan-adds-digital-platform-to-its-board-effectiveness-practice"
+    }
+   ]
+  },
+  {
+   "id": "alvarez-marsal-japan-restructuring-practice",
+   "date": "Dec 2",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Alvarez & Marsal",
+   "section": "Consulting industry",
+   "kicker": "Consulting",
+   "desk": "Consulting industry",
+   "heat": 2,
+   "rel": 4,
+   "title": "Alvarez & Marsal launches Japan restructuring practice under ex-EY leader",
+   "summary": "A&M added restructuring and turnaround services in Japan, led by former EY Asia-Pacific turnaround head Christopher Mack, per Consultancy.asia.",
+   "facts": [
+    {
+     "k": "Lead",
+     "v": "Christopher Mack, ex-EY"
+    },
+    {
+     "k": "Services",
+     "v": "Turnaround, restructuring, debt advisory, distressed M&A"
+    },
+    {
+     "k": "Japan offices",
+     "v": "Tokyo and Osaka, opened a year ago"
+    },
+    {
+     "k": "Team size",
+     "v": "Not stated"
+    }
+   ],
+   "why": "Restructuring specialists are building Japanese capacity as governance reform and corporate carve-outs create work.",
+   "cs": "Turnaround, restructuring and distressed M&A advisory in Japan.",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "paras": [
+    "Alvarez & Marsal (A&M) has added financial restructuring and turnaround services in Japan, according to Consultancy.asia on 2 December 2026. The offer covers rapid operational stabilisation, restructuring and debt advisory, turnaround management, performance improvement and distressed M&A.",
+    "Christopher Mack leads the new line. The report says he has nearly three decades of experience and previously led EY's Turnaround & Restructuring Strategy practice in Japan and Asia-Pacific; earlier roles included CFO of Meridian Automotive Systems and senior finance and strategy posts at LIXIL. A&M chief executive Bryan Marsal said Japanese companies need senior, hands-on leaders who take responsibility.",
+    "The launch comes a year after A&M opened offices in Tokyo and Osaka, and A&M already offers transaction advisory, tax, corporate finance, disputes and investigations in Japan. Further investment is planned. Team size, budget and the exact launch date were not stated."
+   ],
+   "unknowns": [
+    "Team size and budget",
+    "Exact launch date"
+   ],
+   "questions": [
+    "Why would a restructuring adviser enter Japan now?",
+    "How would you hire a practice lead from a rival firm, and what risks come with it?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consultancy.asia",
+     "url": "https://www.consultancy.asia/news/6944/alvarez-marsal-expands-portfolio-in-japan-with-restructuring-services"
+    }
+   ]
+  },
+  {
+   "id": "fractal-launches-india-business-unit",
+   "date": "Dec 2",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Fractal",
+   "section": "Consulting industry",
+   "kicker": "Consulting",
+   "desk": "Tech & AI",
+   "heat": 2,
+   "rel": 4,
+   "title": "Fractal launches India business unit for enterprise AI",
+   "summary": "Fractal created a dedicated India Business Unit under Rishi Seth to move Indian enterprises from AI pilots to scale, per Consultancy.asia.",
+   "facts": [
+    {
+     "k": "Unit head",
+     "v": "Rishi Seth"
+    },
+    {
+     "k": "Fractal size",
+     "v": "6,000+ staff, founded 2000"
+    },
+    {
+     "k": "Platform",
+     "v": "Cogentiq agent-building platform"
+    },
+    {
+     "k": "Investment",
+     "v": "Not stated"
+    }
+   ],
+   "why": "AI services firms are organising by country to capture enterprise AI scale-up demand.",
+   "cs": "AI pilot-to-scale programmes, agent platform deployment and enterprise AI operating models in India.",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "paras": [
+    "Fractal, a U.S.-headquartered AI and analytics company founded in 2000 with more than 6,000 staff, has launched a dedicated India Business Unit, according to Consultancy.asia on 2 December 2026. Rishi Seth will lead it.",
+    "The unit aims to help Indian enterprises move from small AI pilots to wider deployment. Offerings include consulting and technology plus Cogentiq, Fractal's platform for building and managing AI agents. Fractal says it was selected under the IndiaAI Mission to develop a Large Reasoning Model for India and has worked with Brihanmumbai Municipal Corporation on AI health services using its Vaidya.ai platform.",
+    "Chief executive Srikanth Velamakanni said interest from Indian enterprises has grown, making this the right time for a dedicated unit. Investment, headcount and office locations for the unit were not stated."
+   ],
+   "unknowns": [
+    "Investment and headcount",
+    "Launch date"
+   ],
+   "questions": [
+    "What stops enterprises moving AI pilots into production?",
+    "How would you structure a country unit for an AI services firm?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consultancy.asia",
+     "url": "https://www.consultancy.asia/news/7004/fractal-launches-new-business-unit-for-enterprise-ai-market-in-india"
+    }
+   ]
+  },
   {
    "id": "accenture-uae-agentic-ai-federal-workforce",
    "date": "Nov 30",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Accenture",
    "section": "Consulting industry",
    "kicker": "Consulting",
@@ -72,7 +821,7 @@
    "id": "dgt-acquires-rennie-financial-vancouver",
    "date": "Nov 30",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Doane Grant Thornton",
    "section": "Consulting industry",
    "kicker": "Consulting",
@@ -132,7 +881,7 @@
    "id": "misr-life-egx-ipo-3-4x-oversubscribed",
    "date": "Nov 30",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Misr Life Insurance",
    "section": "Financial services",
    "kicker": "IPO",
@@ -192,7 +941,7 @@
    "id": "rohto-buys-51-percent-thann-oryza-thailand",
    "date": "Nov 30",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Rohto Pharmaceutical",
    "section": "Consumer & retail",
    "kicker": "M&A",
@@ -251,7 +1000,7 @@
    "id": "albert-ko-ceo-henry-schein-one",
    "date": "Nov 30",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Henry Schein One",
    "section": "Health",
    "kicker": "Leadership",
@@ -2692,6 +3441,398 @@
   "basedOn": "crowdstrike-zscaler-43-9b"
  },
  "bigMoves": [
+  {
+   "id": "bm-millicom-entel-peru",
+   "type": "M&A",
+   "co": "Millicom (Tigo)",
+   "firm": "Millicom",
+   "desk": "Media & telecom",
+   "date": "Dec 2",
+   "year": 2026,
+   "heat": 4,
+   "rel": 5,
+   "value": "US$1.71bn",
+   "vlabel": "incl. leases, 5.0x est. 2026 EBITDA",
+   "title": "Millicom completes US$1.7bn Entel Peru acquisition",
+   "cs": "Post-merger integration, TSA design, synergy capture and network consolidation.",
+   "stype": "Official",
+   "src": "Millicom (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3413389/0/en/millicom-tigo-completes-acquisition-of-entel-peru-strengthening-its-regional-footprint-across-13-markets.html",
+   "confidence": "Confirmed",
+   "readTime": "2 min",
+   "body": "Millicom, the Luxembourg-based operator that trades as Tigo, said on 1 December that it has completed its acquisition of Entel Peru, taking the group to 13 markets. According to the company's release, the price was US$1,714 million including lease liabilities, which Millicom says is 5.0 times estimated 2026 EBITDA before synergies and integration costs. Our own arithmetic puts the implied EBITDA at roughly US$343 million (computed).",
+   "paras": [
+    "Millicom, the Luxembourg-based operator that trades as Tigo, said on 1 December that it has completed its acquisition of Entel Peru, taking the group to 13 markets. According to the company's release, the price was US$1,714 million including lease liabilities, which Millicom says is 5.0 times estimated 2026 EBITDA before synergies and integration costs. Our own arithmetic puts the implied EBITDA at roughly US$343 million (computed).",
+    "Millicom frames Peru as the link in its footprint \"from Guatemala to Chile\", in the words of chief executive Marcelo Benitez. The country has more than 34 million people and investment-grade sovereign ratings from Moody's, S&P and Fitch, according to the release. The company expects the deal to add to equity free cash flow in the first year, and says year-end 2026 leverage should be around 2.5 times, with no effect on planned shareholder distributions. These are management projections, not results."
+   ],
+   "unknowns": [
+    "Seller",
+    "Financing"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Millicom (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/01/3413389/0/en/millicom-tigo-completes-acquisition-of-entel-peru-strengthening-its-regional-footprint-across-13-markets.html"
+    }
+   ]
+  },
+  {
+   "id": "bm-cpcs-lei",
+   "type": "M&A",
+   "co": "CPCS",
+   "firm": "CPCS",
+   "desk": "Consulting industry",
+   "date": "Dec 2",
+   "year": 2026,
+   "heat": 3,
+   "rel": 5,
+   "value": "Undisclosed",
+   "vlabel": "terms not disclosed",
+   "title": "CPCS acquires London Economics International",
+   "cs": "Consulting-firm integration and energy-advisory market work.",
+   "stype": "Trade press",
+   "src": "Consulting.ca",
+   "url": "https://www.consulting.ca/news/5368/cpcs-adds-energy-advisory-firm-london-economics-international",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "CPCS, an Ottawa-based infrastructure and transport consultancy, has acquired London Economics International (LEI), a Boston energy advisory firm, according to Consulting.ca on 2 December 2026. The terms were not disclosed.",
+   "paras": [
+    "CPCS, an Ottawa-based infrastructure and transport consultancy, has acquired London Economics International (LEI), a Boston energy advisory firm, according to Consulting.ca on 2 December 2026. The terms were not disclosed.",
+    "LEI has a satellite office in Toronto and about 54 employees listed on LinkedIn, per the report. Its practices cover strategy and management consulting, expert testimony and litigation, regulatory economics and market design, energy transition, and procurement design and administration. Its project areas include power, renewables, transmission and distribution, storage, hydrogen, and AI and data centres."
+   ],
+   "unknowns": [
+    "Terms"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consulting.ca",
+     "url": "https://www.consulting.ca/news/5368/cpcs-adds-energy-advisory-firm-london-economics-international"
+    }
+   ],
+   "canada": true
+  },
+  {
+   "id": "bm-td-cowles-cao",
+   "type": "Leadership",
+   "co": "TD Bank Group",
+   "firm": "TD Bank Group",
+   "desk": "Financial services",
+   "date": "Dec 2",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "n/a",
+   "vlabel": "Chief AI Officer from 4 Jan 2027",
+   "title": "TD appoints Jason Cowles as Chief AI Officer",
+   "cs": "AI operating-model, governance and programme design for large banks.",
+   "stype": "Official",
+   "src": "TD Bank Group (Newswire.ca)",
+   "url": "https://www.newswire.ca/news-releases/td-bank-group-appoints-jason-cowles-chief-ai-officer-808561345.html",
+   "confidence": "Confirmed",
+   "readTime": "2 min",
+   "body": "TD Bank Group announced on 2 December that Jason Cowles will become its Chief AI Officer, effective 4 January 2027, according to the bank's news release. He will lead the bank's enterprise AI strategy and its approach to responsible adoption, and be based in Toronto.",
+   "paras": [
+    "TD Bank Group announced on 2 December that Jason Cowles will become its Chief AI Officer, effective 4 January 2027, according to the bank's news release. He will lead the bank's enterprise AI strategy and its approach to responsible adoption, and be based in Toronto.",
+    "The release says Cowles previously led the North American AI Transformation and Consulting organization at Google, and that he will report to Paul Whitehead, senior executive vice-president, Global Corporate Services. TD chief executive Raymond Chun said the bank is scaling AI to improve client experience, equip colleagues and increase speed and simplicity. Cowles said he was impressed by TD's AI agenda, talent and disciplined approach to implementation. (Note: parts of the release were read from a truncated page, so wording of the quotes is paraphrased.)"
+   ],
+   "unknowns": [
+    "Role scope"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "TD Bank Group (Newswire.ca)",
+     "url": "https://www.newswire.ca/news-releases/td-bank-group-appoints-jason-cowles-chief-ai-officer-808561345.html"
+    }
+   ],
+   "canada": true
+  },
+  {
+   "id": "bm-character-ai-data-sale",
+   "type": "Distress",
+   "co": "Character.AI",
+   "firm": "Character.AI",
+   "desk": "Tech & AI",
+   "date": "Dec 1",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "US$10M",
+   "vlabel": "bid for 21M-account dataset",
+   "title": "Bankrupt Character.AI plans US$10M user-data sale",
+   "cs": "Insolvency advisory, data-asset valuation and privacy remediation.",
+   "stype": "Trade press",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Bankrupt chatbot company Character.AI is poised to sell data on 21 million U.S. accounts for US$10 million to an anonymous bidder, according to TechCrunch on 1 December 2026. The data reportedly includes conversations, IP addresses, location metadata and internal risk scores on some accounts.",
+   "paras": [
+    "Bankrupt chatbot company Character.AI is poised to sell data on 21 million U.S. accounts for US$10 million to an anonymous bidder, according to TechCrunch on 1 December 2026. The data reportedly includes conversations, IP addresses, location metadata and internal risk scores on some accounts.",
+    "The only disclosed bidder is Smirks and Pangs Acquisition LLC, a Delaware entity incorporated one day before Character.AI selected its bid, per the report. It offers US$10 million with a US$350,000 breakup fee if another bidder wins. The company was once valued above US$1 billion and backed by a16z.",
+    "Forty-two U.S. state attorneys general, led by North Carolina's Jeff Jackson according to TechCrunch, object to the sale. They argue a buyer would not be bound by the platform's privacy policy, and Jackson describes the data as including material on children's sexual exploitation and users' mental-health crises (his characterisation). About 2.1 million of the platform's users were teenagers, the report says."
+   ],
+   "unknowns": [
+    "Court ruling"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+    }
+   ]
+  },
+  {
+   "id": "bm-eon-250m",
+   "type": "Funding",
+   "co": "Eon",
+   "firm": "Eon",
+   "desk": "Tech & AI",
+   "date": "Dec 1",
+   "year": 2026,
+   "heat": 3,
+   "rel": 3,
+   "value": "US$250M",
+   "vlabel": "at US$7B valuation, Georgian lead",
+   "title": "Eon raises US$250M at US$7B valuation",
+   "cs": "Diligence and valuation work on AI start-ups.",
+   "stype": "Trade press",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "AI data start-up Eon raised US$250 million at a US$7 billion valuation, TechCrunch reported on 1 December 2026. Georgian led, with existing investors Sequoia Capital, Lightspeed Venture Partners, Greenoaks and Elad Gil also taking part.",
+   "paras": [
+    "AI data start-up Eon raised US$250 million at a US$7 billion valuation, TechCrunch reported on 1 December 2026. Georgian led, with existing investors Sequoia Capital, Lightspeed Venture Partners, Greenoaks and Elad Gil also taking part.",
+    "The valuation is up from US$4 billion about a year ago, when Eon raised a US$300 million Series D. Chief executive Ofir Ehrlich said annualised run-rate revenue grew tenfold but gave no dollar figure, and the company says 500 companies use its first product, launched last year. Earlier rounds included a US$70 million Series C at a US$1.4 billion valuation in November 2024."
+   ],
+   "unknowns": [
+    "Revenue"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
+    }
+   ]
+  },
+  {
+   "id": "bm-stanpac-tariffs",
+   "type": "Restructuring",
+   "co": "Stanpac",
+   "firm": "Stanpac",
+   "desk": "Industrials & logistics",
+   "date": "Dec 2",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "350 jobs",
+   "vlabel": "possible U.S. relocation, Smithville ON",
+   "title": "Stanpac weighs U.S. move over tariffs, 350 jobs at risk",
+   "cs": "Footprint strategy, tariff mitigation and workforce transition.",
+   "stype": "Major press",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/12/02/canadian-company-stanpac-500000-dollars-tariffs-weekly-layoffs-niagara-facility/",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Stanpac, a family-owned packaging maker in Niagara founded in 1949, may move production to the United States, which could eliminate about 350 of the 520 jobs at its Smithville, Ontario plant, according to Fortune on 2 December 2026.",
+   "paras": [
+    "Stanpac, a family-owned packaging maker in Niagara founded in 1949, may move production to the United States, which could eliminate about 350 of the 520 jobs at its Smithville, Ontario plant, according to Fortune on 2 December 2026.",
+    "Co-president Matt Witt told Fortune the company pays about $500,000 a week in tariffs (his figure, as reported). About 80% of what Niagara plants make goes to the U.S., and roughly three-quarters of that faces 50% tariffs, which Fortune says were raised from 25% in August 2026 under Section 338 of the Trade Act of 1930. Customers include Baskin-Robbins and Van Leeuwen.",
+    "Fortune also cites the Parliamentary Budget Officer's estimate of 185,000 jobs lost and 1.4% of real GDP over five years, and says Prime Minister Carney expects all Section 338 tariffs to be lifted in any deal. No decision on the move has been announced."
+   ],
+   "unknowns": [
+    "Decision"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Fortune",
+     "url": "https://fortune.com/2026/12/02/canadian-company-stanpac-500000-dollars-tariffs-weekly-layoffs-niagara-facility/"
+    }
+   ],
+   "canada": true
+  },
+  {
+   "id": "bm-bombardier-mhica",
+   "type": "M&A",
+   "co": "Bombardier",
+   "firm": "Bombardier",
+   "desk": "Industrials & logistics",
+   "date": "Dec 1",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "Confidential",
+   "vlabel": "terms not disclosed",
+   "title": "Bombardier completes MHICA asset purchase in Mississauga",
+   "cs": "Make-versus-buy, integration and aerospace supply-chain work.",
+   "stype": "Official",
+   "src": "Bombardier (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3413361/0/en/bombardier-completes-acquisition-of-mhica-assets-in-mississauga-ontario-strengthening-aerostructures-expertise.html",
+   "confidence": "Confirmed",
+   "readTime": "2 min",
+   "body": "Bombardier said on 1 December that it has completed the acquisition of the assets of MHI Canada Aerospace (MHICA) in Mississauga, Ontario, according to the company's release. About 750 employees join Bombardier as Bombardier Mississauga Aerostructures.",
+   "paras": [
+    "Bombardier said on 1 December that it has completed the acquisition of the assets of MHI Canada Aerospace (MHICA) in Mississauga, Ontario, according to the company's release. About 750 employees join Bombardier as Bombardier Mississauga Aerostructures.",
+    "The site builds wings for the Challenger 3500, Global 5500 and Global 6500, so Bombardier now makes wings for all its programmes in-house. Executives David Murray and Sandra Hodgkinson commented without numerical targets, and the terms are confidential."
+   ],
+   "unknowns": [
+    "Price"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Bombardier (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/01/3413361/0/en/bombardier-completes-acquisition-of-mhica-assets-in-mississauga-ontario-strengthening-aerostructures-expertise.html"
+    }
+   ],
+   "canada": true
+  },
+  {
+   "id": "bm-js-held-contents",
+   "type": "M&A",
+   "co": "J.S. Held",
+   "firm": "J.S. Held",
+   "desk": "Consulting industry",
+   "date": "Dec 2",
+   "year": 2026,
+   "heat": 2,
+   "rel": 4,
+   "value": "Undisclosed",
+   "vlabel": "terms not disclosed",
+   "title": "J.S. Held acquires Contents Consulting",
+   "cs": "Claims advisory and integration work.",
+   "stype": "Trade press",
+   "src": "Consulting.us",
+   "url": "https://www.consulting.us/news/14302/js-held-acquires-contents-claims-specialist-contents-consulting",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "J.S. Held, a Jericho, New York technical and forensic advisory firm with more than 1,500 staff, has acquired Contents Consulting, a Sanibel, Florida specialist in complex, high-value contents claims, according to Consulting.us on 2 December 2026. Terms were not disclosed.",
+   "paras": [
+    "J.S. Held, a Jericho, New York technical and forensic advisory firm with more than 1,500 staff, has acquired Contents Consulting, a Sanibel, Florida specialist in complex, high-value contents claims, according to Consulting.us on 2 December 2026. Terms were not disclosed.",
+    "Contents Consulting assesses, values and manages claims involving items such as fine art, antiques, couture, jewellery, wine and collectibles, working for insurers, independent adjusters, policyholders and legal counsel. Founder Thomas Kirkpatrick will oversee the expanded contents team, which the report says has more than 60 professionals, about half from the acquired firm. J.S. Held chief executive Lee Spirer said the combined team understands what insurance professionals and policyholders need."
+   ],
+   "unknowns": [
+    "Terms"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consulting.us",
+     "url": "https://www.consulting.us/news/14302/js-held-acquires-contents-claims-specialist-contents-consulting"
+    }
+   ]
+  },
+  {
+   "id": "bm-rra-boardspan",
+   "type": "M&A",
+   "co": "Russell Reynolds Associates",
+   "firm": "Russell Reynolds Associates",
+   "desk": "Consulting industry",
+   "date": "Dec 2",
+   "year": 2026,
+   "heat": 2,
+   "rel": 4,
+   "value": "Undisclosed",
+   "vlabel": "terms not disclosed",
+   "title": "Russell Reynolds acquires Boardspan",
+   "cs": "Productised governance advisory and integration.",
+   "stype": "Trade press",
+   "src": "Consulting.us",
+   "url": "https://www.consulting.us/news/14299/russell-reynolds-associates-buys-boardspan-adds-digital-platform-to-its-board-effectiveness-practice",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Russell Reynolds Associates (RRA), the New York-headquartered leadership advisory and executive search firm, has bought Boardspan, a Silicon Valley provider of digital board-assessment tools, according to Consulting.us. The article is dated 2 December 2026 and says the deal was announced on a Tuesday. Terms were not disclosed.",
+   "paras": [
+    "Russell Reynolds Associates (RRA), the New York-headquartered leadership advisory and executive search firm, has bought Boardspan, a Silicon Valley provider of digital board-assessment tools, according to Consulting.us. The article is dated 2 December 2026 and says the deal was announced on a Tuesday. Terms were not disclosed.",
+    "Boardspan, founded in 2014, runs assessments at board, committee and individual-director level, with benchmarking and analytics, and also offers CEO reviews, board skills analysis and succession planning. The report names Salesforce, American Express, Colgate-Palmolive and Roblox as clients. Founder Abby Adlerman joins RRA."
+   ],
+   "unknowns": [
+    "Terms"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consulting.us",
+     "url": "https://www.consulting.us/news/14299/russell-reynolds-associates-buys-boardspan-adds-digital-platform-to-its-board-effectiveness-practice"
+    }
+   ]
+  },
+  {
+   "id": "bm-am-japan",
+   "type": "Market Entry",
+   "co": "Alvarez & Marsal",
+   "firm": "Alvarez & Marsal",
+   "desk": "Consulting industry",
+   "date": "Dec 2",
+   "year": 2026,
+   "heat": 2,
+   "rel": 4,
+   "value": "n/a",
+   "vlabel": "new Japan restructuring practice",
+   "title": "Alvarez & Marsal adds restructuring services in Japan",
+   "cs": "Turnaround and distressed M&A advisory in Japan.",
+   "stype": "Trade press",
+   "src": "Consultancy.asia",
+   "url": "https://www.consultancy.asia/news/6944/alvarez-marsal-expands-portfolio-in-japan-with-restructuring-services",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Alvarez & Marsal (A&M) has added financial restructuring and turnaround services in Japan, according to Consultancy.asia on 2 December 2026. The offer covers rapid operational stabilisation, restructuring and debt advisory, turnaround management, performance improvement and distressed M&A.",
+   "paras": [
+    "Alvarez & Marsal (A&M) has added financial restructuring and turnaround services in Japan, according to Consultancy.asia on 2 December 2026. The offer covers rapid operational stabilisation, restructuring and debt advisory, turnaround management, performance improvement and distressed M&A.",
+    "Christopher Mack leads the new line. The report says he has nearly three decades of experience and previously led EY's Turnaround & Restructuring Strategy practice in Japan and Asia-Pacific; earlier roles included CFO of Meridian Automotive Systems and senior finance and strategy posts at LIXIL. A&M chief executive Bryan Marsal said Japanese companies need senior, hands-on leaders who take responsibility."
+   ],
+   "unknowns": [
+    "Team size"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consultancy.asia",
+     "url": "https://www.consultancy.asia/news/6944/alvarez-marsal-expands-portfolio-in-japan-with-restructuring-services"
+    }
+   ]
+  },
+  {
+   "id": "bm-fractal-india",
+   "type": "Market Entry",
+   "co": "Fractal",
+   "firm": "Fractal",
+   "desk": "Tech & AI",
+   "date": "Dec 2",
+   "year": 2026,
+   "heat": 2,
+   "rel": 3,
+   "value": "n/a",
+   "vlabel": "new India business unit",
+   "title": "Fractal launches India business unit for enterprise AI",
+   "cs": "Enterprise AI scale-up work in India.",
+   "stype": "Trade press",
+   "src": "Consultancy.asia",
+   "url": "https://www.consultancy.asia/news/7004/fractal-launches-new-business-unit-for-enterprise-ai-market-in-india",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Fractal, a U.S.-headquartered AI and analytics company founded in 2000 with more than 6,000 staff, has launched a dedicated India Business Unit, according to Consultancy.asia on 2 December 2026. Rishi Seth will lead it.",
+   "paras": [
+    "Fractal, a U.S.-headquartered AI and analytics company founded in 2000 with more than 6,000 staff, has launched a dedicated India Business Unit, according to Consultancy.asia on 2 December 2026. Rishi Seth will lead it.",
+    "The unit aims to help Indian enterprises move from small AI pilots to wider deployment. Offerings include consulting and technology plus Cogentiq, Fractal's platform for building and managing AI agents. Fractal says it was selected under the IndiaAI Mission to develop a Large Reasoning Model for India and has worked with Brihanmumbai Municipal Corporation on AI health services using its Vaidya.ai platform."
+   ],
+   "unknowns": [
+    "Investment"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consultancy.asia",
+     "url": "https://www.consultancy.asia/news/7004/fractal-launches-new-business-unit-for-enterprise-ai-market-in-india"
+    }
+   ]
+  },
   {
    "id": "bm-misr-life-egx-ipo",
    "type": "IPO",
