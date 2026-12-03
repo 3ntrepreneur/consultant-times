@@ -260,3 +260,4 @@ Fetch every `core` feed in `data/feeds.json` each run; read `rotate` feeds only 
 - Fill the quieter tabs first (Earnings, IPO, Funding of $100M+, Distress, Divestiture, Legal & Governance, Leadership, Restructuring, Partnerships, Market Entry, Canada), then M&A.
 - Keep every tab at 5+ items (§15h). If a tab has no fresh item after searching, say which tab in the final message and in data/status.json; never pad it with weak items.
 - The front page shows the 6 newest items per tab (1 main + 5 side); older ones stay on the Big Moves page.
+- Budget (owner's rule, 2 Dec 2026): the search and fetch limits in §2 and §15b no longer apply. Search and read as much as it takes to hit the targets in §17f and §15b; coverage matters more than keeping runs lean. Fetch articles in parallel batches to keep the run time reasonable.
