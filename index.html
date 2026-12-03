@@ -255,7 +255,9 @@ function bigMovesHTML(d){
   let list = arr(d.bigMoves).filter((m)=>bmHas(m, st.moveType) && storyMatches(m));
   if (!list.length) list = arr(d.bigMoves);
   if (!list.length) return "";
-  list = list.slice().sort((a,b)=>(b.heat||0)-(a.heat||0)); const h = list[0], rest = list.slice(1);
+  const total = list.length;
+  list = list.slice().sort((a,b)=>(dkey(b)-dkey(a))||((b.heat||0)-(a.heat||0))).slice(0, 6); // front page: newest 6 per tab; older ones live on the Big Moves page
+  const h = list.slice().sort((a,b)=>(b.heat||0)-(a.heat||0)||(dkey(b)-dkey(a)))[0], rest = list.filter((m)=>m!==h);
   return `<section class="sec"><div class="sec-h"><div><h2>Big Moves</h2><p>Deals, listings, shake-ups and legal fights, with what each one means for client work.</p></div>
    <div style="display:flex;flex-wrap:wrap;gap:6px">${types.map((t)=>`<button class="tab" data-act="move:${esc(t)}" aria-pressed="${st.moveType===t}">${esc(t)}</button>`).join("")}</div></div>
    <div class="row" style="border-top:2px solid var(--ink)">
@@ -267,7 +269,7 @@ function bigMovesHTML(d){
      ${h.take?`<p class="serif" style="font-size:18px;line-height:1.4;margin:0 0 14px;border-left:3px solid #FF6B57;padding-left:14px">Our take: ${esc(h.take)}</p>`:""}
      <div style="font-size:13px;color:#A8A29A">${srcLine(h)}</div></div>
     <div style="flex:1.4 1 520px;min-width:0">${rest.map((m)=>bmRow(m.value, m.vlabel, `${esc(m.type)} · ${esc(m.co)} <span class="mono muted" style="letter-spacing:0;font-weight:500">· ${esc(m.date)}</span>`, MC[m.type]||"#3D5A80", m, srcLine(m))).join("")}</div>
-   </div><div class="muted" style="font-size:12px;margin-top:10px">Allegations are reported as allegations until established.</div></section>`;
+   </div><div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:10px"><span class="muted" style="font-size:12px">Allegations are reported as allegations until established.</span>${total>6?`<button class="linkbtn" data-act="view:Big Moves">${total-6} older ${esc(st.moveType)} moves on the Big Moves page →</button>`:`<button class="linkbtn" data-act="view:Big Moves">All Big Moves →</button>`}</div></section>`;
 }
 function radarHTML(d){
   const r = arr(d.radar).filter(storyMatches);
