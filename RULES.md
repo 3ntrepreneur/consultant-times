@@ -256,7 +256,7 @@ Fetch every `core` feed in `data/feeds.json` each run; read `rotate` feeds only 
 
 ### 17f. Equal attention for every Big Moves tab (owner's rule, 2 Dec 2026)
 - Each run, search every Big Moves type separately (M&A, Funding, IPO, Earnings, Leadership, Restructuring, Partnerships, Legal & Governance, Divestiture, Distress, Market Entry, Canada) before adding anything. Spend roughly the same number of searches and fetches on each tab; M&A gets no more than the others.
-- Aim for at least 1 new verified item per tab per run. Cap new M&A at 3 per run (small or routine deals go to the Wire instead) so the other tabs are not crowded out; other tabs have no cap.
+- Aim for at least 1 new verified item per tab per run, and add as many verified items as the run can find for every tab. No tab has a cap on new items, M&A included.
 - Fill the quieter tabs first (Earnings, IPO, Funding of $100M+, Distress, Divestiture, Legal & Governance, Leadership, Restructuring, Partnerships, Market Entry, Canada), then M&A.
 - Keep every tab at 5+ items (§15h). If a tab has no fresh item after searching, say which tab in the final message and in data/status.json; never pad it with weak items.
 - The front page shows the 6 newest items per tab (1 main + 5 side); older ones stay on the Big Moves page.
