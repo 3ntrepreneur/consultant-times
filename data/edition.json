@@ -1,13 +1,452 @@
 {
  "schema": 1,
  "edition": {
-  "id": "2026-12-03-1000",
-  "label": "THURSDAY 3 DECEMBER 2026",
-  "published": "2026-12-03T10:00:00-08:00",
-  "next": "FRI 10:00 AM PT"
+  "id": "2026-12-04-1000",
+  "label": "FRIDAY 4 DECEMBER 2026",
+  "published": "2026-12-04T10:00:00-08:00",
+  "next": "MON 10:00 AM PT"
  },
- "lead": "millicom-completes-entel-peru-1714m",
+ "lead": "cognition-78b-valuation-3bn-round",
  "stories": [
+  {
+   "id": "cognition-78b-valuation-3bn-round",
+   "date": "Dec 3",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Cognition",
+   "section": "AI & Tools",
+   "kicker": "Funding",
+   "desk": "Tech & AI",
+   "heat": 4,
+   "rel": 5,
+   "title": "Cognition raises over $3B at $78B, three months after $48B",
+   "summary": "The maker of the Devin coding agent says its run-rate revenue has risen from nearly $900M to over $1.4B since September; the figures are company claims.",
+   "facts": [
+    {
+     "k": "Round",
+     "v": "Over $3B at a $78B valuation (company)"
+    },
+    {
+     "k": "Prior round",
+     "v": "$2B at $48B in September (TechCrunch)"
+    },
+    {
+     "k": "Run-rate revenue",
+     "v": "Nearly $900M in September to over $1.4B now (company claim)"
+    },
+    {
+     "k": "Total raised",
+     "v": "Over $6B (TechCrunch)"
+    }
+   ],
+   "why": "AI software-engineering agents are being priced as a category leader, and consulting firms that resell or implement them are exposed to the same vendor.",
+   "cs": "AI-agent vendor selection, build-versus-buy and ROI cases for engineering organisations, delivery-model redesign for systems integrators and consulting firms that have allied with Cognition, and cost-control (FinOps-for-AI) work.",
+   "confidence": "Reported",
+   "readTime": "4 min",
+   "paras": [
+    "Cognition, the San Francisco company behind the Devin software-engineering agent, said on 3 December that it has raised more than $3 billion at a $78 billion valuation. According to TechCrunch, the round was led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. Cognition's own announcement lists the same lead investors.",
+    "The step-up is steep. TechCrunch reports that the company raised $2 billion at $48 billion in September, led by Andreessen Horowitz and Accel, and about $1 billion at roughly $26 billion in May. Our own arithmetic (computed) puts the valuation up about 62% in three months. TechCrunch puts total capital raised at over $6 billion.",
+    "The company attributes the repricing to growth. It says annualised revenue run-rate has climbed from nearly $900 million at the September round to more than $1.4 billion. That is a company claim; TechCrunch notes it has not been independently verified, and the announcement does not say how run-rate is measured. On that figure the new valuation is roughly 56 times run-rate revenue (computed), a multiple that only holds if growth continues.",
+    "Cognition's post also lists customers and usage figures, again self-reported. Named customers include Nvidia, Goldman Sachs, Citi, Mercedes-Benz, GE Aerospace, Elevance Health, NASA and the US Navy. It says Citi has 14,000 engineers using the product, with 30% vendor-spend savings and a 20x-plus return, and that daily merged pull requests created by Devin are up 95%. It also announced Devin Bots and Devin Security 2.0, and says security work is about a fifth of sessions. None of these claims has been audited.",
+    "For consulting readers the relevance is direct. This site reported on 16 November that McKinsey and Cognition had allied to sell AI software engineering, so a vendor that a major firm resells is now being valued as a category leader. The firm-level question is whether its engineers are cheaper than offshore delivery, and what happens to time-and-materials software work if an agent does the first draft.",
+    "The risk side is just as real. A $78 billion price assumes the company keeps winning against rivals in AI coding, and TechCrunch's September coverage framed investors as believing the market is far from winner-take-all. Clients will ask how much of the productivity claim survives contact with their own legacy code, security reviews and integration costs."
+   ],
+   "unknowns": [
+    "Whether the $3B round has fully closed",
+    "Pre- or post-money split and investor allocations",
+    "How run-rate revenue and the Citi savings figures were measured",
+    "Gross margin after model-inference costs"
+   ],
+   "questions": [
+    "A bank CIO asks whether to standardise on one AI coding agent after seeing Cognition's $78B valuation: what evidence would you ask for before recommending it?",
+    "How would you size the effect of coding agents on a systems integrator's time-and-materials revenue?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Cognition blog",
+     "url": "https://cognition.com/blog/cognition-at-78b"
+    },
+    {
+     "stype": "Major press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+    }
+   ]
+  },
+  {
+   "id": "cenovus-closes-athabasca-oil-acquisition",
+   "date": "Dec 3",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Cenovus Energy",
+   "section": "Big Moves",
+   "kicker": "M&A",
+   "desk": "Energy & resources",
+   "heat": 4,
+   "rel": 5,
+   "title": "Cenovus closes Athabasca Oil takeover: $4.3B cash plus 31.7M shares",
+   "summary": "Cenovus completed its purchase of Athabasca Oil, paying about $4.3B in cash and issuing 31.7M shares; Athabasca is due to be delisted from the TSX by 7 December.",
+   "facts": [
+    {
+     "k": "Cash paid",
+     "v": "About $4.3B (Cenovus release)"
+    },
+    {
+     "k": "Shares issued",
+     "v": "31.7M Cenovus common shares (Cenovus release)"
+    },
+    {
+     "k": "Election per share",
+     "v": "C$12.00 cash or 0.264 Cenovus share (Athabasca release)"
+    },
+    {
+     "k": "Delisting",
+     "v": "From TSX by close of market 7 Dec 2026 (subject to conditions)"
+    }
+   ],
+   "why": "A large Canadian oil-and-gas combination has closed; integration and portfolio decisions now decide whether it creates value.",
+   "cs": "Post-merger integration and Day-1 readiness, synergy tracking, asset-portfolio and capital-allocation reviews, ERP and reserves-reporting consolidation, and workforce and operating-model design for a larger Alberta producer.",
+   "confidence": "Confirmed",
+   "readTime": "4 min",
+   "paras": [
+    "Cenovus Energy announced on 3 December that it has completed its acquisition of Athabasca Oil Corporation. According to Cenovus's release, it paid about $4.3 billion in cash for Athabasca shares, including shares it bought in the open market before closing, and issued 31.7 million Cenovus common shares to Athabasca shareholders.",
+    "Athabasca's own release, published five minutes earlier, sets out the choice shareholders had under the plan of arrangement. Each Athabasca share could be exchanged for $12.00 in cash, 0.264 of a Cenovus share, or a mix of the two, with an election deadline of 25 November. Holders who made no valid election were treated as taking all cash. Because cash and share consideration were capped, the company says holders who chose cash, or were deemed to, receive about 78% cash and 22% shares, while those who chose shares receive shares only.",
+    "The two releases leave a gap. Athabasca's release refers to a ceiling of about 44.4 million Cenovus shares, while Cenovus reports having issued 31.7 million. Neither explains the difference, and neither states a single total deal value or the premium to Athabasca's market price. We therefore do not publish an enterprise value; readers should wait for Cenovus's filings.",
+    "Athabasca shares are expected to be delisted from the Toronto Stock Exchange no later than the close of market on 7 December, subject to TSX conditions, according to both companies.",
+    "The consulting angle is the next 12 to 18 months. Cash-heavy Canadian energy deals of this kind typically move into integration planning, asset-portfolio review and cost-synergy tracking once the vote and court steps are done. The releases do not state synergy targets, headcount plans or asset sales, so any such work is still ahead rather than announced.",
+    "Nothing in the releases names executives or discusses employee impacts. That, and the missing synergy figure, are the main questions for the market."
+   ],
+   "unknowns": [
+    "Total transaction value and premium",
+    "Why 31.7M shares were issued against a 44.4M cap",
+    "Synergy targets and any asset sales",
+    "Employee and office impacts in Calgary"
+   ],
+   "questions": [
+    "Cenovus paid about 78% cash to cash electors: how would you assess whether the consideration mix was value-accretive for Cenovus shareholders?",
+    "What would you put in the first 100-day integration plan for an Alberta producer that has just absorbed a smaller peer?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Cenovus Energy (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/03/3415068/0/en/cenovus-announces-closing-of-athabasca-oil-acquisition.html"
+    },
+    {
+     "stype": "Official",
+     "src": "Athabasca Oil (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/03/3415058/0/en/athabasca-oil-announces-closing-of-arrangement-with-cenovus-and-form-of-consideration-to-be-received-by-athabasca-shareholders.html"
+    }
+   ],
+   "canada": true
+  },
+  {
+   "id": "nvidia-huang-senate-banking-hearing-probe",
+   "date": "Dec 3",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Nvidia",
+   "section": "Big Moves",
+   "kicker": "Legal & Governance",
+   "desk": "Tech & AI",
+   "heat": 5,
+   "rel": 4,
+   "title": "Huang testifies to Senate panel as Trump backs congressional Nvidia probe",
+   "summary": "Nvidia's CEO told the Senate Banking Committee the board did not ask him to resign and that chips are being smuggled; President Trump said he backs an investigation, according to TechCrunch.",
+   "facts": [
+    {
+     "k": "Resignation date",
+     "v": "12 Nov, per Huang's testimony (TechCrunch)"
+    },
+    {
+     "k": "Reinstated",
+     "v": "11 days later (TechCrunch)"
+    },
+    {
+     "k": "Nvidia market cap",
+     "v": "About $3.7T (Fortune)"
+    },
+    {
+     "k": "Petition",
+     "v": "Over 200,000 signatures (TechCrunch)"
+    }
+   ],
+   "why": "Governance, export-control and disclosure questions at the world's most valuable chipmaker now sit before Congress; clients across the AI supply chain will review their own exposure.",
+   "cs": "Export-control and trade-compliance reviews, supply-chain traceability and anti-diversion controls, board-governance and conduct-policy reviews, and disclosure-controls work for companies selling restricted technology.",
+   "confidence": "Reported",
+   "readTime": "4 min",
+   "paras": [
+    "Nvidia chief executive Jensen Huang testified to the Senate Banking Committee on 3 December in his first public appearance since the board episode this site has covered since November. According to TechCrunch, he told senators he resigned on 12 November because he had breached the company's code of conduct, and that the board did not ask him to leave. The board reinstated him 11 days later.",
+    "TechCrunch reports that Huang acknowledged a relationship with a senior employee when questioned by Senator John Kennedy. Fortune's live coverage says the hearing also covered Megaspeed, a Singapore-based company officials suspect of diverting Nvidia chips to China; Nvidia put Megaspeed on its no-sell list in June 2025, and Fortune reports Huang said chips are being smuggled and that he was not aware of diversion until recently. These are statements made at the hearing, reported by the outlets; allegations about third parties are allegations, and Megaspeed's response is not in the sources we read.",
+    "Later on 3 December, TechCrunch reported that President Trump said on Truth Social that he backs a congressional investigation into Nvidia and its leadership, saying it should be strong and concise and that Huang should be free to keep working if nothing important turns up. TechCrunch says Trump also told the New York Times he wants the full truth to come out. Which committee would run any probe, its scope and its timing are not stated.",
+    "A separate Accounting Today report says Senators Ron Wyden and Elizabeth Warren have questioned Nvidia about changes to its financial and tax reporting made last year, alleging they obscured sales of advanced chips to China. The report's fetched text did not give the specific changes or Nvidia's response, so we treat it as a senators' claim.",
+    "On the market side, TechCrunch notes a petition with more than 200,000 signatures, including over 10,000 Nvidia employees, urged Huang's return, and that the stock market welcomed it. Fortune puts Nvidia's market capitalisation at about $3.7 trillion.",
+    "For consultants the questions are practical rather than personal. Export-control compliance, how a company proves where its chips end up, and how a board handles a founder-CEO conduct matter are all areas where clients in AI, semiconductors and logistics will ask for help."
+   ],
+   "unknowns": [
+    "Which committee would run a congressional probe, and its scope",
+    "Outcome of the Commerce Department review reported by Fortune",
+    "The specific accounting changes questioned by Wyden and Warren",
+    "Megaspeed's response to the diversion allegations"
+   ],
+   "questions": [
+    "A semiconductor distributor's board asks how to prove its chips are not diverted to restricted buyers: what controls would you design?",
+    "What governance steps should a board take when a founder-CEO breaches the code of conduct but the business depends on that person?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
+    },
+    {
+     "stype": "Major press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/"
+    },
+    {
+     "stype": "Major press",
+     "src": "Fortune",
+     "url": "https://fortune.com/2026/12/03/jensen-huang-nvidia-senate-banking-committee-hearing-megaspeed-china/"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Accounting Today",
+     "url": "https://www.accountingtoday.com/news/senate-democrats-question-nvidia-s-accounting-and-tax-reporting"
+    }
+   ]
+  },
+  {
+   "id": "tesla-spacex-merger-not-guaranteed-denholm",
+   "date": "Dec 3",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Tesla",
+   "section": "Big Moves",
+   "kicker": "M&A",
+   "desk": "Industrials & logistics",
+   "heat": 4,
+   "rel": 4,
+   "title": "Tesla chair says SpaceX merger is not guaranteed",
+   "summary": "At Tesla's shareholder meeting the board chair said no agreement exists with SpaceX and a merger cannot be guaranteed, according to TechCrunch.",
+   "facts": [
+    {
+     "k": "Status",
+     "v": "Special committees on both boards reviewing (TechCrunch)"
+    },
+    {
+     "k": "Joint project",
+     "v": "$16.8B 'Terafab' chip facility planned (TechCrunch)"
+    },
+    {
+     "k": "Cybercab price",
+     "v": "$29,990 plus $299/month subscription (WSJ via TechCrunch)"
+    }
+   ],
+   "why": "A possible combination of two Musk companies would raise approval, dilution and China-exposure questions that advisers would have to work through.",
+   "cs": "Merger-committee advisory and fairness-process support, shareholder-vote and dilution modelling, regulatory and national-security review planning, and China-business separation scenarios.",
+   "confidence": "Reported",
+   "readTime": "4 min",
+   "paras": [
+    "Tesla's board chair said on 3 December that no agreement has been reached to merge with SpaceX, and that the company cannot guarantee one will happen, according to TechCrunch's report from the shareholder meeting near Austin. Board chair Denholm leads Tesla's special committee, per the report.",
+    "TechCrunch reports that Tesla's special committee has been talking to a counterpart committee at SpaceX since the two boards formed review committees in October. Elon Musk has promoted the idea publicly, and SpaceX president Gwynne Shotwell said in a June CNBC interview that a merger would help Musk, TechCrunch notes.",
+    "The obstacles are structural. TechCrunch says both shareholder bases would need to approve any deal. SpaceX's S-1 warned that it might issue significant equity in future transactions, which would dilute holders. And because SpaceX is a defence contractor, a combination could force Tesla to sell its China business, according to the report. TechCrunch also notes SpaceX has already merged with xAI and gone public, and that the two plan a $16.8 billion chip facility called Terafab.",
+    "Separately, the Wall Street Journal reported, as relayed by TechCrunch, that Tesla is converting service and delivery centres in Austin, Dallas, Orlando and Fort Lauderdale to focus on its Cybercab, including dedicated Superchargers existing owners cannot use. The report says Tesla plans to offer Cybercabs to selected customers by year-end at $29,990, with a $299 monthly subscription needed to operate each. We did not read the WSJ piece directly.",
+    "The takeaway for advisers is that nothing is decided. Related-party transactions between companies controlled by one person require independent committees, fairness analysis and a clean shareholder-vote process. Those workstreams exist whether or not a deal is signed."
+   ],
+   "unknowns": [
+    "Deal terms, structure and timing",
+    "Whether a vote would be required at both companies",
+    "How Tesla's China business would be treated",
+    "Whether Tesla commented on the WSJ Cybercab report"
+   ],
+   "questions": [
+    "A board committee is evaluating a related-party merger with a company run by the same founder: how would you structure the fairness process?",
+    "How would a possible forced sale of a China business change the valuation of the combined company?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
+    },
+    {
+     "stype": "Major press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/"
+    }
+   ]
+  },
+  {
+   "id": "rsm-malaysia-crowe-switch-2027",
+   "date": "Dec 4",
+   "year": "2026",
+   "isNew": true,
+   "firm": "RSM",
+   "section": "Consulting industry",
+   "kicker": "Consulting",
+   "desk": "Consulting industry",
+   "heat": 3,
+   "rel": 5,
+   "title": "RSM to add Crowe Malaysia's 1,400 staff from 1 January",
+   "summary": "Crowe Malaysia leaves its network to join RSM on 1 January 2027, making RSM Malaysia's largest firm outside the Big Four, according to Consultancy.asia.",
+   "facts": [
+    {
+     "k": "Staff added",
+     "v": "About 1,400 professionals (Consultancy.asia)"
+    },
+    {
+     "k": "Effective",
+     "v": "1 Jan 2027"
+    },
+    {
+     "k": "Combined ASEAN fees",
+     "v": "Expected $238M, 5,000+ staff (Consultancy.asia)"
+    },
+    {
+     "k": "RSM ASEAN revenue growth",
+     "v": "+33% since 2022 (Consultancy.asia)"
+    }
+   ],
+   "why": "Network switching shows mid-tier firms consolidating in Southeast Asia to compete with the Big Four.",
+   "cs": "Integration, brand and systems migration, partner-economics and quality-control design for professional-services networks, plus market-entry and benchmarking work for firms weighing a network switch.",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "paras": [
+    "Crowe Malaysia will leave the Crowe network and join RSM on 1 January 2027, Consultancy.asia reported on 4 December. Crowe Cambodia also joins and will rebrand as RSM Cambodia. The report says the move adds about 1,400 professionals to RSM in the region.",
+    "Consultancy.asia describes Crowe Malaysia as the fifth-largest accounting firm in the country by fee income, with more than 10 offices. It says the addition makes RSM Malaysia's largest player outside the Big Four. RSM ASEAN's revenue has grown 33% since 2022, according to the same report, and combined ASEAN fee income is expected to reach $238 million with more than 5,000 staff.",
+    "Named in the report are Lee Kok Wai, Crowe Malaysia's managing partner, and Ernest Nedder, RSM Global's chief executive. The report does not give the price or terms, regulatory approvals required, or whether any Crowe partners are leaving.",
+    "For consulting readers this is a network-economics story. Member firms in international accounting-and-advisory networks can and do switch brands, which moves fee pools, referral relationships and audit-independence arrangements. A switch on 1 January leaves about four weeks for brand, systems, quality and engagement-letter changes across firms."
+   ],
+   "unknowns": [
+    "Deal terms and any payment between networks",
+    "Regulatory approvals",
+    "Partner retention",
+    "Clients affected by independence rules"
+   ],
+   "questions": [
+    "A mid-tier firm is considering switching international networks: what would you put in the business case?",
+    "What integration risks would you flag for a firm of 1,400 changing brand in four weeks?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consultancy.asia",
+     "url": "https://www.consultancy.asia/news/7182/rsm-to-become-malaysias-largest-player-outside-the-big-four-following-crowe-deal"
+    }
+   ]
+  },
+  {
+   "id": "mckinsey-opens-tashkent-office-uzbekistan",
+   "date": "Dec 4",
+   "year": "2026",
+   "isNew": true,
+   "firm": "McKinsey",
+   "section": "Consulting industry",
+   "kicker": "Consulting",
+   "desk": "Consulting industry",
+   "heat": 3,
+   "rel": 4,
+   "title": "McKinsey opens Tashkent office as it expands in Central Asia",
+   "summary": "McKinsey is opening an office in Uzbekistan and growing its local team, according to Consultancy.asia; sectors named include mining, energy, financial services and logistics.",
+   "facts": [
+    {
+     "k": "Global footprint",
+     "v": "65+ countries (Consultancy.asia)"
+    },
+    {
+     "k": "First Central Asia office",
+     "v": "Kazakhstan, 2013"
+    },
+    {
+     "k": "Learning programme",
+     "v": "1,500+ completers in Central Asia"
+    }
+   ],
+   "why": "A top-tier firm is investing in a frontier market where state-led investment programmes create demand for advisers.",
+   "cs": "Public-sector and state-owned-enterprise strategy, mining and energy operations, banking transformation and logistics-corridor work in Central Asia.",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "paras": [
+    "McKinsey is expanding in Uzbekistan by opening an office in Tashkent and increasing its local team, Consultancy.asia reported on 4 December. The report says global managing partner Bob Sternfels visited Astana and Tashkent in connection with the expansion.",
+    "According to the report, McKinsey operates in more than 65 countries, and its Central Asia presence dates to a Kazakhstan office opened in 2013. Semyon Yakovlev, a senior partner, leads the Uzbekistan expansion and Dulatbek Ikbayev is managing partner for Central Asia. The report says the firm's Forward learning programme has more than 1,500 completers in the region.",
+    "Sectors named for the Uzbekistan push are mining, energy, financial services, logistics and digital infrastructure. Headcount targets, office size and an opening date are not stated.",
+    "The signal is geographic. Large firms are opening offices in markets where governments and state-owned companies are running investment programmes, rather than relying on fly-in teams. Local presence matters for public-sector work in particular, where proximity and relationships shape procurement."
+   ],
+   "unknowns": [
+    "Headcount and opening date",
+    "Named clients or government mandates",
+    "Whether other global firms are expanding there"
+   ],
+   "questions": [
+    "Why would a global consulting firm open a physical office in a frontier market rather than serve it from a regional hub?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consultancy.asia",
+     "url": "https://www.consultancy.asia/news/7176/mckinsey-expands-its-presence-in-uzbekistan-amid-central-asia-growth-ambitions"
+    }
+   ]
+  },
+  {
+   "id": "aikido-4b-series-c-370m",
+   "date": "Dec 3",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Aikido Security",
+   "section": "AI & Tools",
+   "kicker": "Funding",
+   "desk": "Tech & AI",
+   "heat": 3,
+   "rel": 4,
+   "title": "Aikido raises $370M at $4B, Europe's top cybersecurity startup",
+   "summary": "The Belgian developer-security platform quadrupled its valuation from $1B in January; revenue figures come from the FT via TechCrunch.",
+   "facts": [
+    {
+     "k": "Round",
+     "v": "$370M Series C at $4B (TechCrunch)"
+    },
+    {
+     "k": "Led by",
+     "v": "PSG Equity"
+    },
+    {
+     "k": "Valuation in January",
+     "v": "$1B"
+    },
+    {
+     "k": "Revenue",
+     "v": "Up 400% since January to nearly $100M (FT via TechCrunch)"
+    }
+   ],
+   "why": "Security tooling for AI-written code is attracting growth capital; clients will ask how to buy it.",
+   "cs": "Application-security tooling selection, DevSecOps operating-model design and vendor consolidation for engineering organisations adopting AI coding agents.",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "paras": [
+    "Aikido Security, an AI-powered developer-security platform founded in 2022 and based in Belgium, announced a $370 million Series C at a $4 billion valuation, TechCrunch reported on 3 December. That makes it Europe's most valuable cybersecurity startup, according to the report.",
+    "PSG Equity led the round as an existing investor. New investors include a subsidiary of the Abu Dhabi Investment Authority, Teachers' Venture Growth, Headline and Macquarie Capital Venture. TechCrunch says total funding is $455 million, per Aikido's press kit, and that the valuation was $1 billion in January.",
+    "TechCrunch gives usage and growth figures: more than 200,000 teams use the product, up from 100,000 in January, and customers include Toyota, Revolut, Deel, Lovable and Niantic. It cites the Financial Times for revenue growth of 400% since January to nearly $100 million; we have not verified that figure. Headcount is planned to rise from more than 400 to more than 700 next year. Snyk, Semgrep and Endor Labs are named as competitors.",
+    "The context for readers of this site is Cognition's round the same day: as coding agents write more of the code, buyers of security tooling are asking who checks it. The two stories together show where investors are putting money."
+   ],
+   "unknowns": [
+    "Whether the FT revenue figure is verified",
+    "Whether $455M total includes this round",
+    "Gross margin and customer concentration"
+   ],
+   "questions": [
+    "A CISO asks how to secure code written by AI agents: where would you start and what would you buy?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+    }
+   ]
+  },
   {
    "id": "millicom-completes-entel-peru-1714m",
    "date": "Dec 2",
@@ -3011,6 +3450,119 @@
  ],
  "wire": [
   {
+   "id": "wire-week-in-60-seconds-2026-12-04",
+   "date": "Dec 4",
+   "year": "2026",
+   "tag": "Week in 60 seconds",
+   "text": "The week in five stories: Cognition's $78B round, Cenovus closing Athabasca, Nvidia's Senate hearing, Millicom's Entel Peru deal and Tesla's SpaceX merger comments.",
+   "src": "The Consultant Times",
+   "desk": "Consulting industry",
+   "url": "https://theconsultanttimes.com/#story-cognition-78b-valuation-3bn-round",
+   "firm": "Industry",
+   "confidence": "Confirmed",
+   "paras": [
+    "Five stories shaped the week. [Cognition raises over $3B at $78B, three months after $48B](#story-cognition-78b-valuation-3bn-round): the Devin maker says run-rate revenue passed $1.4B, a company claim.",
+    "[Cenovus closes Athabasca Oil takeover: $4.3B cash plus 31.7M shares](#story-cenovus-closes-athabasca-oil-acquisition) completed a large Canadian energy combination. [Millicom closes US$1.7bn Entel Peru deal at 5.0x EBITDA](#story-millicom-completes-entel-peru-1714m) took the telecom group to 13 markets.",
+    "[Huang testifies to Senate panel as Trump backs congressional Nvidia probe](#story-nvidia-huang-senate-banking-hearing-probe) put governance and export controls before Congress, and [Tesla chair says SpaceX merger is not guaranteed](#story-tesla-spacex-merger-not-guaranteed-denholm) showed how far any combination is from signed."
+   ]
+  },
+  {
+   "id": "wire-kpmg-south-africa-sandton-hq-2027",
+   "date": "Dec 4",
+   "year": "2026",
+   "tag": "Consulting",
+   "text": "KPMG South Africa will move its headquarters from Parktown to Sandton in May 2027, ending nearly three decades at its current site, according to Consultancy.co.za.",
+   "src": "Consultancy.co.za",
+   "desk": "Consulting industry",
+   "url": "https://www.consultancy.co.za/news/2624/kpmg-to-relocate-its-south-african-headquarters-to-sandton",
+   "firm": "KPMG",
+   "confidence": "Reported",
+   "paras": [
+    "KPMG South Africa will relocate its headquarters from Parktown to Sandton, Johannesburg, in May 2027, Consultancy.co.za reported on 4 December. The firm has been at its current site for nearly three decades.",
+    "The report says KPMG South Africa has 144 partners and about 2,400 staff across four offices and traces its local roots to 1895. It adds that the Crescent office and parking were sold by Accelerate Property Fund to Rand Mutual Assurance for R385 million, and that KPMG says this does not affect operations. Lease terms, move cost and headcount impact are not stated."
+   ]
+  },
+  {
+   "id": "wire-surprise-ai-bills-77pct-cfos",
+   "date": "Dec 2",
+   "year": "2026",
+   "tag": "AI",
+   "text": "A survey reported by Accounting Today says 77% of CFOs have seen unexpected or unbudgeted agentic AI costs.",
+   "src": "Accounting Today",
+   "desk": "Financial services",
+   "url": "https://www.accountingtoday.com/news/surprise-ai-bills-becoming-common-as-few-fully-track-spend",
+   "firm": "Industry",
+   "confidence": "Developing",
+   "paras": [
+    "Accounting Today reported on 2 December that a survey found 77% of CFOs have experienced unexpected or unbudgeted agentic AI costs, under a headline saying few firms fully track their AI spend.",
+    "We could read only the introduction and that statistic. The survey sponsor, sample size and the share of firms tracking spend fully are not available to us, so treat the figure as a single reported survey result. For consultants, it points to demand for AI cost governance and FinOps-style work."
+   ]
+  },
+  {
+   "id": "wire-nvidia-wyden-warren-accounting-letter",
+   "date": "Dec 3",
+   "year": "2026",
+   "tag": "Policy",
+   "text": "Senators Wyden and Warren question changes to Nvidia's accounting and tax reporting, alleging they obscured chip sales to China, according to Accounting Today.",
+   "src": "Accounting Today",
+   "desk": "Financial services",
+   "url": "https://www.accountingtoday.com/news/senate-democrats-question-nvidia-s-accounting-and-tax-reporting",
+   "firm": "Nvidia",
+   "confidence": "Developing",
+   "paras": [
+    "Accounting Today reported on 3 December that Senators Ron Wyden and Elizabeth Warren question Nvidia chief executive Jensen Huang about changes to the company's financial accounting and tax reporting practices made last year. The report says they accuse the company of obscuring sales of advanced AI chips to China and cite alleged use of Singapore entities to export restricted chips.",
+    "These are the senators' claims. The fetched text did not include the specific accounting changes, dollar amounts or Nvidia's response, which remain unknown."
+   ]
+  },
+  {
+   "id": "wire-tesla-cybercab-service-centre-conversion",
+   "date": "Dec 3",
+   "year": "2026",
+   "tag": "Autos",
+   "text": "The Wall Street Journal reports Tesla is converting service centres to focus on its Cybercab, as relayed by TechCrunch.",
+   "src": "TechCrunch",
+   "desk": "Industrials & logistics",
+   "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
+   "firm": "Tesla",
+   "confidence": "Developing",
+   "paras": [
+    "TechCrunch, citing the Wall Street Journal, reports that Tesla is converting service and delivery centres in Austin, Dallas, Orlando and Fort Lauderdale to focus on the Cybercab, including dedicated Superchargers that existing owners cannot use.",
+    "The report says Tesla plans to offer Cybercabs to selected customers by year-end at $29,990, with a $299 monthly subscription required to operate each. TechCrunch adds that vehicle sales are flat and that autonomy spending is forecast around $25 billion this year. We did not read the WSJ original and do not know whether Tesla commented."
+   ]
+  },
+  {
+   "id": "wire-thoughtworks-jacobs-hka-appointments-dec4",
+   "date": "Dec 4",
+   "year": "2026",
+   "tag": "People",
+   "text": "Appointments: Thoughtworks names Nina Kurth Americas head, Jacobs names Mark Fallon president and COO, HKA hires Suzanne Checkryn in Calgary, and PwC names Zia Paton to lead SE Asia workforce transformation.",
+   "src": "Consulting.us",
+   "desk": "Consulting industry",
+   "url": "https://www.consulting.us/news/14314/thoughtworks-hires-aws-executive-nina-kurth-to-run-its-americas-business",
+   "firm": "Industry",
+   "confidence": "Reported",
+   "paras": [
+    "Consultancy-network sites reported four appointments on 4 December. Thoughtworks hired former AWS executive Nina Kurth to run its Americas business. Jacobs named Mark Fallon, former Aptim chief, president and chief operating officer effective 1 December. HKA hired Suzanne Checkryn as managing director of its construction, claims and expert services practice in Calgary, a firm that also has offices in Toronto, Montreal and Vancouver. PwC named Zia Paton Workforce Transformation leader for South East Asia, based in Bangkok.",
+    "Each report is a single trade-press source; start dates are mostly not stated."
+   ]
+  },
+  {
+   "id": "wire-ibm-aspire-zone-ai-sports-mou",
+   "date": "Dec 4",
+   "year": "2026",
+   "tag": "Consulting",
+   "text": "IBM and Qatar's Aspire Zone Foundation agreed to explore AI, data and digital work across its sports ecosystem, per Consultancy-ME.",
+   "src": "Consultancy-ME",
+   "desk": "Public sector",
+   "url": "https://www.consultancy-me.com/news/15122/aspire-zone-foundation-and-ibm-explore-collaboration-across-sports-and-major-events",
+   "firm": "IBM",
+   "confidence": "Developing",
+   "paras": [
+    "Doha-based Aspire Zone Foundation signed an agreement with IBM to explore AI, data and digital work across its sports ecosystem, Consultancy-ME reported on 4 December. Focus areas are fan experience, operational efficiency and events, and the two plan to identify use cases and a joint roadmap.",
+    "The report ties it to Aspire Zone's ELEVATE 2030 strategy. No value, term or timeline is stated, so this is an exploratory arrangement rather than a signed project."
+   ]
+  },
+  {
    "id": "gt-uk-140-partners-160-target",
    "date": "Nov 30",
    "year": "2026",
@@ -3437,10 +3989,364 @@
   }
  ],
  "caseOfDay": {
-  "q": "CrowdStrike is paying a 34% premium in stock for Zscaler and targets $500 million of cost synergies. How would you test whether that target is credible?",
-  "basedOn": "crowdstrike-zscaler-43-9b"
+  "q": "Cognition is valued at about 56 times run-rate revenue on its own figures. How would you test whether that multiple, and the customer savings it cites, are credible?",
+  "basedOn": "cognition-78b-valuation-3bn-round"
  },
  "bigMoves": [
+  {
+   "id": "bm-cognition-78b-round",
+   "type": "Funding",
+   "co": "Cognition",
+   "firm": "Cognition",
+   "desk": "Tech & AI",
+   "date": "Dec 3",
+   "year": 2026,
+   "heat": 4,
+   "rel": 5,
+   "value": "$3B+",
+   "vlabel": "at $78B valuation",
+   "title": "Cognition raises over $3B at $78B valuation",
+   "cs": "AI engineering-agent selection, ROI cases and delivery-model redesign.",
+   "stype": "Official",
+   "src": "Cognition blog",
+   "url": "https://cognition.com/blog/cognition-at-78b",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Cognition, maker of the Devin coding agent, said it raised over $3 billion at a $78 billion valuation, three months after $2 billion at $48 billion. Investors named include Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir.",
+   "paras": [
+    "Cognition, maker of the Devin coding agent, said on 3 December it raised more than $3 billion at a $78 billion valuation, three months after a $2 billion round at $48 billion, according to TechCrunch. Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir led the round, per the company.",
+    "The company says run-rate revenue rose from nearly $900 million in September to over $1.4 billion; this is a company claim and is not audited. See our full story for context and what clients will ask."
+   ],
+   "unknowns": [
+    "Round close status",
+    "How run-rate is measured"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Cognition blog",
+     "url": "https://cognition.com/blog/cognition-at-78b"
+    },
+    {
+     "stype": "Major press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+    }
+   ]
+  },
+  {
+   "id": "bm-cenovus-athabasca-close",
+   "type": "M&A",
+   "co": "Cenovus Energy",
+   "firm": "Cenovus Energy",
+   "desk": "Energy & resources",
+   "date": "Dec 3",
+   "year": 2026,
+   "heat": 4,
+   "rel": 5,
+   "value": "$4.3B",
+   "vlabel": "cash plus 31.7M shares",
+   "title": "Cenovus completes Athabasca Oil acquisition",
+   "cs": "Post-merger integration, synergy tracking and portfolio review for a larger Alberta producer.",
+   "stype": "Official",
+   "src": "Cenovus Energy (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/03/3415068/0/en/cenovus-announces-closing-of-athabasca-oil-acquisition.html",
+   "confidence": "Confirmed",
+   "readTime": "2 min",
+   "body": "Cenovus said it paid about $4.3 billion in cash and issued 31.7 million shares to complete its purchase of Athabasca Oil. Athabasca shares are expected to be delisted from the TSX by 7 December.",
+   "paras": [
+    "Cenovus said on 3 December it completed the acquisition of Athabasca Oil, paying about $4.3 billion in cash and issuing 31.7 million Cenovus shares, according to its release. Athabasca shareholders could elect $12.00 in cash or 0.264 of a Cenovus share per share, per Athabasca's release.",
+    "Neither release states a total deal value or premium. See our full story for the consideration mix and open questions."
+   ],
+   "unknowns": [
+    "Total value and premium",
+    "Synergy targets"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Cenovus Energy (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/03/3415068/0/en/cenovus-announces-closing-of-athabasca-oil-acquisition.html"
+    },
+    {
+     "stype": "Official",
+     "src": "Athabasca Oil (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/03/3415058/0/en/athabasca-oil-announces-closing-of-arrangement-with-cenovus-and-form-of-consideration-to-be-received-by-athabasca-shareholders.html"
+    }
+   ],
+   "canada": true
+  },
+  {
+   "id": "bm-nvidia-senate-hearing-trump-probe",
+   "type": "Legal & Governance",
+   "co": "Nvidia",
+   "firm": "Nvidia",
+   "desk": "Tech & AI",
+   "date": "Dec 3",
+   "year": 2026,
+   "heat": 5,
+   "rel": 4,
+   "value": "Hearing",
+   "vlabel": "Senate Banking Committee, 3 Dec",
+   "title": "Huang testifies to Senate panel; Trump backs congressional probe",
+   "cs": "Export-control compliance, supply-chain traceability and board-governance reviews.",
+   "stype": "Major press",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Nvidia CEO Jensen Huang testified to the Senate Banking Committee on 3 December; later President Trump said he backs a congressional investigation, according to TechCrunch. Statements are those reported by the outlets; third-party allegations remain allegations.",
+   "paras": [
+    "According to TechCrunch, Huang told senators the board did not ask him to resign and that he stepped down on 12 November over a code-of-conduct breach. Fortune reports he said chips are being smuggled and that Megaspeed, accused by officials of diverting chips to China, was put on Nvidia's no-sell list in June 2025.",
+    "TechCrunch reports President Trump said he backs a congressional investigation. The committee, scope and timing are not stated. Megaspeed's response is not in the sources we read."
+   ],
+   "unknowns": [
+    "Which committee runs any probe",
+    "Commerce Department review outcome"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
+    },
+    {
+     "stype": "Major press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/"
+    },
+    {
+     "stype": "Major press",
+     "src": "Fortune",
+     "url": "https://fortune.com/2026/12/03/jensen-huang-nvidia-senate-banking-committee-hearing-megaspeed-china/"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Accounting Today",
+     "url": "https://www.accountingtoday.com/news/senate-democrats-question-nvidia-s-accounting-and-tax-reporting"
+    }
+   ]
+  },
+  {
+   "id": "bm-tesla-spacex-merger-talks",
+   "type": "M&A",
+   "co": "Tesla / SpaceX",
+   "firm": "Tesla",
+   "desk": "Tech & AI",
+   "date": "Dec 3",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "No deal",
+   "vlabel": "special committees reviewing",
+   "title": "Tesla chair: SpaceX merger cannot be guaranteed",
+   "cs": "Related-party merger process, dilution modelling and regulatory planning.",
+   "stype": "Major press",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Tesla's board chair told the shareholder meeting no agreement has been reached with SpaceX, according to TechCrunch.",
+   "paras": [
+    "TechCrunch reports Tesla's special committee is in talks with a SpaceX counterpart, that both shareholder bases would need to approve any deal, and that SpaceX's status as a defence contractor could force a sale of Tesla's China business.",
+    "SpaceX's S-1 warned of possible significant equity issuance, which would dilute holders, per TechCrunch. Terms and timing are not stated."
+   ],
+   "unknowns": [
+    "Terms and timing",
+    "China-business treatment"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
+    },
+    {
+     "stype": "Major press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/"
+    }
+   ]
+  },
+  {
+   "id": "bm-aikido-series-c",
+   "type": "Funding",
+   "co": "Aikido Security",
+   "firm": "Aikido Security",
+   "desk": "Tech & AI",
+   "date": "Dec 3",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "$370M",
+   "vlabel": "Series C at $4B",
+   "title": "Aikido raises $370M at $4B valuation",
+   "cs": "Application-security tooling selection and DevSecOps operating-model design.",
+   "stype": "Major press",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Belgian developer-security platform Aikido raised a $370 million Series C led by PSG Equity at a $4 billion valuation, up from $1 billion in January, according to TechCrunch.",
+   "paras": [
+    "Aikido Security announced a $370 million Series C led by PSG Equity at a $4 billion valuation, TechCrunch reported. It says more than 200,000 teams use the product and, citing the Financial Times, that revenue is up 400% since January to nearly $100 million, a figure we have not verified.",
+    "Competitors named include Snyk, Semgrep and Endor Labs."
+   ],
+   "unknowns": [
+    "Verification of revenue",
+    "Total funding composition"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+    }
+   ]
+  },
+  {
+   "id": "bm-rsm-crowe-malaysia",
+   "type": "M&A",
+   "co": "RSM / Crowe Malaysia",
+   "firm": "RSM",
+   "desk": "Consulting industry",
+   "date": "Dec 4",
+   "year": 2026,
+   "heat": 3,
+   "rel": 5,
+   "value": "1,400",
+   "vlabel": "staff join RSM from 1 Jan",
+   "title": "Crowe Malaysia switches to RSM, adding 1,400 professionals",
+   "cs": "Integration, brand migration and partner-economics design for professional-services networks.",
+   "stype": "Trade press",
+   "src": "Consultancy.asia",
+   "url": "https://www.consultancy.asia/news/7182/rsm-to-become-malaysias-largest-player-outside-the-big-four-following-crowe-deal",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Crowe Malaysia leaves the Crowe network and joins RSM on 1 January 2027, with Crowe Cambodia also joining, according to Consultancy.asia.",
+   "paras": [
+    "Consultancy.asia reports about 1,400 professionals will join RSM, making it Malaysia's largest firm outside the Big Four, with combined ASEAN fee income expected at $238 million.",
+    "Terms, approvals and partner retention are not stated."
+   ],
+   "unknowns": [
+    "Terms",
+    "Approvals"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consultancy.asia",
+     "url": "https://www.consultancy.asia/news/7182/rsm-to-become-malaysias-largest-player-outside-the-big-four-following-crowe-deal"
+    }
+   ]
+  },
+  {
+   "id": "bm-mckinsey-uzbekistan-office",
+   "type": "Market Entry",
+   "co": "McKinsey",
+   "firm": "McKinsey",
+   "desk": "Consulting industry",
+   "date": "Dec 4",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "Tashkent",
+   "vlabel": "new office",
+   "title": "McKinsey opens Tashkent office, expanding in Central Asia",
+   "cs": "Public-sector and state-enterprise strategy, mining, energy and logistics work in Central Asia.",
+   "stype": "Trade press",
+   "src": "Consultancy.asia",
+   "url": "https://www.consultancy.asia/news/7176/mckinsey-expands-its-presence-in-uzbekistan-amid-central-asia-growth-ambitions",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "McKinsey is opening an office in Uzbekistan and growing its local team, according to Consultancy.asia.",
+   "paras": [
+    "Consultancy.asia reports McKinsey is opening a Tashkent office, led by senior partner Semyon Yakovlev, with sectors including mining, energy, financial services, logistics and digital infrastructure.",
+    "Headcount and opening date are not stated."
+   ],
+   "unknowns": [
+    "Headcount",
+    "Opening date"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consultancy.asia",
+     "url": "https://www.consultancy.asia/news/7176/mckinsey-expands-its-presence-in-uzbekistan-amid-central-asia-growth-ambitions"
+    }
+   ]
+  },
+  {
+   "id": "bm-thoughtworks-nina-kurth-americas",
+   "type": "Leadership",
+   "co": "Thoughtworks",
+   "firm": "Thoughtworks",
+   "desk": "Consulting industry",
+   "date": "Dec 4",
+   "year": 2026,
+   "heat": 2,
+   "rel": 4,
+   "value": "Americas",
+   "vlabel": "new regional MD",
+   "title": "Thoughtworks hires Nina Kurth to run Americas business",
+   "cs": "Leadership-transition and growth-plan support for a private-equity-owned technology consultancy.",
+   "stype": "Trade press",
+   "src": "Consulting.us",
+   "url": "https://www.consulting.us/news/14314/thoughtworks-hires-aws-executive-nina-kurth-to-run-its-americas-business",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Thoughtworks named former AWS executive Nina Kurth as regional managing director for the Americas, reporting to CEO Mike Sutcliff, according to Consulting.us.",
+   "paras": [
+    "Consulting.us reports Kurth spent six years at AWS, 13 at IBM Consulting and seven at Accenture. Thoughtworks has more than 10,000 staff in 18 countries and was taken private by Apax in a $1.75 billion deal closed in November 2024, per the report.",
+    "Start date and regional revenue are not stated."
+   ],
+   "unknowns": [
+    "Start date",
+    "Predecessor"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consulting.us",
+     "url": "https://www.consulting.us/news/14314/thoughtworks-hires-aws-executive-nina-kurth-to-run-its-americas-business"
+    }
+   ]
+  },
+  {
+   "id": "bm-jacobs-mark-fallon-president-coo",
+   "type": "Leadership",
+   "co": "Jacobs",
+   "firm": "Jacobs",
+   "desk": "Industrials & logistics",
+   "date": "Dec 4",
+   "year": 2026,
+   "heat": 2,
+   "rel": 3,
+   "value": "President & COO",
+   "vlabel": "effective 1 Dec",
+   "title": "Jacobs names ex-Aptim chief Mark Fallon president and COO",
+   "cs": "Operating-model, succession and integration support for engineering services groups.",
+   "stype": "Trade press",
+   "src": "Consulting.us",
+   "url": "https://www.consulting.us/news/14311/jacobs-taps-ex-aptim-chief-mark-fallon-as-president-and-coo",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Jacobs appointed Mark Fallon, former Aptim chair and CEO, as president and chief operating officer, effective 1 December, according to Consulting.us.",
+   "paras": [
+    "Consulting.us reports Fallon led Aptim for six years and worked 12 years at CH2M. He will work with Patrick Hill, president of global operations, from December to March; Hill then takes about nine months of leave. Jacobs has about $16 billion in revenue and 50,000 employees, per the report.",
+    "Succession implications are not stated."
+   ],
+   "unknowns": [
+    "CEO succession implications"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consulting.us",
+     "url": "https://www.consulting.us/news/14311/jacobs-taps-ex-aptim-chief-mark-fallon-as-president-and-coo"
+    }
+   ]
+  },
   {
    "id": "bm-millicom-entel-peru",
    "type": "M&A",
@@ -6834,6 +7740,28 @@
  "vancouver": {
   "stories": [
    {
+    "id": "van-province-backs-vancouver-dsrb-bank-bid",
+    "tag": "Government",
+    "date": "Dec 3",
+    "num": "Bid",
+    "title": "B.C. backs Vancouver's bid to host Defence, Security and Resilience Bank HQ",
+    "cs": "Host-city bid support, economic-impact modelling and defence-sector cluster strategy for Vancouver business and public-sector bodies.",
+    "stype": "Official",
+    "src": "B.C. Government",
+    "url": "https://news.gov.bc.ca/releases/2026ECON0039-001160"
+   },
+   {
+    "id": "van-fortisbc-long-term-electric-resource-plan",
+    "tag": "Energy",
+    "date": "Dec 3",
+    "num": "Filing",
+    "title": "FortisBC files 27-year plan expecting demand up 70% by 2050",
+    "cs": "Load forecasting, grid-investment cases and large-user energy planning across the B.C. Interior.",
+    "stype": "Official",
+    "src": "FortisBC (Newswire.ca)",
+    "url": "https://www.newswire.ca/news-releases/fortisbc-submits-long-term-resource-plan-to-reliably-meet-customers-growing-electricity-needs-while-supporting-economic-growth-832430683.html"
+   },
+   {
     "id": "van-dgt-buys-rennie-financial",
     "tag": "Professional services",
     "date": "Nov 30",
@@ -7416,6 +8344,38 @@
  "archive": [],
  "corrections": [],
  "policy": [
+  {
+   "id": "pol-bc-backs-vancouver-dsrb-bank-hq-bid",
+   "kicker": "Regulation",
+   "firm": "Industry",
+   "desk": "Public sector",
+   "juris": "B.C.",
+   "date": "Dec 3",
+   "year": "2026",
+   "confidence": "Confirmed",
+   "readTime": "3 min read",
+   "title": "B.C. backs Vancouver bid to host defence and resilience bank headquarters",
+   "summary": "The province says it supports Vancouver's bid to host the Defence, Security and Resilience Bank; the federal government will choose the location.",
+   "cs": "Bid and business-case support for host-city proposals, economic-impact modelling, public-sector and multilateral-institution set-up work, and defence-industry cluster strategy.",
+   "paras": [
+    "The B.C. government said on 3 December that it supports the City of Vancouver's bid to host the global headquarters of the Defence, Security and Resilience Bank (DSRB), a multilateral institution that finances defence and resilience projects among NATO and allied members. The release says the bank is expected to be fully established in 2027 and that Canada has been selected as its headquarters country.",
+    "According to the province, the federal government will review city bids and choose the location. It names Economic Development and Tourism Minister Gavin Dew, Vancouver mayor Pete Fry, the Greater Vancouver Board of Trade and Vancouver International Airport among supporters, and says the premiers of Saskatchewan and Yukon sent letters of support; the body also mentions Alberta's support. The release cites hundreds of high-paying jobs but gives no dollar figures. These are the province's claims.",
+    "The competing cities, decision date and the bank's capital are not stated in the release. For advisers, host-city bids typically need an economic-impact case, a talent and real-estate offer, and a security and immigration plan, so bid-support work would sit with the city and its business partners."
+   ],
+   "unknowns": [
+    "Federal decision date",
+    "Competing cities",
+    "Bank capital and staffing"
+   ],
+   "dates": [],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "B.C. Government",
+     "url": "https://news.gov.bc.ca/releases/2026ECON0039-001160"
+    }
+   ]
+  },
   {
    "id": "pol-us-farm-bill-expired-lame-duck",
    "kicker": "Regulation",
@@ -8103,6 +9063,207 @@
   }
  ],
  "deskNews": [
+  {
+   "id": "desk-us-equities-23-5-trading-december-2026",
+   "kicker": "Industry desk",
+   "firm": "Industry",
+   "desk": "Financial services",
+   "date": "Dec 4",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "lens": "Structure & competition",
+   "title": "US stock trading moves to 23 hours a day, five days a week, on Sunday",
+   "summary": "Exchanges begin near-continuous equity trading on 6 December, but Fidelity and several big banks are holding back, according to Fortune.",
+   "cs": "Market-structure and operating-model reviews for brokers and exchanges, liquidity and risk-control redesign, staffing and technology readiness, and investor-communication work.",
+   "paras": [
+    "US exchanges including Nasdaq begin trading equities from 9 p.m. ET on Sunday 6 December through Friday evening, with a one-hour break each day, Fortune reports. It cites an SEC memo showing overnight trading averaged 144.6 million shares a day as of August, more than four times the prior year.",
+    "Foreign accounts were about 37% of overnight share volume, per the memo. Fortune adds that about 95% of public companies report results outside regular hours.",
+    "Brokers are not moving together. Fidelity will not adopt yet and plans premarket trading from 4 a.m. in the first quarter of 2027 and overnight trading by summer 2027, according to Fortune. Wells Fargo, Morgan Stanley's E*Trade and JPMorgan's retail platform have announced no plans and did not reply to Fortune."
+   ],
+   "facts": [
+    {
+     "k": "Start date",
+     "v": "Sunday 6 Dec 2026, 9 p.m. ET"
+    },
+    {
+     "k": "Overnight volume",
+     "v": "144.6M shares a day as of August (SEC memo via Fortune)"
+    },
+    {
+     "k": "Foreign share of overnight volume",
+     "v": "About 37% (SEC memo via Fortune)"
+    }
+   ],
+   "questions": [
+    "A mid-size broker asks whether to join 23/5 trading at launch: what would you test before deciding?",
+    "How would near-continuous trading change a market maker's staffing and risk model?"
+   ],
+   "unknowns": [
+    "Whether Wells Fargo, E*Trade and JPMorgan will adopt",
+    "Size of any volatility effect"
+   ],
+   "dates": [
+    {
+     "iso": "2026-12-06",
+     "label": "US exchanges start 23/5 equity trading"
+    }
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Fortune",
+     "url": "https://fortune.com/2026/12/04/stock-trading-goes-23-5-starting-this-sunday-but-not-every-broker-is-getting-on-board/"
+    }
+   ]
+  },
+  {
+   "id": "desk-us-banks-ssn-ad-trackers-melurna",
+   "kicker": "Industry desk",
+   "firm": "Industry",
+   "desk": "Financial services",
+   "date": "Dec 3",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "lens": "Risks & unknowns",
+   "title": "Researchers say US banks sent applicants' Social Security numbers to ad platforms",
+   "summary": "TechCrunch reports researchers found over half a dozen banks sending application data, in hashed form, to ad and analytics firms; banks and platforms dispute or have not answered.",
+   "cs": "Privacy and data-governance reviews, tag-management and third-party-script audits, regulatory-exposure assessments and incident-response readiness for banks.",
+   "paras": [
+    "TechCrunch reports that researchers Sam Jadali and Subham Chatterjee of Melurna observed more than half a dozen US banks sending applicants' data, including emails, phone numbers and Social Security numbers, to outside advertising and analytics firms through browser code. Some data was sent even when the form was never submitted, the researchers say. This is the researchers' finding; the banks' own accounts differ.",
+    "The researchers notified eight banks and one removed the code, TechCrunch says. Northwest Bank said it paused a campaign involving Reddit and that the practice is not standard; it would not say how many people were affected. TechCrunch says it confirmed that CIT Bank sent hashed data to X and Acoustic using a test application. CIT did not respond.",
+    "Reddit told TechCrunch it prohibits sending sensitive data and that the data is hashed. The researchers say hashed Social Security numbers can be reversed, and TechCrunch cites a 2024 FTC post saying hashing does not make data anonymous."
+   ],
+   "facts": [
+    {
+     "k": "Banks notified",
+     "v": "Eight (researchers via TechCrunch)"
+    },
+    {
+     "k": "Banks that removed code",
+     "v": "One (researchers via TechCrunch)"
+    },
+    {
+     "k": "Banks named",
+     "v": "Northwest Bank, CIT Bank"
+    }
+   ],
+   "questions": [
+    "How would you audit whether a bank's web forms leak data to ad platforms?",
+    "What governance should sit over marketing tags on application pages?"
+   ],
+   "unknowns": [
+    "Number of people affected",
+    "Names of the other banks",
+    "Whether X or Reddit used the data"
+   ],
+   "dates": [],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
+    }
+   ]
+  },
+  {
+   "id": "desk-youtube-tv-price-rise-89-99",
+   "kicker": "Industry desk",
+   "firm": "YouTube TV",
+   "desk": "Media & telecom",
+   "date": "Dec 3",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "lens": "Profit pools & margins",
+   "title": "YouTube TV raises its top plan by $7 to $89.99 a month",
+   "summary": "YouTube cited rising content costs for the increase, from $82.99, according to TechCrunch; other plans are unchanged.",
+   "cs": "Pricing and packaging strategy, content-cost and carriage-fee modelling, churn analysis and bundle design for streaming and pay-TV providers.",
+   "paras": [
+    "YouTube confirmed to TechCrunch on 3 December that its most comprehensive YouTube TV plan will rise from $82.99 to $89.99 a month. A YouTube spokesperson attributed the move to rising content costs and continued investment in the platform, per TechCrunch.",
+    "Other plans are unchanged, according to the report: the Sports plus News plan is $71.99 a month and the entertainment plan $54.99. The previous increase was two years ago, from $72.99 to $82.99. Variety reported the news first."
+   ],
+   "facts": [
+    {
+     "k": "New price",
+     "v": "$89.99 a month (YouTube via TechCrunch)"
+    },
+    {
+     "k": "Old price",
+     "v": "$82.99"
+    },
+    {
+     "k": "Increase",
+     "v": "$7, about 8.4% (computed)"
+    }
+   ],
+   "questions": [
+    "How would you decide whether a streaming bundle can absorb a price rise without raising churn?",
+    "What share of a live-TV bundle's price is carriage cost, and who controls it?"
+   ],
+   "unknowns": [
+    "Effective date",
+    "Effect on existing subscribers"
+   ],
+   "dates": [],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/"
+    }
+   ]
+  },
+  {
+   "id": "desk-fortisbc-long-term-electric-resource-plan-2026",
+   "kicker": "Industry desk",
+   "firm": "FortisBC",
+   "desk": "Energy & resources",
+   "date": "Dec 3",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "lens": "Market size & growth",
+   "title": "FortisBC files 27-year plan expecting electricity demand up 70% by 2050",
+   "summary": "The utility's long-term plan to the BC Utilities Commission points to demand growth from electrification; costs and rate impacts are not stated.",
+   "cs": "Load-forecast and scenario modelling, transmission and storage investment cases, regulatory-filing support and stakeholder consultation for utilities and large electricity users.",
+   "paras": [
+    "FortisBC submitted its 2026 Long-Term Electric Resource Plan to the BC Utilities Commission on 3 December, according to its release. The plan covers 2024 to 2050, a 27-year horizon versus 20 years in earlier plans, and says demand could grow 70% or more by 2050, driven by electric vehicles, space and water heating, population and economic growth.",
+    "The company says it will consider more lower-carbon generation, battery storage for peak and extreme-weather demand, and continued conservation programmes, and plans transmission upgrades in the Okanagan and Kootenay within 10 years plus substation upgrades across the Southern Interior. The release gives no megawatt or dollar figures. Details here come from a partial read of the release."
+   ],
+   "facts": [
+    {
+     "k": "Planning horizon",
+     "v": "2024 to 2050 (FortisBC)"
+    },
+    {
+     "k": "Demand growth by 2050",
+     "v": "70% or more (FortisBC scenario)"
+    },
+    {
+     "k": "Customers",
+     "v": "About 199,300 (FortisBC)"
+    }
+   ],
+   "questions": [
+    "How would you stress-test a utility's 27-year demand forecast?",
+    "Where should a B.C. utility invest first when peak demand grows faster than energy demand?"
+   ],
+   "unknowns": [
+    "BCUC timeline",
+    "Costs and rate impact",
+    "Specific projects"
+   ],
+   "dates": [],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "FortisBC (Newswire.ca)",
+     "url": "https://www.newswire.ca/news-releases/fortisbc-submits-long-term-resource-plan-to-reliably-meet-customers-growing-electricity-needs-while-supporting-economic-growth-832430683.html"
+    }
+   ]
+  },
   {
    "id": "desk-retail-investors-ipo-allocations-2026",
    "kicker": "Industry desk",
