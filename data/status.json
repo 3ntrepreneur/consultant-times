@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-04T10:00:00-08:00",
+ "last_run": "2026-12-05T10:00:00-08:00",
  "result": "ok",
- "edition": "2026-12-04-1000",
- "note": "Fri 4 Dec run: 7 new front-page stories (Cognition lead, Cenovus-Athabasca, Nvidia Senate hearing, Tesla-SpaceX, RSM-Crowe Malaysia, McKinsey Uzbekistan, Aikido), 9 Big Moves, 4 desk items, 1 policy, 5 wire items, 2 Vancouver items, Week in 60 seconds. Lead and cards all from 3-4 Dec. Fetches worked; GlobeNewswire Earnings/Bankruptcy/Executive Changes feeds stale, so Earnings, Distress, Divestiture and IPO tabs got no fresh items (carried forward, still 5+). Search for bankruptcy/IPO/CEO/layoff news returned undated results. Careers board not re-verified online (one posting, no closes date). Gmail: no new suggestions. Nothing held. Next: MON 10:00 AM PT (How It Works day).",
+ "edition": "2026-12-05-1000",
+ "note": "Sat 5 Dec run: REFRESH ONLY, no new items. All web-fetch/WebFetch calls (20 feeds across batches A-C: TechCrunch, Fortune, GlobeNewswire, The Logic, BC gov, SEC, FTC, Fed, consultancy.eu, consulting.ca, Dive feeds, Accounting Today, Newswire.ca, PR Newswire, BetaKit, Crunchbase, Federal Register, NVIDIA, OpenAI, VentureBeat) failed with PROVENANCE_REQUIRED (permission request unanswered in an unattended run). WebSearch returned undated/stale headlines, nothing verifiable as newer than 4 Dec 10:00 PT, so nothing was written (RULES 17b/17c). Lead and cards kept (3-4 Dec, within 72h). Pages stay at prior counts (no pruning). Gmail: no new suggestions. Careers board not re-verified online. Nothing held. Next: SUN 10:00 AM PT; Monday run is How It Works day.",
  "held": 0
 }
