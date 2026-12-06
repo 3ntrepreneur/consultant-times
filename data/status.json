@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-05T10:00:00-08:00",
+ "last_run": "2026-12-06T10:00:00-08:00",
  "result": "ok",
- "edition": "2026-12-05-1000",
- "note": "Sat 5 Dec run (re-run after fetch permission worked): fetched PR Newswire, Newswire.ca, TechCrunch, Fortune, GlobeNewswire M&A, Accounting Today, CIO Dive, Fierce, BetaKit; SEC/FTC/Dive feeds stale. Read and wrote 8 new front-page stories (AI-lab crypto/post-quantum statement lead, Nvidia late 10-Q, EY OneEdge, OpenAI run-rate, TSMC Arizona, Goldman AI-jobs tracker, Curaleaf-Aurora, central-bank payments resilience), 3 Big Moves (M&A/Canada, Market Entry, Legal & Governance), 2 Canada policy items. No headline-only items. Several newswire pages truncated (Curaleaf, Alberta, EVAP read partly from summaries). CVS breakup and CBO hospital-price items skipped: undated pages. Earnings, IPO, Funding, Distress, Divestiture, Leadership, Restructuring, Partnerships tabs got no fresh items (carried forward). Careers board not re-verified. Gmail: no new suggestions. Nothing held. Next: SUN 10:00 AM PT.",
+ "edition": "2026-12-06-1000",
+ "note": "Sun 6 Dec run: refresh only, no new items. All WebFetch/web-fetch calls failed with PROVENANCE_REQUIRED (permission request unanswered), so no feed or article page could be read; WebSearch returned listing pages only with no dated stories. Nothing could be verified, so no new stories, no headline-only items, careers board not re-verified, lead and cards unchanged from 5 Dec (within 72h under 17c). Gmail: no new suggestions. All pages carried forward (counts unchanged). Nothing held. Next: MON 10:00 AM PT (How It Works day).",
  "held": 0
 }
