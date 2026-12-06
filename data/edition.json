@@ -113,7 +113,7 @@
     "Nvidia missed the routine deadline for its quarterly 10-Q report on Friday 4 December. According to TechCrunch, chief financial officer Colette Kress filed a notification of late filing asking for more time, with a five-day extension that runs to Wednesday 9 December. The notice, as TechCrunch describes it, discloses that Nvidia's board is still investigating matters that involve chief executive Jensen Huang and a former executive at a customer, and that the company is examining whether any of it violated U.S. law or company policy.",
     "The filing also reports material weaknesses in internal control over financial reporting. TechCrunch says Nvidia states that senior management \"failed to set an appropriate tone at the top\", that senior managers did not report relationships as company policy requires, and that reports to its Speak Up hotline involving the former executive were not escalated. Nvidia tells investors its prior financial statements are not affected, but that they should not rely on its earlier conclusion that controls were effective, or on the auditor's opinion on those controls.",
     "The notice adds regulatory exposure. TechCrunch reports Nvidia is investigating possible export-control violations, is re-evaluating its compliance on shipments of controlled products in Taiwan, and is re-reviewing its disclosures after congressional hearings. A separate review concerns a former head of sales who Nvidia says resigned in July. These are allegations and reviews, not findings; Nvidia has not said any law was broken.",
-    "A second TechCrunch analysis, published the same day, describes Thursday's congressional testimony as leaving lawmakers with new questions, including about where Nvidia's chips end up after sale and the company's reporting of Singapore revenue. It also notes that Commerce Secretary Howard Lutnick is scheduled to testify on 17 December. Those are the author's characterisations of the hearing, not established facts.",
+    "A second TechCrunch analysis, published the same day, describes Thursday's congressional testimony as leaving lawmakers with new questions, including about where Nvidia's chips end up after sale and the company's reporting of Singapore revenue. It also notes that Lutnick is scheduled to testify on 17 December. Those are the author's characterisations of the hearing, not established facts.",
     "For consultants the pattern is familiar: a control-environment problem at a large, fast-growing company becomes a compliance-remediation programme, an audit-committee workload and a customer-diligence question. Nvidia's customers and partners will ask what it means for allocation and contracts, and any firm with chip-export exposure will be asked to evidence its own end-use controls. What is unknown is how long the filing delay lasts, what the investigations conclude and whether disclosures are restated."
    ],
    "unknowns": [
@@ -9729,58 +9729,6 @@
   }
  ],
  "deskNews": [
-  {
-   "id": "central-banks-payments-outage-fallback-desk",
-   "kicker": "Industry desk",
-   "firm": "Industry",
-   "desk": "Financial services",
-   "date": "Dec 5",
-   "year": "2026",
-   "confidence": "Reported",
-   "readTime": "3 min",
-   "lens": "Risks & unknowns",
-   "title": "Central banks: a 24-hour payments outage would be 'critical'",
-   "summary": "Fortune reports surveys in which most central banks say they lack offline payment fallbacks; findings are self-reported by the banks surveyed.",
-   "cs": "Operational-resilience and payments-continuity programmes, offline and fallback payment design, third-party concentration risk assessments, and cyber-incident scenario exercises for banks and payment processors.",
-   "paras": [
-    "Fortune reports that more than 70% of 25 central banks surveyed by OMFIF and Giesecke+Devrient, in a survey published on 1 December, said a 24-hour outage at their largest payment provider would be critical or significant, while 92% said offline payment options were unavailable, limited or proprietary. Separately, Central Banking's 2026 benchmarks found more than two-fifths of 45 central banks reported more cyberattacks over the past year. All are self-reported survey results.",
-    "The article cites recent disruptions: a possible cyberattack that took some FinCEN services offline this autumn, temporary problems at Chase and Wells Fargo, a February ransomware attack on processor BridgePay that pushed some merchants and local governments to cash only, and the July 2024 CrowdStrike update fault that delayed some deposits. It notes a 2024 Federal Reserve staff note found no fully offline digital payment systems in production and that some offline-marketed products are hybrids."
-   ],
-   "facts": [
-    {
-     "k": "OMFIF/G+D survey",
-     "v": "25 central banks; over 70% call a 24-hour outage critical or significant (Fortune)"
-    },
-    {
-     "k": "Offline options",
-     "v": "92% say unavailable, limited or proprietary"
-    },
-    {
-     "k": "Cyberattacks",
-     "v": "Over two-fifths of 45 banks report more attacks (Central Banking)"
-    },
-    {
-     "k": "Published",
-     "v": "Fortune, 5 Dec 2026"
-    }
-   ],
-   "questions": [
-    "A regional bank asks what a tested fallback for a 24-hour processor outage should include: how would you scope it?",
-    "How would you quantify the cost of a payments outage for a retailer that depends on one processor?"
-   ],
-   "unknowns": [
-    "Which central banks have funded fallback plans",
-    "How survey respondents were selected and weighted"
-   ],
-   "dates": [],
-   "sources": [
-    {
-     "stype": "Major press",
-     "src": "Fortune",
-     "url": "https://fortune.com/2026/12/05/central-banks-cyberattacks-payments-paychecks/"
-    }
-   ]
-  },
   {
    "id": "desk-us-equities-23-5-trading-december-2026",
    "kicker": "Industry desk",
