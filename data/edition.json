@@ -6,13 +6,496 @@
   "published": "2026-12-05T10:00:00-08:00",
   "next": "SUN 10:00 AM PT"
  },
- "lead": "cognition-78b-valuation-3bn-round",
+ "lead": "ai-labs-crypto-flaws-post-quantum-2027",
  "stories": [
+  {
+   "id": "ai-labs-crypto-flaws-post-quantum-2027",
+   "date": "Dec 5",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Anthropic",
+   "section": "AI & Tools",
+   "kicker": "Cybersecurity",
+   "desk": "Tech & AI",
+   "heat": 5,
+   "rel": 5,
+   "title": "Anthropic, OpenAI pull post-quantum migration forward to 2027",
+   "summary": "After finding cryptographic weaknesses in unreleased models' testing, the two labs say the flaws are not an immediate threat, restricted access to the findings and moved their own migration to H1 2027.",
+   "facts": [
+    {
+     "k": "Timing",
+     "v": "Joint statement issued Sat 5 Dec 2026 (Fortune)"
+    },
+    {
+     "k": "Migration target",
+     "v": "Own post-quantum migration moved from 'several years out' to first half of 2027 (companies' claim)"
+    },
+    {
+     "k": "Government",
+     "v": "NSA urged immediate move to post-quantum crypto for national security systems on 2 Dec (Fortune)"
+    },
+    {
+     "k": "Severity",
+     "v": "Companies say not an immediate threat; details withheld"
+    }
+   ],
+   "why": "Cryptography migration is now a dated programme for banks, telcos and governments, not a long-range roadmap.",
+   "cs": "Cryptographic inventory and post-quantum migration programmes, cyber-risk quantification, vendor and third-party crypto reviews, regulator-readiness work for banks and critical infrastructure, and board briefings on AI-driven cyber risk.",
+   "confidence": "Reported",
+   "readTime": "4 min",
+   "paras": [
+    "Anthropic and OpenAI issued a joint statement on Saturday 5 December saying that, working separately, each found weaknesses in some forms of widely used internet cryptography while testing models that have not been released. According to Fortune, both companies shared the findings with the U.S. government and have worked with officials since. They say the weaknesses are not an immediate threat to the public, and that they come from the underlying mathematics and have always existed rather than being newly created.",
+    "The companies also described what they are doing about it. Per Fortune, they are moving their own migration to post-quantum cryptography from \"several years out\" to the first half of 2027, with critical systems finishing earlier. TechCrunch reports they have restricted access to the findings, tightened security on their most capable models and will not publish methods or exact discovery timelines. Both firms also say they now test models' cryptographic capabilities before release. These are company statements; neither outlet verified the underlying research.",
+    "The statement lands in a week of official alarm. Fortune reports that the NSA on Wednesday 2 December called for an immediate transition to post-quantum cryptography for national security systems, and that Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle signed a joint statement urging organisations to migrate as soon as possible. TechCrunch's list of those signatories also includes Meta; the two outlets differ on that point. The government statement, as TechCrunch describes it, said recent advances do not pose an immediate, widespread threat to existing cryptography but that industry and government must upgrade infrastructure quickly.",
+    "Public speculation made the picture noisier. TechCrunch reports that Cloudflare chief executive Matthew Prince posted that anything using RSA or elliptic-curve cryptography should be assumed to be affected, and that a later, since-deleted post answered a question about RSA-2048 with \"There are things worse than that.\" TechCrunch links that discussion to a sell-off in Bitcoin and other crypto assets; sociologist Zeynep Tufekci called the reaction a \"fake\" freakout while arguing the industry still needs accountability, standards and monitoring. Fortune quotes Prince saying his company was briefed on something but cannot share details yet.",
+    "For consultants the practical signal is the schedule. Post-quantum migration has been a multi-year planning topic; two of the most visible AI companies are now publicly working to a 2027 deadline for themselves, and a federal agency has told national-security system owners to move immediately. Clients that hold long-lived encrypted data, run payment rails or depend on vendors with legacy cryptography will be asked by boards and regulators what their inventory and timeline look like. What is not yet known is which algorithms, key sizes or protocols are affected and how severe the flaws are, so the first work is inventory and prioritisation rather than a rip-and-replace."
+   ],
+   "unknowns": [
+    "Which cryptographic schemes or implementations are affected",
+    "How the findings were validated independently",
+    "Whether other AI labs have found similar weaknesses",
+    "Whether Meta signed the industry statement (TechCrunch and Fortune differ)"
+   ],
+   "questions": [
+    "A bank's CISO asks how much of the 2027 post-quantum deadline set by two AI labs applies to the bank's own systems: how would you structure a 90-day cryptographic inventory and prioritisation?",
+    "How would you brief a board on a security risk where the vendors say it is not an immediate threat but will not share details?"
+   ],
+   "take": "The useful reading is not 'crypto is broken' but 'the planning horizon just shortened.' Treat 2027 as a working deadline for inventory and vendor questions, and wait for technical detail before spending on specific fixes.",
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    {
+     "stype": "Major press",
+     "src": "Fortune",
+     "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-late-10q-material-weakness-tone-at-top",
+   "date": "Dec 4",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Nvidia",
+   "section": "Markets",
+   "kicker": "Legal & Governance",
+   "desk": "Tech & AI",
+   "heat": 5,
+   "rel": 4,
+   "title": "Nvidia misses 10-Q deadline, cites weak 'tone at the top'",
+   "summary": "A late-filing notice discloses material weaknesses in financial-reporting controls and ongoing investigations including possible export-control violations; Nvidia says past financial statements are unaffected.",
+   "facts": [
+    {
+     "k": "Filing",
+     "v": "Notice of late 10-Q filed Fri 4 Dec 2026; five-day extension to Wed 9 Dec (TechCrunch)"
+    },
+    {
+     "k": "Controls",
+     "v": "Material weaknesses in internal control over financial reporting disclosed (per filing, as reported)"
+    },
+    {
+     "k": "Prior results",
+     "v": "Nvidia says prior financial statements are not affected"
+    },
+    {
+     "k": "Auditor",
+     "v": "Investors told not to rely on earlier controls conclusion or PwC's opinion on controls"
+    }
+   ],
+   "why": "A company this central to AI supply chains is telling investors its controls and disclosures need re-review.",
+   "cs": "Internal-controls remediation and SOX readiness, export-control and trade-compliance reviews, board and audit-committee governance work, related-party and conflict-of-interest policy design, and supply-chain compliance mapping for chip customers.",
+   "confidence": "Reported",
+   "readTime": "4 min",
+   "paras": [
+    "Nvidia missed the routine deadline for its quarterly 10-Q report on Friday 4 December. According to TechCrunch, chief financial officer Colette Kress filed a notification of late filing asking for more time, with a five-day extension that runs to Wednesday 9 December. The notice, as TechCrunch describes it, discloses that Nvidia's board is still investigating matters that involve chief executive Jensen Huang and a former executive at a customer, and that the company is examining whether any of it violated U.S. law or company policy.",
+    "The filing also reports material weaknesses in internal control over financial reporting. TechCrunch says Nvidia states that senior management \"failed to set an appropriate tone at the top\", that senior managers did not report relationships as company policy requires, and that reports to its Speak Up hotline involving the former executive were not escalated. Nvidia tells investors its prior financial statements are not affected, but that they should not rely on its earlier conclusion that controls were effective, or on the auditor's opinion on those controls.",
+    "The notice adds regulatory exposure. TechCrunch reports Nvidia is investigating possible export-control violations, is re-evaluating its compliance on shipments of controlled products in Taiwan, and is re-reviewing its disclosures after congressional hearings. A separate review concerns a former head of sales who Nvidia says resigned in July. These are allegations and reviews, not findings; Nvidia has not said any law was broken.",
+    "A second TechCrunch analysis, published the same day, describes Thursday's congressional testimony as leaving lawmakers with new questions, including about where Nvidia's chips end up after sale and the company's reporting of Singapore revenue. It also notes that Commerce Secretary Howard Lutnick is scheduled to testify on 17 December. Those are the author's characterisations of the hearing, not established facts.",
+    "For consultants the pattern is familiar: a control-environment problem at a large, fast-growing company becomes a compliance-remediation programme, an audit-committee workload and a customer-diligence question. Nvidia's customers and partners will ask what it means for allocation and contracts, and any firm with chip-export exposure will be asked to evidence its own end-use controls. What is unknown is how long the filing delay lasts, what the investigations conclude and whether disclosures are restated."
+   ],
+   "unknowns": [
+    "Whether the 10-Q is filed by 9 Dec and what its revised risk factors say",
+    "Outcome of the board and export-control reviews",
+    "Whether any prior disclosure will be amended",
+    "Whether customer allocations or contracts are affected"
+   ],
+   "questions": [
+    "A chip customer's procurement head asks what Nvidia's disclosed control weaknesses mean for its supply contract: what diligence would you recommend?",
+    "How would you design an end-use verification process for controlled hardware sold through several layers of resellers?"
+   ],
+   "take": "Allegations stay allegations here: the filing describes reviews, not findings. The consulting angle is the control-environment disclosure, which is concrete and will drive remediation and diligence work whatever the investigations conclude.",
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+    },
+    {
+     "stype": "Major press",
+     "src": "TechCrunch analysis",
+     "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+    }
+   ]
+  },
+  {
+   "id": "ey-launches-oneedge-ai-platform-parthenon",
+   "date": "Dec 4",
+   "year": "2026",
+   "isNew": true,
+   "firm": "EY",
+   "section": "Consulting",
+   "kicker": "Consulting industry",
+   "desk": "Consulting industry",
+   "heat": 3,
+   "rel": 5,
+   "title": "EY launches OneEdge AI platform for 26,000 strategy staff",
+   "summary": "EY-Parthenon says its agent-based deal and strategy platform is rolling out globally to 26,000 professionals; capabilities are as described by EY.",
+   "facts": [
+    {
+     "k": "Rollout",
+     "v": "26,000 professionals (EY, via Accounting Today)"
+    },
+    {
+     "k": "Owner",
+     "v": "EY-Parthenon strategy and transactions"
+    },
+    {
+     "k": "Design",
+     "v": "One cloud environment: common data layer, AI agents, EY methodologies"
+    },
+    {
+     "k": "Published",
+     "v": "Accounting Today, 4 Dec 2026"
+    }
+   ],
+   "why": "Big Four firms are embedding agents in core advisory workflows, which changes staffing and pricing for diligence and strategy work.",
+   "cs": "Pricing and delivery-model redesign for advisory firms, AI operating-model and governance work, tool-vendor evaluation, and diligence-quality assurance for clients that receive AI-assisted deliverables.",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "paras": [
+    "EY announced the global launch of OneEdge, which Accounting Today describes as EY-Parthenon's next-generation AI platform. According to the report, the rollout covers 26,000 professionals. EY positions it as one cloud-native environment that combines a common data layer, AI agents and EY-Parthenon methodologies and workflows.",
+    "The stated uses span the deal and strategy lifecycle: finding growth opportunities, portfolio reviews, corporate finance and capital strategy, and restructuring, plus transaction work from diligence through integration, separation and value creation. Specific tasks named include market and company analysis, competitive intelligence, screening of acquisition targets, and financial, commercial, technology and operational diligence.",
+    "The article's text, as read, carries no quoted EY executive, no pricing, pilot results or client outcomes, and links only to EY's homepage rather than a release. Everything above is EY's description of its own product as reported by a trade outlet, not independently verified.",
+    "For the consulting industry the signal is where AI is being placed: not in back-office support but in the work that is billed by the hour, such as target screening and diligence. When a large firm puts agents in front of tens of thousands of strategy and deal staff, junior workload, team pyramids and fee structures all come under pressure, and clients will start asking which parts of a diligence report were machine-assisted and how they were checked."
+   ],
+   "unknowns": [
+    "Pricing and whether it changes engagement fees",
+    "Pilot results or error rates",
+    "Which AI models and data vendors sit underneath",
+    "How outputs are reviewed before reaching clients"
+   ],
+   "questions": [
+    "A private-equity client asks whether an AI-assisted diligence report from a Big Four firm should cost less: how would you answer?",
+    "How would an advisory firm's team pyramid change if agents handle target screening and market analysis?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Accounting Today",
+     "url": "https://www.accountingtoday.com/news/tech-news-ey-touts-oneedge-platform"
+    }
+   ]
+  },
+  {
+   "id": "openai-annualized-revenue-flat-50b-wsj",
+   "date": "Dec 4",
+   "year": "2026",
+   "isNew": true,
+   "firm": "OpenAI",
+   "section": "AI & Tools",
+   "kicker": "AI economics",
+   "desk": "Tech & AI",
+   "heat": 4,
+   "rel": 4,
+   "title": "OpenAI revenue run-rate reportedly flat near $50B",
+   "summary": "The WSJ, citing unnamed sources and relayed by TechCrunch, says OpenAI's annualized revenue was about $50B at end-November, roughly unchanged in two months. OpenAI did not comment.",
+   "facts": [
+    {
+     "k": "Run-rate",
+     "v": "About $50B annualized at end of November (WSJ via TechCrunch, unnamed sources)"
+    },
+    {
+     "k": "Two months earlier",
+     "v": "Roughly the same level (reported)"
+    },
+    {
+     "k": "Ads",
+     "v": "CFO says Cyber Monday implied a $3B annualized run rate, a one-day figure"
+    },
+    {
+     "k": "Fundraising",
+     "v": "Reportedly scaled back from $30B to about $20B"
+    }
+   ],
+   "why": "Flat growth at this scale tests assumptions about enterprise AI demand and vendor pricing.",
+   "cs": "AI vendor-concentration and contract reviews, AI ROI and usage-based cost modelling, multi-model sourcing strategy, and diligence on AI-dependent business plans.",
+   "confidence": "Developing",
+   "readTime": "3 min",
+   "paras": [
+    "TechCrunch reports, citing the Wall Street Journal and unnamed sources, that OpenAI reached about $50 billion in annualized revenue by the end of November, roughly where it stood two months earlier, so growth fell short of internal projections for the quarter. OpenAI did not respond to requests for comment, and the figure is reported rather than official.",
+    "The report arrives after OpenAI released new flagship models, GPT-6.2 Astra and Sol, on 17 November. TechCrunch says a billing error at launch discounted usage of those models for most users; OpenAI's Tibo Sottiaux said on 25 November it had been fixed, and subscribers were told they would reach limits faster. The article suggests flat revenue could mean the models have not taken off as hoped, which is the outlet's inference.",
+    "On advertising, TechCrunch says chief financial officer Sarah Friar told an Axios event on 3 December that ad revenue implied a $3 billion annualized run rate from a single Cyber Monday, after reaching $2 billion in under a month. She cautioned it was a one-day figure, and critics called it an extrapolation. The report also says OpenAI holds more than $130 billion on its balance sheet and, per Reuters, has reportedly scaled a planned raise back from $30 billion to about $20 billion.",
+    "The caution for clients is that this rests on anonymous sourcing relayed twice. Even so, enterprises planning multi-year AI commitments will ask whether demand is plateauing, how pricing and limits may change, and what happens to their roadmap if a vendor's economics tighten. The unknowns include the exact revenue figure, how it is measured, and whether new-model adoption or ads change the trajectory."
+   ],
+   "unknowns": [
+    "Official revenue figure and its definition",
+    "Whether the flat quarter reflects demand, pricing or the billing error",
+    "Status of the fundraising",
+    "Sustainability of the ad run rate"
+   ],
+   "questions": [
+    "A CIO has signed a three-year commitment with one AI vendor and reads that its growth has flattened: what questions would you raise before the next renewal?",
+    "How would you stress-test an AI vendor's pricing assumptions in a client's business case?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "TechCrunch (citing WSJ)",
+     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+    }
+   ]
+  },
+  {
+   "id": "tsmc-adds-100b-arizona-fifth-fab",
+   "date": "Dec 4",
+   "year": "2026",
+   "isNew": true,
+   "firm": "TSMC",
+   "section": "Markets",
+   "kicker": "Market Entry",
+   "desk": "Tech & AI",
+   "heat": 4,
+   "rel": 4,
+   "title": "TSMC adds $100B to Arizona, lifting U.S. total to $265B",
+   "summary": "At the groundbreaking for its fifth Arizona wafer factory, TSMC said it will invest another $100 billion; the company now puts its U.S. commitment at $265 billion.",
+   "facts": [
+    {
+     "k": "New commitment",
+     "v": "$100B more for Arizona (TSMC, 4 Dec 2026)"
+    },
+    {
+     "k": "Total U.S.",
+     "v": "$265B (TSMC)"
+    },
+    {
+     "k": "Site",
+     "v": "Fifth Arizona factory broke ground"
+    },
+    {
+     "k": "Start",
+     "v": "Phoenix chosen 2020, initial $12B"
+    }
+   ],
+   "why": "The largest chip-capacity commitment on U.S. soil reshapes supplier, workforce and infrastructure planning.",
+   "cs": "Site, utilities and water planning, workforce and training programmes, supplier localisation, incentive and tax structuring, and supply-chain risk work for customers shifting to U.S.-made chips.",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "paras": [
+    "TSMC said on Friday 4 December that it will invest a further $100 billion in its Arizona campus, announcing it at the groundbreaking for the campus's fifth wafer factory, according to TechCrunch. The campus already has five factories in its plans, and the company now puts its total U.S. investment at $265 billion.",
+    "TechCrunch reports chief executive C.C. Wei joked during a livestream that he should add $100 billion each time he meets supporters, and said TSMC is committed to building the most advanced ecosystem in the U.S. It cites CNBC as reporting that Apple's Tim Cook, AMD's Lisa Su, Broadcom's Hock Tan and Qualcomm's Cristiano Amon spoke at the event, and that Nvidia's Jensen Huang was absent.",
+    "The background: TSMC chose Phoenix in 2020 for its first advanced U.S. chip site, starting with $12 billion. The article gives no timeline or completion dates for the new $100 billion, nor the products or process nodes it covers.",
+    "For clients the commitment matters beyond chips. Capacity at this scale pulls in power, water, construction labour and suppliers, and customers that design chips with TSMC will weigh U.S.-made capacity against cost and lead time. Those questions create work in infrastructure planning, supplier qualification and supply-chain resilience. The unknowns are the schedule, how much of the $100 billion is new money versus previously signalled plans, and the incentives involved."
+   ],
+   "unknowns": [
+    "Timeline for the added $100B",
+    "Process nodes and products planned for the new capacity",
+    "Incentives and customer commitments tied to it"
+   ],
+   "questions": [
+    "A chip designer asks whether to shift volume to TSMC Arizona: what cost, lead-time and risk factors would you put in the analysis?",
+    "How would you size the workforce and utilities needs of a five-factory campus?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+    }
+   ]
+  },
+  {
+   "id": "goldman-ai-layoffs-208k-vs-data-center-jobs-319k",
+   "date": "Dec 4",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Goldman Sachs",
+   "section": "Economy",
+   "kicker": "Labour market",
+   "desk": "Industrials & logistics",
+   "heat": 3,
+   "rel": 4,
+   "title": "Goldman: 208,000 AI-attributed cuts vs 319,000 data-centre jobs",
+   "summary": "Goldman's AI tracker counts 208,000 announced AI-cited layoffs since May 2023 and 319,000 above-trend data-centre-exposed construction jobs since 2022, Fortune reports; both are estimates.",
+   "facts": [
+    {
+     "k": "AI-cited layoffs",
+     "v": "208,000, May 2023 to Oct 2026 (Goldman estimate)"
+    },
+    {
+     "k": "Data-centre construction",
+     "v": "+319,000 above trend since 2022 (Goldman estimate)"
+    },
+    {
+     "k": "November payrolls",
+     "v": "-6,000 vs +90,000 expected (BLS, per Fortune)"
+    },
+    {
+     "k": "AI adoption",
+     "v": "25.0% of U.S. establishments (Census, per Goldman)"
+    }
+   ],
+   "why": "It frames AI's labour effect as displacement offset, so far, by build-out of the infrastructure behind it.",
+   "cs": "Workforce planning and reskilling programmes, construction and trades capacity planning, location and labour-market studies for data-centre developers, and AI-adoption measurement for employers.",
+   "confidence": "Reported",
+   "readTime": "4 min",
+   "paras": [
+    "Fortune reports that Goldman Sachs economists Sarah Dong and Joseph Briggs published an update to the bank's AI Adoption Tracker this week. It counts 208,000 corporate layoffs attributed to AI between May 2023 and October, limited to announced cuts that name AI as the reason, so hiring freezes and attrition are excluded. Against that, data-centre-exposed construction employment is up 319,000 since 2022 relative to its normal trend, which is an estimate of above-trend work rather than a headcount. Fortune's June figure was 212,000.",
+    "The official data in the piece is weak. Fortune cites the Bureau of Labor Statistics as showing November payrolls fell by 6,000 against a consensus gain of 90,000, with September and October revised down by a combined 78,000. Nonresidential specialty trade contractors added 8,800 jobs, and fabricated metals plus computer and electronics manufacturing added 6,500 combined. Census Bureau survey data, as cited by Goldman, put business AI use at 25.0% of U.S. establishments, with another 28.2% expecting to use it within six months; the survey question was broadened in November 2025, so older readings are not directly comparable.",
+    "Other context from the article: Challenger, Gray & Christmas counted a record 38,579 announced cuts citing AI in May, about 40% of that month's total, while October's total of 1,265 was the lowest of the year. Market and economic conditions are now the top reason given for 2026 cuts, at 130,531 year to date. Capital Economics' Ariane Curtis is quoted calling data-centre employment a bright spot.",
+    "The limits are important. The 208,000 figure counts only what employers say, and the 319,000 is a modelled estimate. Goldman's full method is not linked in the article, and how much of the construction surge is temporary is unknown. For clients the takeaway is practical rather than predictive: labour demand is moving toward trades and infrastructure while white-collar roles are being re-scoped, which is workforce-planning work."
+   ],
+   "unknowns": [
+    "Goldman's full methodology",
+    "How much construction demand is temporary",
+    "Whether AI-attributed cuts are under- or over-stated by employer messaging"
+   ],
+   "questions": [
+    "A utility asks how data-centre demand will affect its local labour market: how would you size the effect?",
+    "How would you separate AI-driven restructuring from ordinary cost cutting in a client's headcount plan?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Fortune",
+     "url": "https://fortune.com/2026/12/04/goldman-sachs-ai-layoffs-data-center-construction-jobs-adoption-tracker/"
+    }
+   ]
+  },
+  {
+   "id": "curaleaf-extends-aurora-cannabis-offer-jan-2027",
+   "date": "Dec 4",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Curaleaf",
+   "section": "Deals",
+   "kicker": "M&A",
+   "desk": "Consumer & retail",
+   "heat": 3,
+   "rel": 4,
+   "title": "Curaleaf extends Aurora Cannabis offer to 25 January",
+   "summary": "Curaleaf says it has extended its offer for Aurora shares after talking with Aurora holders concerned about receiving Organigram shares; the superiority claims are Curaleaf's own.",
+   "facts": [
+    {
+     "k": "New expiry",
+     "v": "11:59 PM MT, 25 Jan 2027 (Curaleaf release)"
+    },
+    {
+     "k": "Offer documents",
+     "v": "Circular dated 18 Aug 2026; amended 6 Oct and 4 Dec"
+    },
+    {
+     "k": "Target",
+     "v": "Aurora Cannabis (TSX: ACB; Nasdaq: ACB)"
+    },
+    {
+     "k": "Aurora view",
+     "v": "Release says Aurora has not reviewed it"
+    }
+   ],
+   "why": "A contested cross-border cannabis bid is running into a second year-end deadline.",
+   "cs": "Contested-bid defence and response strategy, valuation and synergy cases, regulatory-pathway analysis for U.S. rescheduling scenarios, and post-merger integration planning.",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "canada": true,
+   "paras": [
+    "Curaleaf Holdings said on Friday 4 December that it is extending its offer to buy all outstanding Aurora Cannabis common shares, with the offer now expiring at 11:59 p.m. Mountain Time on 25 January 2027. The release says a notice of extension will be filed covering developments since the first notice of variation, change and extension of 6 October; the original offer and circular are dated 18 August 2026, and were amended on 6 October and 4 December.",
+    "According to the release, chairman and chief executive Boris Jordan said the extension followed consultation with Aurora shareholders concerned about receiving Organigram shares, a reference to a competing proposal. He said the Curaleaf bid offers superior long-term value, is not conditional on financing, carries no pending share-issuance overhang, and gives exposure to the U.S. market ahead of expected cannabis rescheduling. Those are Curaleaf's claims and have not been verified; the release says Aurora has not reviewed it.",
+    "Parts of the release were read from a truncated page, and the price and exchange terms, Aurora's board response, details of the Organigram proposal and regulatory conditions are not covered here. The release points to filings on SEC and SEDAR+.",
+    "For advisers the contested situation means work on both sides: valuation and defence analysis for the target, and synergy, financing and approval-pathway cases for the bidder. The timing of any U.S. rescheduling is an open assumption that moves the economics."
+   ],
+   "unknowns": [
+    "Price and exchange-ratio terms",
+    "Aurora board's response and the Organigram proposal's terms",
+    "Regulatory approvals and conditions",
+    "Timing of any U.S. rescheduling"
+   ],
+   "questions": [
+    "Aurora shareholders are choosing between two proposals: what framework would you use to compare cash-and-share offers with different currency and regulatory risk?",
+    "How would a board test a bidder's claim of 'no overhang' in a share-based offer?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Curaleaf release via Newswire.ca",
+     "url": "https://www.newswire.ca/news-releases/curaleaf-announces-extension-of-its-offer-to-purchase-the-shares-of-aurora-cannabis-871588756.html"
+    }
+   ]
+  },
+  {
+   "id": "central-banks-24-hour-payments-outage-fallback",
+   "date": "Dec 5",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Industry",
+   "section": "Markets",
+   "kicker": "Industry desk",
+   "desk": "Financial services",
+   "heat": 2,
+   "rel": 4,
+   "title": "Central banks: a 24-hour payments outage would be 'critical'",
+   "summary": "Fortune reports surveys in which most central banks say they lack offline payment fallbacks; findings are self-reported by the banks surveyed.",
+   "facts": [
+    {
+     "k": "OMFIF/G+D survey",
+     "v": "25 central banks; over 70% call a 24-hour outage critical or significant (Fortune)"
+    },
+    {
+     "k": "Offline options",
+     "v": "92% say unavailable, limited or proprietary"
+    },
+    {
+     "k": "Cyberattacks",
+     "v": "Over two-fifths of 45 banks report more attacks (Central Banking)"
+    },
+    {
+     "k": "Published",
+     "v": "Fortune, 5 Dec 2026"
+    }
+   ],
+   "why": "Payments resilience is moving from IT risk to a policy priority.",
+   "cs": "Operational-resilience and payments-continuity programmes, offline and fallback payment design, third-party concentration risk assessments, and cyber-incident scenario exercises for banks and payment processors.",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "paras": [
+    "Fortune reports that more than 70% of 25 central banks surveyed by OMFIF and Giesecke+Devrient, in a survey published on 1 December, said a 24-hour outage at their largest payment provider would be critical or significant, while 92% said offline payment options were unavailable, limited or proprietary. Separately, Central Banking's 2026 benchmarks found more than two-fifths of 45 central banks reported more cyberattacks over the past year. All are self-reported survey results.",
+    "The article cites recent disruptions: a possible cyberattack that took some FinCEN services offline this autumn, temporary problems at Chase and Wells Fargo, a February ransomware attack on processor BridgePay that pushed some merchants and local governments to cash only, and the July 2024 CrowdStrike update fault that delayed some deposits. It notes a 2024 Federal Reserve staff note found no fully offline digital payment systems in production and that some offline-marketed products are hybrids.",
+    "Fortune's framing is interpretive. What the data supports is narrower: central banks say they are exposed and few have a tested fallback. For banks, processors and merchants, the work is continuity planning, concentration-risk mapping and incident exercises rather than new technology purchases."
+   ],
+   "questions": [
+    "A regional bank asks what a tested fallback for a 24-hour processor outage should include: how would you scope it?",
+    "How would you quantify the cost of a payments outage for a retailer that depends on one processor?"
+   ],
+   "unknowns": [
+    "Which central banks have funded fallback plans",
+    "How survey respondents were selected and weighted"
+   ],
+   "dates": [],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Fortune",
+     "url": "https://fortune.com/2026/12/05/central-banks-cyberattacks-payments-paychecks/"
+    }
+   ]
+  },
   {
    "id": "cognition-78b-valuation-3bn-round",
    "date": "Dec 3",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Cognition",
    "section": "AI & Tools",
    "kicker": "Funding",
@@ -78,7 +561,7 @@
    "id": "cenovus-closes-athabasca-oil-acquisition",
    "date": "Dec 3",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Cenovus Energy",
    "section": "Big Moves",
    "kicker": "M&A",
@@ -145,7 +628,7 @@
    "id": "nvidia-huang-senate-banking-hearing-probe",
    "date": "Dec 3",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Nvidia",
    "section": "Big Moves",
    "kicker": "Legal & Governance",
@@ -221,7 +704,7 @@
    "id": "tesla-spacex-merger-not-guaranteed-denholm",
    "date": "Dec 3",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Tesla",
    "section": "Big Moves",
    "kicker": "M&A",
@@ -282,7 +765,7 @@
    "id": "rsm-malaysia-crowe-switch-2027",
    "date": "Dec 4",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "RSM",
    "section": "Consulting industry",
    "kicker": "Consulting",
@@ -341,7 +824,7 @@
    "id": "mckinsey-opens-tashkent-office-uzbekistan",
    "date": "Dec 4",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "McKinsey",
    "section": "Consulting industry",
    "kicker": "Consulting",
@@ -394,7 +877,7 @@
    "id": "aikido-4b-series-c-370m",
    "date": "Dec 3",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Aikido Security",
    "section": "AI & Tools",
    "kicker": "Funding",
@@ -451,7 +934,7 @@
    "id": "millicom-completes-entel-peru-1714m",
    "date": "Dec 2",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Millicom",
    "section": "Big Moves",
    "kicker": "M&A",
@@ -510,7 +993,7 @@
    "id": "cpcs-acquires-london-economics-international",
    "date": "Dec 2",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "CPCS",
    "section": "Consulting industry",
    "kicker": "Consulting",
@@ -568,7 +1051,7 @@
    "id": "td-names-jason-cowles-chief-ai-officer",
    "date": "Dec 2",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "TD Bank Group",
    "section": "Financial services",
    "kicker": "Leadership",
@@ -626,7 +1109,7 @@
    "id": "character-ai-bankruptcy-user-data-sale-10m",
    "date": "Dec 1",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Character.AI",
    "section": "Big Moves",
    "kicker": "Distress",
@@ -684,7 +1167,7 @@
    "id": "eon-raises-250m-7b-valuation",
    "date": "Dec 1",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Eon",
    "section": "Big Moves",
    "kicker": "Funding",
@@ -742,7 +1225,7 @@
    "id": "amazon-ergo-open-weight-model",
    "date": "Dec 1",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Amazon",
    "section": "AI & Tools",
    "kicker": "Models",
@@ -800,7 +1283,7 @@
    "id": "nvidia-spacex-kyber-galaxy-space-chips",
    "date": "Dec 1",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Nvidia",
    "section": "AI & Tools",
    "kicker": "Hardware",
@@ -858,7 +1341,7 @@
    "id": "stanpac-tariffs-niagara-350-jobs",
    "date": "Dec 2",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Stanpac",
    "section": "Industrials & logistics",
    "kicker": "Workforce",
@@ -916,7 +1399,7 @@
    "id": "bombardier-completes-mhica-mississauga-acquisition",
    "date": "Dec 1",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Bombardier",
    "section": "Industrials & logistics",
    "kicker": "M&A",
@@ -974,7 +1457,7 @@
    "id": "js-held-acquires-contents-consulting",
    "date": "Dec 2",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "J.S. Held",
    "section": "Consulting industry",
    "kicker": "Consulting",
@@ -1030,7 +1513,7 @@
    "id": "russell-reynolds-buys-boardspan",
    "date": "Dec 2",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Russell Reynolds Associates",
    "section": "Consulting industry",
    "kicker": "Consulting",
@@ -1088,7 +1571,7 @@
    "id": "alvarez-marsal-japan-restructuring-practice",
    "date": "Dec 2",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Alvarez & Marsal",
    "section": "Consulting industry",
    "kicker": "Consulting",
@@ -1144,7 +1627,7 @@
    "id": "fractal-launches-india-business-unit",
    "date": "Dec 2",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Fractal",
    "section": "Consulting industry",
    "kicker": "Consulting",
@@ -3993,6 +4476,116 @@
   "basedOn": "cognition-78b-valuation-3bn-round"
  },
  "bigMoves": [
+  {
+   "id": "bm-nvidia-late-10q-controls",
+   "type": "Legal & Governance",
+   "co": "Nvidia",
+   "firm": "Nvidia",
+   "desk": "Tech & AI",
+   "date": "Dec 4",
+   "year": 2026,
+   "heat": 5,
+   "rel": 4,
+   "value": "10-Q late",
+   "vlabel": "5-day extension",
+   "title": "Nvidia misses 10-Q deadline, discloses control weaknesses",
+   "cs": "Controls remediation, export-control reviews, audit-committee governance work. Reviews are not findings.",
+   "stype": "Major press",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Nvidia filed a late-filing notice disclosing material weaknesses in financial-reporting controls and ongoing board and export-control reviews, per TechCrunch; Nvidia says past statements are unaffected.",
+   "paras": [
+    "Nvidia missed the routine deadline for its quarterly 10-Q report on Friday 4 December. According to TechCrunch, chief financial officer Colette Kress filed a notification of late filing asking for more time, with a five-day extension that runs to Wednesday 9 December. The notice, as TechCrunch describes it, discloses that Nvidia's board is still investigating matters that involve chief executive Jensen Huang and a former executive at a customer, and that the company is examining whether any of it violated U.S. law or company policy.",
+    "The filing also reports material weaknesses in internal control over financial reporting. TechCrunch says Nvidia states that senior management \"failed to set an appropriate tone at the top\", that senior managers did not report relationships as company policy requires, and that reports to its Speak Up hotline involving the former executive were not escalated. Nvidia tells investors its prior financial statements are not affected, but that they should not rely on its earlier conclusion that controls were effective, or on the auditor's opinion on those controls.",
+    "The notice adds regulatory exposure. TechCrunch reports Nvidia is investigating possible export-control violations, is re-evaluating its compliance on shipments of controlled products in Taiwan, and is re-reviewing its disclosures after congressional hearings. A separate review concerns a former head of sales who Nvidia says resigned in July. These are allegations and reviews, not findings; Nvidia has not said any law was broken."
+   ],
+   "unknowns": [
+    "Outcome of the reviews"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+    }
+   ]
+  },
+  {
+   "id": "bm-tsmc-arizona-100b",
+   "type": "Market Entry",
+   "co": "TSMC",
+   "firm": "TSMC",
+   "desk": "Tech & AI",
+   "date": "Dec 4",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "$100B",
+   "vlabel": "added to Arizona",
+   "title": "TSMC adds $100B to Arizona, total U.S. plan $265B",
+   "cs": "Site, utilities, workforce, supplier localisation and incentive structuring work.",
+   "stype": "Major press",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "TSMC announced a further $100 billion for its Arizona campus at the groundbreaking for its fifth factory and puts its U.S. total at $265 billion, per TechCrunch.",
+   "paras": [
+    "TSMC said on Friday 4 December that it will invest a further $100 billion in its Arizona campus, announcing it at the groundbreaking for the campus's fifth wafer factory, according to TechCrunch. The campus already has five factories in its plans, and the company now puts its total U.S. investment at $265 billion.",
+    "TechCrunch reports chief executive C.C. Wei joked during a livestream that he should add $100 billion each time he meets supporters, and said TSMC is committed to building the most advanced ecosystem in the U.S. It cites CNBC as reporting that Apple's Tim Cook, AMD's Lisa Su, Broadcom's Hock Tan and Qualcomm's Cristiano Amon spoke at the event, and that Nvidia's Jensen Huang was absent.",
+    "The background: TSMC chose Phoenix in 2020 for its first advanced U.S. chip site, starting with $12 billion. The article gives no timeline or completion dates for the new $100 billion, nor the products or process nodes it covers."
+   ],
+   "unknowns": [
+    "Timeline for the added $100B"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+    }
+   ]
+  },
+  {
+   "id": "bm-curaleaf-aurora-extension",
+   "type": "M&A",
+   "co": "Curaleaf",
+   "firm": "Curaleaf",
+   "desk": "Consumer & retail",
+   "date": "Dec 4",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "25 Jan",
+   "vlabel": "new offer expiry",
+   "title": "Curaleaf extends Aurora Cannabis offer to 25 January",
+   "cs": "Contested-bid defence and response, valuation, regulatory-pathway analysis, integration planning.",
+   "stype": "Official",
+   "src": "Curaleaf via Newswire.ca",
+   "url": "https://www.newswire.ca/news-releases/curaleaf-announces-extension-of-its-offer-to-purchase-the-shares-of-aurora-cannabis-871588756.html",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Curaleaf extended its offer for all Aurora Cannabis shares to 25 January 2027 after talks with Aurora holders concerned about receiving Organigram shares, per its release; superiority claims are Curaleaf's own.",
+   "paras": [
+    "Curaleaf Holdings said on Friday 4 December that it is extending its offer to buy all outstanding Aurora Cannabis common shares, with the offer now expiring at 11:59 p.m. Mountain Time on 25 January 2027. The release says a notice of extension will be filed covering developments since the first notice of variation, change and extension of 6 October; the original offer and circular are dated 18 August 2026, and were amended on 6 October and 4 December.",
+    "According to the release, chairman and chief executive Boris Jordan said the extension followed consultation with Aurora shareholders concerned about receiving Organigram shares, a reference to a competing proposal. He said the Curaleaf bid offers superior long-term value, is not conditional on financing, carries no pending share-issuance overhang, and gives exposure to the U.S. market ahead of expected cannabis rescheduling. Those are Curaleaf's claims and have not been verified; the release says Aurora has not reviewed it.",
+    "Parts of the release were read from a truncated page, and the price and exchange terms, Aurora's board response, details of the Organigram proposal and regulatory conditions are not covered here. The release points to filings on SEC and SEDAR+."
+   ],
+   "unknowns": [
+    "Price and exchange terms",
+    "Aurora board response"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Curaleaf release via Newswire.ca",
+     "url": "https://www.newswire.ca/news-releases/curaleaf-announces-extension-of-its-offer-to-purchase-the-shares-of-aurora-cannabis-871588756.html"
+    }
+   ],
+   "canada": true
+  },
   {
    "id": "bm-cognition-78b-round",
    "type": "Funding",
@@ -8345,6 +8938,79 @@
  "corrections": [],
  "policy": [
   {
+   "id": "canada-evap-incentives-held-2027",
+   "kicker": "Regulation",
+   "firm": "Industry",
+   "desk": "Public sector",
+   "juris": "Canada",
+   "date": "Dec 4",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "title": "Canada keeps EV incentives at $5,000 through 2027",
+   "summary": "Transport Canada says the Electric Vehicle Affordability Program keeps its $5,000 and $2,500 incentive levels through 2027 and adds $223.6M; government sales claims are unsourced.",
+   "cs": "Automaker and dealer incentive strategy, EV demand forecasting, charging and fleet electrification plans, public-funding eligibility analysis.",
+   "paras": [
+    "Transport Canada said on 4 December that the Electric Vehicle Affordability Program will keep its incentive amounts through 2027; they had been due to fall on 1 January 2027. According to the release, the decision was announced by the Prime Minister on 3 December as part of the Net-Zero Action Agenda. Parts of the release were read from a truncated page.",
+    "Incentives stay at up to $5,000 for eligible battery-electric and fuel-cell vehicles and up to $2,500 for eligible plug-in hybrids. Funding rises by $223.6 million starting in 2026-27, bringing the envelope to almost $2.5 billion over five years from an original $2.3 billion. Per the release, point-of-sale incentives apply to new eligible EVs with a final transaction value up to $50,000, Canadian-made EVs have no value cap, and the program runs to 31 March 2031 or until funds run out.",
+    "The release says EV sales are up almost 50% from last year and that the program expects well over 100,000 claims this year; neither figure is sourced and both are government claims. Transport Minister Steven MacKinnon said the policy makes it easier to choose an EV. Incentive levels after 2027 and whether funds last to 2031 are not stated."
+   ],
+   "unknowns": [
+    "Incentive levels after 2027",
+    "Whether funds run out before 2031",
+    "Basis for sales and claims figures"
+   ],
+   "dates": [
+    {
+     "iso": "2027-01-01",
+     "label": "Previously scheduled incentive reduction date, now cancelled for 2027"
+    },
+    {
+     "iso": "2031-03-31",
+     "label": "EVAP program end date, or earlier if funds run out"
+    }
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Transport Canada via Newswire.ca",
+     "url": "https://www.newswire.ca/news-releases/federal-government-maintains-electric-vehicle-affordability-program-incentive-amounts-in-2027-827372901.html"
+    }
+   ]
+  },
+  {
+   "id": "alberta-securities-act-amendments-bill-41",
+   "kicker": "Regulation",
+   "firm": "Industry",
+   "desk": "Public sector",
+   "juris": "Canada",
+   "date": "Dec 4",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "title": "Alberta amends Securities Act: faster penalties, wider remedies",
+   "summary": "Alberta's securities regulator says Bill 41 amendments, in force after 3 Dec royal assent, widen remedial powers, allow administrative penalties for minor breaches and support a national investor-dispute framework.",
+   "cs": "Securities compliance programmes, continuous-disclosure and insider-reporting controls, takeover and proxy-contest readiness, investor-complaint handling for dealers and issuers.",
+   "paras": [
+    "The Alberta Securities Commission said on 4 December that amendments to the Alberta Securities Act, passed in Bill 41 (the Financial Statutes Amendment Act, 2026 (No. 2)), received royal assent on Thursday 3 December and are in force, per its release. The release is the commission's own statement of what the law does.",
+    "It describes three areas. First, investor dispute resolution: the changes support a proposed Canadian Securities Administrators framework for an independent service with binding authority, expected to be OBSI, which Alberta investors could use once national rules are in place. Second, remedial powers: hearing panels get broader powers over contested transactions such as take-over bid disputes and proxy contests, while parties can still go to court. Third, enforcement: the Executive Director can issue administrative penalties for minor breaches such as late insider reports or unremedied continuous-disclosure defects without a hearing, the definition of whistleblower is broadened, private reporting issuers can be added to the defaulting-issuer list, and failure-to-file cease trade orders can be issued against responsible officers while shareholders may still trade.",
+    "ASC Chair and CEO Stan Magidson said the amendments help protect investors and support a fair and efficient capital market. The release gives no dollar amounts, no definition of a minor breach and no per-provision effective dates, and OBSI access depends on national rules not yet in place."
+   ],
+   "unknowns": [
+    "Effective dates of each provision",
+    "Penalty amounts and definition of a minor breach",
+    "Content of the national investor-dispute rules"
+   ],
+   "dates": [],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Alberta Securities Commission via Newswire.ca",
+     "url": "https://www.newswire.ca/news-releases/alberta-securities-laws-amended-to-increase-regulatory-efficiency-and-strengthen-investor-protection-843352410.html"
+    }
+   ]
+  },
+  {
    "id": "pol-bc-backs-vancouver-dsrb-bank-hq-bid",
    "kicker": "Regulation",
    "firm": "Industry",
@@ -9063,6 +9729,58 @@
   }
  ],
  "deskNews": [
+  {
+   "id": "central-banks-payments-outage-fallback-desk",
+   "kicker": "Industry desk",
+   "firm": "Industry",
+   "desk": "Financial services",
+   "date": "Dec 5",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "lens": "Risks & unknowns",
+   "title": "Central banks: a 24-hour payments outage would be 'critical'",
+   "summary": "Fortune reports surveys in which most central banks say they lack offline payment fallbacks; findings are self-reported by the banks surveyed.",
+   "cs": "Operational-resilience and payments-continuity programmes, offline and fallback payment design, third-party concentration risk assessments, and cyber-incident scenario exercises for banks and payment processors.",
+   "paras": [
+    "Fortune reports that more than 70% of 25 central banks surveyed by OMFIF and Giesecke+Devrient, in a survey published on 1 December, said a 24-hour outage at their largest payment provider would be critical or significant, while 92% said offline payment options were unavailable, limited or proprietary. Separately, Central Banking's 2026 benchmarks found more than two-fifths of 45 central banks reported more cyberattacks over the past year. All are self-reported survey results.",
+    "The article cites recent disruptions: a possible cyberattack that took some FinCEN services offline this autumn, temporary problems at Chase and Wells Fargo, a February ransomware attack on processor BridgePay that pushed some merchants and local governments to cash only, and the July 2024 CrowdStrike update fault that delayed some deposits. It notes a 2024 Federal Reserve staff note found no fully offline digital payment systems in production and that some offline-marketed products are hybrids."
+   ],
+   "facts": [
+    {
+     "k": "OMFIF/G+D survey",
+     "v": "25 central banks; over 70% call a 24-hour outage critical or significant (Fortune)"
+    },
+    {
+     "k": "Offline options",
+     "v": "92% say unavailable, limited or proprietary"
+    },
+    {
+     "k": "Cyberattacks",
+     "v": "Over two-fifths of 45 banks report more attacks (Central Banking)"
+    },
+    {
+     "k": "Published",
+     "v": "Fortune, 5 Dec 2026"
+    }
+   ],
+   "questions": [
+    "A regional bank asks what a tested fallback for a 24-hour processor outage should include: how would you scope it?",
+    "How would you quantify the cost of a payments outage for a retailer that depends on one processor?"
+   ],
+   "unknowns": [
+    "Which central banks have funded fallback plans",
+    "How survey respondents were selected and weighted"
+   ],
+   "dates": [],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Fortune",
+     "url": "https://fortune.com/2026/12/05/central-banks-cyberattacks-payments-paychecks/"
+    }
+   ]
+  },
   {
    "id": "desk-us-equities-23-5-trading-december-2026",
    "kicker": "Industry desk",
