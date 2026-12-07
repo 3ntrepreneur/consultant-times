@@ -21,10 +21,6 @@
    "hook": "Breakevens and price cycles"
   },
   {
-   "topic": "Mining",
-   "hook": "Commodity cycles and costs"
-  },
-  {
    "topic": "Semiconductors",
    "hook": "Foundry economics"
   },
@@ -101,10 +97,6 @@
   {
    "topic": "Starbucks",
    "hook": "Stores, loyalty and the turnaround"
-  },
-  {
-   "topic": "Shopify",
-   "hook": "Merchants, payments and take rate"
   },
   {
    "topic": "Tim Hortons",
@@ -195,10 +187,6 @@
   {
    "topic": "PESTLE analysis",
    "hook": "Scanning the external environment"
-  },
-  {
-   "topic": "Market sizing: TAM, SAM, SOM",
-   "hook": "Top-down and bottom-up"
   },
   {
    "topic": "The value chain",

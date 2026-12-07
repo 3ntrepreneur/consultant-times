@@ -1,5 +1,5 @@
 {
- "note": "Tested 26 Nov 2026 via the web-fetch agent (shell cannot reach the web). Fetch these first each run, newest pubDate first; feed text is headlines/summaries, so open the linked article before writing (RULES section 17). Tier: fetch every 'core' feed each run; check 'rotate' feeds only a few per run (cycle through them) or when a desk is short. 4 Dec: GlobeNewswire Earnings, Bankruptcy and Executive Changes feeds were stale (last built 26-29 Nov); consultancy.org RSS stale (newest item Jul). Fetches worked this run (no PROVENANCE_REQUIRED).",
+ "note": "Tested 26 Nov 2026 via the web-fetch agent (shell cannot reach the web). Fetch these first each run, newest pubDate first; feed text is headlines/summaries, so open the linked article before writing (RULES section 17). Tier: fetch every 'core' feed each run; check 'rotate' feeds only a few per run (cycle through them) or when a desk is short. 4 Dec: GlobeNewswire Earnings, Bankruptcy and Executive Changes feeds were stale (last built 26-29 Nov); consultancy.org RSS stale (newest item Jul). Fetches worked this run (no PROVENANCE_REQUIRED). 7 Dec: direct feed URL fetch (TechCrunch) returned PROVENANCE_REQUIRED; pages returned by WebSearch fetched normally. The shared 200-call WebSearch limit ran out during research.",
  "working": [
   {
    "name": "GlobeNewswire M&A",

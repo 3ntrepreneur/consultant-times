@@ -1,0 +1,1198 @@
+{
+ "items": [
+  {
+   "id": "il-detroit-us-investments",
+   "kicker": "Industry desk",
+   "firm": "Industry",
+   "desk": "Industrials & logistics",
+   "date": "Jul 29",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "lens": "Talent & operations",
+   "title": "Detroit's Big Three line up US plant investments as 25% vehicle tariffs bite",
+   "summary": "The White House points to US manufacturing commitments from GM, Ford and Stellantis as proof tariffs are pulling production home. The investments are real announcements, but the causal claim is the administration's.",
+   "cs": "Auto and supplier clients face footprint decisions: where to build, what to localise and how to price tariff cost. Moves are shifting production between existing plants more than adding capacity.",
+   "paras": [
+    "A July White House release lists GM investing US$6 billion in US manufacturing including an Orion Township expansion, Ford putting US$3 billion into its BlueOval Battery Park in Marshall (1,700 jobs), and Stellantis spending US$388 million on a Van Buren Township hub plus smaller Detroit and Warren projects. The President cited the same investments in Michigan on 29 July.",
+    "The policy backdrop is a 25% tariff on vehicles and light trucks built outside the US, plus extended tariffs on foreign-built medium and heavy trucks and an offset for parts on US-built vehicles."
+   ],
+   "facts": [
+    {
+     "k": "GM",
+     "v": "US$6B US manufacturing, incl. Orion expansion"
+    },
+    {
+     "k": "Ford",
+     "v": "US$3B BlueOval Battery Park (Marshall, MI); 1,700 jobs"
+    },
+    {
+     "k": "Stellantis",
+     "v": "US$388M Van Buren hub; $140M Detroit; $100M Warren"
+    },
+    {
+     "k": "Tariff",
+     "v": "25% on foreign-built vehicles and light trucks"
+    }
+   ],
+   "questions": [
+    "How much capacity is new versus moved from Canada and Mexico?",
+    "What does the parts-tariff offset do to supplier margins?",
+    "How would a USMCA review change the footprint?"
+   ],
+   "unknowns": [
+    "Independent verification of job and capacity numbers, which come from a White House release."
+   ],
+   "sources": [
+    {
+     "stype": "Primary",
+     "src": "White House release (government claims)",
+     "url": "https://www.whitehouse.gov/releases/2026/07/made-in-michigan-again-president-trumps-trade-agenda-is-supercharging-american-auto-manufacturing/"
+    },
+    {
+     "stype": "Press",
+     "src": "Mexico Business News",
+     "url": "https://mexicobusiness.news/automotive/news/trump-credits-25-tariffs-us-auto-production-boom"
+    }
+   ],
+   "kind": "desk",
+   "archivedOn": "2026-12-07"
+  },
+  {
+   "id": "cr-canada-selective-spending",
+   "desk": "Consumer & retail",
+   "date": "Oct 2",
+   "lens": "Demand & customers",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "title": "Canadian shoppers keep spending, but more selectively",
+   "summary": "Total spending is still growing, yet the growth is narrow. Grocery inflation and household pressure are pushing people to discount and value.",
+   "cs": "Retail clients need segment-level plans. A national average hides sharp differences between value shoppers and affluent households.",
+   "paras": [
+    "Retail Insider's Q3 consumer report says spending held up through the third quarter, but household finances pushed shoppers to allocate money very differently. A separate September piece puts 2026 consumer spending on track for about $1,485.2 billion, real growth of roughly 1.5%, and warns the average misleads.",
+    "Food costs are a big part of the story. Retail Insider's grocery report notes that store-bought food prices were up 4.3% year over year in May and had outpaced headline inflation for 16 straight months. It also says Loblaw's hard-discount comparable sales were close to 4% in the second quarter, and that SportChek posted 8.0% comparable-sales growth in Canadian Tire's latest quarter."
+   ],
+   "facts": [
+    {
+     "k": "2026 spending forecast",
+     "v": "About $1,485.2bn, real growth about 1.5%"
+    },
+    {
+     "k": "Store-bought food (May CPI)",
+     "v": "+4.3% year over year"
+    },
+    {
+     "k": "Loblaw hard-discount comps (Q2)",
+     "v": "Close to 4%"
+    },
+    {
+     "k": "SportChek comps",
+     "v": "+8.0% in Canadian Tire's latest quarter"
+    }
+   ],
+   "questions": [
+    "Which segments are trading down, and which are not?",
+    "How much of the growth is price rather than volume?"
+   ],
+   "unknowns": [
+    "Forecasts come from a trade publication, not Statistics Canada directly."
+   ],
+   "sources": [
+    {
+     "stype": "Research",
+     "src": "Retail Insider: Q3 2026 consumer behaviour report",
+     "url": "https://retail-insider.com/reports/2026/10/q3-2026-consumer-behaviour-retail-economy-spending-holds-up-as-shoppers-become-more-selective/"
+    },
+    {
+     "stype": "Press",
+     "src": "Retail Insider: Consumer spending trends in Canada",
+     "url": "https://retail-insider.com/articles/2026/09/consumer-spending-trends-in-canada-what-retailers-need-to-know-in-2026/"
+    },
+    {
+     "stype": "Research",
+     "src": "Retail Insider: Q2 2026 grocery report",
+     "url": "https://retail-insider.com/?p=201452"
+    }
+   ],
+   "kicker": "Industry desk",
+   "year": "2026",
+   "firm": "Industry",
+   "kind": "desk",
+   "archivedOn": "2026-12-07"
+  },
+  {
+   "id": "cr-loblaw-discount-push",
+   "desk": "Consumer & retail",
+   "firm": "Loblaw",
+   "date": "May 6",
+   "lens": "Structure & competition",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "title": "Loblaw is betting C$2.4 billion on discount stores as value shoppers take over",
+   "summary": "Loblaw plans about 70 new stores and nearly 200 renovations this year, while discount banners keep outgrowing the rest of the business.",
+   "cs": "Value formats are structurally gaining share. Competitors, suppliers and landlords should expect more pressure on mid-tier grocery and on pricing.",
+   "paras": [
+    "eMarketer reports Loblaw will spend C$2.4 billion to expand and upgrade its footprint this year, and Retail Insider adds the plan covers 70 new stores, from pharmacies and clinics to discount grocery, plus renovations of nearly 200 locations.",
+    "In May the company missed first-quarter revenue estimates as lower-income shoppers cut non-essential spending, though its discount banners, including No Frills and Maxi, kept outperforming. Retail Insider's September note adds that the Competition Bureau's review of progress since its 2023 grocery study mentioned actions on property controls by Empire, Loblaw and Walmart Canada."
+   ],
+   "facts": [
+    {
+     "k": "Capital plan",
+     "v": "C$2.4bn in 2026"
+    },
+    {
+     "k": "Store openings",
+     "v": "About 70 new stores"
+    },
+    {
+     "k": "Renovations",
+     "v": "Nearly 200 locations"
+    },
+    {
+     "k": "Q1 2026",
+     "v": "Revenue missed estimates; discount banners outperformed"
+    }
+   ],
+   "questions": [
+    "Does discount growth come at the expense of Loblaw's own conventional banners?",
+    "How do property controls limit rivals' store openings?"
+   ],
+   "unknowns": [
+    "Store-level returns on the discount rollout are not public."
+   ],
+   "sources": [
+    {
+     "stype": "Research",
+     "src": "eMarketer: Loblaw doubles down on discount grocery",
+     "url": "https://www.emarketer.com/content/loblaw-discount-grocery-expansion-canada-2026"
+    },
+    {
+     "stype": "Press",
+     "src": "Retail Insider: From the Desk, Feb 2026",
+     "url": "https://retail-insider.com/retail-insider/2026/02/from-the-desk-canadian-retail-expansion-meets-ai-innovation-and-market-realities/"
+    },
+    {
+     "stype": "Press",
+     "src": "Western Producer: Loblaw misses revenue estimates",
+     "url": "https://www.producer.com/?p=319102"
+    }
+   ],
+   "kicker": "Industry desk",
+   "year": "2026",
+   "kind": "desk",
+   "archivedOn": "2026-12-07"
+  },
+  {
+   "id": "fs-open-banking-draft-regs",
+   "desk": "Financial services",
+   "date": "Jun 27",
+   "lens": "Regulation & policy",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "title": "Canada's open-banking rules move to draft regulations, but no launch date is set",
+   "summary": "Ottawa published draft Consumer-Driven Banking Regulations for phase one, read access. The Bank of Canada has not committed to a go-live date.",
+   "cs": "Banks, fintechs and payments firms need accreditation, consent and data-sharing programmes. Timing risk is the planning problem.",
+   "paras": [
+    "On 27 June the federal government published proposed Consumer-Driven Banking Regulations in the Canada Gazette, Part I. Substance Law's summary says the draft covers accreditation, complaint handling, technical-standards compliance, consent management and national-security review, with public comment open until 26 August.",
+    "Open Banking Expo reports that, in March, the Bank of Canada's payments lead said the Bank was still scoping the work and wanted industry to have enough lead time before any date is set. Phase one is read access to account data; payments come later."
+   ],
+   "facts": [
+    {
+     "k": "Draft regulations",
+     "v": "Canada Gazette Part I, 27 Jun 2026"
+    },
+    {
+     "k": "Consultation",
+     "v": "Open until 26 Aug 2026"
+    },
+    {
+     "k": "Phase one",
+     "v": "Read access (account data sharing)"
+    },
+    {
+     "k": "Lead regulator",
+     "v": "Bank of Canada"
+    }
+   ],
+   "questions": [
+    "Which accreditation requirements will be hardest for smaller fintechs?",
+    "How will banks recover the cost of building data-sharing APIs?"
+   ],
+   "unknowns": [
+    "No confirmed launch date was found in the sources used.",
+    "Final regulations may differ from the draft."
+   ],
+   "sources": [
+    {
+     "stype": "Research",
+     "src": "Substance Law: Proposed Consumer-Driven Banking Regulations",
+     "url": "https://substancelaw.ca/consumer-driven-banking-regulations/"
+    },
+    {
+     "stype": "Press",
+     "src": "Open Banking Expo: Bank of Canada sets course for Consumer-Driven Banking",
+     "url": "https://www.openbankingexpo.com/news/bank-of-canada-sets-course-for-consumer-driven-banking-and-stablecoin-supervision/"
+    }
+   ],
+   "kicker": "Industry desk",
+   "year": "2026",
+   "firm": "Industry",
+   "dates": [
+    {
+     "iso": "2026-08-26",
+     "label": "Consultation on draft Consumer-Driven Banking Regulations closed"
+    }
+   ],
+   "kind": "desk",
+   "archivedOn": "2026-12-07"
+  },
+  {
+   "id": "en-lng-canada-phase-2",
+   "desk": "Energy & resources",
+   "date": "Sep 29",
+   "lens": "Capital & M&A",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "title": "LNG Canada Phase 2 gets the green light, doubling Kitimat to 28 million tonnes a year",
+   "summary": "Shell and partners took a final investment decision on two more trains. First commercial operations are expected in the early 2030s.",
+   "cs": "Engineering, procurement, gas-supply and port clients get a long project pipeline. Policy makers get a test case for faster approvals.",
+   "paras": [
+    "Shell Canada Energy announced a final investment decision on LNG Canada Phase 2 on 29 September. It adds two trains, lifting capacity at Kitimat, B.C., from 14 to 28 million tonnes a year, plus storage, a loading berth and five new Coastal GasLink compressor stations. Shell holds 40%, with Petronas, PetroChina, Mitsubishi and Korea Gas as partners.",
+    "The Hub reports Ottawa values the project at $32 billion of private investment and that it moved from federal referral to decision in twelve months. Fluor and JGC's joint venture received notice to proceed."
+   ],
+   "facts": [
+    {
+     "k": "Capacity",
+     "v": "14 to 28 Mtpa"
+    },
+    {
+     "k": "Shell stake",
+     "v": "40%, nearly 6 Mtpa extra offtake"
+    },
+    {
+     "k": "Ottawa's investment figure",
+     "v": "$32 billion"
+    },
+    {
+     "k": "Operations",
+     "v": "Early 2030s"
+    },
+    {
+     "k": "Pipeline",
+     "v": "Coastal GasLink Phase 2, construction from early 2027"
+    }
+   ],
+   "questions": [
+    "How much Phase 2 gas is already contracted to Asian buyers?",
+    "What does the build do to local labour costs?"
+   ],
+   "unknowns": [
+    "The $32 billion is Ottawa's valuation, not a company-disclosed capex figure."
+   ],
+   "sources": [
+    {
+     "stype": "Primary",
+     "src": "Shell: final investment decision on LNG Canada Phase 2",
+     "url": "https://www.shell.com/news-and-insights/newsroom/news-and-media-releases/2026/shell-takes-final-investment-decision-to-double-lng-canada-capacity.html"
+    },
+    {
+     "stype": "Press",
+     "src": "The Hub: LNG Canada approves Phase 2",
+     "url": "https://thehub.ca/2026/09/29/lng-canada-approves-phase-2-expansion-at-kitimat-terminal-doubling-export-capacity/"
+    },
+    {
+     "stype": "Press",
+     "src": "Oil & Gas Journal: Shell takes FID",
+     "url": "https://www.ogj.com/pipelines-transportation/lng/news/55408348/shell-takes-fid-to-double-lng-canada-capacity"
+    }
+   ],
+   "kicker": "Industry desk",
+   "year": "2026",
+   "firm": "Industry",
+   "kind": "desk",
+   "archivedOn": "2026-12-07"
+  },
+  {
+   "id": "en-trans-mountain-expansion-room",
+   "desk": "Energy & resources",
+   "date": "Jan 21",
+   "lens": "Market size & growth",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "title": "Trans Mountain plans to stretch capacity to 1.25 million barrels a day",
+   "summary": "With the system running near full, owners are looking at drag-reducing agents and extra pumping. Enbridge has also approved a 150,000 b/d Mainline addition.",
+   "cs": "Marketers and producers should plan around incremental, not new-build, capacity until a new line is approved.",
+   "paras": [
+    "Energy Now, carrying Bloomberg, reports Trans Mountain plans to raise capacity from 890,000 to 1.25 million barrels a day over four or five years using drag-reducing agents and extra pumping capacity. Since the expansion started up in May 2024, Canadian heavy crude has traded at an average discount of about $12 a barrel to the US benchmark, against almost $17 a barrel the year before.",
+    "Transport Topics, also via Bloomberg, says Enbridge reached a final investment decision in November 2025 to add 150,000 barrels a day to the Mainline and 100,000 to Flanagan South at a cost of about $1.4 billion."
+   ],
+   "facts": [
+    {
+     "k": "TMX capacity plan",
+     "v": "890,000 to 1.25 million b/d in 4-5 years"
+    },
+    {
+     "k": "Enbridge Mainline addition",
+     "v": "+150,000 b/d (FID Nov 2025)"
+    },
+    {
+     "k": "Flanagan South addition",
+     "v": "+100,000 b/d"
+    },
+    {
+     "k": "Combined cost",
+     "v": "About $1.4 billion"
+    }
+   ],
+   "questions": [
+    "Is incremental capacity enough if oil-sands output keeps growing?",
+    "Which producers benefit most if egress rises by 150,000 b/d?"
+   ],
+   "unknowns": [
+    "Figures date from January and may have changed."
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "Energy Now (Bloomberg): Canada's pipeline problem returns",
+     "url": "https://energynow.ca/2026/01/canadas-pipeline-problem-returns-as-oil-sands-output-surges/"
+    },
+    {
+     "stype": "Press",
+     "src": "Transport Topics (Bloomberg): Canada's pipeline problem returns",
+     "url": "https://www.ttnews.com/articles/canada-pipeline-problem"
+    }
+   ],
+   "kicker": "Industry desk",
+   "year": "2026",
+   "firm": "Industry",
+   "kind": "desk",
+   "archivedOn": "2026-12-07"
+  },
+  {
+   "id": "md-paramount-wbd-close",
+   "desk": "Media & telecom",
+   "date": "Oct 6",
+   "lens": "Structure & competition",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "title": "Paramount closes its Warner Bros. Discovery takeover and the combined company becomes Skydance",
+   "summary": "The deal closed on 6 October after settlements with a coalition of states. Court-enforceable commitments now govern production, labour and news independence.",
+   "cs": "The sector is now run by fewer, larger studios. Integration, cost take-out, streaming scale and regulatory-compliance work follow.",
+   "paras": [
+    "Paramount completed its acquisition of Warner Bros. Discovery on 6 October. Law Commentary says it closed after the deal cleared federal antitrust review and Paramount settled suits brought by a coalition of states and the Writers Guild. WBD shareholders received about $31 a share in cash. The combined company is called Skydance.",
+    "The headline value depends on the measure: AP reports an $81 billion takeover, while other outlets cite an enterprise value of about $110 billion. Advanced Television says the company promises at least 30 theatrical films a year with a minimum 45-day window. Financing from Saudi Arabia, Qatar and the UAE drew scrutiny."
+   ],
+   "facts": [
+    {
+     "k": "Closed",
+     "v": "6 Oct 2026"
+    },
+    {
+     "k": "Price",
+     "v": "About $31 per WBD share, in cash"
+    },
+    {
+     "k": "Value",
+     "v": "$81bn equity (AP); about $110bn enterprise"
+    },
+    {
+     "k": "Film pledge",
+     "v": "At least 30 a year, 45-day windows"
+    },
+    {
+     "k": "Combined brand",
+     "v": "Skydance"
+    }
+   ],
+   "questions": [
+    "How large will integration cost cuts be?",
+    "How will the state-settlement conditions be enforced?"
+   ],
+   "unknowns": [
+    "Different outlets quote different deal values."
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "Law Commentary: Paramount closes WBD deal, creating Skydance",
+     "url": "https://www.lawcommentary.com/articles/paramount-closes-111-billion-warner-bros-discovery-deal-creating-skydance"
+    },
+    {
+     "stype": "Press",
+     "src": "AP via ABC30: Paramount-Warner Bros. merger complete",
+     "url": "https://abc30.com/post/paramont-warner-bros-81-billion-dollar-merger-complete-skydance-will-trade-wall-street-week/19913297/"
+    },
+    {
+     "stype": "Press",
+     "src": "Advanced Television: Paramount closes WBD merger",
+     "url": "https://www.advanced-television.com/?p=293405"
+    }
+   ],
+   "kicker": "Industry desk",
+   "year": "2026",
+   "firm": "Paramount",
+   "kind": "desk",
+   "archivedOn": "2026-12-07"
+  },
+  {
+   "id": "md-crtc-fee-probe",
+   "desk": "Media & telecom",
+   "date": "Aug 14",
+   "lens": "Regulation & policy",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "title": "CRTC keeps pressing Bell, Rogers and Telus over new device, SIM and shipping fees",
+   "summary": "The regulator rejected the carriers' procedural moves and is examining whether new fees dodge the switching-fee ban. Fines are possible.",
+   "cs": "Telecom clients must price around tighter fee rules. The case is the first test of how the ban is enforced.",
+   "paras": [
+    "After the CRTC banned fees tied to activating, changing or cancelling a plan (Telecom Regulatory Policy 2026-43, effective 12 June), carriers added others. Money.ca lists a $40 device-handling fee at Bell, a $15 SIM or eSIM charge at Telus, and a $40 device-setup fee, $25 shipping fee and SIM fee at Rogers.",
+    "On 14 August the CRTC rejected a Telus request, backed by Bell and Rogers, to split the case and remove staff, keeping the review on paper. iPhone in Canada reports none of the disputed fees are struck down until the CRTC rules, so carriers may keep charging them. Compliance orders and penalties are possible."
+   ],
+   "facts": [
+    {
+     "k": "Ban in force",
+     "v": "12 Jun 2026 (TRP 2026-43)"
+    },
+    {
+     "k": "Bell",
+     "v": "$40 device-handling fee"
+    },
+    {
+     "k": "Rogers",
+     "v": "$40 setup, $25 shipping, SIM fee"
+    },
+    {
+     "k": "Telus",
+     "v": "$15 SIM/eSIM fee"
+    },
+    {
+     "k": "Proceeding",
+     "v": "Telecom Notice 2026-155, decision 14 Aug 2026"
+    }
+   ],
+   "questions": [
+    "Will the CRTC treat device handling as an optional service?",
+    "What penalty level will it set?"
+   ],
+   "unknowns": [
+    "No final ruling was found at publication."
+   ],
+   "sources": [
+    {
+     "stype": "Primary",
+     "src": "CRTC: Telecom Notice of Consultation 2026-155-2",
+     "url": "https://crtc.gc.ca/eng/archive/2026/2026-155-2.htm"
+    },
+    {
+     "stype": "Press",
+     "src": "Money.ca: CRTC investigates new fees",
+     "url": "https://money.ca/news/crtc-bell-rogers-telus-junk-fees-switching-investigation"
+    },
+    {
+     "stype": "Press",
+     "src": "iPhone in Canada: CRTC rejects attempt to stall probe",
+     "url": "https://www.iphoneincanada.ca/2026/08/16/crtc-rejects-bell-rogers-telus-attempt-to-stall-switching-fee-probe/"
+    }
+   ],
+   "kicker": "Industry desk",
+   "year": "2026",
+   "firm": "Industry",
+   "kind": "desk",
+   "archivedOn": "2026-12-07"
+  },
+  {
+   "id": "con-accenture-q4",
+   "desk": "Consulting industry",
+   "date": "Oct 1",
+   "lens": "Market size & growth",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "title": "Accenture ends fiscal 2026 on a record for big contracts, with AI work broadening",
+   "summary": "Fourth-quarter revenue was $18.7 billion and bookings $22.2 billion. A record 141 client bookings topped $100 million each.",
+   "cs": "Demand for AI-led transformation is real, but it is shifting towards data foundations and managed services. Consulting bookings eased from the prior quarter.",
+   "paras": [
+    "Accenture reported fourth-quarter revenue of $18.7 billion, up 6%, and earnings of $3.29 a share. Bookings were $22.2 billion, including $12.8 billion of managed services. CEO Julie Sweet cited a quarterly record of 141 client bookings worth at least $100 million. Fiscal 2026 revenue was $74.2 billion.",
+    "Sweet said AI has not led to headcount cuts and that the company is upskilling and hiring in data and AI. It ended the year with nearly 110,000 AI and data professionals, and more than 400 clients started their first advanced-AI projects with Accenture during the year, according to National CIO Review. InMoney notes consulting bookings eased from about $10.3 billion in Q3 to $9.4 billion, and Accenture no longer reports separate AI bookings."
+   ],
+   "facts": [
+    {
+     "k": "Q4 revenue",
+     "v": "$18.7 billion (+6%)"
+    },
+    {
+     "k": "Bookings",
+     "v": "$22.2 billion (consulting $9.4bn, managed services $12.8bn)"
+    },
+    {
+     "k": "Large bookings",
+     "v": "141 of $100m+ (record)"
+    },
+    {
+     "k": "FY2026 revenue",
+     "v": "$74.2 billion"
+    },
+    {
+     "k": "AI and data staff",
+     "v": "Nearly 110,000"
+    }
+   ],
+   "questions": [
+    "Is consulting demand weakening while managed services grow?",
+    "How much of the AI uplift is price versus volume?"
+   ],
+   "unknowns": [
+    "Accenture no longer discloses AI revenue, so AI's share is unclear."
+   ],
+   "sources": [
+    {
+     "stype": "Research",
+     "src": "Constellation Research: Accenture Q4 results",
+     "url": "https://www.constellationr.com/insights/news/accentures-q4-results-indicate-enterprise-ai-broadening"
+    },
+    {
+     "stype": "Press",
+     "src": "National CIO Review: Accenture sees lower AI costs",
+     "url": "https://nationalcioreview.com/articles-insights/cio-field-notes/accenture-sees-lower-ai-costs-unlocking-more-enterprise-use-cases/"
+    },
+    {
+     "stype": "Press",
+     "src": "InMoney: Accenture Q4 earnings analysis",
+     "url": "https://www.indmoney.com/blog/us-stocks/accenture-q4-earnings-analysis-why-is-acn-stock-rising"
+    }
+   ],
+   "kicker": "Industry desk",
+   "year": "2026",
+   "firm": "Accenture",
+   "kind": "desk",
+   "archivedOn": "2026-12-07"
+  },
+  {
+   "id": "con-accenture-fy27-outlook",
+   "desk": "Consulting industry",
+   "date": "Oct 1",
+   "lens": "Capital & M&A",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "title": "Accenture's fiscal 2027 guide leans on acquisitions: about $5 billion more planned",
+   "summary": "Revenue growth of 3% to 6% includes 2 to 2.5 points from acquisitions, implying slower organic growth.",
+   "cs": "Even the market leader is buying capability rather than growing it organically. Boutique AI and data firms are the likely targets.",
+   "paras": [
+    "Earnings Whispers calculates that Accenture's guidance of 3% to 6% local-currency growth in fiscal 2027 includes 2 to 2.5 points from acquisitions, implying organic growth of roughly 1% to 3.5% versus about 3% in fiscal 2026. Management plans about $5 billion more in deals after deploying $4.9 billion across 17 deals in fiscal 2026.",
+    "Benzinga reports the first-quarter revenue guide is $18.95 billion to $19.60 billion and that Accenture plans to return at least $9.5 billion to shareholders. Analysts quoted by Benzinga are split: Susquehanna worries AI could disrupt systems integration and application development, which make up nearly half of revenue."
+   ],
+   "facts": [
+    {
+     "k": "FY27 revenue growth guide",
+     "v": "3% to 6% local currency"
+    },
+    {
+     "k": "From acquisitions",
+     "v": "2 to 2.5 points"
+    },
+    {
+     "k": "FY26 acquisitions",
+     "v": "$4.9bn across 17 deals"
+    },
+    {
+     "k": "Planned FY27 deals",
+     "v": "About $5bn"
+    },
+    {
+     "k": "Shareholder returns FY27",
+     "v": "At least $9.5bn"
+    }
+   ],
+   "questions": [
+    "Which capabilities will Accenture buy next?",
+    "Do acquisitions inflate reported growth versus competitors?"
+   ],
+   "unknowns": [
+    "Organic growth is an analyst calculation, not company guidance."
+   ],
+   "sources": [
+    {
+     "stype": "Research",
+     "src": "Earnings Whispers: ACN fiscal Q4 analysis",
+     "url": "https://earningswhispers.com/article/ACN/r54"
+    },
+    {
+     "stype": "Press",
+     "src": "Benzinga: Accenture Q4 beats, FY27 guide",
+     "url": "https://www.benzinga.com/node/62112964"
+    }
+   ],
+   "kicker": "Industry desk",
+   "year": "2026",
+   "firm": "Accenture",
+   "kind": "desk",
+   "archivedOn": "2026-12-07"
+  },
+  {
+   "id": "con-mckinsey-headcount",
+   "desk": "Consulting industry",
+   "date": "Jul 20",
+   "lens": "Talent & operations",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "title": "McKinsey has shrunk from a 45,000 peak and weighs cutting about 10% of non-client roles",
+   "summary": "Reports say the cuts target back-office and support functions, while client-facing hiring in North America grows.",
+   "cs": "The 'barbell' is the story: entry-level and senior roles hold, and the middle and back office shrink. It matters for anyone planning a consulting career.",
+   "paras": [
+    "StrategyCase, written by a former McKinsey senior consultant, says McKinsey took its headcount from a 2022 peak above 45,000 to roughly 40,000 while planning a 12% increase in North American headcount in 2026, with junior ranks up as much as 20%. Quartz notes revenue growth has stalled after the multi-year hiring spree.",
+    "AI Weekly summarizes reports that McKinsey is targeting 10% cuts in non-client-facing headcount over 18 to 24 months, and that PwC US cut about 600 executive-assistant roles. A McKinsey spokesperson said the aim is to make support functions more efficient, including by using AI."
+   ],
+   "facts": [
+    {
+     "k": "Peak headcount",
+     "v": "Above 45,000 (2022)"
+    },
+    {
+     "k": "Current headcount",
+     "v": "About 40,000"
+    },
+    {
+     "k": "Reported target",
+     "v": "About 10% of non-client roles over 18-24 months"
+    },
+    {
+     "k": "North America 2026 plan",
+     "v": "+12% headcount, junior up to 20%"
+    }
+   ],
+   "questions": [
+    "Which support roles are most exposed?",
+    "Does junior hiring really expand, or only for AI-fluent grads?"
+   ],
+   "unknowns": [
+    "The cut size is reported, not announced; McKinsey has not published a number."
+   ],
+   "sources": [
+    {
+     "stype": "Research",
+     "src": "StrategyCase: The consulting job market in 2026",
+     "url": "https://strategycase.com/consulting-job-market.md"
+    },
+    {
+     "stype": "Press",
+     "src": "Quartz: McKinsey white-collar layoffs",
+     "url": "https://qz.com/mckinsey-white-collar-jobs-layoffs"
+    },
+    {
+     "stype": "Aggregator",
+     "src": "AI Weekly: McKinsey, PwC, EY cut EA roles",
+     "url": "https://aiweekly.co/alerts/mckinsey-pwc-ey-cut-ea-roles-as-ai-takes-over"
+    }
+   ],
+   "kicker": "Industry desk",
+   "year": "2026",
+   "firm": "McKinsey",
+   "kind": "desk",
+   "archivedOn": "2026-12-07"
+  },
+  {
+   "id": "con-graduate-hiring",
+   "desk": "Consulting industry",
+   "date": "May 31",
+   "lens": "Talent & operations",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "title": "Graduate hiring splits: Bain raises its intake 25% while the Big Four trim theirs",
+   "summary": "Starting pay at the top firms was frozen for a third year. Firms differ on whether AI replaces junior work.",
+   "cs": "For a first-year student, the signal is that AI fluency and judgment matter more than volume of entry roles. Firms are choosing different strategies.",
+   "paras": [
+    "City A.M., via Pulse, reports Bain raised graduate hires 25% to exceed pre-pandemic levels, Alvarez & Marsal is targeting US and European campuses and BCG is holding or slightly raising entry-level hiring. The same report says the Big Four have already cut hundreds of graduate roles.",
+    "The Irish Times reported in December that McKinsey, BCG and Bain froze starting salaries for 2026 for a third year, and that Big Four starting pay has not risen since 2022. In February the Irish Times reported PwC UK applications up 35% and that PwC chose not to automate some junior work so staff learn judgment."
+   ],
+   "facts": [
+    {
+     "k": "Bain graduate hiring",
+     "v": "+25% (City A.M., May 2026)"
+    },
+    {
+     "k": "Top-firm starting pay",
+     "v": "Frozen for a third year"
+    },
+    {
+     "k": "Big Four starting pay",
+     "v": "No rise since 2022"
+    },
+    {
+     "k": "PwC UK applications",
+     "v": "+35%"
+    }
+   ],
+   "questions": [
+    "Will AI-first hiring tests become standard?",
+    "Does firm size predict hiring strategy?"
+   ],
+   "unknowns": [
+    "Hiring plans change quickly and are reported secondhand."
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "Pulse (City A.M.): BCG, Bain and Alvarez ramp up entry-level hiring",
+     "url": "https://www.pulse.bot/human-resources/news/bcg-bain-and-alvarez-to-ramp-up-entry-level-hiring-despite-ai-fears-a19e2b12-5837-4055-be77-4e552770076d/"
+    },
+    {
+     "stype": "Press",
+     "src": "Irish Times: top consultancies freeze starting salaries",
+     "url": "https://www.irishtimes.com/business/2025/12/01/top-consultancies-freeze-starting-salaries-as-ai-threatens-pyramid-model"
+    },
+    {
+     "stype": "Press",
+     "src": "Irish Times: PwC UK applications jump 35%",
+     "url": "https://www.irishtimes.com/business/2026/02/13/pwc-uk-applications-jump-35-in-graduate-jobs-drought/"
+    }
+   ],
+   "kicker": "Industry desk",
+   "year": "2026",
+   "firm": "Industry",
+   "kind": "desk",
+   "archivedOn": "2026-12-07"
+  },
+  {
+   "id": "he-health-canada-reliance-order",
+   "desk": "Health",
+   "date": "Jul 15",
+   "lens": "Regulation & policy",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "title": "Health Canada lets reviewers rely on foreign regulators' decisions to speed drug approvals",
+   "summary": "A Ministerial Reliance Order, now in force, cuts duplicate review. A separate pilot would prioritize domestically made generics.",
+   "cs": "Drug makers and market-access teams may get faster Canadian launches. Regulatory strategy and submission sequencing change.",
+   "paras": [
+    "Health Canada announced on 15 July a package to speed access to medicines. CP24 reports a new order lets it rely on decisions or documents from certain foreign regulators, to reduce unnecessary duplication while keeping national safety, efficacy and quality requirements. Smart & Biggar reported in August that the order is now in force.",
+    "The same package opened a consultation, from 15 July to 12 September, on prioritizing certain generic submissions involving domestic manufacturing. Smart & Biggar's mid-year review also notes Canada's Drug Agency streamlined its reimbursement review process for submissions from August."
+   ],
+   "facts": [
+    {
+     "k": "Announced",
+     "v": "15 Jul 2026"
+    },
+    {
+     "k": "Order",
+     "v": "Ministerial Reliance Order, in force"
+    },
+    {
+     "k": "Generics pilot consultation",
+     "v": "15 Jul to 12 Sep 2026"
+    },
+    {
+     "k": "Reimbursement reviews",
+     "v": "Streamlined process for Aug 2026 submissions"
+    }
+   ],
+   "questions": [
+    "Which foreign regulators will Health Canada rely on?",
+    "Will reliance shorten reimbursement as well as approval?"
+   ],
+   "unknowns": [
+    "Approval timelines under the order are not yet published."
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "CP24: Health Canada introduces order to expedite drug approvals",
+     "url": "https://www.cp24.com/news/canada/2026/07/16/health-canada-introduces-order-to-expedite-drug-approvals-in-canada/"
+    },
+    {
+     "stype": "Primary",
+     "src": "Health Canada: Helping Canadians access treatments faster",
+     "url": "https://www.canada.ca/en/health-canada/news/2026/07/helping-canadians-access-safe-effective-treatments-and-medicines-faster.html"
+    },
+    {
+     "stype": "Research",
+     "src": "Smart & Biggar: 2026 mid-year highlights",
+     "url": "https://www.smartbiggar.ca/insights/publication/2026-mid-year-highlights-in-canadian-life-sciences-ip-and-regulatory-law"
+    }
+   ],
+   "kicker": "Industry desk",
+   "year": "2026",
+   "firm": "Industry",
+   "kind": "desk",
+   "archivedOn": "2026-12-07"
+  },
+  {
+   "id": "he-canada-drug-shortage-rules",
+   "desk": "Health",
+   "date": "Oct 7",
+   "lens": "Risks & unknowns",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "title": "Canada tightens drug-shortage rules and issues guidance on extending expiry dates",
+   "summary": "New regulations give Health Canada more power to manage shortages, and an October guide covers extending expiry dates.",
+   "cs": "Supply-chain, manufacturers and hospital procurement teams face new notification duties. Resilience planning becomes a compliance matter.",
+   "paras": [
+    "Fasken says Health Canada expanded its authority to monitor and manage drug shortages, and manufacturers must now notify it if they have not sold a drug in Canada for twelve months. Smart & Biggar reports the regulations amending the Food and Drugs Act on shortages and discontinuation of sale were published on 17 June.",
+    "On 7 October Health Canada published a guide, GUI-0500, on extending expiration dates of marketed drugs in response to shortages."
+   ],
+   "facts": [
+    {
+     "k": "Regulations published",
+     "v": "17 Jun 2026"
+    },
+    {
+     "k": "New duty",
+     "v": "Notify after 12 months without sales in Canada"
+    },
+    {
+     "k": "Guide",
+     "v": "GUI-0500, 7 Oct 2026"
+    }
+   ],
+   "questions": [
+    "How many supply-chain notices will this generate?",
+    "Which manufacturers face the largest compliance burden?"
+   ],
+   "unknowns": [
+    "Penalty provisions were not covered in the sources used."
+   ],
+   "sources": [
+    {
+     "stype": "Research",
+     "src": "Fasken: Health Canada strengthens drug shortage framework",
+     "url": "https://www.fasken.com/en/knowledge/2026/07/health-canada-strengthens-the-drug-and-medical-device-shortage-framework"
+    },
+    {
+     "stype": "Research",
+     "src": "Smart & Biggar: Updated shortage regulations",
+     "url": "https://www.smartbiggar.ca/insights/publication/new-regulatory-amendments-formalize-updates-to-the-drug-and-medical-device-shortages-framework"
+    }
+   ],
+   "kicker": "Industry desk",
+   "year": "2026",
+   "firm": "Industry",
+   "kind": "desk",
+   "archivedOn": "2026-12-07"
+  },
+  {
+   "id": "cr-health-beauty-growth",
+   "desk": "Consumer & retail",
+   "date": "Sep 24",
+   "lens": "Market size & growth",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "title": "Health and personal care is the fastest-growing retail category in Canada this year",
+   "summary": "Sales at health and personal care stores were up 12.2% year over year in July, with volumes up 10.7%.",
+   "cs": "Pharmacy, beauty and wellness retail is outgrowing the rest of the market, which favours chains with pharmacy and loyalty assets.",
+   "paras": [
+    "Retail Insider's September monitor, built on Statistics Canada data, says health and personal care retailers saw sales rise 12.2% year over year in July and volumes rise 10.7%. Its June commodity data show home health products up 15.9% and infant care, personal and beauty products up 9.1%. The publication says the pattern has held through 2026.",
+    "Trading Economics' summary of the advance September estimate also lists health and personal care retailers among the gainers, up 1.6% on the month."
+   ],
+   "facts": [
+    {
+     "k": "July sales growth, health and personal care",
+     "v": "+12.2% y/y"
+    },
+    {
+     "k": "Volume growth",
+     "v": "+10.7%"
+    },
+    {
+     "k": "Home health products (June)",
+     "v": "+15.9% y/y"
+    },
+    {
+     "k": "September advance",
+     "v": "+1.6% m/m"
+    }
+   ],
+   "questions": [
+    "Is growth driven by prices, ageing demand or channel shift from grocery?",
+    "Which retailers have the pharmacy and beauty mix to capture it?"
+   ],
+   "unknowns": [
+    "Categories are Retail Insider's own groupings mapped from Statistics Canada data."
+   ],
+   "sources": [
+    {
+     "stype": "Research",
+     "src": "Retail Insider: Canadian Retail Monitor, September 2026",
+     "url": "https://retail-insider.com/retail-insider/2026/10/retail-insiders-canadian-retail-monitor-september-2026-consumer-spending-becomes-selective/"
+    },
+    {
+     "stype": "Aggregator",
+     "src": "Trading Economics: Canada retail sales",
+     "url": "https://tradingeconomics.com/canada/retail-sales/news/594663"
+    }
+   ],
+   "kicker": "Industry desk",
+   "year": "2026",
+   "firm": "Industry",
+   "kind": "desk",
+   "archivedOn": "2026-12-07"
+  },
+  {
+   "id": "he-cihi-er-waits",
+   "desk": "Health",
+   "date": "Jun 25",
+   "lens": "Risks & unknowns",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "title": "CIHI says emergency waits are driven by long-term care and home-care backlogs, not the ER itself",
+   "summary": "The report points to a lack of beds and community care spots that leave admitted patients stuck in emergency departments.",
+   "cs": "Capacity planning, patient-flow and long-term-care investment are the levers. Hospital and provincial clients need whole-system, not ER-only, fixes.",
+   "paras": [
+    "The Canadian Institute for Health Information said on 24 June that long emergency department waits are made worse by a lack of available spots in long-term care and home care, creating a bottleneck for hospital beds. The institute's director of health system analytics said improving ER waits will take solutions that look at the entire health-care system.",
+    "A commentary in Canadian Healthcare Technology agrees ED crowding is a system issue but argues the report focuses only on throughput, a process measure that does not explain why the system is failing or whether patient outcomes are improving."
+   ],
+   "facts": [
+    {
+     "k": "Report",
+     "v": "CIHI, released 24 Jun 2026"
+    },
+    {
+     "k": "Main driver",
+     "v": "Long-term and home-care capacity gaps"
+    },
+    {
+     "k": "Critique",
+     "v": "Throughput measures do not show outcomes"
+    }
+   ],
+   "questions": [
+    "Where is the bed-capacity gap largest?",
+    "What would a shift of funding to home care cost?"
+   ],
+   "unknowns": [
+    "The sources do not give the national wait-time figures."
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "CP24: What a new report reveals about the cause of ER waits",
+     "url": "https://www.cp24.com/news/canada/2026/06/25/what-a-new-report-reveals-about-the-true-cause-of-canadas-massive-emergency-wait-times/"
+    },
+    {
+     "stype": "Press",
+     "src": "CFJC Today (Canadian Press): Backlogs driving ER wait times up",
+     "url": "https://cfjctoday.com/?p=1101116"
+    },
+    {
+     "stype": "Research",
+     "src": "Canadian Healthcare Technology: ED wait times on the rise",
+     "url": "https://www.canhealth.com/2026/07/08/ed-wait-times-on-the-rise-across-canada/"
+    }
+   ],
+   "kicker": "Industry desk",
+   "year": "2026",
+   "firm": "Industry",
+   "kind": "desk",
+   "archivedOn": "2026-12-07"
+  },
+  {
+   "id": "he-generics-pricing-pact",
+   "desk": "Health",
+   "date": "Jun 11",
+   "lens": "Profit pools & margins",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "title": "Provinces and generic makers extend their pricing agreement to 2028",
+   "summary": "The pCPA and the Canadian Generic Pharmaceutical Association renewed their pricing deal for two years from 1 October 2026.",
+   "cs": "Generic makers and pharmacies get pricing stability. Brand makers and consultants should model tiered-price erosion on new generics.",
+   "paras": [
+    "The pan-Canadian Pharmaceutical Alliance, which negotiates for public drug plans, and the Canadian Generic Pharmaceutical Association extended their generic-drug pricing agreement for two years from 1 October 2026. It keeps the pan-Canadian tiered pricing framework and select-molecule pricing.",
+    "The generics association says generic makers supplied about 80% of prescriptions dispensed in Canada in 2025. Benefits and Pensions Monitor reports the 2023 renewal set new single-source generics at 75% of the brand reference price, with automatic drops after that."
+   ],
+   "facts": [
+    {
+     "k": "Effective",
+     "v": "1 Oct 2026, two years"
+    },
+    {
+     "k": "Mechanisms",
+     "v": "Tiered pricing and select-molecule pricing"
+    },
+    {
+     "k": "Generic share of prescriptions",
+     "v": "About 80% (2025)"
+    },
+    {
+     "k": "New single-source generics",
+     "v": "Listed at 75% of brand price (2023 terms)"
+    }
+   ],
+   "questions": [
+    "Will price stability keep generic makers supplying thin-margin drugs?",
+    "What happens to supply if generic margins stay thin?"
+   ],
+   "unknowns": [
+    "Savings figures are from the industry association."
+   ],
+   "sources": [
+    {
+     "stype": "Primary",
+     "src": "CGPA: pCPA and CGPA extend pricing agreement",
+     "url": "https://canadiangenerics.ca/?p=11428"
+    },
+    {
+     "stype": "Primary",
+     "src": "Newswire: pCPA and CGPA extend agreement",
+     "url": "https://www.newswire.ca/news-releases/the-pan-canadian-pharmaceutical-alliance-and-the-canadian-generic-pharmaceutical-association-extend-agreement-on-pricing-initiative-for-generic-drugs-899641520.html"
+    },
+    {
+     "stype": "Press",
+     "src": "Benefits and Pensions Monitor: generic pricing agreement to 2028",
+     "url": "https://www.benefitsandpensionsmonitor.com/benefits/pharma/canadian-pharma-companies-extend-generic-drug-pricing-agreement-to-2028/393726"
+    }
+   ],
+   "kicker": "Industry desk",
+   "year": "2026",
+   "firm": "Industry",
+   "kind": "desk",
+   "archivedOn": "2026-12-07"
+  },
+  {
+   "id": "he-bc-pharmacare-launch",
+   "desk": "Health",
+   "date": "Mar 1",
+   "lens": "Demand & customers",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "title": "B.C. launches national pharmacare coverage for diabetes drugs and menopause therapy",
+   "summary": "The B.C. plan took effect 1 March 2026. Manitoba, P.E.I. and Yukon have signed their own agreements.",
+   "cs": "Pharmacies, insurers and drug makers face a larger public payer for chronic-disease drugs. Private plan design and pricing follow.",
+   "paras": [
+    "The B.C. government said its PharmaCare National Pharmacare Plan launched for residents on 1 March 2026 and covers the full cost of many diabetes medications and menopausal hormone therapy. Lifetimes Canada says Manitoba, P.E.I. and Yukon have also signed agreements and are phasing in their own timelines.",
+    "The same explainer notes new Patented Medicine Prices Review Board guidelines took effect on 1 January 2026 and that the CUSMA renegotiation could affect drug spending if intellectual-property protections for brands lengthen."
+   ],
+   "facts": [
+    {
+     "k": "B.C. launch",
+     "v": "1 Mar 2026"
+    },
+    {
+     "k": "Covered",
+     "v": "Many diabetes drugs, menopausal hormone therapy"
+    },
+    {
+     "k": "Other agreements",
+     "v": "Manitoba, P.E.I., Yukon"
+    },
+    {
+     "k": "PMPRB guidelines",
+     "v": "Effective 1 Jan 2026"
+    }
+   ],
+   "questions": [
+    "How much of existing private coverage does public pharmacare displace?",
+    "Will other provinces follow B.C.'s coverage list?"
+   ],
+   "unknowns": [
+    "Which other provinces will sign is not covered in the sources."
+   ],
+   "sources": [
+    {
+     "stype": "Primary",
+     "src": "B.C. Government: National Pharmacare Plan launches Mar 1",
+     "url": "https://news.gov.bc.ca/33403"
+    },
+    {
+     "stype": "Press",
+     "src": "Lifetimes Canada: Drug costs in Canada 2026",
+     "url": "https://lifetimescanada.com/blog/pharmacare/drug-costs-in-canada-2026-national-pharmacare-and-whats-still-covered"
+    }
+   ],
+   "kicker": "Industry desk",
+   "year": "2026",
+   "firm": "Industry",
+   "kind": "desk",
+   "archivedOn": "2026-12-07"
+  },
+  {
+   "id": "cerebras-ipo",
+   "type": "IPO",
+   "co": "Cerebras",
+   "firm": "Industry",
+   "desk": "Tech & AI",
+   "date": "May 13",
+   "heat": 3,
+   "rel": 3,
+   "value": "$5.55B",
+   "vlabel": "raised",
+   "title": "Cerebras prices its IPO at $185, raising $5.55 billion",
+   "body": "The AI chipmaker sold 30 million shares above its marketed range, in the largest US IPO of 2026 at the time. Reuters reports a fully diluted valuation of about $56 billion; demand ran at more than 20 times the shares offered. A $20 billion OpenAI compute deal underpins the story.",
+   "cs": "The IPO shows public investors will fund AI hardware that challenges Nvidia, though customer concentration remains a risk.",
+   "take": "Customer concentration with OpenAI is the thing to watch.",
+   "stype": "Press",
+   "src": "Quartz",
+   "url": "https://qz.com/cerebras-ipo-pricing-185-dollars-ai-chips-051426",
+   "kind": "move",
+   "archivedOn": "2026-12-07"
+  },
+  {
+   "id": "accenture-17-deals",
+   "type": "M&A",
+   "co": "Accenture",
+   "firm": "Accenture",
+   "desk": "Consulting industry",
+   "date": "Oct 1",
+   "heat": 3,
+   "rel": 5,
+   "value": "$4.9B",
+   "vlabel": "across 17 deals in FY2026",
+   "title": "Accenture spent $4.9 billion on 17 acquisitions in fiscal 2026 and plans about $5 billion more",
+   "body": "The deal pace supports its fiscal 2027 growth guide, which includes 2 to 2.5 points from acquisitions. Accenture raised $5 billion of debt in the fourth quarter.",
+   "cs": "A leading consulting firm is buying AI, data and safety capabilities rather than building them. Boutiques are acquisition targets.",
+   "take": "Acquisitions are carrying growth.",
+   "stype": "Research",
+   "src": "Earnings Whispers",
+   "url": "https://earningswhispers.com/article/ACN/r54",
+   "kind": "move",
+   "archivedOn": "2026-12-07"
+  },
+  {
+   "id": "openai-deployco",
+   "type": "Partnerships",
+   "co": "OpenAI Deployment Company",
+   "firm": "Bain",
+   "desk": "Consulting industry",
+   "date": "May 11",
+   "heat": 4,
+   "rel": 5,
+   "value": "$4B",
+   "vlabel": "initial funding, 19 investors",
+   "title": "OpenAI launches a $4 billion deployment company and Bain, McKinsey and Capgemini join as partners",
+   "body": "The new business is majority-owned by OpenAI, led by TPG with Advent, Bain Capital and Brookfield, and began by acquiring the 150-person consulting firm Tomoro. Bain's investment focuses on private equity clients and their portfolio companies.",
+   "cs": "An AI lab is building its own consulting arm while consulting firms invest in it. Consultants should expect more partnership and competition at the same time.",
+   "take": "Model makers are moving into the services layer, which makes the firms partners and rivals.",
+   "stype": "Primary",
+   "src": "Bain & Company press release",
+   "url": "https://www.bain.com/about/media-center/press-releases/2026/bain-company-openai-a-new-venture-to-deploy-ai-at-enterprise-scale/",
+   "kind": "move",
+   "archivedOn": "2026-12-07"
+  },
+  {
+   "id": "alteryx-summer-2026",
+   "date": "Sep 9",
+   "title": "Alteryx's Summer Release extends governed analytics to Claude and ChatGPT",
+   "summary": "The release's theme is AI with ROI. It lets users ask questions in Claude, ChatGPT or Alteryx One against the same approved logic analysts maintain.",
+   "cs": "Analytics-heavy consulting work may shift toward building governed logic that agents reuse.",
+   "heat": 3,
+   "rel": 4,
+   "kicker": "Analytics tools",
+   "sources": [
+    {
+     "stype": "Primary",
+     "src": "Releasebot: Alteryx 2026 Summer Release",
+     "url": "https://releasebot.io/updates/alteryx/alteryx"
+    },
+    {
+     "stype": "Press",
+     "src": "Plant Automation Technology",
+     "url": "https://www.plantautomation-technology.com/pressreleases/alteryx-launches-new-ai-capabilities-to-bring"
+    }
+   ],
+   "year": "2026",
+   "firm": "Industry",
+   "section": "AI & Tools",
+   "desk": "Tech & AI",
+   "confidence": "Reported",
+   "isNew": false,
+   "kind": "story",
+   "archivedOn": "2026-12-07"
+  }
+ ]
+}

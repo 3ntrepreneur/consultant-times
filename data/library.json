@@ -1,6 +1,452 @@
 {
  "items": [
   {
+   "id": "how-ports-and-shipping-work",
+   "type": "Industry",
+   "sector": "Ports & Shipping",
+   "title": "How ports and shipping make money",
+   "body": "Ports earn steady fees as landlords and toll-takers, while container lines earn whatever the freight market pays. Maersk's ocean arm earned about 29.4% EBITDA margin in Q3 2026 (computed) as rates jumped 46%, while Prince Rupert's port authority kept about 36 cents of each revenue dollar as net income in 2025 (computed).",
+   "summary": "Vancouver moved a record 170.4 million tonnes and 3.8 million TEU in 2025; Prince Rupert moved 26.3 million tonnes. Here is how fees, terminal moves, freight rates, congestion and labour risk decide who keeps the money.",
+   "ai": "The evidence for AI savings is thin: Vancouver finished a centralised truck-scheduling system in November 2025, but no source gives a saving, and DP World's Vancouver release mentions electrification, not automation. The live issue is labour, where automation and job security were contested in west coast bargaining, with the longshore agreement expiring on 31 March 2027.",
+   "caseq": "A terminal operator on the B.C. coast has just finished a C$600 million expansion that lifted capacity by 60%. Volumes are up 23%, but depreciation is rising faster than earnings and the longshore agreement expires in 2027. The board asks whether to invest in automation now. What do you recommend?",
+   "caseAnswer": "Frame terminal value as throughput x revenue per move x margin, less the cost of capacity and the cost of disruption, then test each driver. 1) Utilisation: compare volume with capacity. A terminal that handled 975,727 TEU against 1.5 million TEU of capacity is about 65% utilised (computed), so the first return comes from filling existing capacity, not from adding technology. 2) Revenue per move: Maersk's terminals earned US$393 per move, up from US$369; test whether storage, rail and extra-handling charges can lift this without losing cargo to rivals such as Prince Rupert. 3) Capital returns: Maersk's terminal ROIC fell from 17.2% to 13.8% as depreciation grew, so require a payback case for any new spend and stage it behind volume. 4) Labour and disruption: the 2023 strike lasted 13 days and the board of trade estimated C$10.7 billion in trade losses; any automation plan must be sequenced with bargaining before March 2027, with job-security terms, because a stoppage costs more than most automation saves. 5) Demand mix: check exposure to bulk exports, which are commodity driven, against containers. Recommend a staged programme: fill capacity, fix yard and gate scheduling first, pilot automation where labour agreement allows, and review ROIC, utilisation and revenue per move quarterly.",
+   "cheat": [
+    "Port of Vancouver 2025: 170.4 million tonnes (up 8%), 3.8 million TEU (up 9%), about 480,000 vehicles; China 36%, Japan 13%, South Korea 9% of international volume (Vancouver Fraser Port Authority via The Maritime Executive and Port Technology).",
+    "Port of Prince Rupert 2025: 26.3 million tonnes (up 14%); Fairview container terminal 885,797 TEU (up 20%); more than C$3 billion of projects under way (Prince Rupert Port Authority release).",
+    "Prince Rupert Port Authority 2025: revenue C$87.3M, expenses C$60.4M, net income C$31.8M, about 36.4% of revenue (computed); long-term debt C$115.0M (audited statements).",
+    "Maersk Q3 2026: Ocean EBITDA US$3,699M on revenue US$12,577M, about 29.4% (computed); loaded rate US$3,287/FFE (up 46%); unit cost US$2,437/FFE; volume down 0.8% (Maersk interim report).",
+    "Maersk Terminals Q3 2026: revenue US$1,519M, EBITDA US$551M (about 36.3%, computed), EBIT US$493M, ROIC 13.8% vs 17.2%, US$393 per move (Maersk interim report).",
+    "DP World H1 2026: revenue US$12,715M, adjusted EBITDA US$2,863M (about 22.5%, computed); 2026 investment about US$3B (DP World release, 13 Aug 2026).",
+    "DP World Vancouver 2025: 975,727 TEU (up 23%, record); Centerm expansion C$600M lifted capacity about 60% to 1.5M TEU (DP World).",
+    "Labour: 2023 strike 13 days, estimated C$10.7B trade losses; 13 disputes since 1972, nine with government intervention; longshore agreement runs to 31 March 2027 (Industrial Inquiry Commission, May 2025)."
+   ],
+   "kicker": "How It Works",
+   "firm": "Ports and shipping",
+   "date": "Nov 30",
+   "year": "2026",
+   "confidence": "Confirmed",
+   "readTime": "11 min read",
+   "read": 11,
+   "status": "11 min read · deep dive",
+   "facts": [
+    {
+     "k": "Port of Vancouver cargo, 2025",
+     "v": "170.4M tonnes"
+    },
+    {
+     "k": "Port of Vancouver containers, 2025",
+     "v": "3.8M TEU"
+    },
+    {
+     "k": "Prince Rupert cargo, 2025",
+     "v": "26.3M tonnes"
+    },
+    {
+     "k": "Maersk Ocean EBITDA margin, Q3 2026 (computed)",
+     "v": "29.4%"
+    },
+    {
+     "k": "Maersk loaded rate vs unit cost per FFE, Q3 2026 (computed)",
+     "v": "US$3,287 vs US$2,437"
+    },
+    {
+     "k": "2023 B.C. port strike, estimated trade loss",
+     "v": "C$10.7B"
+    }
+   ],
+   "cs": "Terminal operators, port authorities, railways and shippers face capacity decisions, a 2027 longshore bargaining round and shifting trade mix, so they need investment cases, labour and automation scenarios, and pricing work. B.C. exporters and lenders will want freight-rate and congestion scenarios.",
+   "sections": [
+    {
+     "h": "The short version",
+     "paras": [
+      "A port is a piece of land that a government owns and a private company rents. A container line is a fleet of ships that carries other people's boxes between ports. The two businesses sit side by side, share the same cargo and make money in opposite ways. The port and its terminal operator earn steady fees on assets that last decades and cannot be moved. The shipping line earns whatever the freight market will pay in a given quarter, on assets that can be sent anywhere in the world.",
+      "Canada's two big Pacific gateways show the shape of it. The Port of Vancouver handled a record 170.4 million tonnes in 2025, up almost 8%, including 3.8 million twenty-foot container units (TEU), up 9%, according to figures from the Vancouver Fraser Port Authority as reported by The Maritime Executive and Port Technology. Prince Rupert handled 26.3 million tonnes, up 14%, of which its Fairview container terminal moved 885,797 TEU, up 20%, according to the port's own release. Vancouver is mostly a bulk port with a container terminal business attached. Prince Rupert is smaller and more focused on rail-linked containers, grain, coal and propane.",
+      "The central fact is that the people who own the land and the people who own the ships have very different risk. In the third quarter of 2026, Maersk's ocean arm earned US$3,699 million of EBITDA on US$12,577 million of revenue, a margin of about 29.4% (computed), after a freight-rate surge. A year earlier the same arm earned US$1,787 million, about 19.5% (computed). The port authority in Prince Rupert, which collects fees rather than carrying freight, earned net income of about 36.4% of revenue in 2025 (computed from its audited statements) and did not have a bad year to compare against. The ship owner has the higher peaks. The landlord has the steadier line.",
+      "Data as of 30 November 2026: Maersk's third-quarter report was published on 5 November 2026, DP World's half-year results on 13 August 2026, and the port statistics cover calendar 2025, the latest full year available."
+     ]
+    },
+    {
+     "h": "How it makes money",
+     "paras": [
+      "There are four distinct businesses in the chain, and they are easy to confuse. The first is the port authority, which acts as landlord: it holds the water and land, leases it to terminal operators, charges fees and spends on berths and rail links. The second is the terminal operator, a company such as DP World, which runs Vancouver's Centerm terminal, or Maersk's APM Terminals, that moves boxes between ship, truck and train. The third is the container line, which sells space on ships. Behind them sits rail, which matters: the federal commission on west coast ports reports that about 66% of cargo arriving at Vancouver moves by rail.",
+      "The port authority's income is simple. Prince Rupert's statements for 2025 show total revenue of C$87.3 million, of which fee revenue was C$66.1 million, rental revenue C$6.6 million and other revenue C$14.6 million. The authority does not split harbour dues from wharfage in those statements, so we cannot say how much comes from ships and how much from cargo. On our arithmetic the authority earned about C$3.32 for each tonne handled (computed from C$87.3 million and 26.3 million tonnes). That is the kind of number a landlord lives on: small per unit, and large only because the volume is large.",
+      "The terminal operator earns more per box and carries more risk. Maersk's terminals arm reported third-quarter 2026 revenue of US$1,519 million on 3.8 million moves, or US$393 per move, up from US$369 a year earlier. Its EBITDA was US$551 million, a margin of about 36.3% (computed). A terminal charges to lift a container on and off a ship, then adds storage and handling charges, so a good one is close to a toll booth on a route cargo must use. DP World, which operates in Vancouver and at Prince Rupert's Fairview terminal, reported a group adjusted EBITDA margin of about 22.5% for the first half of 2026 (computed from US$2,863 million on US$12,715 million), but that figure includes logistics and marine services, which earn less than a pure terminal.",
+      "The container line is paid by the box, and the price moves. Maersk's average loaded freight rate in the third quarter of 2026 was US$3,287 per forty-foot equivalent unit (FFE), up 46% from US$2,244 a year earlier. The line also sells inland logistics. Maersk's logistics and services arm earned US$259 million of EBIT on US$4,488 million of revenue, a margin of 5.8%. Big groups stack the engines: ships for the headline, terminals for the stable return, logistics for the customer."
+     ]
+    },
+    {
+     "h": "The economics",
+     "paras": [
+      "Ports are capital hungry. DP World's Centerm expansion in Vancouver cost C$600 million and raised annual container capacity by about 60%, to 1.5 million TEU, according to the company. Prince Rupert's port authority acquired C$143.0 million of property and equipment in 2025, of which C$25.1 million was funded by government, and its long-term debt rose from C$55.4 million to C$115.0 million. The authority has a Canada Infrastructure Bank facility of up to C$150 million at a fixed 3.51% maturing in 2054. The money is spent first and the volume arrives later.",
+      "Terminal returns show what happens when the spending runs ahead of the cash. Maersk's terminals earned an EBIT of US$493 million in the third quarter of 2026, down from US$571 million a year earlier, even though revenue and volumes rose. Its return on invested capital, averaged over the last twelve months, fell to 13.8% from 17.2%. EBITDA rose from US$501 million to US$551 million while EBIT fell, which means depreciation and other charges grew faster than earnings. It is not a risk-free utility.",
+      "Shipping lines have the opposite cost structure. Ships are expensive, but fuel, crew and port charges are variable once a vessel is built, and the product is a commodity: a box slot from Shanghai to Vancouver is much like another. Maersk's unit cost at fixed energy prices was US$2,437 per FFE in the third quarter of 2026, against US$2,325 a year earlier. Set against a freight rate of US$3,287, that leaves about US$850 per box (computed). A year before, the rate of US$2,244 sat about US$81 below the unit cost (computed). The swing in profit comes from the rate, not from cost control. Loaded volumes actually fell 0.8%, to 3.37 million FFE.",
+      "The reason rates rose is not that more people suddenly wanted goods. Maersk said typhoon disruptions in July and August caused port congestion that absorbed vessel capacity, with global average port waiting times reaching 16.6 hours, the highest since January 2023, according to a trade report on its results. The Shanghai Containerised Freight Index rose 46% in the quarter compared with the previous one. Maersk raised its 2026 EBIT guidance to US$8 billion to US$8.5 billion, from US$4.5 billion to US$6.5 billion earlier in the year. The counter-intuitive point: slow ports made ships scarce, and scarce ships raised rates, so congestion ashore can raise profit at sea."
+     ]
+    },
+    {
+     "h": "The number that runs the business",
+     "paras": [
+      "For a port or terminal the number is throughput: how many tonnes or TEU move through a berth in a year, compared with the capacity that has been built. Most costs are fixed in the short run, so each extra container adds revenue cheaply until the yard, gates or rail ramp fills. This is why DP World's Vancouver terminal, which handled 975,727 TEU in 2025, up 23% and its highest throughput ever, matters in context. Set against the port's 3.8 million TEU, that is about 25.7% of container traffic (computed), and against the terminal's new capacity of 1.5 million TEU it is about 65% utilised (computed).",
+      "For the container line the equivalent number is the spread between the freight rate and the unit cost per box, multiplied by the boxes carried. Our calculation above, about US$850 per FFE in the third quarter of 2026, is the one to watch. The rate comes from supply and demand on each trade lane. The supply side is the one that surprises people: the UNCTAD Review of Maritime Transport 2025 notes that rerouting around the Red Sea raised ton-miles by nearly 6% in the previous year, a record, because ships spent longer at sea to carry the same goods. Longer journeys use up capacity just as extra demand would.",
+      "A third number belongs to the Canadian case, and that is what a stoppage costs. The federal commission on west coast ports says the ports handle an average of C$800 million of cargo a day and about 25% of Canada's traded goods. A 13-day strike in 2023 led the Greater Vancouver Board of Trade to estimate trade losses of C$10.7 billion, and at least 17 container ships were diverted to other ports. Labour is a small share of a terminal's cost but a large share of its risk. The commission counts 13 disputes between the BC Maritime Employers Association and the longshore union since 1972, nine of which ended with government intervention. The longshore agreement runs to 31 March 2027, so the next round of bargaining is close, and the commission says job security amid increased automation was a contentious issue in the last one.",
+      "The Maritime Executive reports that China accounted for 36% of Vancouver's international volume in 2025, Japan 13% and South Korea 9%, and that more than three-quarters of the volume went to Indo-Pacific countries. Exports were 127.5 million tonnes of a 147 million tonne international total, which is about 87% (computed). Grain exports of 30.3 million tonnes and potash of 10.5 million were records, and crude oil exports of 24.4 million tonnes doubled. A port that earns on exports is exposed to commodity prices and crops more than to consumer demand."
+     ]
+    },
+    {
+     "h": "Where AI and automation hit",
+     "paras": [
+      "The evidence for AI savings at Canadian ports is thin, and it is worth saying so plainly. The Port of Vancouver finished the last phase of a centralised truck scheduling system in November 2025, according to Port Technology. It coordinates trucks rather than automating cranes, and no source we read gives a saving from it. DP World's release on its 2025 Vancouver results describes a pilot of a hydrogen fuel-cell rubber-tyred gantry crane, shore power and wider electrification, but does not mention automation.",
+      "Where automation is a live issue is labour. The federal commission says that future job security amid increased automation was one of the contested subjects in west coast bargaining, and that the changing role of longshore workers was another. The commission gives no figures on how many jobs automation might remove. The commission's workforce numbers do show the scale at stake: 7,306 longshore workers across the union's locals, of whom 2,811 were members and 4,495 casuals. Automation is a bargaining and timing question first, a technology question second.",
+      "The more direct effect of AI is on demand, not on operations. Maersk's chief executive credited demand from electrification, energy and AI infrastructure investment for part of the strong quarter, according to a trade report. That is a one-quarter claim, and Maersk's own loaded volumes were down slightly. AI could help with forecasting arrivals and sequencing trucks and rail, but the sources give no tested numbers, so that is a hypothesis."
+     ]
+    },
+    {
+     "h": "Who wins and why",
+     "paras": [
+      "Landlords win on stability. Prince Rupert's port authority earned net income of C$31.8 million in 2025 on C$87.3 million of revenue, up from C$29.7 million,. It cannot control the cycle or a labour dispute. It handled 26.3 million tonnes, about 15% of Vancouver's 170.4 million (computed), and is investing in more than C$3 billion of projects, including a C$1.46 billion propane export terminal and a 400,000 TEU export site, according to its release.",
+      "Terminal operators win when they hold a concession on a route that cargo cannot avoid, and when they fill it. That is where DP World's Vancouver result is strong: capacity is up 60% and volumes up 23%. They lose when depreciation and interest on new capacity grow faster than earnings, as Maersk's terminal returns show. The test is whether a new terminal fills fast enough to cover its capital.",
+      "Container lines win when capacity is short and lose when it is not. The 2026 gain is a congestion and capacity story, which can reverse if ships are released back into service. UNCTAD's 2025 review warned of a near-stall in seaborne trade growth, forecast at 0.5% for 2025, and of new US port fees on certain foreign-built or foreign-operated vessels, which could change routes and raise costs. A line that reports record profit in a tight quarter has not proven that the next quarter will be as good.",
+      "For consultants in British Columbia, the work follows the three pressure points: capacity and investment cases for terminals and rail, labour and automation strategy ahead of the 2027 bargaining round, and trade diversification, since the federal goal cited by The Maritime Executive is to double exports to non-U.S. markets within a decade.",
+      "Plain version for a case interview: this is a landlord and toll-booth business bolted to a commodity business, where the port earns on volume and the shipping line earns on the gap between the freight rate and its cost per box."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "A.P. Moller-Maersk, Q3 2026 Interim Report",
+     "url": "https://investor.maersk.com/static-files/d2b58e5f-0772-4ec3-8a62-49533c45d4d1"
+    },
+    {
+     "stype": "Official",
+     "src": "Prince Rupert Port Authority, Financial Statements December 2025",
+     "url": "https://www.rupertport.com/wp-content/uploads/2026/05/Financial-Statements-Dec-25-Prince-Rupert-Port-Authority-ENG.pdf"
+    },
+    {
+     "stype": "Official",
+     "src": "Prince Rupert Port Authority, 2025 cargo volumes release",
+     "url": "https://www.rupertport.com/?p=25921"
+    },
+    {
+     "stype": "Official",
+     "src": "Employment and Social Development Canada, Industrial Inquiry Commission on West Coast Ports: Final Report",
+     "url": "https://www.canada.ca/en/employment-social-development/programs/labour-relations/reports/industrial-inquiry-commission-longshoring-west-coast-ports.html"
+    },
+    {
+     "stype": "Official",
+     "src": "DP World, Vancouver terminal record throughput 2025",
+     "url": "https://www.dpworld.com/en/news/canada/dp-world-vancouver-terminal-record-throughput"
+    },
+    {
+     "stype": "Official",
+     "src": "DP World, H1 2026 results",
+     "url": "https://www.dpworld.com/en/news/dp-world-revenue-rises-131-to-127-billion-as-global-portfolio-navigates-trade-disruption"
+    },
+    {
+     "stype": "Official",
+     "src": "UNCTAD, Stormy seas for global shipping (Review of Maritime Transport 2025)",
+     "url": "https://unctad.org/news/stormy-seas-global-shipping-unctad-warns-uncertainty-volatility-and-rising-costs"
+    },
+    {
+     "stype": "Trade press",
+     "src": "The Maritime Executive, Vancouver posts record growth in throughput",
+     "url": "https://maritime-executive.com/article/vancouver-posts-record-growth-in-throughput-as-canada-diversifies-trade"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Port Technology, Port of Vancouver posts record 170m tonnes in 2025",
+     "url": "https://www.porttechnology.org/news/ports-and-terminals/port-of-vancouver-posts-record-170m-metric-tonnes-in-2025/"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Seatrade Maritime, Maersk ups full-year forecast",
+     "url": "https://www.seatrade-maritime.com/containers/maersk-ups-full-year-forecast-as-ocean-drives-q3-profits"
+    }
+   ]
+  },
+  {
+   "id": "how-lululemon-works",
+   "type": "Business",
+   "sector": "Apparel and specialty retail",
+   "title": "How Lululemon works",
+   "body": "Lululemon turned $11.10 billion of sales into a 19.9% operating margin in fiscal 2025, yet in its latest quarter comparable sales fell 9% and the Americas fell 8%. A Vancouver-founded brand that sells its own product at full price through its own stores and website is now defending the premium that makes the model work.",
+   "summary": "Lululemon earns its profit from selling its own apparel at full price through its own stores and e-commerce. Fiscal 2025 gross margin was 56.6%, but tariffs, falling North American demand, an activist founder and a new chief executive are testing it. Here is how the channels, margins, inventory and regions fit together.",
+   "ai": "Lululemon is using AI mainly to shorten its product calendar and manage inventory. In March 2026 its interim co-CEO said the go-to-market cycle could shrink from about 18 to 24 months to 12 to 14 months over time. Customer-service and advertising uses are smaller. No filing yet quantifies the savings.",
+   "caseq": "A premium apparel brand sells only its own products through its own stores and website. North American comparable sales are falling double digits, tariffs have cut gross margin, inventory units are being trimmed, and international growth is slowing. A new chief executive has just arrived after a founder-led board contest. What do you recommend, and what would you watch?",
+   "caseAnswer": "Frame the problem as protecting full-price sell-through in the Americas while funding growth elsewhere. 1) Demand: diagnose the Americas (comparable sales down 12% in Q2) by product, customer cohort and channel; decide whether the cause is product newness, competition from rivals such as Alo and Vuori, or price. 2) Margin: separate underlying gross margin (about 54.9% in Q2 excluding $134.5M of tariff refunds, computed) from one-off effects, and test sourcing, pricing and mitigation options against the roughly $275M gross-profit hit from tariffs and the end of de minimis. 3) Inventory and cycle: keep unit inventory below sales (units down 7% in August 2026), and use AI-driven planning to cut the 18 to 24 month calendar toward 12 to 14 months so buys are smaller and closer to demand. 4) Footprint and growth: slow store openings where productivity falls, and test where China (comparable sales down 2% reported, down 8% constant dollars) and Rest of World can still grow. 5) Governance: set clear milestones for the new CEO and board. Prioritise by size and speed: first fix product and pricing in the Americas, because it is about 70% of revenue (computed); then margin; then expansion. Recommend a cautious path: protect the brand premium, avoid broad discounting, and watch Americas comparable sales and underlying gross margin each quarter.",
+   "cheat": [
+    "Q2 FY2026 (quarter ended Aug 2, 2026): net revenue $2,415.6M, down 4%; comparable sales down 9%; Americas down 8%, China Mainland up 4% (down 2% constant dollars) (company Q2 release, Sept 3, 2026).",
+    "Q2 gross margin 60.5% includes $134.5M of IEEPA tariff refunds worth 560 bps; excluding them about 54.9% (computed) (company Q2 release).",
+    "FY2025 (ended Feb 1, 2026): net revenue $11,102.6M, gross margin 56.6%, operating margin 19.9%, diluted EPS $13.26 (company Q4 release, Mar 17, 2026).",
+    "FY2025 channels: stores $5,049.7M, e-commerce $4,918.7M, other $1,134.2M; computed shares 45.5%, 44.3%, 10.2% (company filings as compiled by sec-api.io).",
+    "FY2025 regions: Americas $7,847.0M (70.7%, computed), China Mainland $1,754.8M (up 29%), Rest of World $1,500.8M (up 16%) (company Q4 release; 10-K note).",
+    "Tariffs and de minimis cut FY2025 gross profit by about $275M before mitigation (10-K as summarised by sec-api.io).",
+    "FY2026 guidance (Sept 3, 2026): revenue $10.35B to $10.50B (down 5% to 7%), EPS $9.48 to $9.73; Q3 revenue $2.29B to $2.32B (company Q2 release).",
+    "Inventory Aug 2, 2026 $1,711.5M, down 1% in dollars and 7% in units; 825 company-operated stores; Heidi O'Neill CEO from Sept 8, 2026 (company Q2 release; sec-api.io)."
+   ],
+   "kicker": "How It Works",
+   "firm": "Lululemon",
+   "date": "Nov 30",
+   "year": "2026",
+   "confidence": "Confirmed",
+   "readTime": "11 min read",
+   "read": 11,
+   "status": "11 min read · deep dive",
+   "facts": [
+    {
+     "k": "Net revenue, FY2025",
+     "v": "$11.10B"
+    },
+    {
+     "k": "Gross margin, FY2025",
+     "v": "56.6%"
+    },
+    {
+     "k": "Americas comparable sales, Q2 FY2026",
+     "v": "-12%"
+    },
+    {
+     "k": "Company-operated stores, Aug 2026",
+     "v": "825"
+    }
+   ],
+   "cs": "Lululemon is a premium brand whose margins depend on full-price sell-through, now pressured by tariffs, North American demand and a leadership reset. Apparel and retail clients, private-equity investors and boards hire consultants for demand diagnostics, pricing and tariff-mitigation, inventory and supply-chain planning, store-network productivity and international expansion.",
+   "sections": [
+    {
+     "h": "The short version",
+     "paras": [
+      "Lululemon began as a Vancouver yoga-wear shop and is now a premium apparel brand that sells almost entirely its own products, almost entirely at full price, through its own stores and website. That is the source of its unusual profitability. In fiscal 2025 (the year ended February 1, 2026) it reported net revenue of $11.10 billion, a gross margin of 56.6% and an operating margin of 19.9%, according to its fourth-quarter release. Most apparel companies would be content with half of those margins.",
+      "The business is also in an awkward patch, and that is why it is worth studying now. In the second quarter of fiscal 2026 (ended August 2, 2026) net revenue fell 4% to $2,415.6 million, comparable sales fell 9%, and sales in the Americas, its core market, fell 8%. Full-year guidance now points to revenue of $10.35 billion to $10.50 billion, a decline of 5% to 7%, against growth of 2% to 4% forecast in March. Diluted earnings per share are guided to $9.48 to $9.73, compared with $13.26 in fiscal 2025. These figures are from the company's second-quarter release, dated September 3, 2026.",
+      "Around that slowdown sits a leadership reset. Chief executive Calvin McDonald left at the end of January 2026. Two executives ran the company as interim co-CEOs. Heidi O'Neill, a former Nike executive, took over on September 8, 2026, per a proxy-contest summary of the company's filings. The founder, Chip Wilson, who owns about 8.7% of the shares, ran a campaign for board seats before settling in May. We come back to that below.",
+      "The master question for any business is where the profit actually comes from, and whether it would survive if the obvious product stopped selling. For Lululemon the answer is that profit comes from pricing power on a narrow product range. If customers stop paying full price, the whole structure, from the margins to the store leases, is exposed. This article was prepared on November 30, 2026. The third-quarter results had not been published at that date, so the latest figures are those for the second quarter."
+     ]
+    },
+    {
+     "h": "How it makes money",
+     "paras": [
+      "Who pays, and for what? Customers pay for apparel and accessories, mostly leggings, tops, jackets and men's wear, sold under the company's own name. There is no advertiser, no marketplace take rate and no franchisee. Is revenue one-off or recurring? One-off, but repeat purchasing is the whole game, because the brand depends on customers returning for the next item. There is no locked-in consumable. Who owns the assets? Lululemon leases and operates its stores and sells through its own website, so it is asset-heavier than a wholesale brand but keeps the whole retail margin.",
+      "The channel split shows the model. Figures compiled from the company's filings by sec-api.io show fiscal 2025 revenue of $5,049.7 million from company-operated stores, $4,918.7 million from e-commerce and $1,134.2 million from other channels. By our computation those are 45.5%, 44.3% and 10.2% of the $11,102.6 million total. Stores grew 1% in the year and e-commerce 8%, per the fourth-quarter release. The other channels are the smallest but were the only growing line in the second quarter, up from $277.2 million to $307.3 million (computed: about 11%).",
+      "The geographic split is the second engine. The annual filing shows the Americas at $7,847.0 million in fiscal 2025, or 70.7% of revenue (computed), with China Mainland at $1,754.8 million (15.8%) and the rest of the world at $1,500.8 million (13.5%). The United States alone was $6,328.4 million and Canada $1,423.2 million. The fiscal 2025 growth rates tell a story of two companies: the Americas were down 1%, China Mainland was up 29% and the rest of the world was up 16%.",
+      "So the revenue engines are three: full-price sales through owned stores, full-price sales through owned e-commerce, and a smaller group of other channels. The company ended the second quarter with 825 company-operated stores after 44 net openings in fiscal 2025 and nine in the second quarter alone.",
+      "What would break it? Three things. A fall in full-price demand in North America, which is where the profit is. A rise in the cost of getting goods to customers, which is the tariff problem. And a loss of the brand's premium position to cheaper or trendier rivals. All three are visible in the latest results."
+     ]
+    },
+    {
+     "h": "The economics",
+     "paras": [
+      "Start with gross margin, the share of each sale left after the cost of making and delivering the product. It was 56.6% in fiscal 2025, which the company said was down 260 basis points. Gross profit was flat at about $6.3 billion on a 5% rise in revenue. The main reason was tariffs. The 10-K, as summarised by sec-api.io, says tariffs and the removal of the duty-free \"de minimis\" exemption reduced gross profit by about $275 million before mitigation, which is about 2.5% of revenue (computed).",
+      "Below gross margin sit selling, general and administrative costs: stores, staff, marketing, technology and head office. In the second quarter these were $1,006.3 million, or 41.7% of revenue, against $951.7 million, or 37.7%, a year earlier. That is a rise of about 6% in dollars (computed) while revenue fell 4%. Part of that is the cost of the proxy contest: sec-api.io reports $13.4 million of proxy costs in the second quarter and $24.8 million in the first half. The result was operating income of $453.7 million, down 13%, and an operating margin of 18.8%, down 190 basis points.",
+      "The second quarter included $134.5 million of refunds of tariffs paid under the International Emergency Economic Powers Act (IEEPA), which the company says added 560 basis points to gross margin and operating margin. The reported gross margin of 60.5% therefore overstates the underlying level. Our computation, subtracting the refund effect, gives about 54.9% for gross margin and 13.2% for operating margin. The refunds followed the Supreme Court's decision of February 20, 2026 invalidating those tariffs, according to sec-api.io's summary. The company says its outlook assumes no further refunds. For the full year, EPS guidance includes $0.86 a share from refunds and interest.",
+      "The same summary says tariffs reduced first-quarter gross margin by a net 330 basis points once markdowns and inventory provisions are counted, and that most U.S. online orders ship from Canadian distribution centres, so ending the duty-free threshold made them dearer to fulfil. Tariff policy has therefore hit both the product cost and the e-commerce model.",
+      "The balance sheet is not the problem. At the end of the second quarter the company held $1,389.7 million in cash, had $593.7 million of undrawn revolving credit and bought back 2.7 million shares for $330.0 million in the quarter. It repurchased 5.0 million shares for $1.2 billion in fiscal 2025."
+     ]
+    },
+    {
+     "h": "The number that runs the business",
+     "paras": [
+      "The number is full-price sell-through, and the best public proxy is gross margin set against inventory. A premium brand lives on not discounting. If inventory is lean, it can hold price; if inventory piles up, it must mark down, and a markdown on a leggings line is both a margin hit and a signal to customers that waiting pays.",
+      "The year-end figures show the pressure. Inventories at February 1, 2026 were $1,700.8 million, up 18% in dollars while units rose only 6%, per the fourth-quarter release. The gap between those two rates reflects higher unit costs, largely tariffs, which makes inventory more expensive to carry and to clear. By August 2, 2026 inventory was $1,711.5 million, down 1% in dollars and 7% in units, so management has been trimming volume.",
+      "Comparable sales strip out new stores. Total comparable sales were down 9% in the second quarter (down 10% in constant dollars). The Americas were down 12%, China Mainland down 2% (down 8% in constant dollars) and the rest of the world down 4%. Compare that with fiscal 2025, when comparable sales were up 2% overall, with the Americas down 3% and international up 15%. International growth, which had offset North America, has now also turned negative on a comparable basis. In China, reported revenue grew 4% in the quarter but constant-currency revenue fell 2%, so the growth was partly an exchange-rate effect.",
+      "Lululemon needs comparable sales to stop falling in the Americas without a return to heavy discounting. Q3 guidance is for revenue of $2.290 billion to $2.320 billion, down 10% to 11%, with EPS of $0.93 to $0.98, which implies the company does not expect that turn in the autumn. The third-quarter release is due after this article's date and will be the next data point.",
+      "In late 2025 Chip Wilson nominated three directors and said the brand had lost its edge. The board said his views were outdated. Global News reports that the stock had fallen more than 60% in twelve months, as Alo and Vuori competed in the same space. On May 26, 2026 the two sides agreed a cooperation deal: Wilson withdrew his slate, two directors he suggested, Marc Maurer and Laura Gentile, joined the board, and a third director with product and brand expertise was to be added by October 1. Wilson accepted a standstill of about 18 months, and the company agreed to a $4 million payment for Kitsilano Beach in Vancouver, where it was founded. Annual-meeting resolutions all passed on June 25, 2026."
+     ]
+    },
+    {
+     "h": "Where AI and automation hit",
+     "paras": [
+      "The sourced evidence points to supply chain and speed. In March 2026 Meghan Frank, then CFO and interim co-CEO, said Lululemon was spending on AI to improve its go-to-market calendar, with work in inventory management, supply chain and non-merchandise procurement, according to Digital Commerce 360. She said products could reach sale six to ten months faster and that the calendar could shrink from about 18 to 24 months to closer to 12 to 14 months over time. On the June 5, 2026 call she spoke of AI-powered systems and automation to drive efficiencies across the enterprise.",
+      "For a brand whose problem is product newness and inventory, that is the right place to aim. A shorter calendar means the company can make smaller initial buys, read demand and reorder, instead of committing to a season two years ahead. That cuts both the markdown risk and the missed-sale risk. It is an aim, not a result: no filing we read quantifies savings yet.",
+      "On the customer side, Digital Commerce 360 reports a 24-hour virtual assistant on the website, and a Google case study of AI-driven advertising campaigns that lowered acquisition costs for non-branded campaigns in Canada and improved return on ad spend by 8%. Those are small gains. In August 2025 the company named its first chief AI and technology officer, Ranju Das, but sec-api.io reports an August 13, 2026 filing saying Das had ceased to hold the role, so the programme is changing hands as the new chief executive arrives.",
+      "Our judgment, labelled as such: AI will not fix a weak product line. It can shorten the cycle and reduce stranded stock, and it can lower the cost of finding customers. It cannot decide whether a new legging is desirable. For consultants, the useful engagements are in demand planning, merchandise allocation, tariff-aware sourcing and store-network productivity, where the gains can be measured against margin."
+     ]
+    },
+    {
+     "h": "Who wins and why",
+     "paras": [
+      "The brand is the moat, and the checklist explains how strong it is. Brand: strong, and the reason for the margins. Scale: meaningful but not decisive, because rivals can reach similar manufacturing. Switching costs: low, since a customer can buy from Alo or Vuori tomorrow. Network effects: weak, though community events and ambassadors help. Cost advantage: none that is public. Vertical integration: partial, with its own stores and website but outsourced manufacturing. The moat is therefore narrow and depends on the brand staying desirable, which is why the founder's complaint about lost \"cool\" struck a nerve.",
+      "Who wins? Rivals such as Alo and Vuori are taking share in North America, per Global News. Lululemon's longer-term case for Lululemon rests on international growth and on a credible product pipeline under the new chief executive. China Mainland revenue rose 29% in fiscal 2025 and reached $1,754.8 million, and the second-quarter constant-currency decline of 2% shows that it is no longer a certain offset. Rest of World rose 6% in constant dollars in the second quarter.",
+      "The company has cash, no borrowings under its $600 million revolver (as of August 2, 2026, per sec-api.io), and a board refreshed after the contest. Those who counted on ever-rising margins lose: operating margin fell 380 basis points to 19.9% in fiscal 2025, and the underlying second-quarter figure is lower.",
+      "What should a consultant watch? Four things. Americas comparable sales, because that is the profit pool. Underlying gross margin excluding refunds, because it shows whether pricing holds. Inventory units against sales, because it signals markdowns. And the first full strategy from the new chief executive, because the activist settlement runs for about 18 months and the board has a seat for the founder's nominees.",
+      "For a case interview: this is a premium-brand business: it earns its profit from selling its own product at full price in its own channels, so everything depends on staying desirable, and tariffs, discounting and slow product cycles all attack that one point."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "stype": "Primary",
+     "src": "lululemon, Q2 fiscal 2026 results release (Sept 3, 2026)",
+     "url": "https://corporate.lululemon.com/newsroom/press-releases/2026/09-03-2026-210528733"
+    },
+    {
+     "stype": "Primary",
+     "src": "lululemon, Q4 and full-year fiscal 2025 results release (Mar 17, 2026)",
+     "url": "https://corporate.lululemon.com/newsroom/press-releases/2026/03-17-2026-200620717"
+    },
+    {
+     "stype": "Primary",
+     "src": "SEC EDGAR, lululemon Form 8-K Exhibit 99.1 (Q2 FY2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001397187/000139718726000126/lulu-20260802xex991.htm"
+    },
+    {
+     "stype": "Primary",
+     "src": "SEC EDGAR, lululemon FY2025 geographic revenue note (XBRL)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/R55.htm"
+    },
+    {
+     "stype": "Trade press",
+     "src": "sec-api.io, lululemon Q2 FY2026 earnings, tariffs, proxy (summary of filings)",
+     "url": "https://sec-api.io/insights/lululemon-lulu-q2-fy2026-earnings-tariffs-proxy"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Global News, Lululemon and Chip Wilson agreement (May 28, 2026)",
+     "url": "https://globalnews.ca/news/11871635/lululemon-chip-wilson-agreement/"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Digital Commerce 360, How Lululemon is using AI (Jul 30, 2026)",
+     "url": "https://www.digitalcommerce360.com/2026/07/30/how-lululemon-is-using-ai/"
+    }
+   ]
+  },
+  {
+   "id": "how-bcg-growth-share-matrix",
+   "type": "Strategy",
+   "sector": "Strategy framework",
+   "title": "The BCG growth-share matrix: how to sort a portfolio, tested on Alphabet",
+   "body": "The growth-share matrix sorts a company's businesses into stars, cash cows, question marks and pets using relative market share and market growth. Here is how to build one with honest proxies, and what it shows about Alphabet's third quarter of 2026.",
+   "summary": "Relative share, market growth and the four boxes, applied to Alphabet: Google Cloud at US$30.7 billion revenue, up 103 percent, with a computed relative share of 0.62 against Amazon in a market growing 55 percent, while Google Services earned US$39.2 billion.",
+   "ai": "AI is good at extracting segment data from filings, computing growth and margins, and refreshing the chart every quarter; it cannot define the market, pick the benchmark rival or judge whether a segment's profit will last, and it can state market shares it cannot source.",
+   "caseq": "A diversified Canadian company has four divisions: a large mature one that earns most of the profit, a fast-growing one in which it is third, an early-stage venture that loses money, and a shrinking one with a small share. The board has C$500 million to allocate. How would you structure the answer?",
+   "caseAnswer": "Verdict: use the growth-share matrix to frame the allocation, then test each label against profit, cash and capital needs before deciding. 1) Define the units and markets: confirm each division competes in a separate market and write down the market definition and benchmark rival. 2) Measure with proxies: relative market share (own share divided by the largest rival's) and market growth (not company growth); flag any proxy. 3) Place and size each division: mature leader as cash cow, fast-growing number three as question mark or star depending on share trend, early venture as question mark, shrinking small-share division as pet. 4) Test the labels: operating margin, free cash flow, capital intensity and how quickly share is moving. 5) Choose actions with staging: harvest the cow without starving it, fund the growth division in tranches tied to share and margin milestones, give the venture a capped budget and exit criteria, and sell or reposition the pet after checking dependencies. 6) Risks and review: market definition sensitivity, label effects on staff, and a re-run of the grid every quarter.",
+   "cheat": [
+    "The growth-share matrix was popularised by BCG founder Bruce Henderson in 1970; BCG says about half of Fortune 500 companies used it at its peak.",
+    "Axes: relative market share (competitiveness) and market growth rate (attractiveness); BCG's page gives no formula for either.",
+    "Four boxes: stars (high share, high growth), cash cows (high share, low growth), question marks (low share, high growth), pets (low share, low growth).",
+    "Relative share is conventionally own share divided by the largest rival's share, so 1.0 is parity.",
+    "BCG 2014: average time in a quadrant fell from about four years in 1992 to under two years in 2012.",
+    "Alphabet Q3 2026: Google Cloud revenue US$30.7 billion, up 103 percent; operating income US$11.1 billion (Alphabet release, 28 Oct 2026).",
+    "Cloud infrastructure market Q3 2026: about US$167.7 billion, up 55 percent; Amazon 26 percent, Microsoft 19 percent, Google 16 percent (TechInsights/Synergy, 30 Oct 2026).",
+    "Computed: Google's relative share of cloud infrastructure is 16 / 26 = 0.62 against Amazon."
+   ],
+   "kicker": "How It Works",
+   "firm": "Alphabet",
+   "date": "Nov 30",
+   "year": "2026",
+   "confidence": "Confirmed",
+   "readTime": "11 min read",
+   "read": 11,
+   "status": "11 min read · deep dive",
+   "facts": [
+    {
+     "k": "Core idea",
+     "v": "Relative market share x market growth sorts businesses into four boxes"
+    },
+    {
+     "k": "Key measures",
+     "v": "Relative share · Market growth · Segment margin"
+    },
+    {
+     "k": "Example used",
+     "v": "Alphabet, Q3 2026 (quarter ended 30 Sep 2026)"
+    },
+    {
+     "k": "Latest data",
+     "v": "Alphabet release 28 Oct 2026; Synergy/TechInsights 30 Oct 2026"
+    }
+   ],
+   "cs": "Case-interview use: for any portfolio or divestiture question, define each unit's market, compute relative share and market growth with labelled proxies, place the units, then test each placement against profit and cash before recommending funding, staging or exit.",
+   "sections": [
+    {
+     "h": "The short version",
+     "paras": [
+      "A company with several businesses has one pot of money and more claims on it than it can meet. The growth-share matrix, which Boston Consulting Group (BCG) developed around 1970, is a way of ordering those claims. It places each business on two axes: how strongly it competes, and how attractive its market is. BCG's own history page says the two underlying drivers are relative market share and market growth rate, and that the result is a four-box table meant to help executives decide which businesses to fund and which to cut.",
+      "The boxes have names that have outlived most of the theory. A star has a high share of a fast-growing market and deserves heavy investment. A cash cow has a high share of a slow market and should be run for the cash it throws off. A question mark has a low share of a fast-growing market and needs a decision: back it hard enough to become a star, or let it go. A pet, sometimes called a dog, has a low share of a slow market and is a candidate for sale, closure or repositioning. The logic behind the grid is that leadership brings scale and experience advantages, so the leader earns more, and that growth is where leadership is easiest to build. Cash should therefore move from cows to stars and promising question marks.",
+      "The matrix is best treated as a way of asking a disciplined question about a portfolio, not as a machine that produces answers. This article explains how to set one up, runs it on Alphabet's segments using the company's third-quarter 2026 results, and shows where the exercise breaks down."
+     ]
+    },
+    {
+     "h": "How to do it properly",
+     "paras": [
+      "Start with the unit of analysis. The matrix works on businesses that compete in distinct markets and could in principle be funded, sold or closed separately. A segment in a financial report is often not that. Alphabet's \"Google Services\" segment, for instance, holds search advertising, YouTube advertising, an advertising network, and subscriptions, platforms and devices, which face different rivals and different growth rates.",
+      "Next, define each axis with a proxy you can actually measure, and say plainly that it is a proxy. Relative market share is a business's share divided by the share of its largest competitor, so that 1.0 means parity and anything above it means leadership. BCG's 2014 retrospective measures competitiveness by relative share but, in its own sample analysis, divides by the share of the third-ranked company, so the benchmark rival is a choice; whichever you pick, state it. Market growth is the growth of the whole market the business sells into, not the growth of the business itself. A company growing 20 percent in a market growing 30 percent is losing ground, and the grid would miss that if you used the company's own growth.",
+      "In practice the data is rarely clean. Market size usually comes from an analyst firm, a trade body or a regulator, and the boundaries are a judgement: is the market \"search advertising\" or \"all digital advertising\"? When market data is unavailable, analysts fall back on the business's own revenue growth as a stand-in for market growth, and on revenue rank among known competitors as a stand-in for share. Both are weak. They can still be used, provided the page says so and the conclusion is held loosely.",
+      "Then choose a cut-off for \"high\" and \"low\". The conventional line for share is parity with the leader. For growth, a common choice is the growth rate of the economy or of the average market in the portfolio; there is no universal number. Size the bubbles by revenue and record the date of the data. Finally, add a column the grid itself omits: profit or cash. A business can be a star on the chart and still burn cash, and a cow that earns a thin margin is a poor source of funding.",
+      "A last discipline is to write down in advance what would move a business from one box to another. BCG's 2014 article found that units in its sample spent, on average, under two years in a quadrant by 2012, compared with about four years in 1992. A matrix that is drawn once and filed is out of date quickly."
+     ]
+    },
+    {
+     "h": "A worked example (real company, sourced numbers)",
+     "paras": [
+      "Alphabet reports three operating segments: Google Services, Google Cloud and Other Bets, plus unallocated \"Alphabet-level activities\". The figures below come from the company's third-quarter 2026 earnings release, filed with the US Securities and Exchange Commission on 28 October 2026 for the quarter ended 30 September 2026. All amounts are in US dollars. Percentages marked \"computed\" are our own arithmetic from those figures; those not marked were stated by Alphabet.",
+      "Google Services had revenue of US$96.3 billion, up from US$87.1 billion a year earlier, which Alphabet reports as growth of 11 percent. Operating income was US$39.2 billion, a computed margin of 40.7 percent. Google Cloud had revenue of US$30.7 billion, up from US$15.2 billion, which Alphabet reports as growth of 103 percent. Its operating income was US$11.1 billion, against US$3.6 billion a year earlier; the computed margin rose from 23.7 percent to 36.2 percent. Other Bets, the collection of early-stage ventures, had revenue of US$372 million, up from US$344 million (computed growth 8.1 percent), and an operating loss of US$2.05 billion, up from a loss of US$1.43 billion. Alphabet-level activities, the costs not assigned to segments, were a loss of US$7.66 billion. Total operating income was US$40.6 billion on revenue of US$127.6 billion.",
+      "Now apply the proxies, and be clear about what each one is. For Google Cloud we have an external market figure. TechInsights, which now includes Synergy Research Group, estimated the Q3 2026 cloud infrastructure services market at about US$167.7 billion, growing 55 percent year on year, with Amazon at 26 percent, Microsoft at 19 percent and Google at 16 percent. Using Amazon as the benchmark, Google's relative share is computed at 0.62 (16 divided by 26). That is below parity, so Cloud is not a leader by this measure. But the market is growing 55 percent and Cloud is growing at about 103 percent according to Alphabet, so it is gaining share rapidly. One caveat applies: the analyst's market is \"cloud infrastructure services\", while Alphabet's Google Cloud segment also includes other products, so the match is approximate. On the standard grid, Cloud sits in the question-mark box on share, in a high-growth market. Yet it also earned US$11.1 billion of operating income, which is not how a question mark is supposed to behave.",
+      "For Google Services we did not obtain a sourced market share or market growth figure, and we will not invent one. The only evidence here is the segment's own growth of 11 percent, which is a proxy for market growth and no more. Its computed margin is strong, which is consistent with a cash cow: an established business generating most of the profit. Computed from segment operating income alone (excluding the unallocated Alphabet-level costs), Services produced about 81 percent of the total, Cloud about 23 percent, and Other Bets was a drag of about minus 4 percent. We cannot place Services on the share axis without a market-share source, so the label is a hypothesis rather than a finding.",
+      "Other Bets is the clearest case of a question mark by design: tiny revenue, a loss more than five times its sales (computed, 5.5 times), and an option on a future market. The matrix says to invest or exit. The choice depends on information the segment table does not contain, which is what the ventures are and how likely each is to reach scale.",
+      "Several things stand out. First, the grid and the profit table disagree about Cloud, which is a warning that a cell label is not a conclusion. Second, the share proxy is only as good as the market definition. Third, no segment here is a pet. That may be because Alphabet's reporting is aggregated: a loss-making product inside Services or Other Bets would not show up. Fourth, the data is one quarter, and a single quarter of Cloud growth at this pace says little about the next five years. Repeat the exercise with trailing twelve months and a longer share history before relying on it."
+     ]
+    },
+    {
+     "h": "From analysis to choices",
+     "paras": [
+      "The value of the matrix lies in the questions it forces. For each business, ask what the grid implies for funding, and then test it against the evidence the grid leaves out.",
+      "For a cash cow, the implied choice is to harvest. The test is whether the cash is real and whether the market is truly slowing. A leader in a mature market can still grow by taking share or raising prices, and harvesting too early invites a challenger.",
+      "For a star, the implied choice is to invest. The test is capital intensity. A fast-growing market often demands heavy spending just to hold share, and the star may not generate cash for years. Here the Alphabet example is instructive: Cloud's profit is strong, but we do not have the investment needed to support it in this table, and operating income is not cash flow. A consultant would ask for capital expenditure by segment before calling any business self-funding.",
+      "For a question mark, the implied choice is to back it or let it go, and the practical answer is usually to stage the bet. BCG's 2014 article argues for running more cheap experiments, selecting the promising ones to scale and exiting quickly from the rest. This changes the question from \"is this a star?\" to \"what would we need to see in the next two quarters to commit more?\" For Other Bets, that means defined milestones, not an indefinite loss.",
+      "For a pet, the implied choice is to sell, close or reposition. Before acting, check whether the business is a pet or merely part of something else: a loss-making product may serve customers who also buy the profitable lines. Ask what it costs to keep, what it would fetch, and what else breaks if it goes.",
+      "Whatever the grid suggests, write the recommendation as a decision with an owner, an amount and a date. \"Invest in Cloud\" is a label. \"Approve a further amount of capital for Cloud capacity subject to a margin floor, reviewed in two quarters\" is a decision."
+     ]
+    },
+    {
+     "h": "Common mistakes",
+     "paras": [
+      "Using company growth as market growth. This is the most frequent error, and it makes a business that is losing share in a booming market look like a winner. If market data is unavailable, say so on the chart.",
+      "Defining the market to suit the answer. Narrow the market and almost any business becomes a leader; widen it and the same business becomes a minor player. Define the market from the customer's point of view and write the definition down.",
+      "Treating the labels as destiny. The EBSCO research summary notes the risk that labels become self-fulfilling: staff in a division marked as a dog may leave or disengage, which makes the label come true. It also notes the opposite bias, where companies keep dogs out of attachment.",
+      "Ignoring that the quadrants move. BCG's 2014 article reports that the share of profits captured by cash cows in its 2012 sample was 25 percent lower than in 1982, that the average time in a quadrant had halved, and that the number of pets had risen by almost 50 percent over three decades. The same article argues that market share is no longer a reliable predictor of sustained performance, and says a new measure is needed to replace it as the horizontal axis. A static grid built on share alone deserves some suspicion.",
+      "Confusing a segment with a business. Alphabet's segments are reporting units, not strategic units. A grid built on them can hide the pets and the stars inside each.",
+      "Leaving out profit and cash. The grid assumes that share produces returns. Check it against operating income, free cash flow and capital employed before accepting the placement.",
+      "Drawing the chart and stopping. A matrix with no decision attached is decoration."
+     ]
+    },
+    {
+     "h": "Where AI and automation hit",
+     "paras": [
+      "Automation helps most with the tedious parts. A model can extract segment revenue and operating income from a filing, calculate growth and margins, and lay out the bubbles in minutes, work that once took an analyst a day. That makes a quarterly refresh cheap.",
+      "It is weaker where judgement matters. Defining the market, choosing the benchmark rival, deciding whether Cloud's profit is durable or reflects a capacity shortage, and weighing a loss-making venture's option value are not extraction tasks. A model can also produce a confident market-share figure that is not traceable to a source, so every number should be linked to a document a person has opened. The matrix is especially vulnerable to this, because the vertical and horizontal positions look precise on a chart while resting on proxies.",
+      "The sensible division of labour is for software to assemble and refresh the evidence, and for people to own the market definition, the cut-offs and the decision. Alphabet's results are a reminder: with data this clean, the arithmetic is the easy part."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "BCG: What Is the Growth Share Matrix?",
+     "url": "https://bcg.com/about/our-history/growth-share-matrix"
+    },
+    {
+     "stype": "Official",
+     "src": "BCG: The Growth Share Matrix, BCG Classics Revisited (2014)",
+     "url": "https://www.bcg.com/publications/2014/growth-share-matrix-bcg-classics-revisited.aspx"
+    },
+    {
+     "stype": "Official",
+     "src": "Alphabet Q3 2026 earnings release, Exhibit 99.1 to Form 8-K (SEC, 28 Oct 2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000080/googexhibit991q32026.htm"
+    },
+    {
+     "stype": "Research",
+     "src": "TechInsights (Synergy Research Group): Cloud Infrastructure Services Market, Q3 2026 update (30 Oct 2026)",
+     "url": "https://www.techinsights.com/node/61958"
+    },
+    {
+     "stype": "Research",
+     "src": "EBSCO Research Starters: Growth-share matrix",
+     "url": "https://www.ebsco.com/research-starters/business-and-management/growth-share-matrix"
+    }
+   ]
+  },
+  {
    "id": "how-canadian-telecom-works",
    "type": "Industry",
    "sector": "Telecom",

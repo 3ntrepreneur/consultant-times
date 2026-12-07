@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "edition": {
-  "id": "2026-12-05-1000",
-  "label": "SATURDAY 5 DECEMBER 2026",
-  "published": "2026-12-05T10:00:00-08:00",
-  "next": "SUN 10:00 AM PT"
+  "id": "2026-12-06-1000",
+  "label": "SUNDAY 6 DECEMBER 2026",
+  "published": "2026-12-06T10:00:00-08:00",
+  "next": "MON 10:00 AM PT"
  },
  "lead": "ai-labs-crypto-flaws-post-quantum-2027",
  "stories": [
