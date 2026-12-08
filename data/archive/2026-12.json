@@ -1,6 +1,790 @@
 {
  "items": [
   {
+   "id": "mckinsey-state-of-ai",
+   "date": "Nov 4",
+   "year": "2026",
+   "firm": "McKinsey",
+   "section": "AI & Tools",
+   "kicker": "Research",
+   "desk": "Tech & AI",
+   "heat": 3,
+   "rel": 5,
+   "title": "McKinsey's State of AI: agent use climbs as companies build rather than buy",
+   "summary": "A read of McKinsey's 2026 survey: agentic AI use is rising, led by large enterprises, and more companies are building their own software.",
+   "cs": "Build-over-buy means more custom engineering projects, not just software licences.",
+   "confidence": "Reported",
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "diginomica",
+     "url": "https://diginomica.com/were-road-roi-mckinseys-verdict-ai-2026"
+    },
+    {
+     "stype": "Official",
+     "src": "McKinsey: The state of AI in 2026",
+     "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai"
+    }
+   ],
+   "kind": "story",
+   "archivedOn": "2026-12-08"
+  },
+  {
+   "id": "moneris-sale",
+   "type": "M&A",
+   "co": "Moneris",
+   "firm": "Industry",
+   "desk": "Financial services",
+   "date": "Aug 10",
+   "heat": 4,
+   "rel": 4,
+   "value": "C$2B",
+   "vlabel": "sale price (US$1.4B)",
+   "title": "BMO and RBC sell Moneris to Francisco Partners",
+   "body": "The two banks, which each held 50%, agreed to sell their payments processor in an all-cash deal. They keep exclusive customer-referral arrangements. RBC expects an after-tax gain of about C$475 million and BMO about C$600 million.",
+   "cs": "Banks are separating ownership of payment infrastructure from the distribution of it. Expect more carve-outs and referral-model deals.",
+   "take": "The banks keep the customer and hand off the capital-heavy part.",
+   "stype": "Press",
+   "src": "BNN Bloomberg (Reuters)",
+   "url": "https://www.bnnbloomberg.ca/business/company-news/2026/08/10/rbc-bmo-to-sell-moneris-to-francisco-partners-in-2-billion-deal",
+   "canada": true,
+   "kind": "move",
+   "archivedOn": "2026-12-08"
+  },
+  {
+   "id": "bm-bofa-aml-penalties",
+   "type": "Legal & Governance",
+   "co": "Bank of America",
+   "firm": "Industry",
+   "desk": "Financial services",
+   "date": "Oct 13",
+   "year": 2026,
+   "heat": 4,
+   "rel": 5,
+   "value": "$1.21B",
+   "vlabel": "Combined Treasury penalties",
+   "title": "Treasury fines Bank of America more than $1.2 billion over money-laundering and sanctions failures",
+   "cs": "AML lookbacks and independent reviews, transaction-monitoring and sanctions-screening remediation, and data-governance programmes; read-across work for peer banks on correspondent-banking controls.",
+   "stype": "Regulator",
+   "src": "U.S. Treasury",
+   "url": "https://home.treasury.gov/news/press-releases/sb0657",
+   "updated": "2026-11-22",
+   "confidence": "Confirmed",
+   "readTime": "2 min",
+   "body": "The U.S. Treasury announced penalties of more than $1.21 billion against Bank of America from FinCEN, the OCC and OFAC.",
+   "paras": [
+    "The U.S. Treasury announced on 13 October 2026 penalties of more than $1.21 billion against Bank of America: $1.2 billion from FinCEN, a $750 million civil penalty from the OCC and an $11.6 million OFAC settlement. According to Treasury, the bank admitted to willfully violating the Bank Secrecy Act and failed to timely report more than $5 billion in suspicious transactions, with the OCC saying failures continued after a December 2024 cease-and-desist order.",
+    "Treasury says the FinCEN consent order requires a third-party lookback and independent reviews of monitoring, customer due diligence, foreign correspondent due diligence and data governance. OFAC cited 475 apparent sanctions violations. Al Jazeera reports that the OCC fine is the largest in its history and that Bank of America said it is responsible for getting financial crime compliance right and is working to address the issues. The conduct described is as alleged by the regulators and partly admitted in the FinCEN order."
+   ],
+   "unknowns": [
+    "Cost and timeline of the required lookback were not disclosed",
+    "Whether other regulators or private claims will follow was not reported"
+   ],
+   "sources": [
+    {
+     "stype": "Regulator",
+     "src": "U.S. Treasury",
+     "url": "https://home.treasury.gov/news/press-releases/sb0657"
+    },
+    {
+     "stype": "Major outlet",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/14/us-fines-bank-of-america-1-2bn-for-money-laundering-sanctions-violations"
+    }
+   ],
+   "kind": "move",
+   "archivedOn": "2026-12-08"
+  },
+  {
+   "id": "fox-roku",
+   "type": "M&A",
+   "co": "Fox / Roku",
+   "firm": "Industry",
+   "desk": "Media & telecom",
+   "date": "Oct 14",
+   "heat": 4,
+   "rel": 4,
+   "value": "$22B",
+   "vlabel": "enterprise value",
+   "title": "Fox shareholders and Roku holders approve the $160-a-share takeover",
+   "body": "Fox is paying $96 in cash and 0.9693 Fox Class A shares per Roku share. The deal is expected to close in the first half of 2027 but faces a second DOJ request for information. Fox expects about $400 million of run-rate cost savings.",
+   "cs": "A broadcaster buying a streaming platform. Expect work on integration, ad-tech and distribution-terms negotiations.",
+   "take": "Antitrust review, not shareholders, is the real gate.",
+   "stype": "Press",
+   "src": "The Desk",
+   "url": "https://thedesk.net/2026/10/shareholders-of-fox-roku-approve-22-billion-takeover-deal/",
+   "kind": "move",
+   "archivedOn": "2026-12-08"
+  },
+  {
+   "id": "bm-cooper-jana-ceo-change",
+   "type": "Leadership",
+   "co": "Cooper Companies",
+   "firm": "Industry",
+   "desk": "Health",
+   "date": "Oct 27",
+   "year": 2026,
+   "heat": 3,
+   "rel": 3,
+   "value": "Jana Partners",
+   "vlabel": "Activist demands preceded CEO exit",
+   "title": "Cooper Companies replaces CEO Al White with executive chair Walt Rosebrough after Jana pressure",
+   "cs": "Board refresh and CEO search support, portfolio review of CooperVision versus surgical assets, and turnaround planning for a medtech company under activist pressure.",
+   "stype": "Trade press",
+   "src": "MedTech Dive",
+   "url": "https://www.medtechdive.com/news/cooper-companies-ceo-steps-down-after-activist-investor-pressure/873142/",
+   "updated": "2026-11-22",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Cooper Companies replaced CEO Albert White with board member Walter Rosebrough as executive chair, weeks after activist Jana Partners urged a CEO search and a look at asset sales, according to MedTech Dive.",
+   "paras": [
+    "According to MedTech Dive, Albert White stepped down as president and CEO effective immediately after eight years in the role and will advise through April. Walter Rosebrough Jr., a director and former Steris CEO, becomes executive chair and runs day-to-day operations until a permanent CEO is named, with Russell Reynolds supporting the search. A new independent director joins in December and three directors will not stand for re-election in 2027.",
+    "MedTech Dive says Jana Partners had demanded in September that Cooper start an external CEO search, appoint a new chair, consider selling its fertility and medical device assets and engage with buyers for CooperVision. Finimize reports Cooper reaffirmed its fiscal 2026 outlook and that its shares fell almost 3% in extended trading.",
+    "Note that the announcement was on 27 October, slightly before this week's window, but the follow-through on the search and any asset review is still ahead."
+   ],
+   "unknowns": [
+    "Jana's stake size was not disclosed in the coverage read",
+    "Whether the board will pursue the asset sales Jana asked for is unclear"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "MedTech Dive",
+     "url": "https://www.medtechdive.com/news/cooper-companies-ceo-steps-down-after-activist-investor-pressure/873142/"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Finimize",
+     "url": "https://finimize.com/content/cooper-companies-swaps-out-its-ceo-after-a-rough-patch"
+    }
+   ],
+   "kind": "move",
+   "archivedOn": "2026-12-08"
+  },
+  {
+   "id": "bm-vingroup-philippines",
+   "type": "Market Entry",
+   "co": "Vingroup / VinFast",
+   "firm": "Industry",
+   "desk": "Industrials & logistics",
+   "date": "Oct 30",
+   "year": 2026,
+   "heat": 3,
+   "rel": 3,
+   "value": "$500M",
+   "vlabel": "Planned EV plant; 200,000 vehicles a year",
+   "title": "Vingroup plans a $500 million EV plant in the Philippines, its third overseas hub",
+   "cs": "Site and incentive strategy, supply-chain localisation and market-sizing for an EV plant in a small EV market; capacity-versus-demand reviews and distribution planning.",
+   "stype": "Trade press",
+   "src": "electrive",
+   "url": "https://electrive.com/2026/10/30/vingroup-to-build-a-e449-million-ev-plant-in-the-philippines",
+   "updated": "2026-11-22",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Vingroup plans a $500 million electric-vehicle plant in the Philippines with initial capacity of 200,000 vehicles a year, according to the Philippine trade department as relayed by electrive and TechNode.",
+   "paras": [
+    "The Philippines' Department of Trade and Industry announced the plan around 21 October, and TechNode and electrive both report a $500 million investment and initial output of 200,000 vehicles a year. Electrive says construction is targeted for the first quarter of 2027, with completion in one to one and a half years and production possibly from mid-2028; it would be Vingroup's third overseas hub after Indonesia and India.",
+    "Electrive reports that the site is not officially confirmed, with Batangas the preferred location according to Inquirer.net as quoted there. TechNode lists incentives under the CREATE MORE Act and fast-track regulatory processing, and says the plant would build cars first and then electric scooters.",
+    "TechNode also reports VinFast's unaudited second-quarter 2026 loss from continuing operations widened 128% to about $1.2 billion, which frames the capital-intensity of the expansion."
+   ],
+   "unknowns": [
+    "Site and final investment decision were not confirmed by Vingroup",
+    "Domestic demand versus export plans was not detailed",
+    "Announcement dates fall in late October, earlier than the other items"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "electrive",
+     "url": "https://electrive.com/2026/10/30/vingroup-to-build-a-e449-million-ev-plant-in-the-philippines"
+    },
+    {
+     "stype": "Trade press",
+     "src": "TechNode",
+     "url": "https://technode.global/2026/10/22/vietnams-vingroup-plans-500m-ev-plant-in-philippines-targeting-200000-vehicles-annually/"
+    }
+   ],
+   "kind": "move",
+   "archivedOn": "2026-12-08"
+  },
+  {
+   "id": "salesforce-cresta",
+   "type": "M&A",
+   "co": "Salesforce · Cresta",
+   "firm": "Industry",
+   "desk": "Tech & AI",
+   "date": "Nov 2",
+   "heat": 3,
+   "rel": 3,
+   "value": "$2.7B",
+   "vlabel": "reported price",
+   "title": "Salesforce agrees to buy AI customer-service firm Cresta",
+   "cs": "Software giants are buying AI features rather than building them, then need integration help.",
+   "stype": "Aggregator",
+   "src": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-13-ai-deals-in-november-openai-and-meta-named-no-price/",
+   "kind": "move",
+   "archivedOn": "2026-12-08"
+  },
+  {
+   "id": "bm-drax-brookfield-radiant-datacentre",
+   "type": "Market Entry",
+   "co": "Drax, Brookfield, Radiant",
+   "firm": "Industry",
+   "desk": "Energy & resources",
+   "date": "Nov 3",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "£20bn",
+   "vlabel": "Partnership for up to 1GW of UK data-centre capacity",
+   "title": "Drax, Brookfield and Radiant plan £20bn, 1GW UK data centre",
+   "cs": "Site, grid-connection and power-sourcing strategy, planning and regulatory approvals, and tenant-sourcing work for AI data-centre developments on power-station sites.",
+   "stype": "Trade press",
+   "src": "Construction Briefing",
+   "url": "https://www.constructionbriefing.com/news/20bn-partnership-to-deliver-a-1gw-uk-data-centre-announced/8135483.article",
+   "updated": "2026-11-21",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "body": "Drax, Brookfield and Radiant have agreed a £20 billion partnership to deliver up to 1GW of UK data-centre capacity at Drax Power Station.",
+   "paras": [
+    "Drax, Brookfield and Brookfield's neocloud platform Radiant have agreed a £20 billion partnership (about US$26.8 billion) to deliver up to 1GW of UK data-centre capacity, according to Construction Briefing on 3 November 2026. The site is Drax Power Station near Selby in North Yorkshire.",
+    "The first 100MW phase could receive up to £2.5 billion of backing from the Brookfield-Qai AI infrastructure joint venture, the article says, and could be running from the first quarter of 2028. Capacity could then ramp to 500MW between 2028 and 2031. Phase one depends on planning, regulatory and grid approvals and on finding a tenant.",
+    "Drax chief executive Will Gardiner said the company is proud to partner with leading AI infrastructure providers on the project. The tenant and final investment decision are not yet known, which is where most of the delivery risk sits."
+   ],
+   "unknowns": [
+    "Tenant and final investment decision not announced",
+    "Planning, regulatory and grid approvals still required"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Construction Briefing",
+     "url": "https://www.constructionbriefing.com/news/20bn-partnership-to-deliver-a-1gw-uk-data-centre-announced/8135483.article"
+    }
+   ],
+   "kind": "move",
+   "archivedOn": "2026-12-08"
+  },
+  {
+   "id": "bm-fiserv-3000-cuts",
+   "type": "Restructuring",
+   "co": "Fiserv",
+   "firm": "Industry",
+   "desk": "Financial services",
+   "date": "Nov 3",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "3,000 jobs",
+   "vlabel": "Cut since June; Elevate savings target $1B",
+   "title": "Fiserv discloses 3,000 job cuts and doubles Project Elevate savings target to $1 billion",
+   "cs": "Operating-model redesign, AI-enabled cost take-out, product-portfolio rationalisation and management-layer reductions at a payments processor under activist scrutiny.",
+   "stype": "Trade press",
+   "src": "People Matters",
+   "url": "https://www.peoplematters.in/news/strategic-hr/fiserv-cuts-3000-jobs-reduces-senior-leadership-by-more-than-10percent-53196",
+   "updated": "2026-11-22",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Fiserv said on its third-quarter call that it has cut about 3,000 employee and contractor roles since June and raised its Project Elevate savings target to $1 billion from $500 million.",
+   "paras": [
+    "According to People Matters, Fiserv disclosed on 3 November that roughly 3,000 employee and contractor positions have gone since June and that senior management was reduced by more than 10%. The company had more than 38,000 employees at the end of 2025, per the same report. AI Weekly, citing PYMNTS, says management framed the programme as an AI-everywhere reorganisation, with fraud review, customer service and software work slated for automation.",
+    "Fiserv's results release confirms the Project Elevate target rose to $1 billion from $500 million after a portfolio review, and reports $83 million of severance in the quarter plus a $6.45 billion goodwill impairment. People Matters reports Fiserv also plans to exit more than a dozen smaller products and that the new target sits below the $1.25 billion activist Jana Partners had proposed; the release itself did not mention product exits.",
+    "Both trade outlets report shares rising about 9.5% premarket."
+   ],
+   "unknowns": [
+    "Which divisions bore the cuts and the period for the $1B savings were not disclosed",
+    "The results release gave no headcount figures; the 3,000 figure comes from the call as reported"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "People Matters",
+     "url": "https://www.peoplematters.in/news/strategic-hr/fiserv-cuts-3000-jobs-reduces-senior-leadership-by-more-than-10percent-53196"
+    },
+    {
+     "stype": "Trade press",
+     "src": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/fiserv-cuts-3000-jobs-under-ai-everywhere-push-doubles-project-elevate-cost"
+    },
+    {
+     "stype": "Primary",
+     "src": "Fiserv Q3 2026 results (Finviz)",
+     "url": "https://finviz.com/news/414057/fiserv-reports-third-quarter-2026-results"
+    }
+   ],
+   "kind": "move",
+   "archivedOn": "2026-12-08"
+  },
+  {
+   "id": "bm-schaeffler-3460-jobs",
+   "type": "Restructuring",
+   "co": "Schaeffler",
+   "firm": "Industry",
+   "desk": "Industrials & logistics",
+   "date": "Nov 3",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "3,460 jobs",
+   "vlabel": "European net cuts; five sites to close",
+   "title": "Schaeffler to cut 3,460 European jobs and close five sites",
+   "cs": "Footprint and capacity consolidation, spans-and-layers redesign, and EV-versus-combustion portfolio strategy for an automotive supplier.",
+   "stype": "Trade press",
+   "src": "electrive",
+   "url": "https://electrive.com/2026/11/03/schaeffler-to-cut-almost-3500-jobs",
+   "updated": "2026-11-22",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Schaeffler said it will cut a net 3,460 jobs across 16 European sites and close five locations, aiming for about EUR 300 million of annual earnings improvement.",
+   "paras": [
+    "According to Evertiq, Schaeffler announced the programme on 3 November with its third-quarter results: a net 3,460 positions go in Europe, about 2,660 of them in Germany, across 16 sites, with five sites closing over time, four in Germany. Named closures include Dortmund, Morbach and Berlin, and Schwalbach is also affected, Evertiq reports. Roughly half the roles are in production and 30% in R&D.",
+    "Evertiq reports earnings should improve by about EUR 300 million a year from 2030 against one-off costs of about EUR 480 million, with implementation mainly in 2027 and 2028. electrive says Schaeffler blames weak combustion-engine demand, slower electric-mobility growth and high German labour costs, and that e-mobility lost EUR 571 million in nine months.",
+    "electrive also cites Handelsblatt as saying at least two of seven management levels below the board will be removed and the executive board will shrink to eight."
+   ],
+   "unknowns": [
+    "Social-plan and works-council negotiations were not reported as concluded",
+    "The count is net; gross reductions were not stated"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "electrive",
+     "url": "https://electrive.com/2026/11/03/schaeffler-to-cut-almost-3500-jobs"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Evertiq",
+     "url": "https://evertiq.com/news/2026-11-03-schaeffler-to-cut-3460-jobs-in-europe-and-close-four-german-sites"
+    }
+   ],
+   "kind": "move",
+   "archivedOn": "2026-12-08"
+  },
+  {
+   "id": "bm-ioi-tnb-solar",
+   "type": "Market Entry",
+   "co": "IOI Corporation, TNB Renewables",
+   "firm": "Industry",
+   "desk": "Energy & resources",
+   "date": "Nov 3",
+   "year": 2026,
+   "heat": 2,
+   "rel": 3,
+   "value": "500 MW",
+   "vlabel": "Solar plus 1 GWh storage for DayOne data centres",
+   "title": "IOI and TNB form joint venture for 500 MW solar and storage project in Negeri Sembilan",
+   "cs": "Project finance, CRESS structuring and offtake advisory; energy-transition strategy for plantation groups moving into power; data-centre power-sourcing work for hyperscale tenants.",
+   "stype": "Major outlet",
+   "src": "The Star (Malaysia)",
+   "url": "https://www.thestar.com.my/business/business-news/2026/11/04/tnb-and-ioi-team-up-for-mega-solar-project",
+   "updated": "2026-11-22",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Tenaga Nasional's renewables arm and plantation group IOI have signed a shareholders' agreement for a 500 MWac solar farm with battery storage to supply DayOne's Malaysian data centres, The Star reported.",
+   "paras": [
+    "TNB Renewables, IOI's Luminous Aspect and a consortium of 12 SMEs signed around 3 November to develop the project through Bahau Energy Ventures, according to The Star. Ownership is 70% TNB Renewables, 25% Luminous and 5% the SME consortium. The site is in Bahau, Negeri Sembilan, and the project includes a 250 MW / 1,000 MWh battery system under Malaysia's Corporate Renewable Energy Supply Scheme.",
+    "The Star says maximum equity is RM606.2 million, with TNB's share up to RM424.4 million, and funding will combine equity with project debt at up to 80:20. DayOne Data Centres is expected to buy up to 500 MWac over 21 years. Enerdata, citing an IOI release, reports the same structure and that IOI will lease the site.",
+    "TNB said the deal is not expected to materially affect its earnings per share or gearing this year, according to The Star. No construction or operation dates were given."
+   ],
+   "unknowns": [
+    "Construction start and commercial operation dates were not disclosed",
+    "Total project cost and third-party debt terms were not published"
+   ],
+   "sources": [
+    {
+     "stype": "Major outlet",
+     "src": "The Star (Malaysia)",
+     "url": "https://www.thestar.com.my/business/business-news/2026/11/04/tnb-and-ioi-team-up-for-mega-solar-project"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Enerdata",
+     "url": "https://www.enerdata.net/publications/daily-energy-news/ioi-and-tnb-sign-jv-500-mw-solar-plant-bess-malaysia.html"
+    }
+   ],
+   "kind": "move",
+   "archivedOn": "2026-12-08"
+  },
+  {
+   "id": "bm-sherritt-temporary-layoffs",
+   "type": "Restructuring",
+   "co": "Sherritt International",
+   "firm": "Sherritt",
+   "desk": "Energy & resources",
+   "date": "Nov 4",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "~280 jobs",
+   "vlabel": "47% of Canadian workforce, temporary",
+   "title": "Sherritt temporarily lays off 280 workers as refining stays halted",
+   "cs": "Turnaround and liquidity planning, sanctions-licence and supply-chain contingency work, and recapitalisation advisory for a Canadian metals refiner cut off from Cuban feed.",
+   "stype": "Company release",
+   "src": "Business Wire (Sherritt)",
+   "url": "https://www.businesswire.com/news/home/20261103544933/en/",
+   "updated": "2026-11-21",
+   "confidence": "Confirmed",
+   "readTime": "3 min",
+   "body": "Sherritt will temporarily lay off about 280 employees, 47% of its Canadian workforce, for roughly 90 days while its metals refining remains halted.",
+   "paras": [
+    "Sherritt International said on 4 November 2026 that it will temporarily lay off about 280 employees, or 47% of its Canadian workforce, in a release distributed by Business Wire. The layoffs are expected to last about 90 days, and staff may be recalled earlier. Interim chief executive Peter Hancock said the layoffs are intended to be temporary.",
+    "The company says refining at its Fort Saskatchewan facility stopped on 22 June 2026 when feed inventory ran out, while ammonia fertiliser and sulphuric acid production continues. Sherritt suspended its direct participation in Cuba joint-venture activity on 7 May 2026, citing U.S. Executive Order 14404, and says it has operated under constrained liquidity conditions. It received its first emergency U.S. Treasury OFAC licence on 19 October 2026.",
+    "The release does not say when refining will restart, how remaining regulatory licences will be handled, or where its recapitalisation transaction stands. It also notes that the company's chief human resources officer has left."
+   ],
+   "unknowns": [
+    "Recapitalisation status and timing of remaining licences not stated",
+    "Restart date for refining not stated"
+   ],
+   "sources": [
+    {
+     "stype": "Company release",
+     "src": "Business Wire (Sherritt)",
+     "url": "https://www.businesswire.com/news/home/20261103544933/en/"
+    }
+   ],
+   "canada": true,
+   "kind": "move",
+   "archivedOn": "2026-12-08"
+  },
+  {
+   "id": "revolut-115bn",
+   "type": "Funding",
+   "co": "Revolut",
+   "firm": "Industry",
+   "desk": "Financial services",
+   "date": "Nov 4",
+   "heat": 4,
+   "rel": 3,
+   "value": "$115B",
+   "vlabel": "valuation",
+   "title": "Revolut closes a secondary share sale at a $115 billion valuation",
+   "body": "The round values the UK neobank at $115 billion, up from $75 billion a year ago, making it Europe's most valuable private company. It reported pre-tax profit of £1.7 billion for 2025 on revenue of £4.5 billion.",
+   "cs": "Digital banks now trade as global platforms. Incumbent banks benchmark cost-to-serve and product breadth against them.",
+   "take": "Profit, not just growth, is what supports the price.",
+   "stype": "Press",
+   "src": "FinTech Futures",
+   "url": "https://www.fintechfutures.com/digital-banking/revolut-hits-115bn-valuation",
+   "kind": "move",
+   "archivedOn": "2026-12-08"
+  },
+  {
+   "id": "bm-kraft-heinz-coffee-sale",
+   "type": "Divestiture",
+   "co": "Kraft Heinz",
+   "firm": "Industry",
+   "desk": "Consumer & retail",
+   "date": "Nov 4",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "$650M",
+   "vlabel": "Enterprise value; Kraft keeps 30%",
+   "title": "Kraft Heinz sells North American coffee business to One Rock Capital for $650 million",
+   "cs": "Carve-out, TSA and stranded-cost work for the coffee unit, plus portfolio-focus and supply-chain consolidation support for Kraft Heinz.",
+   "stype": "Major outlet",
+   "src": "Bloomberg Law",
+   "url": "https://news.bgov.com/private-equity/kraft-heinz-to-sell-coffee-unit-to-refocus-on-other-brands-2",
+   "updated": "2026-11-22",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Kraft Heinz agreed to sell its North American coffee business, including Maxwell House and Gevalia, to private equity firm One Rock Capital Partners at a $650 million enterprise value.",
+   "paras": [
+    "According to Bloomberg Law, the deal values the unit at $650 million, with Kraft Heinz retaining a 30% non-controlling stake and closing expected in mid-2027. ConsumerGoods.com lists the brands as Maxwell House, Gevalia, Nabob, Yuban, Tassimo, Ethical Bean and Sanka, with about 250 full-time employees and plants in Jacksonville and Vancouver expected to transfer.",
+    "ConsumerGoods.com reports Kraft Heinz expects net proceeds of about $500 million to pay down debt and that CEO Steve Cahillane called it a step in unlocking portfolio value. Bloomberg Law says the sale narrows the portfolio as the company seeks to restart growth.",
+    "ConsumerGoods.com adds the move sits within a wider restructuring that includes consolidating supply-chain functions and a shift away from a planned company split."
+   ],
+   "unknowns": [
+    "Kraft Heinz's own release was not read; terms are as reported by outlets",
+    "Employee and plant transfer details beyond the reported figures were not given"
+   ],
+   "sources": [
+    {
+     "stype": "Major outlet",
+     "src": "Bloomberg Law",
+     "url": "https://news.bgov.com/private-equity/kraft-heinz-to-sell-coffee-unit-to-refocus-on-other-brands-2"
+    },
+    {
+     "stype": "Trade press",
+     "src": "ConsumerGoods.com",
+     "url": "https://consumergoods.com/kraft-heinz-sell-north-america-coffee-business"
+    }
+   ],
+   "kind": "move",
+   "archivedOn": "2026-12-08"
+  },
+  {
+   "id": "bm-mnp-heagy-saskatoon",
+   "type": "M&A",
+   "co": "MNP / Heagy LLP",
+   "firm": "MNP",
+   "desk": "Consulting industry",
+   "date": "Nov 5",
+   "year": 2026,
+   "heat": 2,
+   "rel": 3,
+   "value": "4 partners, 14 staff",
+   "vlabel": "Heagy partners and team joining MNP; effective Jan 4, 2027",
+   "title": "MNP to merge with Saskatoon firm Heagy LLP",
+   "cs": "Integration and succession work in mid-market accounting; shows Canadian firms still consolidating regional practices.",
+   "stype": "Company release",
+   "src": "MNP newsroom",
+   "url": "https://www.mnp.ca/en/media/mnp-expands-presence-saskatoon-heagy-llp",
+   "updated": "2026-11-24",
+   "confidence": "Confirmed",
+   "readTime": "3 min",
+   "body": "MNP will merge with Heagy LLP, a Saskatoon chartered professional accounting firm, effective 4 January 2027, according to MNP.",
+   "paras": [
+    "MNP announced on 5 November 2026 that Heagy LLP, a Saskatoon firm focused on assurance, tax and business advisory, will join MNP effective 4 January 2027. Four Heagy partners, Richard Matchett, James Schemenauer, Alan Ashdown and Scott Ehrmantraut, will become MNP partners, supported by 14 team members.",
+    "The Heagy team stays at its current location, which becomes MNP's second Saskatoon office. MNP says it has more than 860 team members, including 142 partners, in Saskatchewan, and completed a merger with Green Finance earlier this year."
+   ],
+   "unknowns": [
+    "Financial terms were not disclosed in the release"
+   ],
+   "sources": [
+    {
+     "stype": "Company release",
+     "src": "MNP newsroom",
+     "url": "https://www.mnp.ca/en/media/mnp-expands-presence-saskatoon-heagy-llp"
+    },
+    {
+     "stype": "Press",
+     "src": "Cantech Letter (CNW)",
+     "url": "https://www.cantechletter.com/newswires/national-professional-services-firm-mnp-expands-presence-in-saskatchewan-with-saskatoon-merger/"
+    }
+   ],
+   "canada": true,
+   "kind": "move",
+   "archivedOn": "2026-12-08"
+  },
+  {
+   "id": "bm-gildan-guidance-cut",
+   "type": "Earnings",
+   "co": "Gildan Activewear",
+   "firm": "Industry",
+   "desk": "Consumer & retail",
+   "date": "Nov 5",
+   "year": 2026,
+   "heat": 4,
+   "rel": 5,
+   "value": "-$650M",
+   "vlabel": "Cut to midpoint of 2026 revenue guidance",
+   "title": "Gildan slashes 2026 outlook and withdraws its 2028 targets after a weak third quarter",
+   "cs": "Integration re-plan and cost programmes for the HanesBrands combination, working-capital and inventory reviews with distributors, and wholesale demand forecasting work across apparel supply chains.",
+   "stype": "Trade press",
+   "src": "FashionUnited",
+   "url": "https://fashionunited.com/news/business/gildan-lowers-annual-guidance-amid-demand-slowdown/2026110575582",
+   "updated": "2026-11-22",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Gildan cut its 2026 revenue guidance to $5.4-5.5 billion from $6.0-6.2 billion and withdrew its 2026-2028 targets, according to FashionUnited.",
+   "paras": [
+    "Gildan Activewear reported third-quarter results on 5 November 2026 and lowered its full-year outlook sharply, according to FashionUnited. Revenue guidance now stands at $5.4-5.5 billion, down from $6.0-6.2 billion, adjusted EPS at $3.70-3.80 from $4.65-4.75, and adjusted operating margin at about 20% from about 21.8%. The company also withdrew its three-year 2026-2028 targets, the outlet reports. CTV News reported that the shares fell about 25 per cent on the day.",
+    "Quarterly net sales from continuing operations were $1.47 billion, up 61.1% because of the HanesBrands integration, per FashionUnited, but wholesale revenue fell 6.8%. Management pointed to softer consumer demand, distributors cutting replenishment orders to manage working capital, and cautious inventory commitments from retail partners. Adjusted margin was helped by $177 million of tariff refunds, the report says. Gildan also sold HanesBrands Australia for about A$700 million and left net leverage at 2.7 times."
+   ],
+   "unknowns": [
+    "Whether the demand weakness is temporary destocking or a lasting shift was not stated",
+    "Gildan's own release was not read; figures come from FashionUnited and CTV News"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "FashionUnited",
+     "url": "https://fashionunited.com/news/business/gildan-lowers-annual-guidance-amid-demand-slowdown/2026110575582"
+    },
+    {
+     "stype": "Major outlet",
+     "src": "CTV News",
+     "url": "https://www.ctvnews.ca/business/article/gildan-shares-tumble-after-q3-results-disappoint-cuts-full-year-guidance/"
+    }
+   ],
+   "kind": "move",
+   "archivedOn": "2026-12-08"
+  },
+  {
+   "id": "bm-klm-5000-jobs",
+   "type": "Restructuring",
+   "co": "KLM (Air France-KLM)",
+   "firm": "Industry",
+   "desk": "Industrials & logistics",
+   "date": "Nov 5",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "5,000 jobs",
+   "vlabel": "About 15% of KLM workforce; EUR 1B uplift",
+   "title": "KLM to cut, outsource or transfer about 5,000 jobs in cost-reset drive",
+   "cs": "Airline cost-base redesign, outsourcing and shared-services strategy, fleet and productivity programmes, and union-facing transformation planning.",
+   "stype": "Major outlet",
+   "src": "DutchNews.nl",
+   "url": "https://www.dutchnews.nl/2026/11/klm-to-cut-5000-jobs-amid-high-fuel-prices-and-global-unrest/",
+   "updated": "2026-11-22",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "KLM said it will remove about 5,000 jobs, nearly 15% of its workforce, through cuts, outsourcing and transfers to its parent, with CEO Marjan Rintel warning the airline's future is not guaranteed.",
+   "paras": [
+    "Announced on 5 November alongside Air France-KLM's third-quarter results, the plan covers about 5,000 positions, according to DutchNews.nl and Skift. Skift breaks it down as roughly 1,250 catering jobs moved to Gategroup, 800 ground-services roles shifted to third parties, 2,000 positions transferred to Air France-KLM (1,500 at contact centre Cygnific) and about 1,000 reductions from productivity gains.",
+    "Skift reports KLM is targeting an extra EUR 1 billion a year of earnings improvement, taking the total to EUR 1.4 billion, and is seeking union agreement to an 8% productivity gain by 2028 with restrained wages. DutchNews.nl says KLM expects to avoid compulsory layoffs, relying on voluntary schemes and unfilled vacancies, and that unions FNV and CNV have voiced concern.",
+    "The cuts come despite a stronger quarter: Skift reports KLM's operating profit rose to EUR 458 million."
+   ],
+   "unknowns": [
+    "Implementation timetable and the final number of outright redundancies were not given",
+    "Union response and negotiation outcome remain open"
+   ],
+   "sources": [
+    {
+     "stype": "Major outlet",
+     "src": "DutchNews.nl",
+     "url": "https://www.dutchnews.nl/2026/11/klm-to-cut-5000-jobs-amid-high-fuel-prices-and-global-unrest/"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Skift",
+     "url": "https://skift.com/2026/11/05/klm-to-cut-workforce-by-nearly-15-in-major-cost-saving-drive/"
+    }
+   ],
+   "kind": "move",
+   "archivedOn": "2026-12-08"
+  },
+  {
+   "id": "bm-david-jones-administration",
+   "type": "Distress",
+   "co": "David Jones",
+   "firm": "Industry",
+   "desk": "Consumer & retail",
+   "date": "Nov 5",
+   "year": 2026,
+   "heat": 3,
+   "rel": 3,
+   "value": "6,000+",
+   "vlabel": "Employees across 38 stores",
+   "title": "Australia's David Jones enters administration as a sale process begins",
+   "cs": "Turnaround, store-footprint and lease renegotiation work; sale-readiness and carve-out preparation; landlord and lender restructuring advisory for department-store operators.",
+   "stype": "Major outlet",
+   "src": "Nation Thailand",
+   "url": "https://www.nationthailand.com/news/world/40073147",
+   "updated": "2026-11-22",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Australian department store David Jones appointed administrators on 5 November, with receivers running the business ahead of a sale, according to Nation Thailand and HCAmag.",
+   "paras": [
+    "The board of the 188-year-old retailer appointed McGrathNicol as voluntary administrator, while lender Hilco Capital appointed FTI Consulting's Christopher Hill as receiver, according to HCAmag. The business has 38 stores across Australia and New Zealand and more than 6,000 staff, and stores continue to trade during the process, per both outlets.",
+    "Scentre Group, its largest landlord, said rent had not been paid since 30 September, according to HCAmag. Nation Thailand, citing ABC News, says Scentre offered financial support that owner Anchorage Capital Partners rejected. Before the collapse the retailer had sought three months of rent relief and a footprint of about 12 key stores, per HCAmag.",
+    "The administrators are seeking a capital injection or a sale as a going concern, Nation Thailand reports. Neither outlet gave a total debt figure, and store closures and job cuts were expected to be updated later."
+   ],
+   "unknowns": [
+    "Total debt and creditor claims were not stated in the sources read",
+    "Store closures and job losses were still to be announced",
+    "Bidders for the business were not named"
+   ],
+   "sources": [
+    {
+     "stype": "Major outlet",
+     "src": "Nation Thailand",
+     "url": "https://www.nationthailand.com/news/world/40073147"
+    },
+    {
+     "stype": "Trade press",
+     "src": "HCAmag",
+     "url": "https://www.hcamag.com/au/specialisation/recruitment/david-jones-enters-administration-leaving-thousands-of-jobs-in-limbo/596221"
+    }
+   ],
+   "kind": "move",
+   "archivedOn": "2026-12-08"
+  },
+  {
+   "id": "openai-11b-round",
+   "type": "Funding",
+   "co": "OpenAI",
+   "firm": "Industry",
+   "desk": "Tech & AI",
+   "date": "Nov 6",
+   "heat": 5,
+   "rel": 4,
+   "value": "$11B",
+   "vlabel": "first close, $1.25T valuation",
+   "title": "OpenAI banks about $11 billion of a round valued at $1.25 trillion",
+   "body": "Bloomberg reported that the first portion has been wired, with the round possibly reaching $20 billion. OpenAI first sought $30 billion at a $1.4 trillion valuation, and its March round raised $122 billion at $852 billion. OpenAI declined to comment.",
+   "cs": "A smaller, lower-valued round than planned suggests investors are more selective about AI infrastructure spending.",
+   "take": "Still the biggest private valuation ever, but below the original ask.",
+   "stype": "Aggregator",
+   "src": "FourWeekMBA (Bloomberg report)",
+   "url": "https://fourweekmba.com/ai-openai-said-to-close-11b-at-1-25t-round-may-reach-20b/",
+   "kind": "move",
+   "archivedOn": "2026-12-08"
+  },
+  {
+   "id": "bm-sylvamo-europe-sale",
+   "type": "Divestiture",
+   "co": "Sylvamo",
+   "firm": "Industry",
+   "desk": "Industrials & logistics",
+   "date": "Nov 6",
+   "year": 2026,
+   "heat": 2,
+   "rel": 3,
+   "value": "Undisclosed",
+   "vlabel": "Price not disclosed; 20% future distributions",
+   "title": "Sylvamo proposes sale of its Europe paper business to Midas Atlantic Partners",
+   "cs": "Carve-out and separation planning, works-council consultation process support and post-sale refocus on Latin America and North America.",
+   "stype": "Primary",
+   "src": "Sylvamo (Business Wire via Finviz)",
+   "url": "https://finviz.com/news/418203/sylvamo-announces-plans-to-sell-europe-business",
+   "updated": "2026-11-22",
+   "confidence": "Confirmed",
+   "readTime": "2 min",
+   "body": "Sylvamo has entered a put option agreement for the sale of its Europe business to Midas Atlantic Partners with The Najafi Companies, with closing targeted by the end of Q1 2027.",
+   "paras": [
+    "According to Sylvamo's 6 November release, the proposed sale covers its uncoated freesheet mills in Saillat, France and Nymolla, Sweden, plus forestry and supporting operations. The buyer would take the business with an agreed level of working capital and cash, and Sylvamo would keep the right to 20% of future distributions. A definitive share purchase agreement follows works-council consultation.",
+    "The release quotes CEO John Sims describing it as an important strategic step that will leave Sylvamo more focused. Finviz's earnings coverage reports the European business is already shown as discontinued operations and that shares rose about 12% on the day.",
+    "Neither source discloses the price."
+   ],
+   "unknowns": [
+    "Deal value and Europe headcount were not disclosed",
+    "Outcome of works-council consultations will determine whether the sale proceeds"
+   ],
+   "sources": [
+    {
+     "stype": "Primary",
+     "src": "Sylvamo (Business Wire via Finviz)",
+     "url": "https://finviz.com/news/418203/sylvamo-announces-plans-to-sell-europe-business"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Finviz / Benzinga",
+     "url": "https://finviz.com/news/418350/sylvamo-shares-jump-nearly-12-as-q3-earnings-beat-estimates-and-company-plans-european-business-sale"
+    }
+   ],
+   "kind": "move",
+   "archivedOn": "2026-12-08"
+  },
+  {
+   "date": "Nov 2",
+   "tag": "People",
+   "text": "Bain names Jeff Haxer global head of its M&A and Divestitures practice, succeeding Les Baird.",
+   "src": "Bain & Company",
+   "desk": "Consulting industry",
+   "url": "https://www.bain.com/about/media-center/press-releases/2026/bain-company-appoints-jeff-haxer-as-global-ma-and-divestitures-practice-lead-sinead-mullen-as-americas-regional-practice-lead/",
+   "id": "wire-bain-haxer-ma-practice",
+   "paras": [
+    "Bain & Company says it has appointed Jeff Haxer, based in Chicago, as global head of its M&A and Divestitures practice. He succeeds Les Baird, who led the practice from 2018.",
+    "Sinead Mullen, based in Denver, becomes the Americas regional practice lead, succeeding Colleen von Eckartsberg. Bain says the practice more than doubled in size under Baird and built Signal by Bain, an AI-powered programme-management platform for integrations and separations.",
+    "For clients, leadership continuity in a deal practice matters as M&A activity picks up; the release does not give financial details."
+   ],
+   "kind": "wire",
+   "archivedOn": "2026-12-08"
+  },
+  {
+   "date": "Nov 5",
+   "tag": "Deals",
+   "text": "Dropbox to buy AI storage firm Tigris Data, reportedly for $350M.",
+   "src": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-13-ai-deals-in-november-openai-and-meta-named-no-price/",
+   "id": "wire-dropbox-to-buy-ai-storage-firm-tigris-data-reporte",
+   "kind": "wire",
+   "archivedOn": "2026-12-08"
+  },
+  {
    "id": "il-detroit-us-investments",
    "kicker": "Industry desk",
    "firm": "Industry",

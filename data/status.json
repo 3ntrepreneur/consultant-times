@@ -1,37 +1,37 @@
 {
- "last_run": "2026-12-07T10:00:00-08:00",
+ "last_run": "2026-12-08T10:00:00-07:00",
  "result": "ok",
- "edition": "2026-12-07-1000",
- "held": 2,
+ "edition": "2026-12-08-1000",
+ "held": 1,
  "counts": {
   "desks": {
-   "Media & telecom": 22,
-   "Consulting industry": 55,
-   "Industrials & logistics": 44,
-   "Financial services": 40,
-   "Health": 18,
-   "Tech & AI": 74,
-   "Consumer & retail": 34,
-   "Energy & resources": 29,
-   "Public sector": 29
+   "Industrials & logistics": 51,
+   "Tech & AI": 85,
+   "Financial services": 46,
+   "Consumer & retail": 45,
+   "Consulting industry": 61,
+   "Media & telecom": 25,
+   "Health": 21,
+   "Energy & resources": 32,
+   "Public sector": 37
   },
-  "policy": 26,
-  "vancouver": 18,
+  "policy": 31,
+  "vancouver": 22,
   "bigMoves": {
-   "M&A": 32,
-   "Legal & Governance": 10,
-   "IPO": 10,
-   "Divestiture": 10,
-   "Partnerships": 10,
    "Restructuring": 10,
-   "Funding": 13,
-   "Leadership": 14,
+   "Divestiture": 12,
+   "Legal & Governance": 14,
+   "M&A": 33,
+   "Distress": 13,
+   "Earnings": 13,
+   "IPO": 15,
+   "Leadership": 17,
+   "Funding": 16,
+   "Partnerships": 12,
    "Market Entry": 12,
-   "Distress": 10,
-   "Earnings": 9,
    "Canada": 1
   },
-  "canada": 26
+  "canada": 32
  },
- "note": "Mon 7 Dec: 9 new front-page stories, 43 new Big Moves, 7 policy, 16 desk, 5 Vancouver, 5 wire, 3 new How It Works (mining, Shopify, market sizing). Direct feed URL fetch blocked (PROVENANCE_REQUIRED), so research used search results; the 200-search limit ran out, so some tabs were not searched fully. New items under 5 on: Legal & Governance 2, Market Entry 2, Leadership 3, Distress 3, Earnings 4, Restructuring 4, Partnerships 4 (all tabs still hold 5+). Careers board: KPMG posting could not be re-verified (fetch blocked) and no new postings found. Gmail: no new suggestions. 22 items older than 60 days archived. All desks, Policy, Vancouver 10+."
+ "note": "Tue 8 Dec: 9 new front-page stories, 46 new Big Moves, 5 policy, 16 desk, 4 Vancouver, 3 wire. All desks, Policy, Vancouver 10+ and every Big Moves tab 5+. Under 5 new on: Partnerships 2, Market Entry 3, Distress 4, Divestiture 4, Restructuring 4, Leadership 4. Search budget used up. Four items removed in fact-check (only source an AI-generated page). Rate-decision update dropped (previews dated 4 Dec). Castanet fetch prompted for permission and timed out; its material cut. Careers: KPMG posting removed (closing date was 24 April 2026); only the CPABC case competition verified. No Alteryx/Celonis/KNIME/Power BI/Tableau release found. Gmail: no new suggestions. 22 items older than 30 days archived."
 }
