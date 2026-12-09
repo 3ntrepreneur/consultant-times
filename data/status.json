@@ -1,37 +1,37 @@
 {
- "last_run": "2026-12-08T10:00:00-07:00",
+ "last_run": "2026-12-09T10:00:00-08:00",
  "result": "ok",
- "edition": "2026-12-08-1000",
- "held": 1,
+ "edition": "2026-12-09-1000",
+ "held": 0,
  "counts": {
   "desks": {
-   "Industrials & logistics": 51,
-   "Tech & AI": 85,
-   "Financial services": 46,
-   "Consumer & retail": 45,
-   "Consulting industry": 61,
-   "Media & telecom": 25,
-   "Health": 21,
-   "Energy & resources": 32,
-   "Public sector": 37
+   "Consumer & retail": 44,
+   "Tech & AI": 94,
+   "Consulting industry": 64,
+   "Industrials & logistics": 48,
+   "Financial services": 44,
+   "Media & telecom": 20,
+   "Health": 18,
+   "Energy & resources": 27,
+   "Public sector": 31
   },
-  "policy": 31,
+  "policy": 23,
   "vancouver": 22,
   "bigMoves": {
-   "Restructuring": 10,
+   "Restructuring": 12,
+   "Funding": 18,
+   "IPO": 16,
+   "Legal & Governance": 16,
+   "M&A": 35,
    "Divestiture": 12,
-   "Legal & Governance": 14,
-   "M&A": 33,
    "Distress": 13,
    "Earnings": 13,
-   "IPO": 15,
    "Leadership": 17,
-   "Funding": 16,
    "Partnerships": 12,
    "Market Entry": 12,
-   "Canada": 1
+   "Canada": 33
   },
-  "canada": 32
+  "canada": 33
  },
- "note": "Tue 8 Dec: 9 new front-page stories, 46 new Big Moves, 5 policy, 16 desk, 4 Vancouver, 3 wire. All desks, Policy, Vancouver 10+ and every Big Moves tab 5+. Under 5 new on: Partnerships 2, Market Entry 3, Distress 4, Divestiture 4, Restructuring 4, Leadership 4. Search budget used up. Four items removed in fact-check (only source an AI-generated page). Rate-decision update dropped (previews dated 4 Dec). Castanet fetch prompted for permission and timed out; its material cut. Careers: KPMG posting removed (closing date was 24 April 2026); only the CPABC case competition verified. No Alteryx/Celonis/KNIME/Power BI/Tableau release found. Gmail: no new suggestions. 22 items older than 30 days archived."
+ "note": "Wed 9 Dec: 8 new front-page stories (lead: lululemon footwear exit, fresh 8 Dec evening), 9 new Big Moves, 1 policy, 3 desk. Feeds fetched via web-fetch agents; every new item read from its page (3 TechCrunch/Fortune pages were stored copies). No headline-only items. Not covered this run: Vancouver and Health got no fresh item (feeds quiet; BC Gov feed had only two minor items), Vancouver kept at 22 older items; no new Alteryx/Celonis/KNIME/Power BI/Tableau release found; SEC/Fed/FTC feeds had nothing newer. Not published: Tumbler Ridge ChatGPT court-documents story (sensitive, not researched). MNP effective date (Feb 2027) comes from a summary of the release, so it is flagged unconfirmed in the item. Gmail: no new suggestions. Careers: CPABC competition (closes 2027-01-22) still valid. 34 desk and policy items older than 30 days archived. How It Works carried forward (Monday-only). Partnerships, Market Entry, Distress, Divestiture, Leadership tabs got no new items this run (budget spent on fresh front-page news)."
 }

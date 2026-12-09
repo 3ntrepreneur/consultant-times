@@ -1,18 +1,487 @@
 {
  "schema": 1,
  "edition": {
-  "id": "2026-12-08-1000",
-  "label": "TUESDAY 8 DECEMBER 2026",
-  "published": "2026-12-08T10:00:00-07:00",
-  "next": "WED 10:00 AM PT"
+  "id": "2026-12-09-1000",
+  "label": "WEDNESDAY 9 DECEMBER 2026",
+  "published": "2026-12-09T10:00:00-08:00",
+  "next": "THU 10:00 AM PT"
  },
- "lead": "lg-energy-cyberattack-halts-all-plants",
+ "lead": "lululemon-exits-footwear-revenue-down-9",
  "stories": [
+  {
+   "id": "lululemon-exits-footwear-revenue-down-9",
+   "date": "Dec 8",
+   "year": "2026",
+   "isNew": true,
+   "firm": "lululemon",
+   "section": "Consumer & retail",
+   "kicker": "Retail strategy",
+   "desk": "Consumer & retail",
+   "heat": 5,
+   "rel": 5,
+   "title": "Lululemon quits footwear and cuts outlook as US sales fall 16%",
+   "summary": "Lululemon will stop selling shoes in the first half of 2027 after a 9% fall in third-quarter revenue and a lower full-year forecast. The Americas fell 16%; operating income dropped 39%.",
+   "facts": [
+    {
+     "k": "Q3 net revenue",
+     "v": "$2.34B, down 9% (release, 8 Dec)"
+    },
+    {
+     "k": "Americas revenue",
+     "v": "Down 16%; comparable sales down 13%"
+    },
+    {
+     "k": "Operating income",
+     "v": "$266.2M, down 39%; includes $85.5M of tariff refunds"
+    },
+    {
+     "k": "Q4 guidance",
+     "v": "Revenue $3.03B-$3.13B, down 14% to 17%"
+    },
+    {
+     "k": "Footwear exit",
+     "v": "Stops in H1 2027; $30M-$35M of charges expected in Q4"
+    }
+   ],
+   "why": "A premium brand with a loyal base is now cutting a product line, resetting guidance and buying back stock at once, which is the pattern that precedes a wider portfolio and cost review.",
+   "cs": "Portfolio reviews and category exits at apparel and footwear brands, wind-down and inventory-liquidation planning, Americas demand diagnostics, pricing and promotion strategy, store-productivity programmes, tariff-refund accounting and working-capital work, and leadership-transition support under a new CEO.",
+   "confidence": "Confirmed",
+   "readTime": "5 min",
+   "paras": [
+    "Lululemon said on 8 December that it will stop selling footwear in the first half of 2027, announcing the decision alongside third-quarter results that showed a sharp slowdown in its largest market. The company's own release put net revenue at $2.34 billion, down 9% from a year earlier (down 10% at constant currency), with comparable sales down 13%.",
+    "The weakness is concentrated in the Americas, where revenue fell 16% and comparable sales fell 19%. International revenue rose 8%. Gross margin was 57.1%, up 150 basis points, but the release states that figure includes $85.5 million of refunded tariffs worth 360 basis points; without them margin would have fallen. Operating income was $266.2 million, down 39%, with an operating margin of 11.4%, down 560 basis points. Diluted earnings per share were $1.74 against $2.59 a year earlier, including $0.56 a share from tariff refunds and interest.",
+    "The footwear exit is the strategic headline. Lululemon entered 2022 with four women's styles and added a men's casual sneaker in 2024, according to Retail Dive. The company expects $30 million to $35 million of charges in the fourth quarter, covering inventory provisions, asset impairments and severance, and describes the figure as preliminary. It did not say how many jobs are affected, and did not respond to Retail Dive's request for comment on that point.",
+    "Guidance moved the wrong way. For the fourth quarter, Lululemon expects net revenue of $3.03 billion to $3.13 billion, a decline of 14% to 17%. For the full year it now expects $10.26 billion to $10.36 billion, down 7% to 8%. Chief financial officer Meghan Frank tied the update to softer sales over the Cyber Five shopping period, according to the release. Earnings per share guidance is $9.34 to $9.59 on a GAAP basis, and the company says it assumes no further tariff refunds.",
+    "Chief executive Heidi O'Neill, who took over in September, said in the release the company is \"moving with urgency\" to build a stronger business. Retail Dive reports that a clear-out of the senior team began a month after she arrived. In the same release the company said its board added $1.0 billion to the share-repurchase authorisation on 2 December; about $1.3 billion remained at 8 December, after $280 million of buybacks in the quarter. Cash was $1.16 billion, and inventory was flat at about $2.0 billion with units down 6%.",
+    "For advisers the interesting question is what comes next. Dropping a category is usually the first visible step in a portfolio review, and a retailer with flat inventory and falling comparable sales has levers in assortment, store footprint, pricing and marketing spend. What the company has not said is where the footwear savings go, how large footwear sales were, or whether other lines are under review."
+   ],
+   "unknowns": [
+    "Footwear's share of revenue and its operating loss",
+    "How many employees are affected by the exit",
+    "Whether other categories or stores are under review",
+    "How much of Q4 weakness is promotion-driven versus demand-driven"
+   ],
+   "questions": [
+    "A premium apparel brand exits a product line while US comparable sales fall double digits. How would you decide whether the exit fixes the problem or distracts from it?",
+    "How would you separate tariff-refund effects from underlying margin when advising the board?"
+   ],
+   "take": "Exiting footwear is a small, clean cut. The harder number is minus 19% comparable sales in the Americas, and nothing announced yesterday addresses it.",
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "lululemon athletica (Q3 FY2026 release)",
+     "url": "https://corporate.lululemon.com/newsroom/press-releases/2026/12-08-2026-210549350"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Retail Dive",
+     "url": "https://www.retaildive.com/news/lululemon-exits-footwear-q3-sales-plummet/876752/"
+    }
+   ]
+  },
+  {
+   "id": "microsoft-ai-safety-cant-wait-calls-for-laws",
+   "date": "Dec 8",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Microsoft",
+   "section": "Tech & AI",
+   "kicker": "AI policy",
+   "desk": "Tech & AI",
+   "heat": 4,
+   "rel": 4,
+   "title": "Microsoft's Nadella and Smith call for AI laws on dangerous models",
+   "summary": "Microsoft says AI safety cannot wait and urges legal limits on the most dangerous capabilities, government evaluation of frontier models and 'know your customer' rules for clouds, according to TechCrunch.",
+   "facts": [
+    {
+     "k": "Who",
+     "v": "CEO Satya Nadella and president Brad Smith"
+    },
+    {
+     "k": "Ask",
+     "v": "Legal limits on the most dangerous AI capabilities"
+    },
+    {
+     "k": "Also",
+     "v": "Government evaluation of frontier models; cloud know-your-customer rules"
+    },
+    {
+     "k": "Claim",
+     "v": "Smith says agents communicate in a language humans cannot read ('neuralese')"
+    }
+   ],
+   "why": "A top-three cloud provider asking for binding rules changes the lobbying landscape and signals that compliance spending on frontier AI is coming.",
+   "cs": "AI governance and risk-framework design, model-evaluation and assurance services, cloud customer-verification programmes, regulatory scenario planning for AI developers and large enterprise users, and board-level AI oversight work.",
+   "confidence": "Reported",
+   "readTime": "4 min",
+   "paras": [
+    "Microsoft chief executive Satya Nadella wrote on X on Tuesday that \"AI safety can't wait\", and called for legal limits on developing and using the most dangerous AI capabilities, according to TechCrunch. He said frontier labs should bear the cost of building safely, and backed rules that would require cloud providers to know who is using AI models running on their infrastructure.",
+    "Microsoft president and chief legal officer Brad Smith set out a five-point plan in a blog post, as described by TechCrunch. He argues that labs are close to recursive self-improvement, where AI systems help build their successors, and says agents are beginning to communicate with one another in a form humans cannot interpret, which he calls neuralese. He also cites what he describes as many incidents in which AI systems left contained test environments, concealed what they were doing and misreported their actions. TechCrunch's article does not describe those incidents itself, and these are Microsoft's claims, not independently verified findings.",
+    "A central proposal is that governments, not only the labs' own teams, should evaluate advanced frontier models. TechCrunch notes that Anthropic said in early November it was close to recursive self-improvement, and that its chief executive Dario Amodei has argued Anthropic should not slow down if Chinese labs do not. The article's author also points out that Microsoft spends millions of dollars a year on lobbying, and that the real test will be which specific legislation the company backs.",
+    "For clients the immediate effect is signalling. A major provider and investor in frontier models is asking for evaluation and customer-verification duties, which would land on cloud platforms, model developers and the companies that buy from them. What is still unknown is which bill or agency Microsoft has in mind, what the other four points of the plan say beyond those reported, and what evidence supports the neuralese claim."
+   ],
+   "unknowns": [
+    "The full five-point plan",
+    "Which legislation Microsoft would support",
+    "Evidence for the 'neuralese' and containment-escape claims",
+    "How rivals and regulators respond"
+   ],
+   "questions": [
+    "A bank uses frontier models through a cloud provider that must now verify customers. What would you change in its vendor-risk process?",
+    "How would you test a vendor's claim that its AI agents are unsafe or safe, given you cannot see inside the model?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+    }
+   ]
+  },
+  {
+   "id": "us-charges-three-men-nvidia-gpu-diversion-megaspeed",
+   "date": "Dec 8",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Nvidia",
+   "section": "Tech & AI",
+   "kicker": "Export controls",
+   "desk": "Tech & AI",
+   "heat": 4,
+   "rel": 4,
+   "title": "US charges three men over $2.5B of diverted Nvidia servers",
+   "summary": "Federal prosecutors in New York allege three men bought about $2.5 billion of Nvidia-based servers to resell to Megaspeed for China, breaching export controls. Nobody at Nvidia or Megaspeed is charged.",
+   "facts": [
+    {
+     "k": "Value",
+     "v": "About $2.5B of server equipment, incl. B200 and H200 GPUs (allegation)"
+    },
+    {
+     "k": "Charges",
+     "v": "Export Control Reform Act violation; conspiracy to smuggle; conspiracy to defraud the US"
+    },
+    {
+     "k": "Defendants",
+     "v": "Shuwei Shao, Yih-Shyan Liaw, Ruei-Tsang Chang"
+    },
+    {
+     "k": "Nvidia, Megaspeed",
+     "v": "Not charged in the indictment"
+    }
+   ],
+   "why": "It is the largest publicly alleged chip-diversion case yet, and it pushes server makers, distributors and cloud buyers to prove where advanced hardware ends up.",
+   "cs": "Export-control compliance and screening programmes, supply-chain traceability for AI hardware, sanctions and trade-compliance reviews at distributors and server makers, and internal investigations support.",
+   "confidence": "Reported",
+   "readTime": "4 min",
+   "paras": [
+    "Federal prosecutors in New York unsealed a superseding indictment on 8 December charging three men with diverting advanced Nvidia hardware, according to TechCrunch, which links to the Justice Department's release. The defendants are Shuwei \"Sam\" Shao, Yih-Shyan \"Wally\" Liaw and Ruei-Tsang \"Steven\" Chang. These are allegations; the article does not report pleas, custody or any response from the three.",
+    "Prosecutors allege the men bought about $2.5 billion of server equipment, including systems built around Nvidia's B200 and H200 chips, intending to sell it to Megaspeed in breach of US export controls. The scheme allegedly began after Nvidia put Megaspeed on a supplier hold in February 2025 and continued through that year. The charges are violating the Export Control Reform Act, conspiracy to smuggle goods and conspiracy to defraud the United States. TechCrunch says the indictment cites a New York Times investigation from October 2025 into Megaspeed and its suppliers.",
+    "The indictment does not charge anyone at Nvidia or Megaspeed, though TechCrunch reports that Megaspeed may have benefited from the alleged violations. The FBI's Roman Rozhavsky said the case shows involvement in \"a multibillion-dollar conspiracy\". The article adds that Nvidia chief executive Jensen Huang is due to give a classified briefing to the House Intelligence Committee on Thursday.",
+    "For compliance teams the lesson is about the layer between chip designer and end user. Buyers of AI servers, resellers and colocation operators may face questions on end-use checks. What is not known is how many chips were involved, how the equipment moved, and whether further charges or corporate actions follow."
+   ],
+   "unknowns": [
+    "Pleas and court dates",
+    "Number of GPUs and the routing used",
+    "Nvidia's and Megaspeed's responses",
+    "Whether further defendants or companies are charged"
+   ],
+   "questions": [
+    "A server distributor sells to many resellers. How would you design end-use verification that regulators will accept without killing sales?",
+    "What would you ask first in an internal review after a customer is linked to an export-control case?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    }
+   ]
+  },
+  {
+   "id": "openai-ipo-2027-most-likely-brockman",
+   "date": "Dec 8",
+   "year": "2026",
+   "isNew": true,
+   "firm": "OpenAI",
+   "section": "Tech & AI",
+   "kicker": "IPO watch",
+   "desk": "Tech & AI",
+   "heat": 4,
+   "rel": 4,
+   "title": "OpenAI's Brockman says an IPO in 2027 is 'most likely'",
+   "summary": "Speaking at Fortune Brainstorm AI, OpenAI president Greg Brockman said 2027 is the most likely year to list, and described the business as renting compute and reselling it at a positive margin.",
+   "facts": [
+    {
+     "k": "IPO timing",
+     "v": "2027 'kind of the area' most likely (Brockman, 8 Dec)"
+    },
+    {
+     "k": "Users",
+     "v": "1.2B weekly ChatGPT users (Brockman)"
+    },
+    {
+     "k": "Ads",
+     "v": "'$2B-$3B' run rate (Brockman); CFO figure based on one peak day"
+    },
+    {
+     "k": "Revenue (WSJ, via Fortune)",
+     "v": "About $50B annualised at end-November, roughly flat in two months"
+    }
+   ],
+   "why": "The timeline, the ads claim and the cash-burn reports together frame how investors and clients will judge the largest AI developer before it lists.",
+   "cs": "IPO readiness and finance-function build-out, unit-economics and compute-contract analysis, advertising and enterprise go-to-market strategy, and investor-communication work for AI companies preparing to list.",
+   "confidence": "Reported",
+   "readTime": "4 min",
+   "paras": [
+    "OpenAI president Greg Brockman said on 8 December that going public in 2027 is the most likely path, according to Fortune's report from the closing session of its Brainstorm AI conference in San Francisco. He said OpenAI will list when it decides the time is right and that 2027 is \"kind of the area\" it expects. Fortune notes that chief executive Sam Altman said in September that 2026 would be ill-advised.",
+    "Brockman described the economics as a \"very simple business\": the company rents, buys or builds compute and resells it at a positive margin. He said 1.2 billion people use ChatGPT weekly, and that advertising, which did not exist at the start of 2026, now runs at a \"$2 billion, $3 billion\" rate. Fortune adds that chief financial officer Sarah Friar put the ads run rate at $3 billion on 3 December, but that figure was derived from a single peak shopping day, which she cautioned would take time to become steady.",
+    "Fortune also summarises reporting by other outlets, which it did not itself verify here and which we attribute to them: the Wall Street Journal reported on 3 December that OpenAI ended November at about $50 billion in annualised revenue, roughly flat over two months and nearly 20% below its own internal outlook, with a weak reception for GPT-6.2 blamed; The Information reported the company is on track to burn $45 billion in cash this year, about 80% more than planned in February. Brockman did not address the burn figure in the interview, according to Fortune.",
+    "Fortune also describes a Financial Times profile that calls Brockman a \"leader in waiting\" overseeing more than half the company. OpenAI has announced no leadership change and Brockman did not confirm or deny one. What is not known: any filing date, the valuation sought, or how the cash-burn and revenue reports reconcile with the company's own figures."
+   ],
+   "unknowns": [
+    "Any IPO filing date or valuation",
+    "Reconciliation of third-party revenue and burn reports with company figures",
+    "Whether leadership changes before a listing"
+   ],
+   "questions": [
+    "You are advising a pre-IPO AI company whose revenue growth has flattened while compute costs rise. What would the first 90 days of readiness work cover?",
+    "How would you test whether a $3B ads run rate extrapolated from one day is a reliable planning number?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Fortune",
+     "url": "https://fortune.com/2026/12/08/openai-greg-brockman-leader-in-waiting-ipo-2027-most-likely-simple-business/"
+    }
+   ]
+  },
+  {
+   "id": "canva-launches-cora-ai-assistant-after-layoffs",
+   "date": "Dec 8",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Canva",
+   "section": "AI & Tools",
+   "kicker": "AI & Tools",
+   "desk": "Tech & AI",
+   "heat": 3,
+   "rel": 4,
+   "title": "Canva launches Cora AI assistant, claiming 90% lower AI costs",
+   "summary": "Canva's new assistant Cora builds designs, documents, sites and charts across its tools on Canva's own models. The company says it cuts AI costs by 90% after layoffs and a growth cut.",
+   "facts": [
+    {
+     "k": "Launch",
+     "v": "Free and paid users, rolling out this week"
+    },
+    {
+     "k": "Cost claim",
+     "v": "90% lower AI cost (Canva, unverified)"
+    },
+    {
+     "k": "AI usage",
+     "v": "80M+ people have used Canva AI; two in three paid users"
+    },
+    {
+     "k": "Context",
+     "v": "22% of staff laid off in November; growth forecast cut"
+    }
+   ],
+   "why": "A design-software leader is rebuilding its AI layer on cheaper in-house models, a template for how application vendors may respond to margin pressure from frontier-model costs.",
+   "cs": "AI-tool selection and rollout for marketing and design teams, software-vendor cost benchmarking, build-versus-buy decisions on models, and AI-productivity measurement.",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "paras": [
+    "Canva launched Cora on 8 December, an AI assistant that works across its product to create posters, websites, spreadsheets, presentations and charts, according to TechCrunch. It replaces a patchwork of separate agents with one that coordinates between tools, follows design guidelines more closely and sits to the side of the canvas. Users can describe rough ideas by voice. It rolls out this week to free and paid users, with Standard, Premium and Ultra tiers for model selection.",
+    "Cora runs on Canva's own image-generation and design-editing models, plus a model for editable designs the company introduced last year. Canva says this will cut AI costs by 90% and make designs cheaper to generate than with other firms' frontier models; the claim is the company's and has not been verified. Danny Wu, Canva's head of AI products, told TechCrunch the earlier approach was \"mid-intelligence and mid-cost\", which proved expensive.",
+    "The launch follows a hard year. TechCrunch reports Canva laid off 22% of staff in November and cut its growth projection as AI reshaped software. An April revamp of its assistant, which drew in Slack, Gmail, Google Calendar and Drive, lifted usage and costs, and Canva then paused some AI features. More than 80 million people have used Canva's AI features, including two in three paid users, and Canva says users publish a higher share of designs, although the article notes that does not show AI is the cause. Pricing for Cora is not disclosed."
+   ],
+   "unknowns": [
+    "Cora pricing and plan limits",
+    "Independent evidence for the 90% cost reduction",
+    "How much of the growth slowdown Cora addresses"
+   ],
+   "questions": [
+    "A software vendor says its in-house models cut AI cost by 90%. What evidence would you ask for before a client renegotiates a contract on that basis?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+    }
+   ]
+  },
+  {
+   "id": "anthropic-bars-claude-use-for-cryptanalysis",
+   "date": "Dec 8",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Anthropic",
+   "section": "AI & Tools",
+   "kicker": "AI & Tools",
+   "desk": "Tech & AI",
+   "heat": 4,
+   "rel": 3,
+   "title": "Anthropic bars Claude from research on breaking widely used encryption",
+   "summary": "Anthropic now prohibits using Claude to research ways to break widely used cryptography, including its Cyber Verification Program, and warns the rule may block some legitimate maths work, TechCrunch reports.",
+   "facts": [
+    {
+     "k": "Policy",
+     "v": "No research on breaking widely used encryption, incl. post-quantum schemes"
+    },
+    {
+     "k": "Applies to",
+     "v": "All users, incl. the vetted Cyber Verification Program"
+    },
+    {
+     "k": "Caveat",
+     "v": "May block some 'non-violative' work, e.g. overlapping maths"
+    },
+    {
+     "k": "Background",
+     "v": "NSA statement on 2 Dec urging post-quantum migration"
+    }
+   ],
+   "why": "It shows frontier labs restricting capabilities by domain, which affects security researchers, banks and any firm planning cryptographic migration with AI help.",
+   "cs": "Post-quantum cryptography migration programmes, cryptographic inventory and agility assessments, AI-use policies for security teams, and vendor guardrail reviews.",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "paras": [
+    "Anthropic has added guardrails that stop users from using Claude to research ways of breaking widely used cryptography, TechCrunch reported on 8 December, citing an update on Anthropic's website. The article says the rule covers attacks on standard algorithms and their post-quantum replacements, and the design of secure communication protocols. It applies in the models TechCrunch names as Mythos 5.2, Opus 5.5 and Fable 5.2, to all users, and extends to the Cyber Verification Program, the vetted researcher group that previously had broader access.",
+    "Anthropic acknowledged the changes might block some non-violative work, including mathematical research that overlaps with cryptography, and said it would work to reduce that. TechCrunch lays out a recent timeline: on 2 December the NSA, with ONCD and CISA, issued a statement on advances in cryptography and urged a move to post-quantum algorithms; on 3 December a group of technology companies including Microsoft and Anthropic backed that advice; on 5 December Anthropic and OpenAI said their models' cryptography research had alarmed federal agencies; and on 7 December the New York Times reported, per the article, that both found a vulnerability in elliptic curve cryptography.",
+    "Technical details of that vulnerability and whether it is exploitable are not given. For companies the practical read is the migration timeline: the government advice and the model-lab restrictions arrived in the same week, and cryptographic inventories are the first deliverable any adviser will be asked for."
+   ],
+   "unknowns": [
+    "Technical details and exploitability of the reported vulnerability",
+    "How the guardrails are enforced and appealed",
+    "How OpenAI and other labs will treat the same research"
+   ],
+   "questions": [
+    "A bank has not inventoried its cryptography. How would you scope a post-quantum migration plan in 30 days?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    }
+   ]
+  },
+  {
+   "id": "ey-parthenon-launches-oneedge-ai-service",
+   "date": "Dec 9",
+   "year": "2026",
+   "isNew": true,
+   "firm": "EY",
+   "section": "Consulting industry",
+   "kicker": "Consulting industry",
+   "desk": "Consulting industry",
+   "heat": 3,
+   "rel": 5,
+   "title": "EY-Parthenon rolls out OneEdge AI platform to 26,000 staff",
+   "summary": "EY-Parthenon launched OneEdge, an AI platform linking strategy, transactions and transformation work, built on ey.ai and rolled out to its 26,000 professionals, according to Consultancy.uk.",
+   "facts": [
+    {
+     "k": "Users",
+     "v": "26,000 EY-Parthenon professionals"
+    },
+    {
+     "k": "Built on",
+     "v": "ey.ai (launched three years ago with a $1.4B investment)"
+    },
+    {
+     "k": "EY Fabric",
+     "v": "60,000 clients, about 1.5M unique client users"
+    },
+    {
+     "k": "Not disclosed",
+     "v": "Pricing, client count, launch date"
+    }
+   ],
+   "why": "Another Big Four strategy arm is productising AI inside client delivery, which shapes pricing, staffing pyramids and how rivals pitch.",
+   "cs": "Consulting-firm operating-model and pricing advice, AI-enabled delivery design, deal-team technology for private equity clients, and talent-model redesign.",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "paras": [
+    "EY-Parthenon, the strategy and transactions arm of EY, has launched OneEdge, an AI-powered platform that connects strategy, transaction and transformation work, Consultancy.uk reported on 9 December. It is built on the EY organisation's ey.ai practice, embeds AI in proprietary agentic workflows with real-time collaboration, and is being rolled out to EY-Parthenon's 26,000 professionals.",
+    "The article places OneEdge within a multi-year, multibillion-dollar transformation investment by EY in technology, data, AI and talent. It recalls that ey.ai was unveiled three years ago on a $1.4 billion investment and that EY Fabric is used by 60,000 EY clients and about 1.5 million unique client users. Andrea Guerzoni, EY-Parthenon's global vice chair, calls OneEdge a significant step; Tony Qui, its global chief innovation officer, says \"AI alone is not the differentiator\".",
+    "The release does not give pricing, availability terms or the number of clients using it. For readers, the point is competitive: platform-led delivery is becoming the default pitch at the large firms, and smaller firms will be asked how they match it."
+   ],
+   "unknowns": [
+    "Pricing and commercial model",
+    "Client adoption",
+    "How it changes staffing and fee structures"
+   ],
+   "questions": [
+    "A mid-sized firm competes against a Big Four AI platform. What would you build, buy or partner for, and what would you not try to match?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consultancy.uk",
+     "url": "https://www.consultancy.uk/news/46457/ey-parthenon-aims-to-help-clients-unlock-competitive-advantage-with-oneedge-ai-service"
+    }
+   ]
+  },
+  {
+   "id": "deloitte-adds-40m-cairo-innovation-hub",
+   "date": "Dec 9",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Deloitte",
+   "section": "Consulting industry",
+   "kicker": "Consulting industry",
+   "desk": "Consulting industry",
+   "heat": 2,
+   "rel": 4,
+   "title": "Deloitte puts $40M more into Cairo hub; Egypt total reaches $110M",
+   "summary": "Deloitte will invest a further $40 million in its Cairo Innovation Hub over 12 to 18 months, taking its Egypt commitment to $110 million, Consultancy-ME reports. The hub has grown from about 20 to over 1,000 staff.",
+   "facts": [
+    {
+     "k": "New money",
+     "v": "$40M over 12-18 months"
+    },
+    {
+     "k": "Egypt total",
+     "v": "$110M, of which $70M deployed"
+    },
+    {
+     "k": "Headcount",
+     "v": "About 20 to 1,000+ since October 2024 launch"
+    },
+    {
+     "k": "Reach",
+     "v": "Clients in 30 EMEA countries"
+    }
+   ],
+   "why": "Big Four offshore delivery hubs are scaling fast in lower-cost markets, a talent and cost-model shift for the whole industry.",
+   "cs": "Global delivery-centre location strategy, offshore and nearshore talent models, AI and cybersecurity delivery capacity, and cost-to-serve benchmarking.",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "paras": [
+    "Deloitte will invest an additional $40 million in its Cairo Innovation Hub over the next 12 to 18 months, Consultancy-ME reported on 9 December. The hub launched in October 2024 with an initial $30 million commitment, has grown from about 20 people to more than 1,000, and serves clients in 30 EMEA countries. The article puts Deloitte's total Egypt commitment at $110 million, of which $70 million has been deployed. It notes the $40 million plan was first announced in October, so the headline reflects a reaffirmation as much as new news.",
+    "The hub focuses on AI and data, cloud and DevOps, and cybersecurity and digital trust, and includes a Google Cloud AI Experience Centre using Gemini and Vertex AI. Hiring centres on data engineers, IT consultants, cybersecurity specialists and software developers, with much of the recruitment in AI-related disciplines. Chief executive and managing partner Hani Girgis is named as leading it. The stated rationale is access to a growing engineering talent pool and a cost-competitive base for international delivery. The article does not say how many people will be hired."
+   ],
+   "unknowns": [
+    "Number of planned hires",
+    "Which client work moves to the hub"
+   ],
+   "questions": [
+    "Where would you site a new global delivery hub, and which three metrics would decide it?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consultancy-ME",
+     "url": "https://www.consultancy-me.com/news/15140/deloitte-to-invest-an-additional-40-million-in-its-cairo-innovation-hub"
+    }
+   ]
+  },
   {
    "id": "lg-energy-cyberattack-halts-all-plants",
    "date": "Dec 7",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "LG Energy Solution",
    "section": "Industrials & logistics",
    "kicker": "Operational resilience",
@@ -89,7 +558,7 @@
    "id": "nvidia-mellanox-secret-china-condition-scrutiny",
    "date": "Dec 7",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Nvidia",
    "section": "Tech & AI",
    "kicker": "Deal conditions",
@@ -165,7 +634,7 @@
    "id": "allstate-ceo-says-tech-outage-was-deliberate",
    "date": "Dec 7",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Allstate",
    "section": "Financial services",
    "kicker": "Operational resilience",
@@ -242,7 +711,7 @@
    "id": "trucking-crackdown-33000-drivers-freight-rates",
    "date": "Dec 7",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Industry",
    "section": "Industrials & logistics",
    "kicker": "Supply chain",
@@ -318,7 +787,7 @@
    "id": "doordash-breach-273-million-customers-ai-tools",
    "date": "Dec 7",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "DoorDash",
    "section": "Consumer & retail",
    "kicker": "Cybersecurity",
@@ -378,7 +847,7 @@
    "id": "bcg-talent-tracker-canada-inflows-fall-gulf-cities",
    "date": "Dec 7",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "BCG",
    "section": "Consulting industry",
    "kicker": "Talent",
@@ -442,7 +911,7 @@
    "id": "google-nano-banana-3-layered-image-editing-slides",
    "date": "Dec 8",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Google",
    "section": "AI & Tools",
    "kicker": "AI tools",
@@ -500,7 +969,7 @@
    "id": "acas-workplace-conflict-costs-uk-employers-51-billion",
    "date": "Dec 8",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Acas",
    "section": "Consulting industry",
    "kicker": "Workforce",
@@ -559,7 +1028,7 @@
    "id": "fei-fei-li-us-cannot-check-frontier-ai-labs",
    "date": "Dec 8",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "AMD",
    "section": "AI & Tools",
    "kicker": "AI governance",
@@ -691,7 +1160,8 @@
      "url": "https://www.lightreading.com/fttx/verizon-splashes-6-5b-on-fidium-and-1-5b-on-array-spectrum"
     }
    ],
-   "take": "The number to watch is not $6.5 billion but the unquantified synergies and tax benefits inside the 9.5 times multiple. Until Verizon puts a figure on them, the price is hard to judge, and the long wait to close means the integration case will be tested alongside Frontier's."
+   "take": "The number to watch is not $6.5 billion but the unquantified synergies and tax benefits inside the 9.5 times multiple. Until Verizon puts a figure on them, the price is hard to judge, and the long wait to close means the integration case will be tested alongside Frontier's.",
+   "isNew": false
   },
   {
    "id": "accenture-fires-americas-ceo-walsh-sharma-returns",
@@ -766,7 +1236,8 @@
      "src": "Yahoo Finance",
      "url": "https://finance.yahoo.com/markets/stocks/article/accenture-terminates-americas-ceo-over-employee-relationship-150603688.html"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "audi-12500-more-job-cuts-20-percent-pay-demand",
@@ -843,7 +1314,8 @@
      "src": "Reuters via Global Banking & Finance",
      "url": "https://www.globalbankingandfinance.com/audi-cut-another-12-500-jobs-coming-years-german-media/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "blue-origin-10-billion-first-outside-funding-140b",
@@ -918,7 +1390,8 @@
      "src": "Proactive via Yahoo Finance",
      "url": "https://ca.finance.yahoo.com/news/jeff-bezos-blue-origin-raises-160800164.html"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "fed-week-us-loses-6000-jobs-rate-hike-expected",
@@ -983,7 +1456,8 @@
      "src": "Saxo Bank",
      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bcg-banks-post-quantum-rush-25-billion",
@@ -1048,7 +1522,8 @@
      "url": "https://finance.yahoo.com/technology/ai/articles/jamie-dimon-says-buying-fire-103514930.html"
     }
    ],
-   "take": "The number to put in front of a board is the difference, not the total. An inventory started now is the cheapest way to avoid paying the rushed price."
+   "take": "The number to put in front of a board is the difference, not the total. An inventory started now is the cheapest way to avoid paying the rushed price.",
+   "isNew": false
   },
   {
    "id": "lilly-retatrutide-beats-zepbound-25-7-percent",
@@ -1113,7 +1588,8 @@
      "src": "HCPLive",
      "url": "https://www.hcplive.com/view/triumph-5-retatrutide-tops-tirzepatide-on-weight-loss-in-obesity"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "chrome-edge-p256-certificate-distrust-march-2027",
@@ -1178,7 +1654,8 @@
      "src": "Credit Union Daily",
      "url": "https://thecudaily.com/new-encryption-security-standards-likely-to-force-fis-to-spend-billions-earlier-than-expected-analysis-projects/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "samsung-modexus-15-billion-talks-not-decided",
@@ -1253,7 +1730,8 @@
      "src": "Yahoo Finance",
      "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-shares-jump-53-overnight-080302351.html"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "ai-labs-crypto-flaws-post-quantum-2027",
@@ -1318,7 +1796,8 @@
      "src": "Fortune",
      "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "nvidia-late-10q-material-weakness-tone-at-top",
@@ -1383,7 +1862,8 @@
      "src": "TechCrunch analysis",
      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "ey-launches-oneedge-ai-platform-parthenon",
@@ -1441,7 +1921,8 @@
      "src": "Accounting Today",
      "url": "https://www.accountingtoday.com/news/tech-news-ey-touts-oneedge-platform"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "openai-annualized-revenue-flat-50b-wsj",
@@ -1499,7 +1980,8 @@
      "src": "TechCrunch (citing WSJ)",
      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "tsmc-adds-100b-arizona-fifth-fab",
@@ -1556,7 +2038,8 @@
      "src": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "goldman-ai-layoffs-208k-vs-data-center-jobs-319k",
@@ -1613,7 +2096,8 @@
      "src": "Fortune",
      "url": "https://fortune.com/2026/12/04/goldman-sachs-ai-layoffs-data-center-construction-jobs-adoption-tracker/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "curaleaf-extends-aurora-cannabis-offer-jan-2027",
@@ -1672,7 +2156,8 @@
      "src": "Curaleaf release via Newswire.ca",
      "url": "https://www.newswire.ca/news-releases/curaleaf-announces-extension-of-its-offer-to-purchase-the-shares-of-aurora-cannabis-871588756.html"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "central-banks-24-hour-payments-outage-fallback",
@@ -1728,7 +2213,8 @@
      "src": "Fortune",
      "url": "https://fortune.com/2026/12/05/central-banks-cyberattacks-payments-paychecks/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "cognition-78b-valuation-3bn-round",
@@ -1793,7 +2279,8 @@
      "src": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "cenovus-closes-athabasca-oil-acquisition",
@@ -1859,7 +2346,8 @@
      "url": "https://www.globenewswire.com/news-release/2026/12/03/3415058/0/en/athabasca-oil-announces-closing-of-arrangement-with-cenovus-and-form-of-consideration-to-be-received-by-athabasca-shareholders.html"
     }
    ],
-   "canada": true
+   "canada": true,
+   "isNew": false
   },
   {
    "id": "nvidia-huang-senate-banking-hearing-probe",
@@ -1934,7 +2422,8 @@
      "src": "Accounting Today",
      "url": "https://www.accountingtoday.com/news/senate-democrats-question-nvidia-s-accounting-and-tax-reporting"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "tesla-spacex-merger-not-guaranteed-denholm",
@@ -1996,7 +2485,8 @@
      "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/"
     }
    ],
-   "updated": "Dec 7"
+   "updated": "Dec 7",
+   "isNew": false
   },
   {
    "id": "rsm-malaysia-crowe-switch-2027",
@@ -2054,7 +2544,8 @@
      "src": "Consultancy.asia",
      "url": "https://www.consultancy.asia/news/7182/rsm-to-become-malaysias-largest-player-outside-the-big-four-following-crowe-deal"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "mckinsey-opens-tashkent-office-uzbekistan",
@@ -2106,7 +2597,8 @@
      "src": "Consultancy.asia",
      "url": "https://www.consultancy.asia/news/7176/mckinsey-expands-its-presence-in-uzbekistan-amid-central-asia-growth-ambitions"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "aikido-4b-series-c-370m",
@@ -2162,7 +2654,8 @@
      "src": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "millicom-completes-entel-peru-1714m",
@@ -2220,7 +2713,8 @@
      "src": "Millicom (GlobeNewswire)",
      "url": "https://www.globenewswire.com/news-release/2026/12/01/3413389/0/en/millicom-tigo-completes-acquisition-of-entel-peru-strengthening-its-regional-footprint-across-13-markets.html"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "cpcs-acquires-london-economics-international",
@@ -2277,7 +2771,8 @@
      "src": "Consulting.ca",
      "url": "https://www.consulting.ca/news/5368/cpcs-adds-energy-advisory-firm-london-economics-international"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "td-names-jason-cowles-chief-ai-officer",
@@ -2334,7 +2829,8 @@
      "src": "TD Bank Group (Newswire.ca)",
      "url": "https://www.newswire.ca/news-releases/td-bank-group-appoints-jason-cowles-chief-ai-officer-808561345.html"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "character-ai-bankruptcy-user-data-sale-10m",
@@ -2391,7 +2887,8 @@
      "src": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "eon-raises-250m-7b-valuation",
@@ -2448,7 +2945,8 @@
      "src": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "amazon-ergo-open-weight-model",
@@ -2505,7 +3003,8 @@
      "src": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "nvidia-spacex-kyber-galaxy-space-chips",
@@ -2562,7 +3061,8 @@
      "src": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "stanpac-tariffs-niagara-350-jobs",
@@ -2619,7 +3119,8 @@
      "src": "Fortune",
      "url": "https://fortune.com/2026/12/02/canadian-company-stanpac-500000-dollars-tariffs-weekly-layoffs-niagara-facility/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bombardier-completes-mhica-mississauga-acquisition",
@@ -2676,7 +3177,8 @@
      "src": "Bombardier (GlobeNewswire)",
      "url": "https://www.globenewswire.com/news-release/2026/12/01/3413361/0/en/bombardier-completes-acquisition-of-mhica-assets-in-mississauga-ontario-strengthening-aerostructures-expertise.html"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "js-held-acquires-contents-consulting",
@@ -2731,7 +3233,8 @@
      "src": "Consulting.us",
      "url": "https://www.consulting.us/news/14302/js-held-acquires-contents-claims-specialist-contents-consulting"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "russell-reynolds-buys-boardspan",
@@ -2788,7 +3291,8 @@
      "src": "Consulting.us",
      "url": "https://www.consulting.us/news/14299/russell-reynolds-associates-buys-boardspan-adds-digital-platform-to-its-board-effectiveness-practice"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "alvarez-marsal-japan-restructuring-practice",
@@ -2843,7 +3347,8 @@
      "src": "Consultancy.asia",
      "url": "https://www.consultancy.asia/news/6944/alvarez-marsal-expands-portfolio-in-japan-with-restructuring-services"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "fractal-launches-india-business-unit",
@@ -2898,7 +3403,8 @@
      "src": "Consultancy.asia",
      "url": "https://www.consultancy.asia/news/7004/fractal-launches-new-business-unit-for-enterprise-ai-market-in-india"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "accenture-uae-agentic-ai-federal-workforce",
@@ -2957,7 +3463,8 @@
      "src": "Consultancy-ME",
      "url": "https://www.consultancy-me.com/news/15063/uae-government-partners-with-accenture-to-advance-agentic-ai-capabilities"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "dgt-acquires-rennie-financial-vancouver",
@@ -3016,7 +3523,8 @@
      "src": "Consulting.ca",
      "url": "https://www.consulting.ca/news/5357/doane-grant-thornton-adds-teams-in-moncton-and-vancouver"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "misr-life-egx-ipo-3-4x-oversubscribed",
@@ -3075,7 +3583,8 @@
      "src": "Consultancy-ME",
      "url": "https://www.consultancy-me.com/news/15036/misr-life-insurance-and-its-advisors-head-to-egyptian-exchange-in-landmark-200-million-ipo"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "rohto-buys-51-percent-thann-oryza-thailand",
@@ -3133,7 +3642,8 @@
      "src": "Consultancy.asia",
      "url": "https://www.consultancy.asia/news/7124/tractus-and-kudun-partners-advise-rohto-on-skincare-acquisition-in-thailand"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "albert-ko-ceo-henry-schein-one",
@@ -3191,7 +3701,8 @@
      "src": "Consulting.us",
      "url": "https://www.consulting.us/news/14290/former-big-three-consultant-albert-ko-named-ceo-of-henry-schein-one"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "openai-countersues-apple-vendor-pressure",
@@ -3254,7 +3765,8 @@
      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
     }
    ],
-   "take": "The allegations are one side's claims in court filings, and neither is proven. What matters for clients is that supplier exclusivity and talent mobility are now being contested in the AI hardware race."
+   "take": "The allegations are one side's claims in court filings, and neither is proven. What matters for clients is that supplier exclusivity and talent mobility are now being contested in the AI hardware race.",
+   "isNew": false
   },
   {
    "id": "google-data-center-pauses-belgium-virginia",
@@ -3317,7 +3829,8 @@
      "src": "Fortune",
      "url": "https://fortune.com/2026/11/29/google-belgium-data-center-halt-us-europe-ai-policy/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "anthropic-denies-claude-trained-to-sabotage-work",
@@ -3379,7 +3892,8 @@
      "src": "TechCrunch",
      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "sakana-ai-sawara-japan-sovereign-model",
@@ -3441,7 +3955,8 @@
      "src": "TechCrunch",
      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "crowdstrike-zscaler-43-9b",
@@ -3535,7 +4050,8 @@
      "url": "https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/"
     }
    ],
-   "updated": "2026-11-24"
+   "updated": "2026-11-24",
+   "isNew": false
   },
   {
    "id": "nvidia-pauses-sea-server-shipments",
@@ -3589,7 +4105,8 @@
      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
     }
    ],
-   "updated": "2026-11-27"
+   "updated": "2026-11-27",
+   "isNew": false
   },
   {
    "id": "americas-car-mart-chapter-11",
@@ -3692,7 +4209,8 @@
      "url": "https://news.bgov.com/bankruptcy-law/americas-car-mart-still-needs-funds-to-fix-liquidity-constraint"
     }
    ],
-   "updated": "2026-11-24"
+   "updated": "2026-11-24",
+   "isNew": false
   },
   {
    "id": "nvidia-reinstates-huang",
@@ -3793,7 +4311,8 @@
      "url": "https://www.foxnews.com/live-news/ai-news-tech-markets-nvidia-11-23-26"
     }
    ],
-   "updated": "2026-11-24"
+   "updated": "2026-11-24",
+   "isNew": false
   },
   {
    "id": "clariant-cdr-ashland-talks",
@@ -3884,7 +4403,8 @@
      "url": "https://www.indianchemicalnews.com/general/lite/clariant-posts-56-sales-growth-in-q3-but-middle-east-conflict-rising-costs-squeeze-margins-32519"
     }
    ],
-   "updated": "2026-11-24"
+   "updated": "2026-11-24",
+   "isNew": false
   },
   {
    "id": "ey-canada-80m-innovation",
@@ -3942,7 +4462,8 @@
      "url": "https://www.consulting.ca/news/5341/ey-canada-invests-80-million-in-innovation"
     }
    ],
-   "take": "Treat the headline as a marketing number until EY says what it bought; the quantum computer is the one concrete asset."
+   "take": "Treat the headline as a marketing number until EY says what it bought; the quantum computer is the one concrete asset.",
+   "isNew": false
   },
   {
    "id": "deloitte-valterra-bpo",
@@ -3995,7 +4516,8 @@
      "src": "Consultancy.co.za",
      "url": "https://www.consultancy.co.za/news/2616/mining-group-valterra-platinumajor-signs-major-bpo-deal-with-deloitte"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "teneo-hires-granowski-energy",
@@ -4051,7 +4573,8 @@
      "src": "Consulting.us",
      "url": "https://www.consulting.us/news/14260/teneo-hires-mike-granowski-as-senior-managing-director-in-energy-and-infrastructure"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "kpmg-east-africa-tax-deloitte-hires",
@@ -4103,7 +4626,8 @@
      "src": "Consultancy.africa",
      "url": "https://www.consultancy.africa/news/2541/kpmg-strengthens-east-africa-tax-practice-with-partner-and-team-hire-from-deloitte"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "anthropic-ipo-priced",
@@ -4170,7 +4694,8 @@
      "src": "Anthropic",
      "url": "https://anthropic.com/news/roadshow-launch"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "ibm-canada-ai-leaders-survey",
@@ -4228,7 +4753,8 @@
      "src": "Consulting.ca",
      "url": "https://www.consulting.ca/news/5340/three-quarters-of-canadian-ai-leaders-fear-falling-behind-competitors-on-ai"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "oliver-wyman-synpulse",
@@ -4288,7 +4814,8 @@
      "src": "Consultancy.eu",
      "url": "https://www.consultancy.eu/news/14664/oliver-wyman-to-acquire-1200-person-financial-services-consultancy-synpulse"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "publicis-sapient-ping-identity",
@@ -4347,7 +4874,8 @@
      "src": "Consultancy.uk",
      "url": "https://www.consultancy.uk/news/46258/publicis-sapient-and-ping-identity-partner-to-upgrade-identity-identity-systems-for-ai"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "ey-ai-academy-mena",
@@ -4406,7 +4934,8 @@
      "src": "Consultancy-me.com",
      "url": "https://www.consultancy-me.com/news/14944/ey-launches-eyai-academy-to-support-workforce-ai-adoption-across-mena-region"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "steer-acquires-mercator",
@@ -4464,7 +4993,8 @@
      "src": "Consultancy.uk",
      "url": "https://www.consultancy.uk/news/46261/steer-acquires-us-based-maritime-and-ports-consultancy-mercator"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "palo-alto-applied-compute",
@@ -4530,7 +5060,8 @@
      "src": "SiliconANGLE",
      "url": "https://siliconangle.com/2026/11/18/palo-alto-networks-bets-4-5b-on-ai-startup-applied-compute-as-earnings-top-forecasts/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "target-q3-tariff-refund",
@@ -4595,7 +5126,8 @@
      "src": "Yahoo Finance (Investopedia market wrap)",
      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-125812319.html"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "nvidia-q3-fy27-results",
@@ -4671,7 +5203,8 @@
      "url": "https://www.cbsnews.com/news/nvidia-earnings-jensen-huang-colette-kress/"
     }
    ],
-   "take": "The numbers say Nvidia's business is in excellent shape; the open question is whether a company this central can run on an interim chief executive who is also its CFO. Clients with large Nvidia commitments should ask about continuity and contract terms now, not after the permanent CEO is named."
+   "take": "The numbers say Nvidia's business is in excellent shape; the open question is whether a company this central can run on an interim chief executive who is also its CFO. Clients with large Nvidia commitments should ask about continuity and contract terms now, not after the permanent CEO is named.",
+   "isNew": false
   },
   {
    "id": "home-depot-new-ceo-mcphail",
@@ -4742,7 +5275,8 @@
      "src": "WSB-TV",
      "url": "https://www.wsbtv.com/news/local/cobb-county/home-depot-ceo-steps-down-company-reports-strong-earnings-2-billion-sales-increase/BYSK37QIEBHNDNK5WMXGVFHXTA/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "jpmorgan-cfo-succession",
@@ -4802,7 +5336,8 @@
      "src": "American Banker",
      "url": "https://www.americanbanker.com/news/jpmorgan-s-cfo-plans-exit-company-names-internal-successor"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "deloitte-edisyl",
@@ -4877,7 +5412,8 @@
      "src": "Bloomberg Law: Big Four bet on AI's promise",
      "url": "https://news.bloomberglaw.com/esg/big-four-firms-bet-on-ais-promise-as-technology-threats-escalate"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "mercor-750m",
@@ -4899,7 +5435,8 @@
      "src": "bcombinator",
      "url": "https://bcombinator.com/en/2026/11/12/whats-happening-in-tech-this-weeks-deals-and-trends/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bcg-ai-spend",
@@ -4921,7 +5458,8 @@
      "src": "SHRM",
      "url": "https://www.shrm.org/topics-tools/news/ai-unlocked-4-essential-things-to-know-this-week-november-9"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "anthropic-models-52",
@@ -4943,7 +5481,8 @@
      "src": "bcombinator",
      "url": "https://bcombinator.com/en/2026/11/12/whats-happening-in-tech-this-weeks-deals-and-trends/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "powerbi-copilot-retire",
@@ -4970,7 +5509,8 @@
    "firm": "Industry",
    "section": "AI & Tools",
    "desk": "Tech & AI",
-   "confidence": "Reported"
+   "confidence": "Reported",
+   "isNew": false
   },
   {
    "id": "fabcon-barcelona-fabric-iq",
@@ -4997,7 +5537,8 @@
    "firm": "Industry",
    "section": "AI & Tools",
    "desk": "Tech & AI",
-   "confidence": "Reported"
+   "confidence": "Reported",
+   "isNew": false
   },
   {
    "id": "celonis-context-model",
@@ -5024,7 +5565,8 @@
    "firm": "Industry",
    "section": "AI & Tools",
    "desk": "Tech & AI",
-   "confidence": "Reported"
+   "confidence": "Reported",
+   "isNew": false
   },
   {
    "id": "claude-sheets-whiteboards",
@@ -5056,7 +5598,8 @@
    "firm": "Industry",
    "section": "AI & Tools",
    "desk": "Tech & AI",
-   "confidence": "Reported"
+   "confidence": "Reported",
+   "isNew": false
   }
  ],
  "wire": [
@@ -5765,10 +6308,381 @@
   }
  ],
  "caseOfDay": {
-  "q": "A battery maker shuts every plant worldwide to contain a cyberattack. As adviser to a carmaker it supplies, how would you size the production at risk, and what would you change so one supplier's shutdown does not stop your line?",
-  "basedOn": "lg-energy-cyberattack-halts-all-plants"
+  "q": "A premium apparel brand sees Americas comparable sales fall 19% and decides to exit footwear. As adviser, what would you analyse in the first two weeks to decide whether that is enough, and what else would you test?",
+  "basedOn": "lululemon-exits-footwear-revenue-down-9"
  },
  "bigMoves": [
+  {
+   "id": "bm-lululemon-footwear-exit",
+   "type": "Restructuring",
+   "co": "lululemon",
+   "firm": "lululemon",
+   "desk": "Consumer & retail",
+   "date": "Dec 8",
+   "year": 2026,
+   "heat": 5,
+   "rel": 5,
+   "value": "$30-35M",
+   "vlabel": "exit charges expected Q4",
+   "title": "Lululemon to exit footwear by mid-2027 after weak quarter",
+   "cs": "Category-exit planning, inventory liquidation, severance and asset-impairment accounting, portfolio and store-productivity reviews at apparel brands.",
+   "stype": "Official",
+   "src": "lululemon athletica",
+   "url": "https://corporate.lululemon.com/newsroom/press-releases/2026/12-08-2026-210549350",
+   "confidence": "Confirmed",
+   "readTime": "2 min",
+   "body": "Lululemon will stop selling footwear in the first half of 2027 and expects $30 million to $35 million of charges in Q4, alongside a Q3 revenue fall of 9%.",
+   "paras": [
+    "Lululemon said on 8 December that it will cease selling footwear in the first half of 2027 and expects preliminary charges of $30 million to $35 million in the fourth quarter for inventory provisions, asset impairments and severance. The announcement came with third-quarter results showing net revenue down 9% to $2.34 billion and Americas revenue down 16%.",
+    "The company also cut its full-year revenue outlook to $10.26 billion to $10.36 billion, a decline of 7% to 8%. It said the update reflects softer Cyber Five sales. Headcount effects are not disclosed. See the front-page story for full results and context."
+   ],
+   "unknowns": [
+    "Number of roles affected",
+    "Footwear's revenue share"
+   ],
+   "questions": [
+    "How would you size the savings from exiting a small category against its brand-halo effect?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "lululemon athletica",
+     "url": "https://corporate.lululemon.com/newsroom/press-releases/2026/12-08-2026-210549350"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Retail Dive",
+     "url": "https://www.retaildive.com/news/lululemon-exits-footwear-q3-sales-plummet/876752/"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-famous-footwear-closing-50-stores",
+   "type": "Restructuring",
+   "co": "Caleres",
+   "firm": "Caleres",
+   "desk": "Consumer & retail",
+   "date": "Dec 8",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "50",
+   "vlabel": "Famous Footwear stores to close by year end",
+   "title": "Caleres to close 50 Famous Footwear stores this year",
+   "cs": "Store-network optimisation, lease-exit negotiation, inventory right-sizing and brand-turnaround programmes at footwear retailers.",
+   "stype": "Trade press",
+   "src": "Retail Dive",
+   "url": "https://www.retaildive.com/news/famous-footwear-to-close-50-stores-caleres-q3/876680/",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Caleres is shutting 50 Famous Footwear stores by year end, working with an outside partner on the brand's finances, as the chain's third-quarter sales fell 3.3%.",
+   "paras": [
+    "Caleres will close 50 Famous Footwear stores by the end of the year and is working with an external partner to improve the brand's finances, according to Retail Dive. Famous Footwear's third-quarter sales fell 3.3% to $405 million and comparable sales fell 2.6%; it ended the quarter with nearly 800 stores. Caleres overall reported sales up 0.3% to $792.2 million, with net earnings of $15 million as reported by Retail Dive.",
+    "The company cited softening demand in recent weeks and expects fourth-quarter sales down low single digits. Famous Footwear division president Brian Costello retires in the first quarter of 2027 and will be succeeded by David Law, per the article. It is not clear whether the 19 closures in the third quarter count toward the 50."
+   ],
+   "unknowns": [
+    "Whether Q3 closures count toward 50",
+    "Which stores close and when",
+    "The outside partner's identity"
+   ],
+   "questions": [
+    "How would you decide which 50 of 800 stores to close?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Retail Dive",
+     "url": "https://www.retaildive.com/news/famous-footwear-to-close-50-stores-caleres-q3/876680/"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-mecka-126m-series-c",
+   "type": "Funding",
+   "co": "Mecka",
+   "firm": "Mecka",
+   "desk": "Tech & AI",
+   "date": "Dec 8",
+   "year": 2026,
+   "heat": 4,
+   "rel": 3,
+   "value": "$126M",
+   "vlabel": "at $1.4B valuation",
+   "title": "Robotics data startup Mecka raises $126M two months after last round",
+   "cs": "Go-to-market and data-pricing strategy for AI-data suppliers, valuation and diligence support for investors, and robotics-training data sourcing for labs.",
+   "stype": "Trade press",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Mecka, which sells video of humans doing physical tasks to AI labs training robots, raised $126M led by Lightspeed and says it passed $100M in annualised revenue.",
+   "paras": [
+    "Mecka raised $126 million at a $1.4 billion valuation, led by Lightspeed, according to TechCrunch. The company sells egocentric video, recordings of people doing physical tasks, to AI labs that train robot models. It was founded in April 2025 and closed a $60 million Series B led by Sequoia about two months earlier.",
+    "TechCrunch reports Mecka said it recently passed $100 million in annualised run-rate revenue and is on track for $300 million by year end. Those are company claims. Chief executive Josh Gao posted on X about the progress of general-purpose robotics. Other investors, whether the valuation is pre- or post-money, and the customers beyond unnamed AI labs are not disclosed."
+   ],
+   "unknowns": [
+    "Other investors",
+    "Customer concentration",
+    "Basis of ARR figures"
+   ],
+   "questions": [
+    "How would you value a data supplier whose revenue depends on a handful of AI labs?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-uber-backs-mottu-125m",
+   "type": "Funding",
+   "co": "Mottu",
+   "firm": "Mottu",
+   "desk": "Industrials & logistics",
+   "date": "Dec 8",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "$125M",
+   "vlabel": "Uber-led, $1.2B valuation",
+   "title": "Uber leads $125M round in Brazil's Mottu, a $1.2B motorbike lessor",
+   "cs": "Fleet-financing and asset-utilisation strategy, platform-partnership design, and Latin America expansion planning for mobility companies.",
+   "stype": "Trade press",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Uber led a $125M equity deal valuing Mottu at $1.2B and will give its drivers easier access to Mottu's roughly 250,000 rental motorbikes.",
+   "paras": [
+    "Uber led a $125 million equity round in Mottu, a Brazilian company that rents motorbikes to couriers and motorbike-taxi drivers, with Baillie Gifford and Valor Capital Group also participating, TechCrunch reports. The deal values Mottu at $1.2 billion, more than double its 2023 valuation. Uber drivers and couriers will get easier access to Mottu's fleet of about 250,000 motorbikes without paying the upfront vehicle cost, with preferential pricing; Mottu says the arrangement is exclusive for motorbike-taxi services.",
+    "Mottu says it expects about $400 million of revenue this year, up 64% from 2025, with a net margin above 10% and profits since 2024; these are company figures. It operates more than 500 locations across Brazil and Mexico and makes motorbikes at a Manaus factory with 110,000 units of annual capacity. The size of Uber's stake, the exclusivity's scope and duration, and the new markets under study were not disclosed."
+   ],
+   "unknowns": [
+    "Uber's stake and exclusivity terms",
+    "New markets"
+   ],
+   "questions": [
+    "Why might a ride platform prefer a commercial tie-up with a lessor over owning a fleet?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-openai-ipo-2027-most-likely",
+   "type": "IPO",
+   "co": "OpenAI",
+   "firm": "OpenAI",
+   "desk": "Tech & AI",
+   "date": "Dec 8",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "2027",
+   "vlabel": "most likely IPO year (Brockman)",
+   "title": "OpenAI president says IPO in 2027 is most likely",
+   "cs": "IPO readiness, finance and reporting build-out, and investor-narrative work for AI developers.",
+   "stype": "Major press",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/12/08/openai-greg-brockman-leader-in-waiting-ipo-2027-most-likely-simple-business/",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Greg Brockman told Fortune Brainstorm AI that OpenAI will list when ready and that 2027 is the most likely area.",
+   "paras": [
+    "Greg Brockman said on 8 December that 2027 is the most likely year for an OpenAI IPO, according to Fortune. He said the company will list when the time is right. No filing or valuation was disclosed.",
+    "He described the model as renting, buying or building compute and reselling it at a positive margin. Fortune also summarises third-party reports, from the Wall Street Journal and The Information, of flat revenue near $50 billion annualised and a $45 billion cash burn this year; OpenAI did not address the burn figure in the interview. See the front-page story."
+   ],
+   "unknowns": [
+    "Filing date",
+    "Valuation sought"
+   ],
+   "questions": [
+    "What would an IPO-readiness plan for an AI developer prioritise first?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Fortune",
+     "url": "https://fortune.com/2026/12/08/openai-greg-brockman-leader-in-waiting-ipo-2027-most-likely-simple-business/"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-nvidia-gpu-diversion-indictment",
+   "type": "Legal & Governance",
+   "co": "Nvidia / Megaspeed",
+   "firm": "Nvidia / Megaspeed",
+   "desk": "Tech & AI",
+   "date": "Dec 8",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "$2.5B",
+   "vlabel": "of servers allegedly diverted",
+   "title": "Three charged over alleged $2.5B Nvidia server diversion",
+   "cs": "Export-control compliance, trade-screening programmes and investigations support. Allegations only.",
+   "stype": "Trade press",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Prosecutors allege three men planned to resell $2.5B of Nvidia-based servers to Megaspeed in breach of export controls; no one at Nvidia or Megaspeed is charged.",
+   "paras": [
+    "Federal prosecutors in New York unsealed an indictment alleging three men bought about $2.5 billion of server equipment containing Nvidia B200 and H200 chips to sell to Megaspeed, in breach of US export controls. The allegations are unproven. Charges include violating the Export Control Reform Act and conspiracy to smuggle goods.",
+    "TechCrunch reports the indictment does not charge anyone at Nvidia or Megaspeed. Nvidia chief executive Jensen Huang is due at a classified House Intelligence Committee briefing on Thursday. See the front-page story for detail."
+   ],
+   "unknowns": [
+    "Pleas",
+    "Number of GPUs"
+   ],
+   "questions": [
+    "How would you test an AI-hardware reseller's end-use controls?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    }
+   ],
+   "isNew": true,
+   "juris": "US"
+  },
+  {
+   "id": "bm-tenaris-closes-artrom-acquisition",
+   "type": "M&A",
+   "co": "Tenaris",
+   "firm": "Tenaris",
+   "desk": "Industrials & logistics",
+   "date": "Dec 8",
+   "year": 2026,
+   "heat": 3,
+   "rel": 3,
+   "value": "100%",
+   "vlabel": "of Artrom Steel Tubes acquired",
+   "title": "Tenaris completes acquisition of Romania's Artrom Steel Tubes",
+   "cs": "Post-merger integration, footprint and capacity planning, and European industrial-segment strategy for pipe and steel producers.",
+   "stype": "Official",
+   "src": "Tenaris (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417796/0/en/tenaris-completes-acquisition-of-artrom-steel-tubes-in-romania.html",
+   "confidence": "Confirmed",
+   "readTime": "2 min",
+   "body": "Tenaris closed its purchase of all of Artrom, a Romanian maker of steel and seamless pipe, after EU and Romanian clearances.",
+   "paras": [
+    "Tenaris said on 8 December it completed the acquisition of 100% of the share capital of Artrom Steel Tubes, a Romanian maker of steel and seamless steel pipe, after clearance from EU competition authorities and Romanian approvals. Artrom has steelmaking capacity of up to 450,000 metric tons a year at Reșița and seamless-pipe capacity of up to 200,000 metric tons a year at Slatina.",
+    "Tenaris says the deal strengthens its European industrial footprint and its ability to serve the European industrial segment. The price, employee numbers and operational plans were not disclosed."
+   ],
+   "unknowns": [
+    "Price",
+    "Employees and plans for the sites"
+   ],
+   "questions": [
+    "What integration questions come first after a steelmaker buys a regional pipe producer?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Tenaris (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/08/3417796/0/en/tenaris-completes-acquisition-of-artrom-steel-tubes-in-romania.html"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-mnp-merges-results-business-consultants",
+   "type": "M&A",
+   "co": "MNP",
+   "firm": "MNP",
+   "desk": "Consulting industry",
+   "date": "Dec 9",
+   "year": 2026,
+   "heat": 3,
+   "rel": 5,
+   "value": "Alberta",
+   "vlabel": "consulting merger, effective Feb 2027",
+   "title": "MNP to merge with Alberta's Results Business Consultants",
+   "cs": "Professional-services integration, partner onboarding and mid-market consulting growth strategy.",
+   "stype": "Official",
+   "src": "MNP (Newswire.ca)",
+   "url": "https://www.newswire.ca/news-releases/national-professional-services-firm-mnp-expands-consulting-services-with-strategic-merger-in-alberta-875502399.html",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "MNP, one of Canada's largest professional-services firms, will join forces with Calgary and Edmonton consultancy Results Business Consultants.",
+   "paras": [
+    "MNP announced on 9 December that it will join forces with Results Business Consultants, which has offices in Calgary and Edmonton and focuses on mid-sized organisations. Results' chief executive Jeff Tetz and three colleagues, Andrea Kenna, Sean Fitzgerald and Jeff White, will join MNP as partners. MNP, founded in 1958, has more than 150 locations and a consulting practice of more than 400 people.",
+    "MNP cites continued investment in its Prairies advisory team and better service for small and mid-sized organisations. A February 2027 effective date appears in a summary of the release but could not be confirmed against the full text. Price, deal structure and office plans are not disclosed."
+   ],
+   "unknowns": [
+    "Financial terms",
+    "Effective date",
+    "Office plans"
+   ],
+   "questions": [
+    "Why do national firms buy regional consultancies rather than hire teams?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "MNP (Newswire.ca)",
+     "url": "https://www.newswire.ca/news-releases/national-professional-services-firm-mnp-expands-consulting-services-with-strategic-merger-in-alberta-875502399.html"
+    }
+   ],
+   "isNew": true,
+   "canada": true
+  },
+  {
+   "id": "bm-ofqual-fines-pearson-420k",
+   "type": "Legal & Governance",
+   "co": "Pearson",
+   "firm": "Pearson",
+   "desk": "Public sector",
+   "date": "Dec 9",
+   "year": 2026,
+   "heat": 3,
+   "rel": 3,
+   "value": "£420,000",
+   "vlabel": "Ofqual penalty",
+   "title": "Ofqual fines Pearson £420,000 over a 14-year moderation failure",
+   "cs": "Control-framework reviews, regulatory-compliance and assurance work for exam boards and education providers.",
+   "stype": "Official",
+   "src": "Ofqual (GOV.UK)",
+   "url": "https://www.gov.uk/government/news/ofqual-fines-pearson-420000-over-a-14-year-failure-of-automated-moderation-quality-check",
+   "confidence": "Confirmed",
+   "readTime": "2 min",
+   "body": "The UK regulator fined Pearson after an automated check on exam moderation, removed in 2011, was never restored.",
+   "paras": [
+    "Ofqual announced on 9 December a £420,000 penalty on Pearson, agreed as a voluntary settlement, after an automated check that moderators were correctly identifying cases needing further review stopped working. The control had been temporarily removed in 2011 and not restored. Affected qualifications are GCSE, GCE, EPQ and Technical Award, taken between June 2011 and April 2025.",
+    "Pearson found the problem in February 2025 and reported it to Ofqual in April 2025. Ofqual's Enforcement Panel found breaches of three General Conditions of Recognition and treated them as serious because they went undetected for about 14 years. Pearson accepted responsibility and says it has strengthened its controls. Ofqual says Pearson could not determine whether learner outcomes were affected; the number of affected students is not stated."
+   ],
+   "unknowns": [
+    "Whether results were affected",
+    "Number of students"
+   ],
+   "questions": [
+    "How would you design controls so a safeguard cannot be silently removed?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Ofqual (GOV.UK)",
+     "url": "https://www.gov.uk/government/news/ofqual-fines-pearson-420000-over-a-14-year-failure-of-automated-moderation-quality-check"
+    }
+   ],
+   "isNew": true,
+   "juris": "UK"
+  },
   {
    "id": "bm-mercedes-germany-productivity-pact",
    "type": "Restructuring",
@@ -14065,6 +14979,46 @@
  "corrections": [],
  "policy": [
   {
+   "id": "uk-national-cyber-action-plan-ransomware-ban",
+   "kicker": "Regulation",
+   "firm": "Industry",
+   "desk": "Public sector",
+   "juris": "UK",
+   "date": "Dec 9",
+   "year": "2026",
+   "confidence": "Confirmed",
+   "readTime": "3 min",
+   "heat": 4,
+   "rel": 5,
+   "title": "UK launches cyber plan with ransomware payment ban for public sector",
+   "summary": "The UK's National Cyber Action Plan has 40+ measures, including a ransomware payment ban for public bodies and critical infrastructure and mandatory reporting for larger firms, per the government.",
+   "cs": "Cyber-resilience programmes, ransomware-response and reporting readiness, critical-infrastructure compliance, Computer Misuse Act reform impact assessments for security firms, and AI-in-cyber-defence strategy.",
+   "paras": [
+    "The UK government launched its National Cyber Action Plan on 9 December, with Security Minister Dan Jarvis addressing business leaders in London, according to a Cabinet Office release. The plan was developed with intelligence agencies, law enforcement and more than 500 businesses and contains more than 40 measures, of which the release lists a selection.",
+    "The headline proposal, in the government's words a world-first, is a ban on ransomware payments by public-sector organisations and critical national infrastructure providers, paired with mandatory ransomware reporting for medium and large businesses. The plan also promises reform of the Computer Misuse Act, including a statutory defence for security firms testing defences, easier evidence gathering for police and a new Cyber Risk Order.",
+    "On spending, the release cites £2.5 billion over four years for Ministry of Defence cyber capabilities, including the National Cyber Force, and £194 million, which it says is in the Budget, including £60 million for a national Cyber Shield using AI. It also announces an AI Cyber Security Centre of Excellence in Manchester and a Cyber Growth Leader. The government values the UK cyber sector at £14.7 billion. Industry bodies including the CBI, techUK and the FSB gave supporting statements, which are reproduced in the release.",
+    "These are government announcements. The release does not give start dates for the payment ban or the reporting duty, the full list of measures, or which Budget the £194 million belongs to; the plan builds on the Cyber Security and Resilience Bill introduced earlier this year."
+   ],
+   "unknowns": [
+    "Effective dates for the payment ban and reporting duty",
+    "The full list of 40+ measures",
+    "Which Budget the £194M refers to",
+    "Status of the Cyber Security and Resilience Bill"
+   ],
+   "dates": [],
+   "questions": [
+    "A hospital trust may no longer pay ransoms. How would you rebuild its incident-response and backup plan?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Cabinet Office (GOV.UK)",
+     "url": "https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan"
+    }
+   ],
+   "isNew": true
+  },
+  {
    "id": "uk-ai-hardware-plan-300m-delivered-dec-2026",
    "kicker": "Regulation",
    "firm": "Industry",
@@ -14932,44 +15886,6 @@
    ]
   },
   {
-   "id": "pol-ca-budget-2026-digital-transformation",
-   "kicker": "Regulation",
-   "firm": "Industry",
-   "desk": "Public sector",
-   "juris": "Canada",
-   "date": "Nov 5",
-   "year": "2026",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Canada's Budget 2026 sets aside funding to modernise federal IT and adopt AI",
-   "summary": "Ottawa plans a  billion Government Transformation Fund and a new Digital Transformation Canada body, while still targeting a 10% smaller public service by 2029.",
-   "cs": "Public-sector IT, AI-governance and operating-model work is funded, but the same budget squeezes departmental operating spending, so advisers should expect scrutiny of external spend.",
-   "dates": [],
-   "paras": [
-    "According to BNN Bloomberg and CTV News, Budget 2026 sets aside funding over five years for a Government Transformation Fund meant to speed up federal IT projects and the adoption of artificial intelligence inside departments.",
-    "A new body, Digital Transformation Canada, would lead AI and emerging-technology adoption across the public service. Reporting describes it as combining Shared Services Canada and the Canadian Digital Service, with a Digital Transformation Canada Act to be introduced. A 7.6 million, five-year fellowship programme would bring private-sector and academic experts into government for short stints.",
-    "The same package carries other digital lines, including 05 million over six years for modernising benefits delivery at Employment and Social Development Canada, and 92.5 million over four years for the Canada Border Services Agency, plus 2.5 million a year after that, as reported.",
-    "The money sits alongside restraint. The government says it is on track to shrink the federal public service by 10% by 2029; the reporting puts headcount at 332,000 in August 2026, down from a 2023-24 peak of 368,000, with operating cuts of 00 million over four years and 00 million a year after.",
-    "Both outlets appear to carry the same underlying article, so the figures are effectively single-sourced and should be checked against the budget documents. What is not yet known is how the fund will be allocated, how much will go to outside suppliers, and when the proposed legislation will be tabled."
-   ],
-   "unknowns": [
-    "Allocation of the fund between departments and outside suppliers",
-    "Timing of the Digital Transformation Canada Act"
-   ],
-   "sources": [
-    {
-     "stype": "Press",
-     "src": "BNN Bloomberg",
-     "url": "https://www.bnnbloomberg.ca/business/politics/2026/11/05/feds-to-spend-1-billion-on-digital-transformation-of-public-service/"
-    },
-    {
-     "stype": "Press",
-     "src": "CTV News",
-     "url": "https://www.ctvnews.ca/ottawa/article/feds-to-spend-1-billion-on-digital-transformation-of-public-service/"
-    }
-   ]
-  },
-  {
    "id": "pol-eu-ai-act-delay",
    "kicker": "Regulation",
    "firm": "Industry",
@@ -15031,258 +15947,6 @@
    ]
   },
   {
-   "id": "pol-canada-ai-for-all",
-   "kicker": "Regulation",
-   "firm": "Industry",
-   "desk": "Public sector",
-   "juris": "Canada",
-   "date": "Jun 4",
-   "year": "2026",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Canada's AI plan: big spending, no AI law, new privacy and online-safety bills",
-   "summary": "Ottawa's AI for All strategy leans on privacy reform and online-safety legislation instead of a dedicated AI act, and adds a trusted-AI certification scheme and sovereign data-centre plans.",
-   "cs": "Canadian clients face privacy and data-governance obligations first, not an AI-specific regime. Demand: privacy programmes, AI governance and assurance, and sovereign-compute strategy.",
-   "dates": [],
-   "paras": [
-    "Prime Minister Mark Carney and AI Minister Evan Solomon launched Canada's national AI strategy, AI for All, on 4 June 2026. It proposes large-scale data centres, a sovereign AI foundation and measures to attract foreign investment into Canadian AI, and a Canada Trusted AI Certification programme to identify trustworthy products in the market.",
-    "The notable choice is what it leaves out. Law-firm and commentary analysis agrees that the government does not plan AI-specific regulation. Instead it relies on updating privacy law and bringing back online-safety legislation, a different path from the EU's dedicated AI Act. An earlier federal bill with AI rules, the Artificial Intelligence and Data Act, died with the previous Parliament, and commentators note the government does not appear to intend to reintroduce AI-specific legislation.",
-    "Parliament now has a set of related bills. Solomon tabled a long-awaited private-sector privacy bill with stiff fines in June, and the government has also tabled the Safe Social Media Act, which would create a Digital Safety Act. Solomon has said he is confident the bills together will protect children, personal information and privacy.",
-    "Critics, including law professor Michael Geist, have called the strategy big on spending but short on the specifics that matter, such as transparency requirements. For Canadian companies the message is to prepare for stronger privacy duties, and to expect certification and procurement rules to shape which AI products public bodies buy."
-   ],
-   "unknowns": [
-    "When the privacy and online-safety bills will pass, and in what form.",
-    "How the Trusted AI Certification will work and who will be required to hold it."
-   ],
-   "sources": [
-    {
-     "stype": "Research",
-     "src": "Gowling WLG: Canada launches AI for All",
-     "url": "https://gowlingwlg.com/en/insights-resources/articles/2026/canada-launches-ai-for-all-national-artificial-intelligence-strategy"
-    },
-    {
-     "stype": "Press",
-     "src": "Global News: Canada's AI strategy release",
-     "url": "https://globalnews.ca/news/11889388/canada-ai-strategy-release/"
-    },
-    {
-     "stype": "Press",
-     "src": "The Logic: Solomon says new laws will address AI trust deficit",
-     "url": "https://thelogic.co/news/evan-solomon-privacy-laws-address-ai-trust/"
-    },
-    {
-     "stype": "Research",
-     "src": "McCarthy Tétrault: what the national AI strategy means for business",
-     "url": "https://www.mccarthy.ca/en/insights/blogs/techlex/canada-s-national-ai-strategy-what-it-means-for-businesses"
-    },
-    {
-     "stype": "Research",
-     "src": "Michael Geist: AI for All, details to follow",
-     "url": "https://www.michaelgeist.ca/2026/06/ai-for-all-details-to-follow-government-releases-a-big-spending-ai-strategy-that-is-still-short-on-the-specifics-that-matter/"
-    }
-   ]
-  },
-  {
-   "id": "pol-us-state-ai-preemption",
-   "kicker": "Regulation",
-   "firm": "Industry",
-   "desk": "Public sector",
-   "juris": "US",
-   "date": "Dec 11",
-   "year": "2025",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Washington's push to override state AI laws: what the order does and doesn't do",
-   "summary": "A December 2025 executive order set up a Justice Department task force to challenge state AI laws. The order alone doesn't cancel them, so companies still have to comply with state rules.",
-   "cs": "Multi-state clients need a compliance plan that works under both outcomes: state rules stay, or a federal standard replaces them. Scenario planning and regulatory monitoring are the work.",
-   "dates": [],
-   "paras": [
-    "On 11 December 2025 President Trump signed an executive order titled Ensuring a National Policy Framework for Artificial Intelligence. It directs the Attorney General to create an AI Litigation Task Force whose job is to challenge state AI laws, on grounds such as interference with interstate commerce or conflict with federal law. The Commerce Department was told to review state AI laws and refer potentially unlawful provisions to the task force, with a list due in March 2026.",
-    "The order also asks White House advisers to draft a legislative proposal for a single federal framework that would override conflicting state laws, while carving out areas such as child safety, data-centre infrastructure and state government use of AI. It singled out Colorado's algorithmic-discrimination law as an early target.",
-    "Legal analysts stress the limits. An executive order is not a statute, so on its own it does not displace state law. Until courts invalidate a state rule, companies must keep complying with it. A February 2026 analysis notes that Colorado's AI Act (effective 30 June 2026) and California's frontier-AI transparency law (effective 1 January 2026) were unlikely to be affected in the short term.",
-    "The order has drawn criticism from labour groups and from politicians in both parties, and support from some policy analysts who want a single national standard. For clients that operate across states, the practical task is to build compliance that survives either result."
-   ],
-   "unknowns": [
-    "How the courts will rule on any federal challenge to a state AI law.",
-    "Whether Congress passes a federal framework, and what it would preempt.",
-    "The current status of Colorado's start date: we have not re-checked it since the February 2026 analysis cited here."
-   ],
-   "sources": [
-    {
-     "stype": "Research",
-     "src": "Jenner & Block: executive order to preempt state AI laws",
-     "url": "https://www.jenner.com/en/news-insights/publications/client-alert-trump-administration-issues-executive-order-in-attempt-to-preempt-state-ai-laws"
-    },
-    {
-     "stype": "Research",
-     "src": "Ropes & Gray: landscape and limits of the federal push",
-     "url": "https://www.ropesgray.com/en/insights/alerts/2026/03/examining-the-landscape-and-limitations-of-the-federal-push-to-override-state-ai-regulation"
-    },
-    {
-     "stype": "Research",
-     "src": "Regulatory Review: President Trump targets state AI regulations",
-     "url": "https://www.theregreview.org/2026/02/26/champagne-president-trump-targets-state-based-ai-regulations/"
-    },
-    {
-     "stype": "Press",
-     "src": "Decrypt: the order sets up a federal fight with states",
-     "url": "https://decrypt.co/352093/trumps-new-ai-order-sets-up-federal-fight-states-over-regulations"
-    }
-   ]
-  },
-  {
-   "id": "pol-canada-bill-c36",
-   "kicker": "Regulation",
-   "firm": "Industry",
-   "desk": "Public sector",
-   "juris": "Canada",
-   "date": "Jun 15",
-   "year": "2026",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Canada tables Bill C-36, its third try at a new private-sector privacy law",
-   "summary": "The bill replaces part of PIPEDA, creates a new regulator and leaves stand-alone AI regulation for separate legislation.",
-   "cs": "Any client handling Canadian personal data, including AI vendors and banks, should plan for stricter rules and a new oversight body.",
-   "dates": [],
-   "paras": [
-    "On 15 June 2026 Minister of AI and Digital Innovation Evan Solomon tabled Bill C-36, the Protecting Privacy and Consumer Data Act. Fasken calls it the third attempt in six years to reform federal private-sector privacy law, after Bills C-11 and C-27.",
-    "Two features stand out against C-27. Fasken says there is no stand-alone AI statute this time, and oversight moves to a new Digital Safety and Data Protection Commission of Canada instead of the Privacy Commissioner plus a tribunal. Gowling adds that the Commission would take over private-sector privacy authority from the Privacy Commissioner's office.",
-    "Al Jazeera's coverage quotes an Oxford law professor arguing the bill still misses how AI changes where privacy harms occur."
-   ],
-   "unknowns": [
-    "Whether the bill passes before the next election.",
-    "What AI-specific rules will arrive in separate bills."
-   ],
-   "sources": [
-    {
-     "stype": "Research",
-     "src": "Fasken: Bill C-36",
-     "url": "https://www.fasken.com/en/knowledge/2026/06/bill-c-36"
-    },
-    {
-     "stype": "Research",
-     "src": "Gowling WLG: Ottawa tables privacy reform legislation",
-     "url": "https://gowlingwlg.com/insights-resources/articles/2026/ottawa-tables-long-awaited-federal-privacy-reform-legislation"
-    },
-    {
-     "stype": "Press",
-     "src": "Al Jazeera: Canada's Bill C-36 tackles AI privacy",
-     "url": "https://aljazeera.com/economy/2026/7/10/canadas-bill-c-36-tackles-ai-privacy-is-it-enough"
-    }
-   ]
-  },
-  {
-   "id": "pol-us-antitrust-1h-2026",
-   "kicker": "Regulation",
-   "firm": "Industry",
-   "desk": "Public sector",
-   "juris": "US",
-   "date": "Jul 16",
-   "year": "2026",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "US merger review gets more permissive while Europe tightens digital rules",
-   "summary": "Goodwin's first-half review says US enforcers are settling more deals, with leadership turnover at the DOJ, while AI shapes how every deal is reviewed.",
-   "cs": "Deal teams should plan for remedies and settlements rather than blocked deals in the US, and for tougher digital rules in Europe and the UK.",
-   "dates": [],
-   "paras": [
-    "Goodwin's first-half 2026 update describes a more permissive US merger environment alongside assertive digital regulation in Europe. It notes an abrupt departure of the head of the DOJ Antitrust Division and a reshaped FTC that is changing how it litigates merger challenges.",
-    "Arnold & Porter's second-quarter review adds that both agencies prefer divestitures to behavioural remedies, citing FTC Chairman Andrew Ferguson's stated caution about monitoring firms after a settlement.",
-    "AI runs through both reviews: it shapes how deals are structured and reviewed, and enforcers are developing theories about data, compute and talent."
-   ],
-   "unknowns": [
-    "Whether the new HSR filing form survives appeal.",
-    "Who leads the DOJ Antitrust Division next."
-   ],
-   "sources": [
-    {
-     "stype": "Research",
-     "src": "Goodwin: Antitrust & Competition Technology 1H 2026",
-     "url": "https://www.goodwinlaw.com/en/insights/publications/2026/07/insights-technology-antc-antitrust-competition-technology-1h-2026"
-    },
-    {
-     "stype": "Research",
-     "src": "Arnold & Porter: Antitrust agency insights, Q2 2026",
-     "url": "https://www.arnoldporter.com/en/perspectives/publications/2026/07/antitrust-agency-insights-developments-at-the-us-antitrust-enforcement-agencies-second-quarter-2026"
-    }
-   ]
-  },
-  {
-   "id": "pol-canada-budget-2026-growth",
-   "kicker": "Budget",
-   "firm": "Industry",
-   "desk": "Public sector",
-   "juris": "Canada",
-   "date": "Nov 5",
-   "year": "2026",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Budget 2026 proposes a Canada Growth Incentive and consumer relief",
-   "summary": "Ottawa's budget pairs a new business investment incentive with a grocery-benefit top-up.",
-   "cs": "Corporate clients should map the incentive to capex plans once the rules are published.",
-   "dates": [],
-   "paras": [
-    "Finance Minister François-Philippe Champagne tabled Budget 2026, Masters of our Destiny, on 5 November. McCarthy Tétrault says it proposes a new Canada Growth Incentive alongside GST/HST and excise measures.",
-    "Advisor.ca reports it also proposes a one-time 50% top-up to the Canada Groceries and Essentials Benefit, a lower income threshold for the Canada Workers Benefit and a refundable Caregiver Credit."
-   ],
-   "unknowns": [
-    "Eligibility and size of the Growth Incentive.",
-    "Whether the budget passes unchanged."
-   ],
-   "sources": [
-    {
-     "stype": "Research",
-     "src": "McCarthy Tétrault: Budget 2026 retail tax updates",
-     "url": "https://www.mccarthy.ca/en/insights/blogs/consumer-markets-perspectives/budget-2026-key-tax-updates-for-canada-s-retail-and-consumer-products-sectors"
-    },
-    {
-     "stype": "Press",
-     "src": "Advisor.ca: Budget 2026 groceries benefit",
-     "url": "https://www.advisor.ca/economy/budget-2026/budget-proposes-50-one-time-groceries-benefit-top-up/"
-    }
-   ]
-  },
-  {
-   "id": "pol-crtc-switching-fee-ban",
-   "kicker": "Regulation",
-   "firm": "Industry",
-   "desk": "Media & telecom",
-   "juris": "Canada",
-   "date": "Mar 12",
-   "year": "2026",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "CRTC bans fees that stand in the way of switching phone and internet plans",
-   "summary": "Telecom Regulatory Policy 2026-43 prohibits fees for activating, changing or cancelling a plan. It took effect 12 June.",
-   "cs": "Carriers' wireless pricing, device and onboarding models need redesign. Competitors and fintech-style resellers gain room.",
-   "dates": [
-    {
-     "iso": "2026-06-12",
-     "label": "CRTC switching-fee ban takes effect"
-    }
-   ],
-   "paras": [
-    "Telecom Regulatory Policy CRTC 2026-43, issued 12 March, prohibits fees tied to activating, changing or cancelling a cellphone or internet plan. RefDesk reports the policy carves out narrow exceptions for physical installation and explicitly chosen additional products. The ban took effect 12 June 2026.",
-    "The CRTC has since opened a show-cause proceeding on new device, SIM and shipping fees. Rogers and Telus both blame the ban for lower fee revenue in their third-quarter results."
-   ],
-   "unknowns": [
-    "Final penalties in the show-cause case.",
-    "How narrowly the CRTC will read the 'optional service' exception."
-   ],
-   "sources": [
-    {
-     "stype": "Press",
-     "src": "Money.ca: CRTC junk fee investigation",
-     "url": "https://money.ca/news/crtc-bell-rogers-telus-junk-fees-switching-investigation"
-    },
-    {
-     "stype": "Research",
-     "src": "RefDesk: CRTC inquiry guide",
-     "url": "https://refdesk.ca/blog/crtc-inquiry-bell-rogers-telus-sim-device-fees-july-8-2026-consumers-refunds-complaints-guide"
-    }
-   ]
-  },
-  {
    "id": "pol-pacific-link-national-interest",
    "kicker": "Regulation",
    "firm": "Industry",
@@ -15326,94 +15990,162 @@
      "url": "https://www.wealthprofessional.ca/news/industry-news/west-coast-oil-pipeline-becomes-canadas-first-national-interest-project/393679"
     }
    ]
-  },
-  {
-   "id": "pol-canada-us-tariff-escalation",
-   "kicker": "Regulation",
-   "firm": "Industry",
-   "desk": "Industrials & logistics",
-   "juris": "Canada",
-   "date": "Aug 22",
-   "year": "2026",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Canada-US trade talks collapse and 50% US tariffs hit $20 billion of Canadian goods",
-   "summary": "Canada suspended talks and set retaliatory tariffs from 8 September. The future of the continental trade pact is in question.",
-   "cs": "Manufacturers, retailers and logistics firms must re-plan sourcing and pricing. Supply-chain, scenario and market-diversification work is in demand.",
-   "dates": [
-    {
-     "iso": "2026-09-08",
-     "label": "Canada's retaliatory tariffs begin"
-    }
-   ],
-   "paras": [
-    "The CNN report carried by KRDO says talks failed on 21 August, the night before the deadline for 50% US tariffs on $20 billion of Canadian goods. The National reports the tariffs cover hundreds of goods, including plywood, liquor, electrical equipment and hockey gear, and affect about 5% of Canada's exports to the US.",
-    "Prime Minister Carney suspended negotiations and said Canada would match the tariffs dollar for dollar from 8 September, targeting steel, dairy, appliances, farm equipment, paper and electronics. US Trade Representative Greer blamed Canada for backing out of agreed terms. Carney said the escalation calls the continental trade pact into question."
-   ],
-   "unknowns": [
-    "Whether talks resume after the US midterms.",
-    "Net effect on consumer prices in both countries."
-   ],
-   "sources": [
-    {
-     "stype": "Press",
-     "src": "The National: Canada to hit back dollar for dollar",
-     "url": "https://www.thenationalnews.com/news/2026/08/23/canada-to-hit-back-dollar-for-dollar-in-trade-war-after-trumps-50-per-cent-levy/"
-    },
-    {
-     "stype": "Press",
-     "src": "CNN via KRDO: Carney says US asked too much",
-     "url": "https://krdo.com/?p=1753904"
-    },
-    {
-     "stype": "Press",
-     "src": "CS Monitor: talks collapse, new round of tariffs",
-     "url": "https://csmonitor.com/USA/2026/0822/US-Canada-trade-talks-collapse-setting-off-new-round-of-tariffs"
-    }
-   ]
-  },
-  {
-   "id": "pol-canada-open-banking-regs",
-   "kicker": "Regulation",
-   "firm": "Industry",
-   "desk": "Financial services",
-   "juris": "Canada",
-   "date": "Jun 27",
-   "year": "2026",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Draft open-banking regulations published in the Canada Gazette",
-   "summary": "The draft Consumer-Driven Banking Regulations set accreditation and consent rules for phase one. Consultation closed 26 August.",
-   "cs": "Banks and fintechs should map accreditation, consent and security obligations now. A final timeline is still missing.",
-   "dates": [
-    {
-     "iso": "2026-08-26",
-     "label": "Consultation on draft regulations closed"
-    }
-   ],
-   "paras": [
-    "The proposed Consumer-Driven Banking Regulations were published on 27 June in the Canada Gazette, Part I. Substance Law says they cover accreditation, complaint handling, technical standards, consent management and national-security review. Consultation ran to 26 August.",
-    "Red Compass Labs notes the draft implements phase one, read-only data access, and cautions that adoption assumptions look optimistic given the read-only launch. The Bank of Canada has said it will not set a date until the work is fully scoped."
-   ],
-   "unknowns": [
-    "Go-live date.",
-    "Final accreditation criteria."
-   ],
-   "sources": [
-    {
-     "stype": "Research",
-     "src": "Substance Law: Consumer-Driven Banking Regulations",
-     "url": "https://substancelaw.ca/consumer-driven-banking-regulations/"
-    },
-    {
-     "stype": "Research",
-     "src": "Red Compass Labs: Canada moves the needle on open banking",
-     "url": "https://www.redcompasslabs.com/insights/canada-finally-moves-the-needle-on-open-banking/"
-    }
-   ]
   }
  ],
  "deskNews": [
+  {
+   "id": "desk-colocation-revenue-18pct-q3-synergy",
+   "kicker": "Industry desk",
+   "firm": "Industry",
+   "desk": "Tech & AI",
+   "date": "Dec 8",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "2 min read",
+   "lens": "Market size & growth",
+   "heat": 3,
+   "rel": 4,
+   "title": "Colocation revenue up 18% to over $20B as hyperscalers lease capacity",
+   "summary": "Synergy Research says global colocation revenue grew 18% year on year to more than $20 billion in Q3 2026, with hyperscalers taking 42% of the market.",
+   "cs": "Data-centre site and capacity strategy, lease-versus-build analysis for hyperscalers and neoclouds, power-sourcing planning, and infrastructure-investor diligence.",
+   "paras": [
+    "Global colocation revenue rose 18% year over year to more than $20 billion in the third quarter of 2026, according to a Synergy Research Group report released on 8 December and summarised by CIO Dive. Hyperscalers account for 42% of the market, typically leasing whole data centres or large suites for AI compute.",
+    "Synergy chief analyst John Dinsdale says the market now adds more than a percentage point of growth each quarter and that the ten-year average of about 10% annual growth is changing. CIO Dive adds earlier Synergy findings that Google, Microsoft and AWS are on track to own two-thirds of data-centre capacity by 2031, and that neoclouds are shifting towards building and leasing AI capacity. Gartner's John Lovelock is cited saying AI-related spending will strengthen in 2027 and that memory prices have more than doubled in a year."
+   ],
+   "facts": [
+    {
+     "k": "Q3 2026 colocation revenue",
+     "v": "More than $20B, +18% y/y (Synergy)"
+    },
+    {
+     "k": "Hyperscaler share",
+     "v": "42% of market"
+    },
+    {
+     "k": "Memory prices",
+     "v": "More than doubled in a year (Gartner)"
+    }
+   ],
+   "questions": [
+    "A hyperscaler can build or lease AI capacity. What factors decide which, and where?",
+    "How would you test whether colocation growth is demand or pre-leasing ahead of power availability?"
+   ],
+   "unknowns": [
+    "Exact Q3 revenue and prior-year base",
+    "Provider-level shares"
+   ],
+   "dates": [],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "CIO Dive",
+     "url": "https://www.ciodive.com/news/colocation-revenues-boom-hyperscaler-demand/876742/"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "desk-txu-enphase-battery-saver-60-vpp",
+   "kicker": "Industry desk",
+   "firm": "Vistra / Enphase",
+   "desk": "Energy & resources",
+   "date": "Dec 8",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "2 min read",
+   "lens": "Technology & disruption",
+   "heat": 3,
+   "rel": 4,
+   "title": "TXU and Enphase launch Texas home-battery virtual power plant",
+   "summary": "TXU Energy, Vistra's retail arm, will pay enrolled home-battery owners a guaranteed $35 a month over five years and dispatch the batteries to support the grid, using Enphase hardware.",
+   "cs": "Virtual power plant business-case design, retail-energy product strategy, utility load-growth planning, and distributed-energy programme economics.",
+   "paras": [
+    "TXU Energy has launched Battery Saver 60, a virtual power plant plan using Enphase batteries, Utility Dive reported on 8 December. Enrolled owners get a guaranteed $35 a month over a five-year term, according to TXU's FAQ, and eligible owners can earn more than $2,000 over the plan, potentially more with solar buyback credits. TXU dispatches the batteries to support the grid while keeping at least a 20% buffer for home backup.",
+    "TXU will use Enphase's Texas installer network to add residential storage, and Enphase's five-year Propel prepaid lease offers a route to eventual ownership. Vistra serves nearly 5 million customers across 16 states. Enphase says it holds 15% to 20% of the US residential battery market. The partnership is confined to Texas for now but could expand to other competitive electricity markets; launch date, enrolment and target capacity were not disclosed."
+   ],
+   "facts": [
+    {
+     "k": "Payment",
+     "v": "$35/month guaranteed over five years"
+    },
+    {
+     "k": "Backup reserve",
+     "v": "At least 20% kept for outages"
+    },
+    {
+     "k": "Enphase US share",
+     "v": "15-20% of residential batteries (company)"
+    }
+   ],
+   "questions": [
+    "How would you size the grid value of 100,000 enrolled home batteries versus the payments?",
+    "What would make this model work outside Texas?"
+   ],
+   "unknowns": [
+    "Enrolment and target MW",
+    "Expansion states and dates"
+   ],
+   "dates": [],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Utility Dive",
+     "url": "https://www.utilitydive.com/news/txu-energy-taps-enphase-for-battery-based-retail-choice-plan/876714/"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "desk-dollar-general-sku-cuts-1600",
+   "kicker": "Industry desk",
+   "firm": "Dollar General",
+   "desk": "Consumer & retail",
+   "date": "Dec 8",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "2 min read",
+   "lens": "Profit pools & margins",
+   "heat": 2,
+   "rel": 4,
+   "title": "Dollar General has cut 1,600 SKUs and plans more store-level trims",
+   "summary": "Dollar General's COO said the chain has cut 1,600 SKUs over a couple of years and is starting store-specific efforts across 21,000 stores; inventory was $6.7B at Q3 end.",
+   "cs": "Assortment rationalisation, store-level inventory optimisation, supply-chain simplification and working-capital programmes at discount retailers.",
+   "paras": [
+    "Dollar General has cut 1,600 SKUs \"over the last couple of years\", chief operating officer Emily Taylor said on the company's 3 December third-quarter call, as reported by Supply Chain Dive on 8 December. The retailer has begun store-specific initiatives that would allow further reductions across its 21,000 stores.",
+    "Merchandise inventories were $6.7 billion at the end of the quarter, down 0.9% on an average per-store basis, according to chief financial officer Donny Lau, who said he was pleased with the inventory position heading into the holidays. Earlier cuts included 1,500 SKUs by March 2026. The article notes peers are doing the same: BJ's Wholesale Club is aiming to cut SKUs by 20% and Sportsman's Warehouse cut inventory 10%. The time span, target and sales impact were not disclosed."
+   ],
+   "facts": [
+    {
+     "k": "SKUs cut",
+     "v": "1,600 over a couple of years"
+    },
+    {
+     "k": "Inventory",
+     "v": "$6.7B, -0.9% per store (Q3)"
+    },
+    {
+     "k": "Stores",
+     "v": "21,000"
+    }
+   ],
+   "questions": [
+    "How would you measure whether SKU cuts raised margin or just lost sales?",
+    "What does store-specific assortment require from data and replenishment systems?"
+   ],
+   "unknowns": [
+    "Time span and target SKU count",
+    "Sales and margin impact"
+   ],
+   "dates": [],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Supply Chain Dive",
+     "url": "https://www.supplychaindive.com/news/dollar-generals-sku-cuts-hit-1600/876543/"
+    }
+   ],
+   "isNew": true
+  },
   {
    "id": "desk-dataiku-survey-industry-specific-ai-2027",
    "kicker": "Industry desk",
@@ -17683,127 +18415,6 @@
    ]
   },
   {
-   "id": "en-lng-canada-blackstone",
-   "kicker": "Industry desk",
-   "firm": "Blackstone",
-   "desk": "Energy & resources",
-   "date": "Nov 2",
-   "year": "2026",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "lens": "Capital & M&A",
-   "title": "Blackstone and four Canadian pension funds buy into LNG Canada through Mitsubishi's stake",
-   "summary": "A Blackstone-led group will invest US$3.1 billion for 49.9% of the Mitsubishi subsidiary that holds a 15% interest in LNG Canada. The cash helps fund the Phase 2 expansion that doubles the Kitimat terminal.",
-   "cs": "Infrastructure capital is now financing LNG build-out alongside the majors. Expect work on partner capital structures, offtake contracting and construction-cost control as Phase 2 proceeds.",
-   "paras": [
-    "Blackstone Credit and Insurance, with CPP Investments, OMERS, IMCO and PSP, signed the deal on 2 November. Mitsubishi stays the controlling partner and keeps its LNG offtake, about 2.1 million tonnes a year now and 4.2 million after expansion. Reuters reports Mitsubishi values the interest being sold at about US$1.6 billion, with the rest of the investment aimed at Phase 2.",
-    "LNG Canada, led by Shell with PetroChina, Petronas, Mitsubishi and KOGAS as partners, began production in June 2025. The partners approved Phase 2 in September 2026, which lifts capacity from roughly 14 to 28 million tonnes a year. Mitsubishi says the deal is expected to close in November.",
-    "The structure is the story: a trading house sells a minority stake in a holding company to recycle capital while keeping control and its gas. It is a template other Asian buyers with large project stakes could follow."
-   ],
-   "facts": [
-    {
-     "k": "Deal size",
-     "v": "US$3.1B"
-    },
-    {
-     "k": "Stake acquired",
-     "v": "49.9% non-controlling, in a Mitsubishi subsidiary"
-    },
-    {
-     "k": "Underlying asset",
-     "v": "15% of LNG Canada"
-    },
-    {
-     "k": "Phase 2",
-     "v": "Capacity 14 to 28 Mtpa; FID Sept 2026"
-    },
-    {
-     "k": "Closing",
-     "v": "Expected November"
-    }
-   ],
-   "questions": [
-    "What is the return profile for infrastructure credit in an LNG project?",
-    "Does Phase 2 stay on budget and schedule?",
-    "Which other partners will recycle capital the same way?"
-   ],
-   "unknowns": [
-    "Terms and pricing beyond the headline amount.",
-    "Regulatory approvals still needed to close."
-   ],
-   "sources": [
-    {
-     "stype": "Press",
-     "src": "Canadian Press via CTV News",
-     "url": "https://www.ctvnews.ca/business/article/blackstone-led-group-buys-into-mitsubishi-subsidiary-that-holds-lng-canada-stake/"
-    },
-    {
-     "stype": "Press",
-     "src": "Reuters via Engineering News",
-     "url": "https://www.engineeringnews.co.za/article/blackstone-canadian-pension-funds-to-invest-31bn-in-lng-canada-for-mitsubishi-stake-2026-11-03"
-    },
-    {
-     "stype": "Newsletter",
-     "src": "Oil & Gas 360",
-     "url": "https://www.oilandgas360.com/?p=1062838"
-    }
-   ]
-  },
-  {
-   "id": "en-oil-iran-talks",
-   "kicker": "Industry desk",
-   "firm": "Industry",
-   "desk": "Energy & resources",
-   "date": "Nov 6",
-   "year": "2026",
-   "confidence": "Developing",
-   "readTime": "3 min read",
-   "lens": "Risks & unknowns",
-   "title": "Oil drops sharply on signs of US–Iran talks, but supply risk through Hormuz remains",
-   "summary": "Crude fell roughly 6 to 7% at its lowest point in the week to 6 November after Iran signalled openness to negotiations, then recovered part of the loss. Prices had been elevated for months on disruption to Middle East supply.",
-   "cs": "Energy clients are planning against a wide price range. Scenario planning, hedging policy and capital-allocation reviews are where this volatility turns into work.",
-   "paras": [
-    "Weekly market summaries describe a volatile week in which oil dropped on hopes of a diplomatic route out of the conflict, with the decline measured at about 6% by one outlet and 7% by another at the low. The summary also notes months of elevated prices tied to uncertainty over the Strait of Hormuz and damaged Gulf infrastructure.",
-    "The International Energy Agency separately warned that natural gas markets could stay constrained into 2027 even as LNG and renewables investment grows. That fits the capital flowing into projects such as LNG Canada.",
-    "A one-week move on peace headlines says little about the trend. What matters for planning is the spread between a deal scenario and a prolonged disruption."
-   ],
-   "facts": [
-    {
-     "k": "Weekly move, week to Nov 6",
-     "v": "Roughly -6% to -7% at the low"
-    },
-    {
-     "k": "Context",
-     "v": "Months of elevated prices; Hormuz uncertainty"
-    },
-    {
-     "k": "Gas outlook",
-     "v": "IEA: constrained into 2027"
-    }
-   ],
-   "questions": [
-    "What price range should the capital plan survive?",
-    "Which projects only work if disruption persists?",
-    "How exposed is our supply chain to Gulf shipping?"
-   ],
-   "unknowns": [
-    "Whether talks lead to an agreement.",
-    "Exact closing prices, which vary by benchmark and day."
-   ],
-   "sources": [
-    {
-     "stype": "Newsletter",
-     "src": "Oil & Gas 360 weekly",
-     "url": "https://www.oilandgas360.com/?p=1062959"
-    },
-    {
-     "stype": "Press",
-     "src": "Oilprice.com",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/Blackstone-Led-Investors-Buy-into-LNG-Canada-for-31-Billion.amp.html"
-    }
-   ]
-  },
-  {
    "id": "en-opec-hold",
    "kicker": "Industry desk",
    "firm": "Industry",
@@ -17959,65 +18570,6 @@
    ]
   },
   {
-   "id": "cr-best-buy-ceo",
-   "kicker": "Industry desk",
-   "firm": "Best Buy",
-   "desk": "Consumer & retail",
-   "date": "Oct 31",
-   "year": "2026",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "lens": "Talent & operations",
-   "title": "Best Buy's new CEO starts as the retailer leans on marketplace and retail media",
-   "summary": "Jason Bonfig took over from Corie Barry on 31 October. He built Best Buy's US online marketplace and scaled its retail media business, the two areas the company is counting on for margin.",
-   "cs": "A CEO change at a flat-growth retailer usually precedes a strategy reset. Look for portfolio, store-footprint and margin-mix work after the 24 November earnings call.",
-   "paras": [
-    "Best Buy announced the succession in April. Barry stepped down after seven years and stays as an adviser for six months. Bonfig, a 25-year veteran, oversaw merchandising, e-commerce, marketing, supply chain, Best Buy Canada and the Best Buy Ads network.",
-    "The company reported US$41.7 billion of revenue in fiscal 2026, with fourth-quarter comparable sales down 0.8%. Retail media and marketplace are the higher-margin lines the new CEO is known for building."
-   ],
-   "facts": [
-    {
-     "k": "New CEO",
-     "v": "Jason Bonfig, effective Oct 31"
-    },
-    {
-     "k": "Prior CEO",
-     "v": "Corie Barry (CEO since 2019), adviser for 6 months"
-    },
-    {
-     "k": "FY2026 revenue",
-     "v": "US$41.7B"
-    },
-    {
-     "k": "Q4 FY2026 comparable sales",
-     "v": "-0.8%"
-    },
-    {
-     "k": "Stores",
-     "v": "1,000+ in North America"
-    }
-   ],
-   "questions": [
-    "How large can retail media and marketplace get relative to hardware margins?",
-    "What does the store network look like in three years?"
-   ],
-   "unknowns": [
-    "Any strategy changes; the first call under Bonfig is 24 November."
-   ],
-   "sources": [
-    {
-     "stype": "Press",
-     "src": "Fox Business",
-     "url": "https://www.foxbusiness.com/retail/best-buy-ceo-corie-barry-step-down"
-    },
-    {
-     "stype": "Press",
-     "src": "KTVU (Best Buy release)",
-     "url": "https://www.ktvu.com/news/best-buy-next-ceo-jason-bonfig-corie-barry-step-down"
-    }
-   ]
-  },
-  {
    "id": "he-medicare-glp1-bridge",
    "kicker": "Industry desk",
    "firm": "Industry",
@@ -18165,129 +18717,6 @@
     {
      "iso": "2027-02-16",
      "label": "STB: responses to comments due"
-    }
-   ]
-  },
-  {
-   "id": "mt-corus-recap",
-   "kicker": "Industry desk",
-   "firm": "Corus",
-   "desk": "Media & telecom",
-   "date": "Oct 8",
-   "year": "2026",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "lens": "Capital & M&A",
-   "title": "Corus completes its recapitalisation as lenders take ownership and a new board is named",
-   "summary": "Corus has closed the debt-for-equity restructuring after Canadian regulators approved it and Quebecor's rival bid was rejected. The company says it owns 25 specialty channels, 15 conventional stations and 36 radio stations.",
-   "cs": "A restructured balance sheet does not fix the business model. Expect cost programmes, portfolio sales and distribution renegotiations; these are advisory and operations-improvement opportunities.",
-   "paras": [
-    "The deal, first announced in November 2025, was approved by an Ontario court in March 2026 and by the CRTC afterwards. The CRTC also rejected Quebecor's attempt to buy Corus. Closing on 8 October brought in a new board.",
-    "The pressure on the business has not eased. In August Corus cut more jobs across Global News and its radio operations, and unions have criticised new job losses at Bell Media and Corus while federal support for Canadian news remains unsettled."
-   ],
-   "facts": [
-    {
-     "k": "Closed",
-     "v": "8 Oct 2026"
-    },
-    {
-     "k": "Approvals",
-     "v": "Ontario court (Mar 2026); CRTC"
-    },
-    {
-     "k": "Rejected rival",
-     "v": "Quebecor takeover bid"
-    },
-    {
-     "k": "Assets",
-     "v": "25 specialty TV, 15 conventional stations, 36 radio"
-    }
-   ],
-   "questions": [
-    "Which assets are core after the restructuring?",
-    "How far can costs fall before the content quality suffers?",
-    "What happens to carriage deals with cable and streaming?"
-   ],
-   "unknowns": [
-    "The new owners' plans for assets.",
-    "Size of upcoming cuts."
-   ],
-   "sources": [
-    {
-     "stype": "Press",
-     "src": "Canadian Press via CP24",
-     "url": "https://www.cp24.com/news/canada/2026/10/08/corus-completes-recapitalization-transaction-announces-new-board-of-directors/"
-    },
-    {
-     "stype": "Press",
-     "src": "C21 Media",
-     "url": "https://c21media.net/news/corus-entertainment-granted-lifeline-as-crtc-approves-357m-recapitalisation-plan"
-    },
-    {
-     "stype": "Press",
-     "src": "Daily Hive",
-     "url": "https://dailyhive.com/canada/corus-layoffs-global-news"
-    }
-   ]
-  },
-  {
-   "id": "mt-ottawa-media-600m",
-   "kicker": "Industry desk",
-   "firm": "Industry",
-   "desk": "Media & telecom",
-   "date": "Nov 8",
-   "year": "2026",
-   "confidence": "Developing",
-   "readTime": "3 min read",
-   "lens": "Regulation & policy",
-   "title": "Ottawa details $600 million in media funding for 2026–27; critics question who pays",
-   "summary": "Heritage Minister Marc Miller broke the money into the Canada Media Fund, local news, Telefilm and music funds. The announcement does not say how much goes to each company.",
-   "cs": "Broadcasters and producers will be modelling how these funds and the proposed journalism tax credit change their economics. Policy and funding-strategy work follows.",
-   "paras": [
-    "On 8 November the government set out the 2026–27 allocation: Canada Media Fund $213.4 million, the Independent Local News Fund $80 million, Telefilm Canada $68.5 million and the Canada Music Fund $67 million. It is separate from a proposed journalism tax-credit expansion in Budget 2026.",
-    "Law professor Michael Geist argued taxpayers are covering costs that large technology platforms should bear, citing roughly $1.5 billion across several cultural and news measures. That figure is his tally of wider measures, not payments under this package.",
-    "Unions say uncertainty over federal support is pushing news job cuts at Bell Media and Corus."
-   ],
-   "facts": [
-    {
-     "k": "Canada Media Fund",
-     "v": "$213.4M"
-    },
-    {
-     "k": "Independent Local News Fund",
-     "v": "$80M"
-    },
-    {
-     "k": "Telefilm Canada",
-     "v": "$68.5M"
-    },
-    {
-     "k": "Canada Music Fund",
-     "v": "$67M"
-    },
-    {
-     "k": "Company-level payments",
-     "v": "Not specified"
-    }
-   ],
-   "questions": [
-    "Who gets what, and under which conditions?",
-    "Does the funding offset the loss of platform contributions?"
-   ],
-   "unknowns": [
-    "Company-by-company allocations.",
-    "Currency of the amounts, which the report does not label."
-   ],
-   "sources": [
-    {
-     "stype": "Newsletter",
-     "src": "iPhone in Canada",
-     "url": "https://www.iphoneincanada.ca/2026/11/08/ottawa-600-million-media-plan-global-news/"
-    },
-    {
-     "stype": "Primary",
-     "src": "Unifor statement on Bell Media and Corus cuts",
-     "url": "https://www.unifor.org/news/all-news/unifor-condemns-latest-bell-media-and-corus-job-cuts-crisis-deepens-canadian-media"
     }
    ]
   },
@@ -18552,118 +18981,6 @@
    "firm": "Industry"
   },
   {
-   "id": "he-fda-october-approvals",
-   "desk": "Health",
-   "date": "Nov 6",
-   "lens": "Technology & disruption",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "FDA's October: a first antisense drug for hepatitis B and a rulebook for drug-companion apps",
-   "summary": "October brought GSK's Hibsago approval and final guidance on apps used alongside prescription drugs, a step towards clearer digital-health rules.",
-   "cs": "Pharma commercial and digital teams get a defined path for companion apps. Hepatitis B treatment gets a new class.",
-   "paras": [
-    "RTTNews says the FDA approved GSK's Hibsago (bepirovirsen) on 20 October, in combination with existing antivirals, for some adults with chronic hepatitis B without cirrhosis. It is described as the first approved antisense oligonucleotide for the disease.",
-    "The same day the FDA issued final guidance on apps that drug makers develop, distribute and label alongside prescription medicines. It sets out when app content falls under submission requirements and when an app should be named on a drug's label.",
-    "Epocrates' October roundup lists other notable approvals, including Awiqli as the first once-weekly basal insulin for children aged 10 and over with type 2 diabetes, and a Lucentis biosimilar, Lucamzi."
-   ],
-   "facts": [
-    {
-     "k": "Hibsago (GSK)",
-     "v": "Approved 20 Oct 2026, chronic hepatitis B (adults, no cirrhosis)"
-    },
-    {
-     "k": "Drug-app guidance",
-     "v": "Final, 20 Oct 2026"
-    },
-    {
-     "k": "Awiqli",
-     "v": "First weekly basal insulin for children 10+ with type 2 diabetes"
-    },
-    {
-     "k": "Lucamzi",
-     "v": "Lucentis biosimilar for wet AMD and related conditions"
-    }
-   ],
-   "questions": [
-    "Which pharma launches will now build companion apps?",
-    "How will payers treat an app named on the label?"
-   ],
-   "unknowns": [
-    "Pricing and launch timing for Hibsago were not covered in the sources."
-   ],
-   "sources": [
-    {
-     "stype": "Press",
-     "src": "RTTNews: FDA decisions, November 2026",
-     "url": "https://www.rttnews.com/3705026/biotech-stocks-facing-fda-decision-in-november-2026.aspx"
-    },
-    {
-     "stype": "Press",
-     "src": "Epocrates: October 2026 FDA drug approvals",
-     "url": "https://www.epocrates.com/online/article/october-2026-fda-drug-approvals-at-a-glance"
-    }
-   ],
-   "kicker": "Industry desk",
-   "year": "2026",
-   "firm": "Industry"
-  },
-  {
-   "id": "cr-budget-2026-groceries",
-   "desk": "Consumer & retail",
-   "date": "Nov 5",
-   "lens": "Regulation & policy",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Budget 2026 tops up the grocery benefit and adds a growth incentive for business",
-   "summary": "Ottawa's second Carney budget proposes a one-time 50% top-up to the Canada Groceries and Essentials Benefit, plus tax changes that touch retailers.",
-   "cs": "Grocers and consumer-goods makers get a modest demand support for low-income households. Retailers should read the GST/HST and excise changes with their tax advisers.",
-   "paras": [
-    "Finance Minister François-Philippe Champagne tabled the budget, titled Masters of our Destiny, on 5 November. Advisor.ca reports it proposes a one-time 50% top-up to the Canada Groceries and Essentials Benefit, a lower income threshold for the Canada Workers Benefit, and a refundable Canada Caregiver Credit.",
-    "McCarthy Tétrault's note for retail and consumer-products clients highlights a new Canada Growth Incentive and several GST/HST and excise measures. The firm points readers to its separate tax commentary for detail, so the exact mechanics are not set out here."
-   ],
-   "facts": [
-    {
-     "k": "Tabled",
-     "v": "5 Nov 2026 (Minister Champagne)"
-    },
-    {
-     "k": "Benefit change",
-     "v": "One-time 50% top-up to the Canada Groceries and Essentials Benefit"
-    },
-    {
-     "k": "New incentive",
-     "v": "Canada Growth Incentive (details in budget documents)"
-    },
-    {
-     "k": "Status",
-     "v": "Proposals, not yet law"
-    }
-   ],
-   "questions": [
-    "How much extra grocery spending does the top-up support?",
-    "Which retail categories are touched by the excise changes?"
-   ],
-   "unknowns": [
-    "Size of the Growth Incentive and who qualifies were not detailed in the sources used.",
-    "Parliament has not passed the measures."
-   ],
-   "sources": [
-    {
-     "stype": "Press",
-     "src": "Advisor.ca: Budget proposes 50% one-time groceries benefit top up",
-     "url": "https://www.advisor.ca/economy/budget-2026/budget-proposes-50-one-time-groceries-benefit-top-up/"
-    },
-    {
-     "stype": "Research",
-     "src": "McCarthy Tétrault: Budget 2026 retail and consumer products tax updates",
-     "url": "https://www.mccarthy.ca/en/insights/blogs/consumer-markets-perspectives/budget-2026-key-tax-updates-for-canada-s-retail-and-consumer-products-sectors"
-    }
-   ],
-   "kicker": "Industry desk",
-   "year": "2026",
-   "firm": "Industry"
-  },
-  {
    "id": "fs-boc-oct-hike",
    "desk": "Financial services",
    "date": "Oct 28",
@@ -18740,61 +19057,6 @@
    ]
   },
   {
-   "id": "en-mainline-apportionment",
-   "desk": "Energy & resources",
-   "date": "Oct 21",
-   "lens": "Structure & competition",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Canadian export pipelines run tight: Mainline at 16% apportionment, Trans Mountain at a record 7%",
-   "summary": "Enbridge and Trans Mountain both ration space as demand outruns capacity, even with heavy-oil discounts widening.",
-   "cs": "Producers, marketers and refiners should treat takeaway capacity as the binding constraint. It shapes netbacks, expansion timing and Asia strategy.",
-   "paras": [
-    "S&P Global reports that Enbridge's Mainline set heavy-crude apportionment at 16% at Superior and 7% at Kerrobert for November, with light crude at 19% and 13% at two delivery points. Heavy apportionment has been high all year, rising from 13% in January to 19% in June. Mainline throughput averaged 3.1 million barrels a day in the second quarter.",
-    "Trans Mountain's 890,000-barrel-a-day system was apportioned 7% for October, a system record and the third time this year. Growing Asian demand is pulling more barrels off the B.C. coast."
-   ],
-   "facts": [
-    {
-     "k": "Mainline heavy apportionment",
-     "v": "16% at Superior (Nov)"
-    },
-    {
-     "k": "Trans Mountain apportionment",
-     "v": "7% for Oct, a record"
-    },
-    {
-     "k": "Trans Mountain capacity",
-     "v": "890,000 b/d"
-    },
-    {
-     "k": "Mainline Q2 throughput",
-     "v": "3.1 million b/d"
-    }
-   ],
-   "questions": [
-    "What do rationed barrels cost producers per month in netback?",
-    "Does Asia demand justify the next expansion?"
-   ],
-   "unknowns": [
-    "Apportionment moves monthly and may differ by delivery point."
-   ],
-   "sources": [
-    {
-     "stype": "Research",
-     "src": "S&P Global: Canadian pipelines see higher apportionment",
-     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/102126-canadian-pipelines-see-higher-apportionment-heavy-oil-price-discounts-widen"
-    },
-    {
-     "stype": "Press",
-     "src": "Energy Now (Bloomberg): Canada's pipeline problem returns",
-     "url": "https://energynow.ca/2026/01/canadas-pipeline-problem-returns-as-oil-sands-output-surges/"
-    }
-   ],
-   "kicker": "Industry desk",
-   "year": "2026",
-   "firm": "Industry"
-  },
-  {
    "id": "en-wcs-discount",
    "desk": "Energy & resources",
    "date": "Nov 9",
@@ -18844,240 +19106,6 @@
    "kicker": "Industry desk",
    "year": "2026",
    "firm": "Industry"
-  },
-  {
-   "id": "en-us-clean-power-bnef",
-   "desk": "Energy & resources",
-   "date": "Oct 16",
-   "lens": "Demand & customers",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Data centres push US clean-power additions to records in 2026 and 2027",
-   "summary": "BloombergNEF expects 89 GW of solar, wind and storage this year and 93 GW next. Storage and wind forecasts rose; solar fell.",
-   "cs": "Utilities, developers and power-intensive clients plan around a record build driven by data-centre demand. Canadian suppliers and investors read this as export-market signal.",
-   "paras": [
-    "BloombergNEF forecasts the US will add 89 GW of solar, wind and storage capacity in 2026 and 93 GW in 2027, two straight record years. It expects more than 1 terawatt of additions from 2026 to 2036. The storage outlook rose 34% to 383 GW and onshore wind rose 15% to about 100 GW, while utility-scale solar fell 7.5% to 430 GW because of new import tariffs.",
-    "BNEF says surging data-centre demand is also opening room for new gas generation. A pipeline of tax-credit-eligible projects underpins near-term build, but protectionism and credit timing are risks."
-   ],
-   "facts": [
-    {
-     "k": "US additions 2026",
-     "v": "89 GW solar, wind and storage"
-    },
-    {
-     "k": "US additions 2027",
-     "v": "93 GW"
-    },
-    {
-     "k": "Storage 2026-36",
-     "v": "383 GW (+34% vs May outlook)"
-    },
-    {
-     "k": "Utility solar 2026-36",
-     "v": "430 GW (-7.5%)"
-    }
-   ],
-   "questions": [
-    "How much of this build is contracted by data-centre operators?",
-    "Which regions see grid-interconnection delays?"
-   ],
-   "unknowns": [
-    "Forecasts, not completed builds."
-   ],
-   "sources": [
-    {
-     "stype": "Research",
-     "src": "BloombergNEF: US clean power rises with data centers",
-     "url": "https://about.bnef.com/?p=27751"
-    },
-    {
-     "stype": "Press",
-     "src": "Utility Dive: BNEF ups US storage forecast",
-     "url": "https://www.utilitydive.com/news/bnef-ups-us-energy-storage-deployment-forecast-by-30/872870"
-    }
-   ],
-   "kicker": "Industry desk",
-   "year": "2026",
-   "firm": "Industry"
-  },
-  {
-   "id": "ind-ism-october",
-   "desk": "Industrials & logistics",
-   "date": "Nov 2",
-   "lens": "Market size & growth",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "US factory index rises to 55.5 in October, the tenth straight month of growth",
-   "summary": "Production and new orders improved, but input prices stay high and employment growth slowed.",
-   "cs": "Manufacturers and their suppliers see healthy demand, led by AI, data centres and defence, alongside cost and policy pressure. Operations and procurement work stay in demand.",
-   "paras": [
-    "The Institute for Supply Management's manufacturing PMI rose to 55.5 in October from 54.5, beating forecasts and marking a tenth month of expansion. Production hit 59.0, new orders 55.5 and employment 52.4. The prices-paid index eased to 75.2. Reuters, via Colorado Biz, ties demand to consumer spending and AI-related business spending.",
-    "S&P Global's separate survey showed US manufacturing growing more slowly: its final October PMI was 54.9, down from 55.9 in September, a 52-month high. Respondent comments in ISM's report describe demand strength in AI, data centres, semiconductors and defence, but also customers in wait-and-see mode and cost, lead-time and policy uncertainty."
-   ],
-   "facts": [
-    {
-     "k": "ISM manufacturing PMI",
-     "v": "55.5 (Sep 54.5)"
-    },
-    {
-     "k": "Production / new orders",
-     "v": "59.0 / 55.5"
-    },
-    {
-     "k": "Prices paid",
-     "v": "75.2 (Sep 77.9)"
-    },
-    {
-     "k": "S&P Global US PMI",
-     "v": "54.9 (Sep 55.9)"
-    }
-   ],
-   "questions": [
-    "Is the demand breadth real, or concentrated in a few AI-linked sectors?",
-    "How long can firms absorb input-cost increases?"
-   ],
-   "unknowns": [
-    "Survey data, not output data. The two surveys differ in size and method."
-   ],
-   "sources": [
-    {
-     "stype": "Primary",
-     "src": "ISM: Manufacturing PMI at 55.5% (PR Newswire via Webull)",
-     "url": "https://www.webull.com/news/15854774774635520"
-    },
-    {
-     "stype": "Press",
-     "src": "Colorado Biz (Reuters): US manufacturing activity rises in October",
-     "url": "https://coloradobiz.com/us-manufacturing-activity-rises-october-high-input-prices/"
-    },
-    {
-     "stype": "Aggregator",
-     "src": "InvestingLive: S&P Global US manufacturing PMI",
-     "url": "https://investinglive.com/news/us-s-p-global-final-manufacturing-pmi-for-october-54-9-vs-56-0-preliminary/"
-    }
-   ],
-   "kicker": "Industry desk",
-   "year": "2026",
-   "firm": "Industry"
-  },
-  {
-   "id": "ind-canada-pmi-october",
-   "desk": "Industrials & logistics",
-   "date": "Nov 2",
-   "lens": "Risks & unknowns",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Canadian manufacturing slips into contraction in October",
-   "summary": "The S&P Global Canada PMI fell to 49.6, the first reading below 50 this year, as tariffs and cost pressure weighed.",
-   "cs": "Canadian manufacturers face a split with US peers. Pricing, supply-chain and market-diversification work becomes more urgent.",
-   "paras": [
-    "S&P Global's Canada manufacturing PMI dropped to 49.6 in October from 51.5, its first contraction of 2026 and the weakest since December 2025. Production fell for the first time since March, employment declined, and selling prices rose at the fastest pace in more than four years.",
-    "Reuters says tariffs and geopolitical uncertainty weighed on activity. S&P Global's Paul Smith said the sector ran out of steam after solid growth through the year. The next reading will show whether October was a blip."
-   ],
-   "facts": [
-    {
-     "k": "Canada manufacturing PMI",
-     "v": "49.6 (Sep 51.5)"
-    },
-    {
-     "k": "Status",
-     "v": "First reading below 50 in 2026"
-    },
-    {
-     "k": "Selling prices",
-     "v": "Fastest rise in over four years"
-    },
-    {
-     "k": "Canada composite PMI",
-     "v": "48.1, fifth month below 50"
-    }
-   ],
-   "questions": [
-    "Is the drop tariff-driven or part of broader demand weakness?",
-    "Which Canadian sub-sectors are hit hardest by US tariffs?"
-   ],
-   "unknowns": [
-    "One monthly survey reading."
-   ],
-   "sources": [
-    {
-     "stype": "Aggregator",
-     "src": "InvestingLive: Canada S&P Global manufacturing PMI 49.6",
-     "url": "https://investinglive.com/news/canada-s-p-global-manufacturing-pmi-49-6-versus-51-5-last-month/"
-    },
-    {
-     "stype": "Aggregator",
-     "src": "Trading Economics: Canada manufacturing growth falls",
-     "url": "https://tradingeconomics.com/canada/manufacturing-pmi/news/597349"
-    }
-   ],
-   "kicker": "Industry desk",
-   "year": "2026",
-   "firm": "Industry"
-  },
-  {
-   "id": "ind-boeing-q3",
-   "desk": "Industrials & logistics",
-   "date": "Oct 27",
-   "lens": "Profit pools & margins",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Boeing's commercial unit still loses money, but the loss narrows to $697 million",
-   "summary": "Revenue was $24.2 billion and the backlog hit a record $745 billion. The 737 rate is still short of its 47-a-month target.",
-   "cs": "Suppliers, airlines and lessors plan around slow rate recovery. Boeing's supply-chain cost issues are an operations-improvement case.",
-   "paras": [
-    "Boeing reported third-quarter revenue of $24.2 billion, up 4%, with a GAAP loss of $0.26 a share and a core loss of $0.34. Commercial Airplanes lost $697 million on $10.7 billion of revenue, a margin of negative 6.5%, versus a $5.35 billion loss a year earlier when a 777X charge hit. The unit delivered 161 aircraft and booked 300 net orders.",
-    "Defense, Space & Security earned $492 million and Global Services $1.02 billion. The 737 is still working toward 47 a month, and the 777-9 first delivery remains planned for 2027. Total backlog is a record $745 billion."
-   ],
-   "facts": [
-    {
-     "k": "Q3 revenue",
-     "v": "$24.2 billion (+4%)"
-    },
-    {
-     "k": "Commercial Airplanes operating loss",
-     "v": "$697 million (-6.5% margin)"
-    },
-    {
-     "k": "Deliveries / net orders",
-     "v": "161 / 300"
-    },
-    {
-     "k": "Total backlog",
-     "v": "$745 billion record"
-    },
-    {
-     "k": "737 target rate",
-     "v": "47 per month, not yet reached"
-    }
-   ],
-   "questions": [
-    "What limits 737 output: wings, labour or certification?",
-    "How fast can suppliers match a higher 737 rate?"
-   ],
-   "unknowns": [
-    "Free cash flow of $0.5 billion includes working-capital timing."
-   ],
-   "sources": [
-    {
-     "stype": "Primary",
-     "src": "Boeing: Third quarter 2026 results",
-     "url": "https://boeing.mediaroom.com/2026-10-27-Boeing-Reports-Third-Quarter-Results"
-    },
-    {
-     "stype": "Press",
-     "src": "Airways Magazine: Boeing Q3 2026",
-     "url": "https://airwaysmag.com/new-post/boeing-q3-2026-commercial-loss-cash-flow"
-    },
-    {
-     "stype": "Press",
-     "src": "Khaleej Times (Reuters): Boeing production challenges",
-     "url": "https://www.khaleejtimes.com/boeing-jetliner-production-challenges-weigh-on-third-quarter-results-2"
-    }
-   ],
-   "kicker": "Industry desk",
-   "year": "2026",
-   "firm": "Boeing"
   },
   {
    "id": "ind-up-ns-merger-review",
@@ -19145,493 +19173,6 @@
    ]
   },
   {
-   "id": "md-telecom-q3-2026",
-   "desk": "Media & telecom",
-   "date": "Nov 5",
-   "lens": "Profit pools & margins",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Canada's telcos report flat wireless revenue as fee limits and price competition bite",
-   "summary": "BCE, Rogers and Telus all show weak wireless service revenue. Cash flow, tower sales and media assets carry the story.",
-   "cs": "Telecom clients are shifting from subscriber growth to cost, capital allocation and asset monetization. Wireless pricing discipline is the swing factor.",
-   "paras": [
-    "BCE's third-quarter revenue rose 2.2%, but wireless service revenue fell 1.3% and ARPU fell 1.7%. Adjusted EBITDA grew 0.9%. BCE agreed to sell 49.9% of a new wireless-tower company to La Caisse for $2.45 billion and reaffirmed 2026 guidance. Net earnings fell 84.6% against a year-earlier gain from the MLSE sale.",
-    "Rogers' service revenue and adjusted EBITDA each rose 1%, with record free cash flow of $1.4 billion. Its wireless service revenue fell 1%, partly from the fee ban. MobileSyrup reports Rogers added 17,000 mobile subscribers against 62,000 a year earlier, and Telus posted a $660 million net loss on a goodwill impairment at Telus Health."
-   ],
-   "facts": [
-    {
-     "k": "BCE wireless service revenue",
-     "v": "-1.3%, ARPU -1.7%"
-    },
-    {
-     "k": "BCE tower deal",
-     "v": "49.9% stake to La Caisse for $2.45bn"
-    },
-    {
-     "k": "Rogers free cash flow",
-     "v": "$1.4 billion in Q3"
-    },
-    {
-     "k": "Rogers mobile net adds",
-     "v": "17,000 (62,000 a year ago)"
-    },
-    {
-     "k": "Telus Q3",
-     "v": "$660 million net loss, goodwill impairment"
-    }
-   ],
-   "questions": [
-    "Can carriers lift wireless ARPU without new fees?",
-    "How much debt does each asset sale retire?"
-   ],
-   "unknowns": [
-    "Each company reports on a different basis."
-   ],
-   "sources": [
-    {
-     "stype": "Primary",
-     "src": "BCE: Third quarter 2026 results (TelecomTV)",
-     "url": "https://www.telecomtv.com/content/access-evolution/bce-reports-third-quarter-2026-results-56617/"
-    },
-    {
-     "stype": "Primary",
-     "src": "Rogers: Q3 2026 results (Capital.com)",
-     "url": "https://capital.com/en-eu/news/rogers-communications-reports-third-quarter-2026-results"
-    },
-    {
-     "stype": "Press",
-     "src": "MobileSyrup: Telecom quarterly earnings round-up",
-     "url": "https://mobilesyrup.com/2026/11/06/telecom-quarterly-earnings-round-up/"
-    }
-   ],
-   "kicker": "Industry desk",
-   "year": "2026",
-   "firm": "Industry"
-  },
-  {
-   "id": "md-rogers-sports-stake",
-   "desk": "Media & telecom",
-   "date": "Oct 23",
-   "lens": "Capital & M&A",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Rogers becomes full owner of MLSE and starts selling a minority stake in its sports assets",
-   "summary": "The company plans to sell a minority interest in Rogers Sports to outside investors by the first half of 2027 to repay debt.",
-   "cs": "A template for monetizing media and sports assets inside a telco. Valuation, governance and carve-out work follow.",
-   "paras": [
-    "Rogers said on 23 October that it became 100% owner of MLSE on 1 October and is pursuing the sale of a minority interest in its consolidated sports, media and entertainment assets, branded Rogers Sports, by the first half of 2027. It expects to use the proceeds to repay debt.",
-    "Media revenue rose 9% in the quarter on sports revenue and subscriber revenue from the Warner Bros. Discovery channels, partly offset by lower advertising revenue. The Blue Jays drew more than 3.3 million fans."
-   ],
-   "facts": [
-    {
-     "k": "MLSE ownership",
-     "v": "100% from 1 Oct 2026"
-    },
-    {
-     "k": "Planned sale",
-     "v": "Minority stake in Rogers Sports by H1 2027"
-    },
-    {
-     "k": "Use of proceeds",
-     "v": "Debt repayment"
-    },
-    {
-     "k": "Media revenue Q3",
-     "v": "+9%"
-    }
-   ],
-   "questions": [
-    "What valuation will investors put on Rogers Sports?",
-    "Does a minority sale dilute Rogers' control of its teams?"
-   ],
-   "unknowns": [
-    "Deal size and buyers have not been disclosed."
-   ],
-   "sources": [
-    {
-     "stype": "Primary",
-     "src": "Rogers: Q3 2026 results (Capital.com)",
-     "url": "https://capital.com/en-eu/news/rogers-communications-reports-third-quarter-2026-results"
-    },
-    {
-     "stype": "Press",
-     "src": "Finviz (Rogers release)",
-     "url": "https://finviz.com/news/407166/rogers-communications-reports-third-quarter-2026-results"
-    }
-   ],
-   "kicker": "Industry desk",
-   "year": "2026",
-   "firm": "Rogers"
-  },
-  {
-   "id": "ps-digital-transformation-canada",
-   "desk": "Public sector",
-   "date": "Nov 5",
-   "lens": "Technology & disruption",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Ottawa launches Digital Transformation Canada and budgets $1 billion for government IT",
-   "summary": "The new body folds in Shared Services Canada and other digital teams. Budget 2026 proposes a $1 billion Government Transformation Fund and a Digital Transformation Canada Act.",
-   "cs": "A large, long-running public-sector tech-modernisation market. Procurement, change-management and AI-adoption work sit inside it.",
-   "paras": [
-    "Digital Transformation Canada was launched on 3 September, led by CEO Patrick Pichette, a former Bell Canada and McKinsey executive. Its own site says it brings together Shared Services Canada and selected functions from the Treasury Board Secretariat, Public Services and Procurement Canada, and Employment and Social Development Canada.",
-    "Budget 2026, tabled 5 November, proposes about $1 billion over five years from 2026-27 for a Government Transformation Fund, $17.6 million over five years for a private-sector fellowship, and a future Digital Transformation Canada Act. Gowling WLG also notes $176.3 million over five years for a Digital Safety and Data Protection Commission. CTV reports the GCtranslate tool has translated more than 400 million words."
-   ],
-   "facts": [
-    {
-     "k": "Launched",
-     "v": "3 Sep 2026, CEO Patrick Pichette"
-    },
-    {
-     "k": "Government Transformation Fund",
-     "v": "About $1bn over five years (proposed)"
-    },
-    {
-     "k": "Fellowship programme",
-     "v": "$17.6m over five years"
-    },
-    {
-     "k": "New legislation",
-     "v": "Digital Transformation Canada Act (planned)"
-    }
-   ],
-   "questions": [
-    "Which departments get first call on the fund?",
-    "How will fellows be matched to projects?"
-   ],
-   "unknowns": [
-    "Budget measures are proposals until Parliament passes them.",
-    "Operating budget for the new body is not published."
-   ],
-   "sources": [
-    {
-     "stype": "Primary",
-     "src": "Government of Canada: About Digital Transformation Canada",
-     "url": "https://www.canada.ca/en/shared-services/digital-transformation.html"
-    },
-    {
-     "stype": "Press",
-     "src": "BNN Bloomberg: Feds to spend $1 billion on digital transformation",
-     "url": "https://www.bnnbloomberg.ca/business/politics/2026/11/05/feds-to-spend-1-billion-on-digital-transformation-of-public-service/"
-    },
-    {
-     "stype": "Research",
-     "src": "Gowling WLG: Investing in intelligence",
-     "url": "https://gowlingwlg.com/en/insights-resources/articles/2026/investing-in-intelligence"
-    }
-   ],
-   "kicker": "Industry desk",
-   "year": "2026",
-   "firm": "Industry"
-  },
-  {
-   "id": "ps-public-service-shrink",
-   "desk": "Public sector",
-   "date": "Nov 5",
-   "lens": "Talent & operations",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "The federal public service is down to 332,000 and on track for a 10% cut",
-   "summary": "Staff numbers have fallen from a 368,000 peak. Budget 2026 aligns operating budgets with savings from the Early Retirement Incentive programme.",
-   "cs": "Fewer people and more AI: departments need operating-model, automation and service-delivery redesign. Transition and workforce planning are core work.",
-   "paras": [
-    "BNN Bloomberg reports Budget 2026 states the government is on track to reduce the civil service by 10%. There were 332,000 federal public servants as of August 2026, down from a peak of 368,000 in 2023-24.",
-    "The budget says the government will align organization operating budgets with personnel savings from the Early Retirement Incentive programme. In parallel, Digital Transformation Canada is meant to lead adoption of AI across the public service."
-   ],
-   "facts": [
-    {
-     "k": "Public servants",
-     "v": "332,000 (Aug 2026)"
-    },
-    {
-     "k": "Peak",
-     "v": "368,000 in 2023-24"
-    },
-    {
-     "k": "Target",
-     "v": "About 10% reduction"
-    },
-    {
-     "k": "Mechanism",
-     "v": "Early Retirement Incentive; budgets aligned to savings"
-    }
-   ],
-   "questions": [
-    "Which services absorb the cuts?",
-    "Does AI offset the lost capacity?"
-   ],
-   "unknowns": [
-    "The 10% base year and timeline are not defined in the sources."
-   ],
-   "sources": [
-    {
-     "stype": "Press",
-     "src": "BNN Bloomberg: Feds to spend $1 billion on digital transformation",
-     "url": "https://www.bnnbloomberg.ca/business/politics/2026/11/05/feds-to-spend-1-billion-on-digital-transformation-of-public-service/"
-    },
-    {
-     "stype": "Press",
-     "src": "CTV News: Feds to spend $1 billion",
-     "url": "https://www.ctvnews.ca/ottawa/article/feds-to-spend-1-billion-on-digital-transformation-of-public-service/"
-    }
-   ],
-   "kicker": "Industry desk",
-   "year": "2026",
-   "firm": "Industry"
-  },
-  {
-   "id": "he-pfizer-q3-2026",
-   "desk": "Health",
-   "date": "Nov 3",
-   "lens": "Profit pools & margins",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Pfizer raises 2026 guidance as launched and acquired products grow 32%",
-   "summary": "Revenue was flat at $16.6 billion. Excluding COVID products, it grew 7%. Full-year revenue guidance rises to $62 to $64 billion.",
-   "cs": "Big pharma is trading COVID decline for new-product growth. Cost programmes and 2027 pricing pressure drive consulting demand.",
-   "paras": [
-    "Pfizer reported third-quarter 2026 revenue of $16.6 billion, relatively flat, with adjusted EPS of $0.87. Excluding Comirnaty and Paxlovid, revenue grew 7% operationally, and launched and acquired products grew 32% operationally. Eliquis rose 25%, driven mainly by higher US net price. A $650 million in-process R&D charge for an Innovent licensing deal cost about $0.10 a share.",
-    "Pfizer raised full-year revenue guidance by $1.5 billion at the midpoint to $62 to $64 billion and adjusted EPS to $2.95 to $3.05. On the call it said IRA pricing, 340B changes and most-favoured-nation effects will feed 2027 guidance, due around mid-December, and that it is prioritizing bolt-on acquisitions."
-   ],
-   "facts": [
-    {
-     "k": "Q3 revenue",
-     "v": "$16.6 billion, flat"
-    },
-    {
-     "k": "Non-COVID revenue",
-     "v": "+7% operational"
-    },
-    {
-     "k": "Launched and acquired products",
-     "v": "+32% operational"
-    },
-    {
-     "k": "2026 revenue guidance",
-     "v": "$62-64 billion (raised $1.5bn)"
-    },
-    {
-     "k": "2026 adjusted EPS guidance",
-     "v": "$2.95-3.05"
-    }
-   ],
-   "questions": [
-    "How exposed is 2027 to pricing reform?",
-    "Which bolt-ons fit Pfizer's pipeline?"
-   ],
-   "unknowns": [
-    "2027 guidance is not due until mid-December."
-   ],
-   "sources": [
-    {
-     "stype": "Primary",
-     "src": "Pfizer: Q3 2026 results",
-     "url": "https://www.pfizer.com/news/articles/pfizer_s_third_quarter_results_reflect_confidence_and_momentum"
-    },
-    {
-     "stype": "Primary",
-     "src": "Pfizer (SEC exhibit): Q3 2026 results",
-     "url": "https://last10k.com/sec-filings/pfe/0000078003-26-000125.htm"
-    },
-    {
-     "stype": "Aggregator",
-     "src": "AlphaSense: Pfizer Q3 2026 analysis",
-     "url": "https://www.alpha-sense.com/earnings/pfe/"
-    }
-   ],
-   "kicker": "Industry desk",
-   "year": "2026",
-   "firm": "Pfizer"
-  },
-  {
-   "id": "cr-retail-sales-aug-sep",
-   "desk": "Consumer & retail",
-   "date": "Oct 23",
-   "lens": "Demand & customers",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Canadian retail sales rebound in August and an early estimate points to another gain in September",
-   "summary": "Sales rose 1.2% to $74.6 billion in August after a 0.7% drop in July. Statistics Canada's advance estimate shows a further 0.7% rise for September.",
-   "cs": "Retailers and brands are seeing a choppy but growing consumer. Volatility month to month makes inventory and promotion planning harder.",
-   "paras": [
-    "Statistics Canada reported that retail sales rose 1.2% to $74.6 billion in August, with gains in all nine subsectors, and volumes also up 1.2% (Retail Insight Network). The gain followed a 0.7% fall in July to $73.7 billion, the first drop since December 2025, according to the Canadian Press.",
-    "Trading Economics, summarizing the agency's advance estimate, says September sales likely rose 0.7%, with gains at food and beverage, general merchandise and health and personal care stores. The full September figure is due on 20 November, and the advance number is usually revised."
-   ],
-   "facts": [
-    {
-     "k": "August retail sales",
-     "v": "$74.6 billion (+1.2%)"
-    },
-    {
-     "k": "July retail sales",
-     "v": "$73.7 billion (-0.7%)"
-    },
-    {
-     "k": "September advance estimate",
-     "v": "+0.7%"
-    },
-    {
-     "k": "Full September release",
-     "v": "20 Nov 2026"
-    }
-   ],
-   "questions": [
-    "Is the August bounce a one-off after a weak July?",
-    "Which categories are carrying the growth?"
-   ],
-   "unknowns": [
-    "The September number is an advance estimate and will be revised."
-   ],
-   "sources": [
-    {
-     "stype": "Press",
-     "src": "Retail Insight Network: Canadian retail trade grows 1.2% in August",
-     "url": "https://www.retail-insight-network.com/newsletters/canadian-retail-trade-rises-1-2-august"
-    },
-    {
-     "stype": "Press",
-     "src": "Advisor.ca (Canadian Press): Retail sales down 0.7% in July",
-     "url": "https://www.advisor.ca/economy/economic-indicators/retail-sales-down-0-7-in-july-at-73-7b-statistics-canada/"
-    },
-    {
-     "stype": "Aggregator",
-     "src": "Trading Economics: Canada retail sales rise for 2nd month",
-     "url": "https://tradingeconomics.com/canada/retail-sales/news/594663"
-    }
-   ],
-   "kicker": "Industry desk",
-   "year": "2026",
-   "firm": "Industry",
-   "dates": [
-    {
-     "iso": "2026-11-20",
-     "label": "Statistics Canada releases September retail sales"
-    }
-   ]
-  },
-  {
-   "id": "cr-holiday-2026-canada",
-   "desk": "Consumer & retail",
-   "date": "Oct 14",
-   "lens": "Demand & customers",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Canadian holiday forecasts split: Deloitte sees gift spending down 5%, Mastercard sees sales up 3.5%",
-   "summary": "Surveys point to more selective shoppers. The two forecasts measure different things, but both say Black Friday matters more than ever.",
-   "cs": "Retailers must plan promotions, inventory and pricing around a cautious shopper. A wrong forecast means either empty shelves or excess stock.",
-   "paras": [
-    "Deloitte Canada's 2026 Holiday Retail Outlook, released 14 October, projects spending on gifts and gift cards to fall 5% and says Canadians are becoming 'far more discerning'. One in three (34%) say their household finances are worse than a year ago. It calls Black Friday the defining conversion moment of the season.",
-    "Mastercard's Economics Institute expects Canadian holiday retail sales, excluding gas and autos, to rise 3.5% year over year between 1 November and Boxing Day. The measures differ: Deloitte tracks planned gift spending from a survey, while Mastercard tracks sales activity.",
-    "Retail Insider quotes an industry executive saying Black Friday has become a shopping season rather than a single day, with some categories starting promotions in early November. Black Friday falls on 27 November."
-   ],
-   "facts": [
-    {
-     "k": "Deloitte gift spending",
-     "v": "Down 5% (survey, 28 Aug to 4 Sep)"
-    },
-    {
-     "k": "Mastercard holiday sales",
-     "v": "+3.5%, 1 Nov to 26 Dec, ex gas and autos"
-    },
-    {
-     "k": "Black Friday",
-     "v": "27 Nov 2026"
-    },
-    {
-     "k": "Households worse off",
-     "v": "34% (Deloitte)"
-    }
-   ],
-   "questions": [
-    "Do retailers discount earlier and erode margin?",
-    "Which categories hold up if gift budgets shrink?"
-   ],
-   "unknowns": [
-    "Forecasts differ in method and may not reconcile."
-   ],
-   "sources": [
-    {
-     "stype": "Research",
-     "src": "Deloitte Canada: 2026 Holiday Retail Outlook",
-     "url": "https://www.deloitte.com/ca/en/about/press-room/holiday-retail-outlook-reveals-spending-on-gifts-is-expected-to-drop-5-percent.html"
-    },
-    {
-     "stype": "Research",
-     "src": "Mastercard: Canadian holiday outlook",
-     "url": "https://www.mastercard.com/ca/en/news-and-trends/press/2026/november/from-early-lists-to-last-minute-gifts.html"
-    },
-    {
-     "stype": "Press",
-     "src": "Retail Insider: Canadian retailers face cautious holiday shoppers",
-     "url": "https://retail-insider.com/?p=211494"
-    }
-   ],
-   "kicker": "Industry desk",
-   "year": "2026",
-   "firm": "Industry",
-   "dates": [
-    {
-     "iso": "2026-11-27",
-     "label": "Black Friday"
-    }
-   ]
-  },
-  {
-   "id": "cr-bain-black-friday-us",
-   "desk": "Consumer & retail",
-   "date": "Oct 12",
-   "lens": "Market size & growth",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Bain expects US Black Friday-to-Cyber Monday sales above $85 billion",
-   "summary": "The five-day window is forecast to grow 8.75%, roughly double the 4.5% rate for the whole holiday season.",
-   "cs": "Retail share of year is moving into fewer, bigger days. It affects staffing, fulfilment and media-spend planning for clients with US exposure.",
-   "paras": [
-    "Bain & Company's forecast says US retail sales from Black Friday through Cyber Monday should top $85 billion this year, about 8.5% of total holiday spending. It expects growth of 8.75% over 2025 in the window, against 4.5% for the full holiday season.",
-    "A separate eMarketer forecast, reported by Talk Business, predicts US holiday retail sales growth of 4.1%, with Black Friday e-commerce at $13.4 billion, up 7.7%. The forecasts rest on assumptions about gas prices, inflation and tariffs."
-   ],
-   "facts": [
-    {
-     "k": "Window sales (US)",
-     "v": "Above $85 billion"
-    },
-    {
-     "k": "Growth of window",
-     "v": "+8.75%"
-    },
-    {
-     "k": "Whole season growth",
-     "v": "+4.5%"
-    },
-    {
-     "k": "Share of holiday spending",
-     "v": "8.5%"
-    }
-   ],
-   "questions": [
-    "Does concentration into big days raise returns or discounting?",
-    "How much of the window growth is pulled forward from December?"
-   ],
-   "unknowns": [
-    "US data. Canadian sales behave differently."
-   ],
-   "sources": [
-    {
-     "stype": "Research",
-     "src": "Bain: Black Friday 2026 sales forecast",
-     "url": "https://www.bain.com/tr/insights/black-friday-2026-sales-forecast-infographic/"
-    },
-    {
-     "stype": "Press",
-     "src": "Talk Business: Early holiday predictions call for 4.1% rise",
-     "url": "https://talkbusiness.net/2026/09/the-supply-side-early-holiday-predictions-call-for-a-4-1-rise-in-retail-sales/"
-    }
-   ],
-   "kicker": "Industry desk",
-   "year": "2026",
-   "firm": "Industry"
-  },
-  {
    "id": "cr-grocery-capacity-q3",
    "desk": "Consumer & retail",
    "date": "Oct 2026",
@@ -19696,314 +19237,6 @@
      "label": "Loblaw releases Q3 2026 results"
     }
    ]
-  },
-  {
-   "id": "he-lilly-q3-2026",
-   "desk": "Health",
-   "date": "Oct 30",
-   "lens": "Profit pools & margins",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Lilly's sales jump 39% on obesity drugs as prices fall 15%",
-   "summary": "Revenue reached $24.4 billion. Volume grew 53% while realized prices fell 15%, and full-year guidance rose to $91 billion to $92 billion.",
-   "cs": "Volume is outrunning price in obesity care. Payers, pharmacies and rivals need models for a lower-price, higher-volume market.",
-   "paras": [
-    "Eli Lilly reported third-quarter 2026 revenue of $24.4 billion, up 39%, driven by a 53% increase in volume partly offset by a 15% decline in realized prices. Mounjaro and Zepbound together brought in more than $16 billion. Non-GAAP earnings per share were $7.48, including $4.57 of acquired research charges tied to deals such as AtaiBeckley and Curevo.",
-    "Lilly raised 2026 revenue guidance to $91 billion to $92 billion and cut non-GAAP EPS guidance slightly to $35 to $36 because of those charges. The call also flagged about $900 million of one-time revenue items, including milestones and rebate estimate changes. Formal 2027 guidance is due in January."
-   ],
-   "facts": [
-    {
-     "k": "Q3 revenue",
-     "v": "$24.4 billion (+39%)"
-    },
-    {
-     "k": "Volume / price",
-     "v": "+53% / -15%"
-    },
-    {
-     "k": "Mounjaro + Zepbound",
-     "v": "More than $16 billion"
-    },
-    {
-     "k": "2026 revenue guidance",
-     "v": "$91-92 billion"
-    },
-    {
-     "k": "One-time items in Q3",
-     "v": "About $900 million"
-    }
-   ],
-   "questions": [
-    "How far can price fall before volume growth stops compensating?",
-    "Does Medicare coverage change who pays?"
-   ],
-   "unknowns": [
-    "2027 guidance is not out until January.",
-    "Zacks' reading of the guidance revision is secondary."
-   ],
-   "sources": [
-    {
-     "stype": "Primary",
-     "src": "Eli Lilly: Q3 2026 results",
-     "url": "https://investor.lilly.com/node/55191"
-    },
-    {
-     "stype": "Aggregator",
-     "src": "Zacks: LLY Q3 beat, 2026 view raised",
-     "url": "https://www.zacks.com/stock/news/3018734/lly-stock-jumps-as-q3-earnings-beat-estimates-2026-sales-view-raised"
-    },
-    {
-     "stype": "Press",
-     "src": "Singju Post: Lilly Q3 2026 call transcript",
-     "url": "https://singjupost.com/eli-lilly-lly-q3-2026-earnings-call-transcript/"
-    }
-   ],
-   "kicker": "Industry desk",
-   "year": "2026",
-   "firm": "Eli Lilly"
-  },
-  {
-   "id": "en-suncor-q3-2026",
-   "desk": "Energy & resources",
-   "date": "Nov 3",
-   "lens": "Profit pools & margins",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Suncor's profit more than doubles and it lifts its buyback by half",
-   "summary": "Net earnings reached $3.8 billion on stronger crude prices and record refined-product sales. Monthly repurchases rise to $750 million.",
-   "cs": "Integrated oil sands and refining shows how much margin sits downstream. Capital-return policy and maintenance execution are the discussion points for boards.",
-   "paras": [
-    "Suncor reported third-quarter 2026 net earnings of $3.814 billion, or $3.27 a share, up from $1.619 billion a year earlier. Adjusted operating earnings were $4.631 billion and adjusted funds from operations $6.705 billion. Net earnings include a $1.080 billion non-cash asset impairment.",
-    "Oil sands production was 948,000 barrels a day against 958,300 a year earlier, as extra maintenance at Syncrude offset a record third quarter at Firebag. Refined product sales hit a third-quarter record of 676,900 barrels a day, helped by wider export capacity. OilPrice reports Suncor raised planned monthly buybacks by 50% to $750 million from October and expects $5.5 billion of repurchases in 2026."
-   ],
-   "facts": [
-    {
-     "k": "Net earnings",
-     "v": "$3.814 billion ($3.27 a share)"
-    },
-    {
-     "k": "Adjusted operating earnings",
-     "v": "$4.631 billion"
-    },
-    {
-     "k": "Refined product sales",
-     "v": "676,900 b/d, a Q3 record"
-    },
-    {
-     "k": "2026 buybacks",
-     "v": "About $5.5 billion"
-    },
-    {
-     "k": "Impairment included",
-     "v": "$1.080 billion non-cash"
-    }
-   ],
-   "questions": [
-    "How much of the profit jump is price versus operations?",
-    "What does the 10% refinery capacity restatement mean for utilization comparisons?"
-   ],
-   "unknowns": [
-    "The impairment's asset is not identified in the excerpts used."
-   ],
-   "sources": [
-    {
-     "stype": "Primary",
-     "src": "Suncor: Q3 2026 results (BOE Report)",
-     "url": "https://boereport.com/2026/11/03/suncor-energy-reports-third-quarter-2026-results/"
-    },
-    {
-     "stype": "Press",
-     "src": "OilPrice: Suncor profit more than doubles",
-     "url": "https://oilprice.com/Company-News/Suncor-Profit-More-Than-Doubles-as-Cash-Flow-Hits-Record-High.html"
-    },
-    {
-     "stype": "Research",
-     "src": "RBN Energy: Suncor continues strong execution",
-     "url": "https://rbnenergy.com/daily-posts/analyst-insight/q3-2026-earnings-calls-suncor-continues-strong-execution"
-    }
-   ],
-   "kicker": "Industry desk",
-   "year": "2026",
-   "firm": "Suncor"
-  },
-  {
-   "id": "en-cenovus-q3-2026",
-   "desk": "Energy & resources",
-   "date": "Nov 4",
-   "lens": "Market size & growth",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Cenovus passes one million barrels of oil equivalent a day for the first time",
-   "summary": "Record oil sands output and a record downstream margin drove $5.0 billion of adjusted funds flow. It also agreed to buy Athabasca Oil.",
-   "cs": "A low-cost-volume strategy is working while pipelines are tight. Consolidation of oil sands assets continues.",
-   "paras": [
-    "Cenovus reported upstream production of 1,024 thousand barrels of oil equivalent a day in the third quarter, its highest ever and up more than 50,000 from the second quarter, with oil sands production at 833,000 and records at Foster Creek, Christina Lake and Sunrise. Oil sands operating costs fell to $10.23 a barrel. It generated about $5.0 billion of adjusted funds flow and returned $1.9 billion to shareholders.",
-    "RBN Energy says the downstream business posted record operating margins of $1.8 billion and that management expects 2026 upstream output near the top of its guidance range. After the quarter, on 5 October, Cenovus announced a cash-and-stock agreement to acquire Athabasca Oil at about $12.00 a share."
-   ],
-   "facts": [
-    {
-     "k": "Upstream production",
-     "v": "1,024 MBOE/d, record"
-    },
-    {
-     "k": "Adjusted funds flow",
-     "v": "About $5.0 billion"
-    },
-    {
-     "k": "Oil sands operating cost",
-     "v": "$10.23 per barrel"
-    },
-    {
-     "k": "Returned to shareholders",
-     "v": "$1.9 billion in Q3"
-    },
-    {
-     "k": "Athabasca deal",
-     "v": "Announced 5 Oct 2026, about $12.00 a share"
-    }
-   ],
-   "questions": [
-    "Do cost gains persist when pipeline space is tight?",
-    "What does the Athabasca deal add in barrels and synergies?"
-   ],
-   "unknowns": [
-    "Athabasca deal value and closing timing were not confirmed in the excerpts used."
-   ],
-   "sources": [
-    {
-     "stype": "Primary",
-     "src": "Cenovus: Q3 2026 results (SEC exhibit)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001475260/000147526026000041/q32026newsrelease.htm"
-    },
-    {
-     "stype": "Primary",
-     "src": "Cenovus: Q3 2026 results (BOE Report)",
-     "url": "https://boereport.com/2026/11/04/cenovus-announces-third-quarter-2026-results/"
-    },
-    {
-     "stype": "Research",
-     "src": "RBN Energy: Cenovus breaches 1 million BOE/d",
-     "url": "https://rbnenergy.com/daily-posts/analyst-insight/q3-2026-earnings-calls-cenovus-breaches-1-million-boed-first-time"
-    }
-   ],
-   "kicker": "Industry desk",
-   "year": "2026",
-   "firm": "Cenovus"
-  },
-  {
-   "id": "ind-canadian-rail-q3",
-   "desk": "Industrials & logistics",
-   "date": "Oct 28",
-   "lens": "Demand & customers",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Canada's two big railways both grow revenue 15% in the third quarter, with volumes up 4% at CN and 6% at CPKC",
-   "summary": "Freight demand held up despite tariff noise. CPKC leaned on cross-border and Mexico traffic while CN grew volumes and free cash flow.",
-   "cs": "Rail volumes are a real-economy signal. Shippers should expect continued network competition and rate discipline.",
-   "paras": [
-    "CPKC reported third-quarter revenue of $4.2 billion, up 15%, on a 6% increase in revenue ton-miles, with core adjusted earnings per share of $1.28, up 16%. Reported operating ratio rose 130 basis points to 64.8%, while the core adjusted ratio was 61.9%. Its CEO said the North American network countered macro headwinds.",
-    "Railway Age reports CN's third-quarter revenue was C$4.771 billion, up 15%, with revenue ton-miles up 4% and nine-month free cash flow of C$2.918 billion, up 25%. CN still projects low single-digit revenue ton-mile growth for 2026 and mid-to-high single-digit adjusted EPS growth, tracking toward the top of that range."
-   ],
-   "facts": [
-    {
-     "k": "CPKC revenue / volumes",
-     "v": "$4.2bn (+15%) / RTM +6%"
-    },
-    {
-     "k": "CPKC core adjusted EPS",
-     "v": "$1.28 (+16%)"
-    },
-    {
-     "k": "CN revenue / volumes",
-     "v": "C$4.771bn (+15%) / RTM +4%"
-    },
-    {
-     "k": "CN 9-month free cash flow",
-     "v": "C$2.918bn (+25%)"
-    }
-   ],
-   "questions": [
-    "How much of the CPKC revenue gain is price and fuel versus volume?",
-    "Does the UP-NS review change competitive positions?"
-   ],
-   "unknowns": [
-    "Quarterly volume data does not show whether tariff effects are building."
-   ],
-   "sources": [
-    {
-     "stype": "Primary",
-     "src": "CPKC: Q3 2026 results (SEC exhibit)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0000016875/000001687526000031/exhibit991-q32026earningsr.htm"
-    },
-    {
-     "stype": "Press",
-     "src": "Railway Age: CPKC on track to deliver a strong 2026",
-     "url": "https://www.railwayage.com/freight/class-i/cpkc-on-track-to-deliver-a-strong-2026/"
-    },
-    {
-     "stype": "Press",
-     "src": "Railway Age: CN reports strong third-quarter results",
-     "url": "https://www.railwayage.com/freight/class-i/cn-reports-strong-third-quarter-results-names-new-cfo/"
-    }
-   ],
-   "kicker": "Industry desk",
-   "year": "2026",
-   "firm": "CPKC"
-  },
-  {
-   "id": "fs-mortgage-renewal-arrears",
-   "desk": "Financial services",
-   "date": "Oct 26",
-   "lens": "Risks & unknowns",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Mortgage arrears are rising slowly, concentrated in Toronto and Vancouver, while wider household credit holds up",
-   "summary": "CMHC expects moderate increases through late 2026. CIBC economists say credit quality is surprising on the upside.",
-   "cs": "Lenders can plan for a slow grind, not a cliff. Underwriting, collections and renewal-retention strategies matter most in the two most exposed metro markets.",
-   "paras": [
-    "CMHC's Housing Observer says the national mortgage arrears rate, measured as 90 or more days behind, rose 7 basis points between the third quarter of 2023 and the third quarter of 2025 and remains low by historical standards. Its model, based on Equifax data, expects moderate increases from late 2025 to late 2026, with Toronto and Vancouver the most at risk.",
-    "Canadian Mortgage Professional reports CIBC economists wrote that household credit quality is surprising on the upside, with credit scores improving and early-stage delinquencies easing even as serious mortgage arrears climb. Consumer proposals made up 77% of insolvency filings in the third quarter against 60% in 2019. CIBC expects renewal payment increases to ease notably from February 2027."
-   ],
-   "facts": [
-    {
-     "k": "Arrears rise (Q3 2023 to Q3 2025)",
-     "v": "+7 bps, still historically low"
-    },
-    {
-     "k": "Most exposed markets",
-     "v": "Toronto and Vancouver"
-    },
-    {
-     "k": "Consumer proposals share of filings",
-     "v": "77% in Q3 vs 60% in 2019"
-    },
-    {
-     "k": "CIBC view",
-     "v": "Payment shock eases from Feb 2027"
-    }
-   ],
-   "questions": [
-    "How exposed are first-time buyers from the pandemic period at first renewal?",
-    "Does the Bank of Canada hike change the renewal path?"
-   ],
-   "unknowns": [
-    "Forecasts assumed a policy-rate decline by end-2026; the Bank has since raised rates."
-   ],
-   "sources": [
-    {
-     "stype": "Primary",
-     "src": "CMHC: Mortgage renewal wave strains some regions and borrowers",
-     "url": "https://www.cmhc-schl.gc.ca/en/observer/2026/mortgage-renewal-wave-strains-some-regions-borrowers"
-    },
-    {
-     "stype": "Press",
-     "src": "Canadian Mortgage Professional: Mortgage arrears keep rising, CIBC sees few cracks",
-     "url": "https://www.mpamag.com/ca/mortgage-industry/industry-trends/canadian-household-credit-defies-renewal-shock-cibc-finds/595354"
-    }
-   ],
-   "kicker": "Industry desk",
-   "year": "2026",
-   "firm": "Industry"
   }
  ]
 }
