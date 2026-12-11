@@ -1,13 +1,567 @@
 {
  "schema": 1,
  "edition": {
-  "id": "2026-12-10-1000",
-  "label": "THURSDAY 10 DECEMBER 2026",
-  "published": "2026-12-10T10:00:00-08:00",
-  "next": "FRI 10:00 AM PT"
+  "id": "2026-12-11-1000",
+  "label": "FRIDAY 11 DECEMBER 2026",
+  "published": "2026-12-11T10:00:00-08:00",
+  "next": "SAT 10:00 AM PT"
  },
- "lead": "lululemon-exits-footwear-revenue-down-9",
+ "lead": "rogo-400m-series-e-3-75b-ai-banking",
  "stories": [
+  {
+   "id": "rogo-400m-series-e-3-75b-ai-banking",
+   "date": "Dec 10",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Rogo",
+   "section": "Tech & AI",
+   "kicker": "AI & Tools",
+   "desk": "Tech & AI",
+   "heat": 4,
+   "rel": 5,
+   "title": "Rogo raises $400M at $3.75B as AI analysis spreads across banks",
+   "summary": "Rogo, which sells AI analysis tools to investment banks, raised a $400M Series E at a $3.75B valuation, TechCrunch reports. The company says contracted ARR passed $100M and that more than 500 firms use it.",
+   "facts": [
+    {
+     "k": "Series E",
+     "v": "$400M at $3.75B valuation (TechCrunch, 10 Dec)"
+    },
+    {
+     "k": "Prior round",
+     "v": "$160M Series C in April, reportedly $2B valuation"
+    },
+    {
+     "k": "ARR",
+     "v": "Over $100M, company claim; nearly 6x since January"
+    },
+    {
+     "k": "Customers",
+     "v": "500+ firms incl. Rothschild & Co, Jefferies, Lazard, Moelis, Nomura (company claim)"
+    }
+   ],
+   "why": "Work once billed as junior-analyst hours at banks and advisers is now sold as software, and investors are paying a high price for it.",
+   "cs": "Banks, asset managers and advisory firms will hire consultants for AI operating-model redesign, analyst-pyramid and staffing reviews, vendor selection, model-risk and data governance, and workflow integration. Consulting firms that sell financial analysis face the same substitution question.",
+   "confidence": "Reported",
+   "readTime": "4 min",
+   "paras": [
+    "Rogo, a company that sells AI financial analysis tools to investment banks and money managers, has raised a $400 million Series E at a $3.75 billion valuation, according to TechCrunch on 10 December. Bessemer Venture Partners and General Catalyst co-led the round. Sapphire Ventures, Pershing Square and Hedosophia are named as investors, alongside existing backers including Sequoia, Khosla Ventures, Thrive Capital, Kleiner Perkins and J.P. Morgan Equity Growth Partners.",
+    "The pace is the story. TechCrunch notes that Rogo's previous round was a $160 million Series C announced in April, reportedly at a $2 billion valuation. That means the valuation has nearly doubled in about eight months. Rogo says its contracted annual recurring revenue has passed $100 million and has grown nearly six-fold since January. These are company figures; the report does not say whether they have been audited.",
+    "The customer list is the part consultants should read closely. Rogo says more than 500 firms use its product, including Rothschild & Co, Jefferies, Lazard, Moelis and Nomura. Backer Keith Rabois wrote on X that 29 of the world's top 30 banks are customers and called the ARR \"real\"; that is an investor's claim, and Rogo's own breakdown of customers by size was not published in the article.",
+    "Why does that matter for consulting? Banks and advisory firms have long staffed research, modelling and drafting work with large analyst classes. If AI tools take a growing share of that work, the questions clients bring to advisers change: how many analysts to hire, how to supervise machine-produced work, which tasks to automate first and how to control errors in regulated settings. The same questions apply inside consulting firms, where junior staff do comparable analysis.",
+    "What is not yet known is how much of Rogo's revenue comes from large contracts versus pilots, how usage translates into reduced hiring, and what the final close date and individual investment amounts were. Until those appear, the round is best read as evidence of investor appetite and customer adoption, not proof of labour displacement."
+   ],
+   "unknowns": [
+    "Whether the $100M+ ARR figure is audited",
+    "Breakdown of customers by size and contract type",
+    "Investor-by-investor amounts and close date"
+   ],
+   "questions": [
+    "An investment bank licenses an AI analysis tool across its analyst class. How would you measure productivity gains and decide how the analyst pyramid should change?",
+    "What controls would a regulated bank need before relying on AI-drafted analysis in client work?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+    }
+   ],
+   "take": "The valuation is not the signal. The signal is that banks are buying this at scale. Advisers should assume client analyst teams will shrink and plan for supervision, controls and redesign work."
+  },
+  {
+   "id": "nvidia-cfo-kress-20m-interim-ceo-award",
+   "date": "Dec 11",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Nvidia",
+   "section": "Tech & AI",
+   "kicker": "Governance",
+   "desk": "Tech & AI",
+   "heat": 4,
+   "rel": 4,
+   "title": "Nvidia pays CFO $20M stock award for 11 days as interim CEO",
+   "summary": "Fortune reports Nvidia's board gave CFO Colette Kress a $250,000 cash payment and a $20M stock award for 11 days as interim CEO, plus $15M in retention RSUs, per an 8-K.",
+   "facts": [
+    {
+     "k": "Interim CEO award",
+     "v": "$250K cash + $20M stock for 11 days (8-K, via Fortune)"
+    },
+    {
+     "k": "Retention RSUs",
+     "v": "$15M for Kress, vesting over 2 years"
+    },
+    {
+     "k": "Huang base pay",
+     "v": "$1 through fiscal 2028 (per filing, via Fortune)"
+    },
+    {
+     "k": "Peer comparison",
+     "v": "Intel CFO Zinsner: $1.5M cash as interim co-CEO"
+    }
+   ],
+   "why": "A pay package of this size for a short interim role shows how a board prices continuity when a founder-CEO steps aside.",
+   "cs": "Boards, compensation committees and audit committees will hire advisers for CEO succession planning, interim-leadership protocols, executive pay benchmarking, retention design and investor communications.",
+   "confidence": "Reported",
+   "readTime": "4 min",
+   "paras": [
+    "Nvidia's board approved a $250,000 cash payment and a $20 million stock award for chief financial officer Colette Kress for about 11 days as interim chief executive, Fortune reported on 11 December, citing an 8-K filing it says was made on Wednesday. Fortune calculated the award at roughly $1.8 million a day. Kress has been Nvidia's finance chief for 13 years.",
+    "Separately, the filing describes $15 million in restricted stock units for Kress that vest quarterly over two years and require her to stay. The board also authorized $15 million in retention units each for three other executives: chief commercial officer Nicholas Parker, executive vice-president of operations Debora Shoquist and general counsel Timothy Teter, vesting over two years.",
+    "The timeline, as Fortune lays it out: Jensen Huang resigned as CEO on 11 November and the board reappointed him on 23 November. Huang's base salary was cut to $1 through fiscal 2028, with no cash bonus or new equity, according to the filing as described by Fortune. The article also notes that Nvidia's 10-Q, filed on Wednesday, disclosed eight shareholder lawsuits since 9 November and a federal grand jury subpoena from December 2025, both related to Singapore-based Megaspeed. Those are disclosures in the company's filing; no findings have been made.",
+    "Fortune offers comparisons. Intel's CFO David Zinsner received a one-time $1.5 million cash payment while serving as interim co-CEO between December 2024 and March 2025. In 2018, Bob Swan received an equity award of about $3.27 million as interim CEO, plus a $1.5 million cash bonus and a later $1.2 million equity award. Executive-search consultant Scott Simmons of Crist Kolder Associates told Fortune that extra pay for interim duties is typical but Nvidia's stands out.",
+    "Nvidia's comment, the details behind the board's decisions and how shareholders will react were not available in the article."
+   ],
+   "unknowns": [
+    "Nvidia's own explanation of the award",
+    "Status of shareholder suits and the subpoena",
+    "Investor reaction to the pay levels"
+   ],
+   "questions": [
+    "A board must name an interim CEO on short notice. How would you design the pay, authority and retention terms?",
+    "How would you benchmark an award that is far above comparable interim packages?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Fortune",
+     "url": "https://fortune.com/2026/12/11/could-nvidia-cfo-20-million-stock-award-redefine-interim-ceo-pay/"
+    }
+   ]
+  },
+  {
+   "id": "intermex-wins-tro-against-western-union-merger",
+   "date": "Dec 10",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Intermex",
+   "section": "Financial services",
+   "kicker": "Deals & disputes",
+   "desk": "Financial services",
+   "heat": 4,
+   "rel": 4,
+   "title": "Delaware court bars Western Union from ending $16-a-share Intermex deal",
+   "summary": "Intermex says the Delaware Court of Chancery granted a restraining order barring Western Union from treating their August 2025 merger agreement as terminated. Trial is set for the week of 29 March 2027.",
+   "facts": [
+    {
+     "k": "Deal price",
+     "v": "$16.00 per share in cash (agreement dated 10 Aug 2025)"
+    },
+    {
+     "k": "Intermex rejected termination",
+     "v": "11 Nov 2026; suit filed 24 Nov"
+    },
+    {
+     "k": "Trial",
+     "v": "Week of 29 Mar 2027 (to be scheduled)"
+    },
+    {
+     "k": "Reach",
+     "v": "60+ destination countries"
+    }
+   ],
+   "why": "A signed deal is now in litigation, with the buyer disputing whether it can walk away.",
+   "cs": "Deal teams and boards will hire advisers for merger-dispute readiness, regulatory-approval strategy, break-fee and valuation analysis, standalone-plan contingency work and integration planning that can pause or restart.",
+   "confidence": "Confirmed",
+   "readTime": "4 min",
+   "paras": [
+    "International Money Express (Intermex, NASDAQ: IMXI) said on 10 December that the Delaware Court of Chancery granted its request for a temporary restraining order in its dispute with The Western Union Company. The order bars Western Union from terminating, or treating as terminated, the 10 August 2025 merger agreement under which it is to buy Intermex for $16.00 per share in cash. It also bars Western Union from withdrawing pending regulatory approval applications.",
+    "According to the Intermex release, the parties agreed an expedited trial stipulation, and the court ordered them to agree a schedule that sets trial for the week of 29 March 2027. Intermex describes the order as \"not a full decision on the merits\", and says it remains ready, willing and able to complete the merger.",
+    "The release gives background on how the dispute reached court. Intermex says it rejected Western Union's \"purported termination\" on 11 November 2026 and filed suit on 24 November. Intermex, founded in 1994 and based in Miami, sends money from the United States, Canada, Spain, Italy and Germany to more than 60 countries.",
+    "This is Intermex's account, published by Intermex. The release does not state Western Union's grounds for termination or its response, which regulatory applications are pending, the court's reasoning, how long the order lasts or the case number. Readers should treat the dispute as unresolved."
+   ],
+   "unknowns": [
+    "Western Union's stated grounds and response",
+    "Which regulatory approvals are pending",
+    "How long the TRO lasts"
+   ],
+   "questions": [
+    "A buyer says it has terminated a signed merger agreement and the target disagrees. What would you advise each side to do in the first 30 days?",
+    "How would you value the target on a standalone basis while the deal is in dispute?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Intermex (GlobeNewswire release)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/10/3419652/0/en/intermex-granted-temporary-restraining-order-by-delaware-court-of-chancery-in-merger-transaction-suit-against-the-western-union-company.html"
+    }
+   ]
+  },
+  {
+   "id": "bearingpoint-buys-crimson-uk-microsoft",
+   "date": "Dec 11",
+   "year": "2026",
+   "isNew": true,
+   "firm": "BearingPoint",
+   "section": "Consulting industry",
+   "kicker": "Consulting industry",
+   "desk": "Consulting industry",
+   "heat": 3,
+   "rel": 5,
+   "title": "BearingPoint buys UK Microsoft partner Crimson, adding about 90 experts",
+   "summary": "Consultancy.uk reports BearingPoint has acquired Birmingham-based Crimson from Nash Squared for an undisclosed fee, adding around 90 Microsoft specialists focused on the UK public sector.",
+   "facts": [
+    {
+     "k": "Crimson team",
+     "v": "About 90 Microsoft experts"
+    },
+    {
+     "k": "Founded / HQ",
+     "v": "2001 / Birmingham, UK"
+    },
+    {
+     "k": "Seller",
+     "v": "Nash Squared"
+    },
+    {
+     "k": "Price",
+     "v": "Undisclosed"
+    }
+   ],
+   "why": "Mid-size consultancies keep buying specialist technology partners to get scale and credentials fast.",
+   "cs": "Public-sector and housing clients will buy Microsoft cloud and data programmes; consultancies and PE-backed buyers need integration, retention and pricing advice.",
+   "confidence": "Reported",
+   "readTime": "4 min",
+   "paras": [
+    "BearingPoint, the European consultancy, has acquired Crimson, a UK Microsoft partner, according to Consultancy.uk on 11 December. Around 90 Microsoft specialists join BearingPoint. The seller was Nash Squared, which owned Crimson, and the fee was not disclosed.",
+    "Crimson was founded in 2001 and is based in Birmingham. It is a Microsoft Solutions Partner and a G-Cloud supplier, with clients that include universities, local authorities, housing associations and homebuilders. BearingPoint, working with alliance partner ABeam Consulting, describes more than 15,000 professionals and clients in over 70 countries.",
+    "Matthias Loebich, a managing partner at BearingPoint, said the deal strengthens the firm's UK position, and Crimson managing director Rob Mallaband welcomed the move, as reported by Consultancy.uk.",
+    "Not stated in the article: the price, whether the deal has formally closed (the article says Crimson \"has joined\" BearingPoint), and any headcount beyond the roughly 90 Microsoft experts."
+   ],
+   "unknowns": [
+    "Price and terms",
+    "Closing status",
+    "Total Crimson headcount"
+   ],
+   "questions": [
+    "A consultancy buys a 90-person specialist partner. How would you plan retention and cross-selling in the first year?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consultancy.uk",
+     "url": "https://www.consultancy.uk/news/46541/bearingpoint-acquires-crimson-to-strengthen-uk-microsoft-capabilities"
+    }
+   ]
+  },
+  {
+   "id": "bdo-global-revenue-12b-up-10pct",
+   "date": "Dec 10",
+   "year": "2026",
+   "isNew": true,
+   "firm": "BDO",
+   "section": "Consulting industry",
+   "kicker": "Consulting industry",
+   "desk": "Consulting industry",
+   "heat": 3,
+   "rel": 5,
+   "title": "BDO reports $12B global revenue, up 10%, and says no to private equity",
+   "summary": "Accounting Today reports BDO's global revenue reached $12 billion for the year to 30 September 2026, up 10%, as the firm sets out how it will use its regional strengths after rejecting private equity investment.",
+   "facts": [
+    {
+     "k": "Global revenue",
+     "v": "$12B, FY to 30 Sep 2026"
+    },
+    {
+     "k": "Growth",
+     "v": "+10% year on year"
+    },
+    {
+     "k": "Lead service line",
+     "v": "+13% (not named in source)"
+    }
+   ],
+   "why": "A top-10 network is growing at double digits without outside capital, a counterpoint to the private-equity route.",
+   "cs": "Mid-tier firms weighing PE investment, partnership reform and global-network strategy need advice on capital structure, growth plans and service-line investment.",
+   "confidence": "Reported",
+   "readTime": "4 min",
+   "paras": [
+    "BDO reported global revenue of $12 billion for its fiscal year ended 30 September 2026, up 10% from the prior year, Accounting Today reported on 10 December. The article describes BDO as a top-10 firm.",
+    "The article's summary says the firm plans to use its regional strengths after rejecting private equity investment, and cites 13% revenue growth in BDO's leading global service line. The text available for this edition did not name that service line or detail the private equity decision, so this story does not either.",
+    "The context matters for the profession. Several large accounting networks have been courted by private equity in recent years, and a firm of BDO's size saying no is a data point for peers weighing the same choice. The figures here are BDO's own, as reported by Accounting Today.",
+    "Not available: regional revenue splits, headcount, margins, and the reasoning behind the private equity decision."
+   ],
+   "unknowns": [
+    "Service line behind the 13% growth",
+    "Regional split of revenue",
+    "Details of the private-equity decision"
+   ],
+   "questions": [
+    "A mid-tier accounting network is offered private equity capital. What factors would you weigh in advising partners?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Accounting Today",
+     "url": "https://www.accountingtoday.com/news/bdo-grows-revenue-10"
+    }
+   ]
+  },
+  {
+   "id": "runlayer-90m-series-b-ai-agent-security",
+   "date": "Dec 10",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Runlayer",
+   "section": "Tech & AI",
+   "kicker": "AI & Tools",
+   "desk": "Tech & AI",
+   "heat": 3,
+   "rel": 4,
+   "title": "Runlayer raises $90M at $850M to secure enterprise AI agents",
+   "summary": "TechCrunch reports Runlayer raised a $90M Series B at an $850M valuation, led by Iconiq, to add identity, permissions and logging to enterprise AI agents.",
+   "facts": [
+    {
+     "k": "Series B",
+     "v": "$90M at $850M valuation, led by Iconiq"
+    },
+    {
+     "k": "Total funding",
+     "v": "$132M; third round in a year"
+    },
+    {
+     "k": "Catalogue",
+     "v": "18,000+ MCP connectors"
+    },
+    {
+     "k": "Founded / stealth exit",
+     "v": "Launched Nov 2025"
+    }
+   ],
+   "why": "As companies deploy agents that act on their own, security and governance become a budget line.",
+   "cs": "CIOs and CISOs will hire consultants for agent governance, access-control design, shadow-AI discovery, vendor selection and risk frameworks.",
+   "confidence": "Reported",
+   "readTime": "4 min",
+   "paras": [
+    "Runlayer, which sells security and governance software for enterprise AI agents, raised a $90 million Series B at an $850 million valuation, TechCrunch reported on 10 December. Iconiq led. Angel investors include Microsoft chief executive Satya Nadella, Microsoft AI chief Mustafa Suleyman and former LinkedIn chief executive Jeff Weiner.",
+    "The product sits on top of MCP servers, the connectors that let AI agents use other software. According to the report, it adds agent identities, permission limits, action logs, blocking of rogue actions, discovery of employees' unsanctioned \"shadow agents\" and a governed catalogue of more than 18,000 MCP connectors. Named customers include AppLovin, Baseten, Decagon, Gusto, Klaviyo, Lemonade, PagerDuty and Hertz.",
+    "Runlayer came out of stealth in November 2025 and is backed by Khosla. This is its third round in a year, bringing total funding to $132 million, and the company says the round was preemptive and came together in under a week. Chief executive Andrew Berman previously founded Nanit and Vowel. Iconiq's blog says Runlayer beat large security vendors in hands-on evaluations; that is an investor claim.",
+    "TechCrunch also notes an earlier public dispute with Rippling, a prospective customer that built its own product; both sides sued and countersued before dropping the cases.",
+    "Not stated: the close date, the full investor list and individual amounts."
+   ],
+   "unknowns": [
+    "Close date and full investor list",
+    "Independent evaluation results"
+   ],
+   "questions": [
+    "A company discovers employees have connected dozens of AI agents to internal systems. What governance model would you put in place in the first 90 days?",
+    "Build, buy or partner for agent security: how would you decide?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+    }
+   ]
+  },
+  {
+   "id": "rocket-money-27-5m-ftc-subscription-settlement",
+   "date": "Dec 10",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Rocket Money",
+   "section": "Consumer & retail",
+   "kicker": "Consumer protection",
+   "desk": "Consumer & retail",
+   "heat": 3,
+   "rel": 4,
+   "title": "Rocket Money to pay $27.5M to settle FTC and five-state claims",
+   "summary": "TechCrunch reports Rocket Money agreed to pay $27.5M to settle FTC and five-state allegations over savings claims and hard-to-cancel subscriptions. The deal needs court approval.",
+   "facts": [
+    {
+     "k": "Settlement",
+     "v": "$27.5M: $25M FTC, $2.5M five states"
+    },
+    {
+     "k": "Claim at issue",
+     "v": "Savings of $700+ a year advertised"
+    },
+    {
+     "k": "Cancellation",
+     "v": "Up to 15 screens (per complaint)"
+    }
+   ],
+   "why": "Subscription cancellation design is now an enforcement issue, not only a customer-experience one.",
+   "cs": "Subscription businesses will hire advisers for dark-pattern audits, cancellation-flow redesign, consent and billing compliance, and churn-economics resets.",
+   "confidence": "Reported",
+   "readTime": "4 min",
+   "paras": [
+    "Rocket Money, formerly Truebill, has agreed to pay $27.5 million to settle allegations from the Federal Trade Commission and five states over deceptive claims and subscriptions that were hard to cancel, TechCrunch reported on 10 December. The states are Florida, Maryland, North Carolina, Pennsylvania and Utah. Of the total, $25 million goes to the FTC for consumer relief and $2.5 million to the states.",
+    "According to the complaint as described by TechCrunch, Rocket Money advertised savings of more than $700 a year while its own data reportedly showed users saved only a fraction of that, if anything. Its Premium cancellation flow reportedly took as many as 15 screens.",
+    "The settlement is proposed and needs court approval. Rocket Money must stop misrepresenting savings, get informed consent before charging for subscription options and make cancellation simpler. The company did not respond to TechCrunch's request for comment before publication.",
+    "TechCrunch places the case alongside earlier FTC actions against Amazon, Adobe, Uber and Match Group, and cites an FTC 2024 report that found about 76% of subscription apps and sites used at least one dark pattern. The article does not say whether Rocket Money admits wrongdoing."
+   ],
+   "unknowns": [
+    "Whether Rocket Money admits wrongdoing",
+    "Number of affected consumers",
+    "Court approval timeline"
+   ],
+   "questions": [
+    "A subscription app's cancellation takes 15 screens. How would you redesign it while protecting revenue and staying compliant?",
+    "How would you test whether advertised savings claims are supportable?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/"
+    }
+   ]
+  },
+  {
+   "id": "allstate-outages-agents-say-systems-still-down",
+   "date": "Dec 10",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Allstate",
+   "section": "Financial services",
+   "kicker": "Operations",
+   "desk": "Financial services",
+   "heat": 3,
+   "rel": 4,
+   "title": "Allstate site down again as agents report weeks of system outages",
+   "summary": "TechCrunch reports Allstate's website is down again and agents say core systems remain offline, despite the insurer saying on 1 December that nearly all systems were back.",
+   "facts": [
+    {
+     "k": "Outage start",
+     "v": "November 2026 (agents' account)"
+    },
+    {
+     "k": "Allstate's last statement",
+     "v": "1 Dec: virtually all systems back"
+    },
+    {
+     "k": "Agent compensation offer",
+     "v": "$500-$15,000; avg about $2,000"
+    }
+   ],
+   "why": "A prolonged outage at a large insurer is a live test of technology resilience and agent relations.",
+   "cs": "Insurers will hire consultants for IT resilience, incident governance, distribution and agent-compensation design, and legacy modernisation.",
+   "confidence": "Reported",
+   "readTime": "4 min",
+   "paras": [
+    "Allstate's public website showed a \"site update in progress\" message on 10 December and told customers to call, TechCrunch reported, with no end time given. More than half a dozen agents, who spoke anonymously, told TechCrunch that many internal systems are down again. Named systems include Gateway, Advisor Pro, a new browser called Island and eAgent, the primary agency system, which agents say has been offline since the outages began in November.",
+    "On 1 December Allstate said virtually all systems were back online; agents dispute that. Internal emails cited by TechCrunch say the company is \"continuing to make updates to our systems\", with upgrades expected on Thursday morning. Chief executive Tom Wilson reportedly called the outages \"necessary\" and \"intentionally\" done in an internal meeting reported on 7 December; that is the report's characterisation of an internal meeting.",
+    "Allstate has offered agency owners between $500 and $15,000 each, averaging about $2,000, based on insured items in each book of business, not actual losses. Many agents say it is not enough, and one is quoted as saying they are \"losing thousands a day\". Allstate has not given a statement since 1 December.",
+    "Unknown: the cause, a restoration timeline and how many customers are affected."
+   ],
+   "unknowns": [
+    "Cause of the outages",
+    "Restoration timeline",
+    "Customer impact"
+   ],
+   "questions": [
+    "An insurer's agent systems are offline for weeks. What would you do in the first 72 hours, and how would you structure compensation for agents?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-end-to-end-compliance-model-chip-diversion",
+   "date": "Dec 10",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Nvidia",
+   "section": "Tech & AI",
+   "kicker": "Policy & trade",
+   "desk": "Tech & AI",
+   "heat": 3,
+   "rel": 4,
+   "title": "Nvidia plans to own systems and vet end-users to curb chip diversion",
+   "summary": "TechCrunch reports Jensen Huang told Congress Nvidia will adopt an end-to-end compliance model: complete systems it keeps ownership of, disclosed end-users and physical inspections.",
+   "facts": [
+    {
+     "k": "Model",
+     "v": "Complete systems, Nvidia-owned, end-users disclosed"
+    },
+    {
+     "k": "Monitoring",
+     "v": "Fleet software required for non-US neoclouds (announced 30 Nov)"
+    }
+   ],
+   "why": "Export-control compliance is moving from paperwork to hardware ownership and monitoring.",
+   "cs": "Chip makers, cloud providers and data-centre operators will hire advisers for export-control programmes, customer due diligence, licensing strategy and operating-model redesign.",
+   "confidence": "Reported",
+   "readTime": "4 min",
+   "paras": [
+    "Nvidia chief executive Jensen Huang said the company will adopt an \"end-to-end compliance business model\" to stop its chips being diverted, TechCrunch reported on 10 December, based on his opening statement for a closed-door congressional briefing. It was his third appearance before Congress this month.",
+    "Under the plan, Nvidia will supply complete systems rather than parts to cloud providers, keep ownership of those systems and require providers to disclose all end-users. Providers must obtain Commerce Department licences where required, and Nvidia will physically inspect the systems. Non-US neocloud customers must use Nvidia's Fleet intelligence software, an open-source GPU monitoring tool announced on 30 November.",
+    "Huang said the measures would have helped prevent diversion through Megaspeed, a Singapore company. Senator Mark Warner has said he wants to call Huang back in January, according to TechCrunch. The article notes an inconsistency over which committee the briefing was for, so this story does not name one.",
+    "Unknown: when the new model takes effect, how Commerce licensing will work in detail and how customers will respond to Nvidia retaining ownership."
+   ],
+   "unknowns": [
+    "Effective date of the model",
+    "Commerce licensing details",
+    "Customer response"
+   ],
+   "questions": [
+    "A chip maker moves from selling parts to owning systems for compliance. What does that do to its balance sheet and margins?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+    }
+   ]
+  },
+  {
+   "id": "ai-entry-level-job-crunch-implan-11b",
+   "date": "Dec 11",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Industry",
+   "section": "Consulting industry",
+   "kicker": "Talent",
+   "desk": "Consulting industry",
+   "heat": 3,
+   "rel": 4,
+   "title": "AI entry-level job squeeze could cost US $11.1B a year, Implan estimates",
+   "summary": "Fortune reports Implan estimates fewer jobs for 22-to-24-year-olds could cost the US economy $11.1B a year and about 79,500 further jobs, a figure that economists still debate.",
+   "facts": [
+    {
+     "k": "Implan GDP estimate",
+     "v": "$11.1B a year; about 79,500 further jobs"
+    },
+    {
+     "k": "Vanguard estimate",
+     "v": "About 50,000 jobs; $7B GDP"
+    },
+    {
+     "k": "Census finding",
+     "v": "About 159,000 fewer employed aged 22-24 in 2024"
+    }
+   ],
+   "why": "Graduate hiring is the base of consulting's pyramid, so the squeeze reaches the firms as well as their clients.",
+   "cs": "Employers and consulting firms will need workforce planning, early-career pathway redesign, skills frameworks and AI-adoption operating models.",
+   "confidence": "Reported",
+   "readTime": "4 min",
+   "paras": [
+    "Fortune reported on 11 December that economic modelling firm Implan estimates the fall in jobs for young workers could cost the US economy $11.1 billion a year. The estimate builds on US Census Bureau research finding roughly 159,000 fewer workers aged 22 to 24 employed in 2024 than if 2022 employment had held. Implan puts lost annual wages at about $9.5 billion and further job losses at roughly 79,500 in retail, health care and restaurants.",
+    "A more conservative Vanguard estimate, cited by Fortune, is about 50,000 jobs lost and a $7 billion hit to GDP. Fortune also cites a New York Fed figure that 42% of recent college graduates are underemployed. The article says economists still debate how much is due to AI versus a broader slowdown or remote work.",
+    "Fortune adds that employers are expected to fill about 1.7 million skilled-trades openings a year through 2034, and that a Gallup and Lumina study found the ability to use AI tools ranked last of eight skills for entry-level hires, with communication and critical thinking at the top.",
+    "Implan economist Nadège Ngomsi said the losses start in office-based sectors and are felt most by Main Street businesses. The article does not name the report or its exact date, so figures should be treated as Implan estimates as relayed by Fortune."
+   ],
+   "unknowns": [
+    "Report title and date",
+    "Share of the decline caused by AI versus other factors"
+   ],
+   "questions": [
+    "Entry-level hiring is falling at a professional-services firm. How would you redesign the early-career model without losing the talent pipeline?",
+    "How would you separate the AI effect from the general slowdown?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Fortune",
+     "url": "https://fortune.com/2026/12/11/jobless-gen-z-cost-billions-to-american-economy-implan-report-artifical-intelligence-impact-future-of-work/"
+    }
+   ]
+  },
   {
    "id": "lululemon-exits-footwear-revenue-down-9",
    "date": "Dec 8",
@@ -5604,6 +6158,91 @@
  ],
  "wire": [
   {
+   "id": "wire-gemini-chrome-saved-skills-auto",
+   "date": "Dec 10",
+   "year": "2026",
+   "tag": "AI & Tools",
+   "text": "Google's Gemini in Chrome can now apply saved skills automatically, with a per-skill on/off switch, on desktop.",
+   "src": "TechCrunch",
+   "desk": "Tech & AI",
+   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+   "firm": "Google",
+   "confidence": "Reported",
+   "paras": [
+    "TechCrunch reported on 10 December that Google announced Chrome can now apply saved Gemini skills automatically when they fit the page and task. Users can switch automatic use on or off per skill and still run any skill by typing. Skills can be created by chatting with Gemini, and reference files can be added. Examples include a drafting skill built from writing samples. The rollout covers Chrome desktop users in regions where Gemini in Chrome is available. Unknown: mobile availability and file limits."
+   ],
+   "questions": [
+    "How would reusable AI skills change how a consulting team standardises its work?"
+   ],
+   "heat": 3,
+   "rel": 3,
+   "isNew": true
+  },
+  {
+   "id": "wire-intuit-quickbooks-in-claude",
+   "date": "Dec 10",
+   "year": "2026",
+   "tag": "AI & Tools",
+   "text": "Intuit is adding QuickBooks and Intuit Accountant Suite inside Claude and testing an Accountant Suite plugin, Accounting Today reports.",
+   "src": "Accounting Today",
+   "desk": "Financial services",
+   "url": "https://www.accountingtoday.com/news/intuit-touts-quickbooks-for-claude-testing-accountant-suite-plugin",
+   "firm": "Intuit",
+   "confidence": "Reported",
+   "paras": [
+    "Accounting Today reported on 10 December that Intuit is expanding its partnership with Anthropic by adding QuickBooks and Intuit Accountant Suite within Claude, and is testing an Accountant Suite plugin. Intuit chief technology officer Alex Balazs said Claude is becoming a place where businesses get work done. The text available for this item covered only the opening paragraph, so scope, timing, pricing and availability are unknown."
+   ],
+   "questions": [
+    "How would accounting-firm workflows change if client books are queried through an AI assistant?"
+   ],
+   "heat": 3,
+   "rel": 3,
+   "isNew": true
+  },
+  {
+   "id": "wire-big-ski-alterra-ma-shift",
+   "date": "Dec 11",
+   "year": "2026",
+   "tag": "Deals",
+   "text": "Alterra's new CEO says ski M&A is shifting away from buying resorts, Fortune reports; Vail faces an activist vote.",
+   "src": "Fortune",
+   "desk": "Consumer & retail",
+   "url": "https://fortune.com/2026/12/11/big-ski-mergers-acquisitions-away-from-resorts-kelly-vohs-alterra-mountain-interview/",
+   "firm": "Alterra Mountain",
+   "confidence": "Reported",
+   "paras": [
+    "Fortune reported on 11 December that Alterra Mountain Company, which owns 19 resorts (Vail Resorts owns 42), has made no acquisition since 2024 and is shifting its deal focus to services such as a resort customer-management platform and a ski rental management business. CEO Kelly Vohs, in the role since October, named food and beverage and snowmaking as priorities and said Alterra wants to be \"the first call\" for mountains for sale. Activist Oasis Management, with a 9.6% stake, is trying to replace two Vail directors at the annual meeting, and Vail shares were down 63% from their 2021 high as of Wednesday. Meeting date and outcome are unknown."
+   ],
+   "questions": [
+    "How would you value a ski resort acquisition versus investing in existing mountains?"
+   ],
+   "heat": 3,
+   "rel": 3,
+   "isNew": true
+  },
+  {
+   "id": "wire-week-in-60-seconds-2026-12-11",
+   "date": "Dec 11",
+   "year": "2026",
+   "tag": "Week in 60 seconds",
+   "text": "The week in five stories: lululemon quits footwear, Microsoft's AI safety call, US charges over Nvidia GPU diversion, OpenAI IPO talk and Rogo's $400M raise.",
+   "src": "The Consultant Times",
+   "desk": "Consulting industry",
+   "url": "https://theconsultanttimes.com/#story-rogo-400m-series-e-3-75b-ai-banking",
+   "firm": "Industry",
+   "confidence": "Confirmed",
+   "paras": [
+    "Five stories shaped the week. [Lululemon quits footwear and cuts outlook as US sales fall 16%](#story-lululemon-exits-footwear-revenue-down-9) showed a premium brand cutting a category. [Microsoft AI safety can't wait, calls for laws](#story-microsoft-ai-safety-cant-wait-calls-for-laws) and [US charges three men over Nvidia GPU diversion](#story-us-charges-three-men-nvidia-gpu-diversion-megaspeed) kept AI governance and export controls in view.",
+    "[OpenAI IPO in 2027 most likely, Brockman says](#story-openai-ipo-2027-most-likely-brockman) put the biggest AI listing question on the calendar, and [Rogo raises $400M at $3.75B as AI analysis spreads across banks](#story-rogo-400m-series-e-3-75b-ai-banking) showed investors paying up for AI that does analyst work."
+   ],
+   "questions": [
+    "Which of this week's five stories would most change your client's plan, and why?"
+   ],
+   "heat": 3,
+   "rel": 3,
+   "isNew": true
+  },
+  {
    "id": "wire-cme-securities-clearing-treasury-launch",
    "date": "Dec 7",
    "year": "2026",
@@ -6308,10 +6947,362 @@
   }
  ],
  "caseOfDay": {
-  "q": "A premium apparel brand sees Americas comparable sales fall 19% and decides to exit footwear. As adviser, what would you analyse in the first two weeks to decide whether that is enough, and what else would you test?",
-  "basedOn": "lululemon-exits-footwear-revenue-down-9"
+  "q": "A bank's analyst class is being augmented by AI tools that draft models and memos. As adviser, what would you analyse first to decide how many analysts the bank needs, and how would you control errors?",
+  "basedOn": "rogo-400m-series-e-3-75b-ai-banking"
  },
  "bigMoves": [
+  {
+   "id": "bm-rogo-400m-series-e",
+   "type": "Funding",
+   "co": "Rogo",
+   "firm": "Rogo",
+   "desk": "Financial services",
+   "date": "Dec 10",
+   "year": 2026,
+   "heat": 4,
+   "rel": 5,
+   "value": "$400M",
+   "vlabel": "Series E at $3.75B",
+   "title": "Rogo raises $400M Series E at $3.75B valuation",
+   "cs": "Banks and advisers need AI operating-model redesign, vendor selection and model-risk controls.",
+   "stype": "Trade press",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Rogo raised $400M at a $3.75B valuation, co-led by Bessemer and General Catalyst, TechCrunch reports.",
+   "paras": [
+    "Rogo, which sells AI analysis tools to investment banks and money managers, raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst, according to TechCrunch on 10 December. The prior round was a $160 million Series C in April, reportedly at $2 billion.",
+    "Rogo says contracted ARR has passed $100 million, up nearly six-fold since January, and that more than 500 firms are customers, including Rothschild & Co, Jefferies, Lazard, Moelis and Nomura. These are company claims. See the full story for context."
+   ],
+   "unknowns": [
+    "Whether ARR is audited",
+    "Individual investment amounts"
+   ],
+   "questions": [
+    "How would you size the market for AI analysis tools at banks?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-runlayer-90m-series-b",
+   "type": "Funding",
+   "co": "Runlayer",
+   "firm": "Runlayer",
+   "desk": "Tech & AI",
+   "date": "Dec 10",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "$90M",
+   "vlabel": "Series B at $850M",
+   "title": "Runlayer raises $90M to secure enterprise AI agents",
+   "cs": "Agent governance, access-control design and shadow-AI discovery programmes.",
+   "stype": "Trade press",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Iconiq led a $90M Series B at an $850M valuation for Runlayer, TechCrunch reports.",
+   "paras": [
+    "Runlayer raised a $90 million Series B at an $850 million valuation, led by Iconiq, TechCrunch reported on 10 December. Angels include Satya Nadella, Mustafa Suleyman and Jeff Weiner. It is the company's third round in a year, with total funding of $132 million. See the full story for the product and customers."
+   ],
+   "unknowns": [
+    "Close date",
+    "Full investor list"
+   ],
+   "questions": [
+    "What would you check when evaluating an agent-security vendor?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-intermex-western-union-tro",
+   "type": "Legal & Governance",
+   "co": "Intermex",
+   "firm": "Intermex",
+   "desk": "Financial services",
+   "date": "Dec 10",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "$16.00",
+   "vlabel": "per share cash deal in dispute",
+   "title": "Court bars Western Union from ending Intermex merger",
+   "cs": "Merger-dispute readiness, regulatory-approval strategy and standalone planning.",
+   "stype": "Official",
+   "src": "Intermex (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419652/0/en/intermex-granted-temporary-restraining-order-by-delaware-court-of-chancery-in-merger-transaction-suit-against-the-western-union-company.html",
+   "confidence": "Confirmed",
+   "readTime": "2 min",
+   "body": "Delaware's Court of Chancery granted Intermex a TRO against Western Union, Intermex says; trial is set for the week of 29 March 2027.",
+   "paras": [
+    "Intermex said on 10 December that the Delaware Court of Chancery granted a temporary restraining order barring Western Union from terminating the August 2025 merger agreement or withdrawing pending regulatory applications. The deal price is $16.00 per share in cash. Intermex calls the order \"not a full decision on the merits\". This is Intermex's account; Western Union's response was not in the release."
+   ],
+   "unknowns": [
+    "Western Union's response",
+    "TRO duration"
+   ],
+   "questions": [
+    "How would you advise a target whose buyer claims to have terminated?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Intermex (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/10/3419652/0/en/intermex-granted-temporary-restraining-order-by-delaware-court-of-chancery-in-merger-transaction-suit-against-the-western-union-company.html"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-rocket-money-ftc-settlement",
+   "type": "Legal & Governance",
+   "co": "Rocket Money",
+   "firm": "Rocket Money",
+   "desk": "Consumer & retail",
+   "date": "Dec 10",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "$27.5M",
+   "vlabel": "proposed FTC and state settlement",
+   "title": "Rocket Money to pay $27.5M to settle FTC and state claims",
+   "cs": "Dark-pattern audits, cancellation redesign and billing-consent compliance.",
+   "stype": "Trade press",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Rocket Money agreed to pay $27.5M; the proposed settlement needs court approval, TechCrunch reports.",
+   "paras": [
+    "TechCrunch reported on 10 December that Rocket Money agreed to pay $27.5 million, $25 million to the FTC and $2.5 million to Florida, Maryland, North Carolina, Pennsylvania and Utah, over alleged deceptive savings claims and hard-to-cancel subscriptions. The settlement is proposed and needs court approval. Rocket Money did not respond to a request for comment."
+   ],
+   "unknowns": [
+    "Admission of wrongdoing",
+    "Court timeline"
+   ],
+   "questions": [
+    "How would you audit a cancellation flow for compliance?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-nvidia-kress-interim-ceo-award",
+   "type": "Leadership",
+   "co": "Nvidia",
+   "firm": "Nvidia",
+   "desk": "Tech & AI",
+   "date": "Dec 11",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "$20M",
+   "vlabel": "stock award for 11 days as interim CEO",
+   "title": "Nvidia gives CFO $20M stock award for interim CEO stint",
+   "cs": "Succession planning, interim-leadership protocols and executive-pay benchmarking.",
+   "stype": "Major press",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/12/11/could-nvidia-cfo-20-million-stock-award-redefine-interim-ceo-pay/",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Per an 8-K described by Fortune, Colette Kress received $250,000 cash and a $20M stock award, plus $15M in retention units.",
+   "paras": [
+    "Fortune reported on 11 December, citing an 8-K, that Nvidia's board approved $250,000 in cash and a $20 million stock award for CFO Colette Kress for 11 days as interim CEO, plus $15 million in retention units vesting over two years. Fortune compared this with Intel's $1.5 million cash payment to CFO David Zinsner as interim co-CEO. See the full story for context."
+   ],
+   "unknowns": [
+    "Nvidia's comment"
+   ],
+   "questions": [
+    "How would you benchmark interim-CEO pay?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Fortune",
+     "url": "https://fortune.com/2026/12/11/could-nvidia-cfo-20-million-stock-award-redefine-interim-ceo-pay/"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-bearingpoint-crimson",
+   "type": "M&A",
+   "co": "BearingPoint",
+   "firm": "BearingPoint",
+   "desk": "Consulting industry",
+   "date": "Dec 11",
+   "year": 2026,
+   "heat": 3,
+   "rel": 5,
+   "value": "~90",
+   "vlabel": "Microsoft specialists join",
+   "title": "BearingPoint acquires UK Microsoft partner Crimson",
+   "cs": "Integration, retention and cross-sell planning for specialist consultancy acquisitions.",
+   "stype": "Trade press",
+   "src": "Consultancy.uk",
+   "url": "https://www.consultancy.uk/news/46541/bearingpoint-acquires-crimson-to-strengthen-uk-microsoft-capabilities",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "BearingPoint bought Crimson from Nash Squared; terms were not disclosed, Consultancy.uk reports.",
+   "paras": [
+    "Consultancy.uk reported on 11 December that BearingPoint has acquired Birmingham-based Crimson, a Microsoft Solutions Partner and G-Cloud supplier founded in 2001, adding around 90 Microsoft specialists. Nash Squared was the seller and the fee is undisclosed."
+   ],
+   "unknowns": [
+    "Price",
+    "Closing status"
+   ],
+   "questions": [
+    "How would you integrate a 90-person specialist team into a larger consultancy?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consultancy.uk",
+     "url": "https://www.consultancy.uk/news/46541/bearingpoint-acquires-crimson-to-strengthen-uk-microsoft-capabilities"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-kr8-advisory-quantuma-merger",
+   "type": "M&A",
+   "co": "KR8 Advisory",
+   "firm": "KR8 Advisory",
+   "desk": "Consulting industry",
+   "date": "Dec 11",
+   "year": 2026,
+   "heat": 2,
+   "rel": 4,
+   "value": "~300",
+   "vlabel": "people in combined KR8 Advisory",
+   "title": "Quantuma merger into KR8 Advisory completes; brand retired",
+   "cs": "Brand consolidation, integration and restructuring-practice positioning at mid-market advisers.",
+   "stype": "Trade press",
+   "src": "Consultancy.uk",
+   "url": "https://www.consultancy.uk/news/46502/quantuma-brand-retires-as-kr8-advisory-merger-completes",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Quantuma's restructuring and forensic business has merged into KR8 Advisory, Consultancy.uk reports.",
+   "paras": [
+    "Consultancy.uk reported on 11 December that Quantuma's restructuring and forensic accounting business completed its merger into KR8 Advisory Group and that the Quantuma brand is retired. The combined firm has about 300 people. Its parent, K3 Advisory Group, has about 1,200 people. The article says 14 UK offices; an earlier Consultancy.uk item said 11, so the count is uncertain. Terms were not disclosed."
+   ],
+   "unknowns": [
+    "Financial terms",
+    "Exact completion date",
+    "Office count"
+   ],
+   "questions": [
+    "What risks come with retiring an established advisory brand?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consultancy.uk",
+     "url": "https://www.consultancy.uk/news/46502/quantuma-brand-retires-as-kr8-advisory-merger-completes"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-global-e-starlinks-global",
+   "type": "M&A",
+   "co": "Global-e",
+   "firm": "Global-e",
+   "desk": "Industrials & logistics",
+   "date": "Dec 10",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "£52.7M",
+   "vlabel": "upfront cash",
+   "title": "Global-e to buy UK logistics firm Starlinks Global for £52.7M",
+   "cs": "Cross-border logistics integration, carrier-network design and post-merger synergy tracking.",
+   "stype": "Official",
+   "src": "Global-e (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419648/0/en/passport-global-a-global-e-company-extends-its-capabilities-and-footprint-to-the-uk-and-eu-with-acquisition-of-uk-based-cross-border-delivery-company-starlinks-global.html",
+   "confidence": "Confirmed",
+   "readTime": "2 min",
+   "body": "Global-e, through Passport Global, agreed to buy UK-based Starlinks Global for £52.7M upfront; closing is expected in early January 2027.",
+   "paras": [
+    "Global-e announced on 10 December a definitive agreement for Passport Global to acquire Starlinks Global, a UK asset-light cross-border logistics provider founded in 2022, for £52.7 million in upfront cash. The company says Starlinks is expected to generate over £45 million of revenue in calendar 2027 and that Global-e's results are not expected to be materially affected. Closing is expected in early January 2027, subject to conditions. These are company statements."
+   ],
+   "unknowns": [
+    "Any deferred consideration",
+    "Starlinks profitability"
+   ],
+   "questions": [
+    "How would you value an asset-light logistics company?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Global-e (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/10/3419648/0/en/passport-global-a-global-e-company-extends-its-capabilities-and-footprint-to-the-uk-and-eu-with-acquisition-of-uk-based-cross-border-delivery-company-starlinks-global.html"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-lek-europe-london-leadership",
+   "type": "Leadership",
+   "co": "L.E.K. Consulting",
+   "firm": "L.E.K. Consulting",
+   "desk": "Consulting industry",
+   "date": "Dec 11",
+   "year": 2026,
+   "heat": 2,
+   "rel": 4,
+   "value": "2",
+   "vlabel": "new regional leaders from Jan 2027",
+   "title": "L.E.K. names Peter Ward Europe head, Mark Boyd-Boland London leader",
+   "cs": "Consulting leadership transitions and regional strategy for strategy boutiques.",
+   "stype": "Trade press",
+   "src": "Consultancy.uk",
+   "url": "https://www.consultancy.uk/news/46547/lek-consulting-selects-peter-ward-as-europe-head-and-mark-boyd-boland-london-leader",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Both start in January 2027, Consultancy.uk reports.",
+   "paras": [
+    "Consultancy.uk reported on 11 December that L.E.K. Consulting selected Peter Ward, who has led its London hub since 2022 and has over 25 years at the firm, as head of Europe, and Mark Boyd-Boland, at L.E.K. since 2014 in the consumer practice, as London office leader. Both start in January 2027. Ward will oversee offices in the UK, France, Germany, Poland, Spain and Switzerland."
+   ],
+   "unknowns": [
+    "Election process",
+    "European business size"
+   ],
+   "questions": [
+    "What should a new regional head prioritise in the first 100 days?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consultancy.uk",
+     "url": "https://www.consultancy.uk/news/46547/lek-consulting-selects-peter-ward-as-europe-head-and-mark-boyd-boland-london-leader"
+    }
+   ],
+   "isNew": true
+  },
   {
    "id": "bm-lululemon-footwear-exit",
    "type": "Restructuring",
@@ -15993,6 +16984,58 @@
   }
  ],
  "deskNews": [
+  {
+   "id": "desk-big-ski-alterra-vail-ma-shift",
+   "kicker": "Industry desk",
+   "firm": "Alterra Mountain",
+   "desk": "Consumer & retail",
+   "date": "Dec 11",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "2 min read",
+   "lens": "Capital & M&A",
+   "heat": 3,
+   "rel": 4,
+   "title": "Ski operators pivot M&A from buying resorts to services",
+   "summary": "Fortune reports Alterra, with 19 resorts, has made no acquisition since 2024 and is buying services businesses while Vail faces an activist vote.",
+   "cs": "Portfolio strategy, pass-pricing and capital-allocation work for leisure operators; defence advice for boards facing activists.",
+   "paras": [
+    "Alterra Mountain Company owns 19 resorts and sells the Ikon pass covering up to 70 resorts worldwide; Vail Resorts owns 42 and its Epic pass covers more than 90, according to Fortune on 11 December. Neither has made an acquisition since 2024.",
+    "CEO Kelly Vohs, who took over in October, told Fortune that Alterra's recent deals are a customer-services platform for mountain resorts and a ski rental management business, and that his priorities are food and beverage and snowmaking. He said Alterra wants to be the first call for mountains for sale.",
+    "At Vail, activist Oasis Management, which holds 9.6%, is trying to oust two directors at the annual meeting and replace them with two nominees, including former Disney CEO Bob Chapek. Vail shares were down 63% from their 2021 high as of Wednesday, per Fortune."
+   ],
+   "facts": [
+    {
+     "k": "Alterra resorts",
+     "v": "19 (Vail: 42)"
+    },
+    {
+     "k": "Pass reach",
+     "v": "Ikon up to 70; Epic 90+"
+    },
+    {
+     "k": "Oasis stake in Vail",
+     "v": "9.6%"
+    }
+   ],
+   "questions": [
+    "Would you advise a resort operator to buy mountains, or services? What does each do to returns?",
+    "How should Vail's board respond to an activist?"
+   ],
+   "unknowns": [
+    "Meeting date and outcome",
+    "Deal sizes or targets"
+   ],
+   "dates": [],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Fortune",
+     "url": "https://fortune.com/2026/12/11/big-ski-mergers-acquisitions-away-from-resorts-kelly-vohs-alterra-mountain-interview/"
+    }
+   ],
+   "isNew": true
+  },
   {
    "id": "desk-colocation-revenue-18pct-q3-synergy",
    "kicker": "Industry desk",

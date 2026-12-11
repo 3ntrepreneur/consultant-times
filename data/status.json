@@ -1,15 +1,15 @@
 {
- "last_run": "2026-12-10T10:00:00-08:00",
+ "last_run": "2026-12-11T10:00:00-08:00",
  "result": "ok",
- "edition": "2026-12-10-1000",
+ "edition": "2026-12-11-1000",
  "held": 0,
  "counts": {
   "desks": {
-   "Consumer & retail": 44,
-   "Tech & AI": 94,
-   "Consulting industry": 64,
-   "Industrials & logistics": 48,
-   "Financial services": 44,
+   "Tech & AI": 101,
+   "Financial services": 49,
+   "Consulting industry": 71,
+   "Consumer & retail": 48,
+   "Industrials & logistics": 49,
    "Media & telecom": 20,
    "Health": 18,
    "Energy & resources": 27,
@@ -18,20 +18,20 @@
   "policy": 23,
   "vancouver": 22,
   "bigMoves": {
+   "Funding": 20,
+   "Legal & Governance": 18,
+   "Leadership": 19,
+   "M&A": 38,
    "Restructuring": 12,
-   "Funding": 18,
    "IPO": 16,
-   "Legal & Governance": 16,
-   "M&A": 35,
    "Divestiture": 12,
    "Distress": 13,
    "Earnings": 13,
-   "Leadership": 17,
    "Partnerships": 12,
    "Market Entry": 12,
-   "Canada": 33
+   "Canada": 1
   },
   "canada": 33
  },
- "note": "Thu 10 Dec: refresh edition, no new items. All page fetches (feeds and article pages) returned PROVENANCE_REQUIRED (permission prompt unanswered), and WebSearch returned only stale or undated headlines, so no new story could be read or verified (RULES 15d/17b). Lead and cards carried from the 9 Dec edition (RULES 17c). Careers board not re-verified. Gmail: no new suggestions. No items held. Page counts unchanged from 9 Dec."
+ "note": "Fri 11 Dec: fetches worked (TechCrunch, Fortune, consultancy.org network, GlobeNewswire, B.C. gov feed, Accounting Today). 17 candidates read; 10 front-page stories plus 9 Big Moves, 3 wire items, 1 desk item and the Friday Week in 60 seconds added. MNP/Results already published, skipped. Huang personal-conduct details from the Nvidia compliance article deliberately left out (RULES 7). Intuit/Accounting Today and BDO pages gave only lead text, so those pieces are short. Careers board not re-verified; no How It Works (Monday only); no WebSearch gap-fill or per-desk searches this run, so Health, Energy, Media, Public sector and Vancouver have no fresh items. Gmail: no new suggestions. LinkedIn draft saved to Gmail. No items held."
 }
