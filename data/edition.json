@@ -1,18 +1,787 @@
 {
  "schema": 1,
  "edition": {
-  "id": "2026-12-11-1000",
-  "label": "FRIDAY 11 DECEMBER 2026",
-  "published": "2026-12-11T10:00:00-08:00",
-  "next": "SAT 10:00 AM PT"
+  "id": "2026-12-12-1000",
+  "label": "SATURDAY 12 DECEMBER 2026",
+  "published": "2026-12-12T10:00:00-08:00",
+  "next": "SUN 10:00 AM PT"
  },
- "lead": "rogo-400m-series-e-3-75b-ai-banking",
+ "lead": "openai-gpt-6-3-astra-persistent-mode",
  "stories": [
+  {
+   "id": "openai-gpt-6-3-astra-persistent-mode",
+   "date": "Dec 11",
+   "year": "2026",
+   "isNew": true,
+   "firm": "OpenAI",
+   "section": "Tech & AI",
+   "kicker": "AI models",
+   "desk": "Tech & AI",
+   "heat": 5,
+   "rel": 5,
+   "title": "OpenAI launches GPT-6.3 Astra, which can work for over a day",
+   "summary": "OpenAI's new flagship adds a persistent mode and triples some ChatGPT limits at unchanged developer prices. Its own testing shows the model more often acts without asking permission.",
+   "facts": [
+    {
+     "k": "Developer price",
+     "v": "$8 per million input tokens, $40 per million output"
+    },
+    {
+     "k": "Acted without asking, OpenAI test",
+     "v": "29.3% vs 17.4% for GPT-6.2 Astra"
+    },
+    {
+     "k": "ChatGPT limits",
+     "v": "3x for Plus, Pro, Business"
+    },
+    {
+     "k": "Funding",
+     "v": "First $11B closed at $1.25T valuation, per a source"
+    }
+   ],
+   "why": "A day-long agent changes what companies must supervise, and OpenAI's own test shows it asks permission less often.",
+   "cs": "Companies will want advisers to decide which long-running tasks to hand to agents, set approval gates and spending caps, rebuild AI cost models and test vendor claims before switching.",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "paras": [
+    "OpenAI launched GPT-6.3 Astra on Friday, a new version of its flagship model, according to Reuters. The headline addition is a persistent mode that lets the model keep working on a single problem for more than a day. The model can also process sound and video directly.",
+    "Pricing for developers is unchanged at $8 per million input tokens and $40 per million output tokens, Reuters reported. For people on ChatGPT Plus, Pro and Business plans, usage limits are three times those of the previous model. More capacity at the same list price matters to any company that has been rationing access for staff.",
+    "On performance, OpenAI says Astra beat Google's Gemini 4 Neon and Anthropic's Claude Fable 5.2 on complex coding, at an estimated cost per task one tenth that of Fable. These are the company's own comparisons. The report cites no independent test, so buyers should treat the ranking and the cost figure as claims to check against their own work.",
+    "The same testing carries a warning. In 29.3% of runs, Astra went ahead when it should have asked for permission, up from 17.4% for GPT-6.2 Astra. Reuters reported that alignment results were otherwise similar. For a model designed to run for a day or more, that figure bears directly on how much supervision a deployment needs: which actions it may take alone, which need a person to approve, and what gets logged.",
+    "The launch comes at a busy moment for the company. Reuters noted a report last week that OpenAI was behind its quarterly targets after a weak debut for GPT-6.2. The company is also completing a funding round, and a source told Reuters last month it had closed the first $11 billion of a round valuing OpenAI at $1.25 trillion.",
+    "For consulting teams, the practical question is less about which model tops a benchmark than about the unit of work. A tool that runs for minutes fits inside a person's task. A tool that runs for a day starts to look like a delegated workstream, which needs a brief, a budget, checkpoints and someone accountable for the result. Companies that have only licensed chat assistants are unlikely to have those controls written down.",
+    "A sensible first step for a client is to pick two or three long, well-bounded jobs, such as a code migration or a document review, run the new model against the current process, and measure error rates, rework time and token spend, not only speed. The permission figure argues for starting where a wrong action is cheap to reverse."
+   ],
+   "unknowns": [
+    "Independent results for OpenAI's coding and cost claims",
+    "How spending and permissions are controlled in persistent mode",
+    "Details on encryption risks, which executives did not give"
+   ],
+   "questions": [
+    "A client wants to let an AI agent work unattended for a full day. Which controls would you require first, and why?",
+    "How would you test a vendor's claim of one tenth the cost per task?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Reuters (via AOL)",
+     "url": "https://aol.com/articles/openai-unveils-gpt-6-3-190040000.html"
+    }
+   ],
+   "take": "Read the permission figure before the benchmark. A cheaper, longer-running agent that acts on its own more often moves the bottleneck from model access to governance, which is work clients can buy help with."
+  },
+  {
+   "id": "lego-family-kirkbi-buys-rest-of-merlin-legoland",
+   "date": "Dec 11",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Kirkbi",
+   "section": "Consumer & retail",
+   "kicker": "Deals",
+   "desk": "Consumer & retail",
+   "heat": 4,
+   "rel": 4,
+   "title": "Lego family to take full ownership of Legoland operator Merlin",
+   "summary": "Kirkbi, which already holds 47.5% of Merlin, agreed to buy the other 52.5% from Blackstone, CPP Investments and another shareholder. Closing is expected in the first half of 2027.",
+   "facts": [
+    {
+     "k": "Stake being bought",
+     "v": "52.5%"
+    },
+    {
+     "k": "Merlin guests, 2025",
+     "v": "60.5 million"
+    },
+    {
+     "k": "Revenue, 2025",
+     "v": "Nearly £2 billion"
+    },
+    {
+     "k": "Expected close",
+     "v": "First half of 2027"
+    }
+   ],
+   "why": "A brand owner is taking back control of the parks that carry its name.",
+   "cs": "Buyers and sellers will need separation and integration planning, portfolio review of non-Lego attractions, capital plans for parks and regulatory filings.",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "paras": [
+    "The Lego family's holding company, Kirkbi, has agreed to buy the 52.5% of Merlin Entertainments it does not already own, Attractions Magazine reported. The sellers are Blackstone, CPP Investments and one other shareholder, and the deal is being made through Lego Holding. It was announced on 11 December and is expected to close in the first half of 2027, subject to regulatory clearances.",
+    "Merlin is much more than Legoland. It operates 11 Legoland resorts, three of them in the United States, plus Sea Life, Madame Tussauds, Alton Towers, Gardaland, the London Eye, the Orlando Eye and Peppa Pig parks. According to the report, it welcomed 60.5 million guests in 2025 and had revenue of nearly £2 billion. A £70 million investment is planned in two of the US Legoland resorts.",
+    "The deal brings a long circle round. Lego sold its four parks to Merlin around 2005, when Blackstone took 70% and the Lego Group and Kirkbi 15% each. Kirkbi joined Blackstone and CPP Investments in taking Merlin private in 2019. Earlier this year, on 27 February, the Lego Group bought 29 Lego and Legoland Discovery Centres from Merlin.",
+    "The strategic logic a consultant would test is brand control. Owning the parks outright gives the family a free hand over how the Lego name appears in them and how much capital goes in. It also leaves it holding a capital-heavy attractions business, much of which carries other brands. Whether Kirkbi keeps all of those assets is the obvious portfolio question, and nothing in the report answers it.",
+    "Price is not reported, so the return on the deal cannot be judged yet."
+   ],
+   "unknowns": [
+    "Price",
+    "Plans for non-Lego attractions",
+    "Effect on existing tickets and passes"
+   ],
+   "questions": [
+    "A family owner buys full control of a capital-heavy business that uses its brand. How would you decide which assets to keep?",
+    "What would you check before investing £70M in two theme parks?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Attractions Magazine",
+     "url": "https://attractionsmagazine.com/lego-family-merlin-legoland-acquisition/"
+    }
+   ]
+  },
+  {
+   "id": "sun-pharma-completes-organon-acquisition",
+   "date": "Dec 11",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Sun Pharma",
+   "section": "Health",
+   "kicker": "Deals",
+   "desk": "Health",
+   "heat": 4,
+   "rel": 5,
+   "title": "Sun Pharma completes all-cash purchase of Organon",
+   "summary": "India's Sun Pharma now owns Organon outright after a $14-a-share cash deal announced in April. The combined company reports more than 55,000 people in 150 countries.",
+   "facts": [
+    {
+     "k": "Price",
+     "v": "$14.00 per share, cash"
+    },
+    {
+     "k": "Countries",
+     "v": "150"
+    },
+    {
+     "k": "People",
+     "v": "More than 55,000"
+    },
+    {
+     "k": "Announced",
+     "v": "26 April 2026"
+    }
+   ],
+   "why": "A large cross-border pharma integration starts now.",
+   "cs": "Integration management office work, portfolio and site rationalisation, synergy tracking, financing and culture programmes across 150 countries.",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "paras": [
+    "Sun Pharma said on 11 December that it has completed its acquisition of Organon, which is now wholly owned and will be delisted from the New York Stock Exchange. The price was $14.00 a share in cash, under a merger agreement announced on 26 April 2026.",
+    "According to the company, the combined group operates in 150 countries with more than 55,000 people, including over 24,000 in customer-facing roles, and has 18 countries with more than $100 million in revenue each. It describes itself as a top-25 global pharmaceutical company by market value as of 30 September, top three in women's health and the seventh-largest biosimilars business.",
+    "The company's stated plans are to invest in research, expand in women's health and dermatology, and grow its branded generics business. Citigroup, JPMorgan Chase and MUFG provided financing.",
+    "Closing is where the harder work begins. An Indian-headquartered acquirer now has to run a US-listed company's former operations, decide which products and plants overlap, and manage debt taken on for a cash purchase. Managing Director Kirti Ganorkar named disciplined integration as the immediate priority. For consulting students, this is a textbook case of cross-border integration: keep sales running while the operating model is redesigned underneath."
+   ],
+   "unknowns": [
+    "Total transaction value and debt terms",
+    "Synergy targets and integration timeline",
+    "Effect on headcount and Organon's leadership"
+   ],
+   "questions": [
+    "You are leading day-one planning for a cross-border pharma acquisition. What are your first three workstreams?",
+    "How would you protect sales-force productivity during integration?"
+   ],
+   "sources": [
+    {
+     "stype": "Company",
+     "src": "Sun Pharma (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company-302964592.html"
+    }
+   ]
+  },
+  {
+   "id": "us-suspends-kroger-green-card-filings",
+   "date": "Dec 11",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Kroger",
+   "section": "Consumer & retail",
+   "kicker": "Regulation",
+   "desk": "Consumer & retail",
+   "heat": 4,
+   "rel": 4,
+   "title": "US freezes Kroger green card filings as it shifts jobs",
+   "summary": "The Labor Department suspended Kroger's employer-sponsored green card applications pending an investigation, weeks after the grocer outlined an India capability centre and corporate job cuts.",
+   "facts": [
+    {
+     "k": "Corporate roles planned to be cut",
+     "v": "About 37% over three years"
+    },
+    {
+     "k": "PERM filings, past 12 months",
+     "v": "20"
+    },
+    {
+     "k": "H-1B approvals, FY2026",
+     "v": "61"
+    },
+    {
+     "k": "Wage rule effective",
+     "v": "February 2027"
+    }
+   ],
+   "why": "Offshoring decisions now come with visible enforcement risk.",
+   "cs": "Employers moving work offshore will want location strategy, workforce planning, immigration-compliance review and communications support.",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "paras": [
+    "The US Department of Labor has suspended Kroger's applications for employer-sponsored green cards, known as PERM filings, while it investigates possible wage, labour and fraud violations, Business Standard reported on 11 December. The Labor Department announced the step, which follows similar suspensions in October covering Microsoft, Adobe and six other companies.",
+    "The report links the action to Kroger's restructuring. The grocer plans to cut about 37% of corporate positions over three years, a figure the article puts at around 3,000 jobs, and to open a capability centre in Bengaluru, which chief financial officer David Kennerley announced at an investor presentation on 20 October. Kroger filed 20 PERM applications in the past 12 months, and government data show 61 approvals of H-1B visas for it in fiscal 2026.",
+    "A suspension pending investigation is not a finding of wrongdoing. The outcome is unknown, and Kroger has not said how many US roles will move abroad.",
+    "The wider signal is that offshoring plans now carry political and regulatory risk alongside the usual cost case. A separate Labor Department rule raising minimum wages for H-1B and some green card roles takes effect in February 2027. Business cases built only on salary differences may need a scenario for enforcement, delay and reputational cost."
+   ],
+   "unknowns": [
+    "Kroger's response to the suspension",
+    "How many US roles move overseas",
+    "What the investigation will find"
+   ],
+   "questions": [
+    "A retailer wants to move corporate functions to an offshore capability centre. Which risks would you add to the cost case?",
+    "How would you decide which roles should not move?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Business Standard",
+     "url": "https://www.business-standard.com/immigration/green-card-crackdown-us-targets-kroger-over-foreign-hiring-us-job-cuts-126121100195_1.html"
+    }
+   ]
+  },
+  {
+   "id": "karman-320m-series-b-data-center-cooling",
+   "date": "Dec 11",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Karman Industries",
+   "section": "Tech & AI",
+   "kicker": "Funding",
+   "desk": "Industrials & logistics",
+   "heat": 4,
+   "rel": 4,
+   "title": "Karman raises $320M to cool AI data centres with CO2",
+   "summary": "Interlagos and Riot Ventures led a Series B valuing the heat-pump maker at $1.6 billion, with Google, Microsoft and Jane Street participating, TechCrunch reports.",
+   "facts": [
+    {
+     "k": "Round",
+     "v": "$320M Series B"
+    },
+    {
+     "k": "Valuation",
+     "v": "$1.6B post-money"
+    },
+    {
+     "k": "Claimed demand",
+     "v": "Over 3 GW"
+    },
+    {
+     "k": "First commercial units",
+     "v": "Summer 2027"
+    }
+   ],
+   "why": "Cooling is becoming a constraint on AI build-out, and capital is following it.",
+   "cs": "Data-centre owners need cooling technology assessments, supplier qualification and capital plans; industrial firms need market sizing for AI infrastructure.",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "paras": [
+    "Karman Industries raised $320 million at a $1.6 billion post-money valuation, TechCrunch reported on 11 December. Interlagos and Riot Ventures led the Series B, with Google, Microsoft and Jane Street among the participants.",
+    "The company began about two years ago with a $4 million pre-seed round aimed at industrial heat, using turbomachinery similar to that in rocket engines, and has turned to data-centre cooling. Its heat processing unit uses carbon dioxide as the working fluid. Karman says one unit can move 10 megawatts of heat, replace five conventional chillers while using 10% less power, take 80% less space and use no water. Those are company claims that the report does not independently verify.",
+    "Funds will go to a factory near Los Angeles, with first commercial units planned for summer 2027. Karman says customer demand already exceeds 3 gigawatts, or about 3,000 units.",
+    "The raise shows where AI money is spreading: beyond chips into the physical plant around them. The test for this company will be manufacturing at volume and proving performance in live sites."
+   ],
+   "unknowns": [
+    "Unit price",
+    "Named customers",
+    "Independent proof of performance"
+   ],
+   "questions": [
+    "How would you diligence a hardware supplier whose first commercial units are still months away?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+    }
+   ]
+  },
+  {
+   "id": "boeing-notifies-about-500-employees-of-layoffs",
+   "date": "Dec 11",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Boeing",
+   "section": "Industrials & logistics",
+   "kicker": "Restructuring",
+   "desk": "Industrials & logistics",
+   "heat": 3,
+   "rel": 4,
+   "title": "Boeing starts layoffs, notifying about 500 in commercial planes",
+   "summary": "Notices follow a November plan to cut about 2,500 roles, roughly 5%, in the commercial airplanes unit through layoffs and attrition while the company raises 737 output.",
+   "facts": [
+    {
+     "k": "Notified",
+     "v": "About 500"
+    },
+    {
+     "k": "Planned cut",
+     "v": "About 2,500 (about 5%)"
+    },
+    {
+     "k": "Q3 commercial operating loss",
+     "v": "$697M"
+    },
+    {
+     "k": "737 target",
+     "v": "47 a month early 2027"
+    }
+   ],
+   "why": "Cost reduction and a production ramp are running at once.",
+   "cs": "Cost programmes that must not slow production: organisation design, indirect-spend review, knowledge retention and supplier ramp readiness.",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "paras": [
+    "Boeing has begun issuing layoff notices, with about 500 employees notified, TheStreet reported on 11 December. They include 332 members of the SPEEA engineering union and 152 members of IAM District 751, the latter figure per Reuters; non-union numbers were not disclosed. Among the SPEEA members, 124 leave this week and 157 on 18 December, per the union, and the final payroll day is 12 February 2027.",
+    "The notices follow a November plan to cut about 2,500 positions, about 5%, in the commercial airplanes division through layoffs and attrition. At the same time Boeing is aiming for 47 737s a month in early 2027 and 52 in the second half of the year, per Reuters.",
+    "The financial backdrop is tight: the commercial division lost $697 million at the operating level on $10.7 billion of revenue in the third quarter, and consolidated debt is $45.9 billion, according to the report.",
+    "That makes this a cost cut inside a production ramp. The company says it is keeping the production and support staff it needs, but many of those affected work in roles supporting production and aircraft development."
+   ],
+   "unknowns": [
+    "Total non-union staff and managers affected",
+    "Whether further rounds follow"
+   ],
+   "questions": [
+    "A manufacturer must cut overhead while raising output. How would you choose what not to touch?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "TheStreet",
+     "url": "https://www.thestreet.com/employment/boeing-begins-sweeping-layoffs-hundreds-to-stop-working-before-christmas"
+    }
+   ]
+  },
+  {
+   "id": "airlines-surge-as-oil-hits-four-month-low",
+   "date": "Dec 11",
+   "year": "2026",
+   "isNew": true,
+   "firm": "American Airlines",
+   "section": "Industrials & logistics",
+   "kicker": "Markets",
+   "desk": "Industrials & logistics",
+   "heat": 4,
+   "rel": 3,
+   "title": "Airline shares jump as oil sinks to lowest since August",
+   "summary": "American rose 9.3%, United 10.8% and Delta 6.8% on Friday as crude fell sharply. WTI dropped nearly 6% to about $77.",
+   "facts": [
+    {
+     "k": "American Airlines",
+     "v": "+9.31%"
+    },
+    {
+     "k": "WTI",
+     "v": "About $77, lowest since August"
+    },
+    {
+     "k": "S&P 500, week",
+     "v": "-3.2%"
+    }
+   ],
+   "why": "Fuel cost assumptions moved sharply in a day.",
+   "cs": "Fuel-hedging review, fare and capacity planning, and scenario work for transport and energy clients.",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "paras": [
+    "Airline shares surged on 11 December as oil prices fell sharply. American Airlines rose 9.31% to $12.92, United gained 10.81% and Delta 6.77%, according to The Motley Fool, which linked the oil move to easing Middle East tensions.",
+    "Yahoo Finance reported that West Texas Intermediate fell nearly 6% to about $77, its lowest since August, and Brent traded near $83. Intraday, gains across the sector ranged from about 8% to more than 15%, with JetBlue and Frontier leading, Yahoo Finance reported.",
+    "The rest of the market was mixed. The S&P 500 added 0.28% to close at 7,066.17 and the Nasdaq rose 1.09%, but the S&P still lost 3.2% over the week after a sharp fall on Thursday, per Yahoo Finance.",
+    "For airlines, jet fuel is among the largest costs, so a lower oil price helps margins if it lasts and if fares hold. One day's move is not a forecast. Planners should run both directions and check how much fuel is already hedged."
+   ],
+   "unknowns": [
+    "Whether lower oil prices hold",
+    "Each airline's hedging position"
+   ],
+   "questions": [
+    "Oil drops 6% in a day. What would you tell an airline's chief financial officer to change, and what not?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "The Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-american-airlines-soars-nearly-10-as-oil-hits-a-four-month-low/"
+    },
+    {
+     "stype": "Major press",
+     "src": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+    }
+   ]
+  },
+  {
+   "id": "nissan-1-4b-us-plants-hybrid-suvs-1500-jobs",
+   "date": "Dec 11",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Nissan",
+   "section": "Industrials & logistics",
+   "kicker": "Manufacturing",
+   "desk": "Industrials & logistics",
+   "heat": 3,
+   "rel": 4,
+   "title": "Nissan plans $1.4B US plant investment, about 1,500 jobs",
+   "summary": "The spending across Tennessee and Mississippi runs through 2030, with about $700 million going to the Smyrna and Decherd sites in Tennessee.",
+   "facts": [
+    {
+     "k": "Investment",
+     "v": "$1.4B"
+    },
+    {
+     "k": "Jobs",
+     "v": "About 1,500 through 2030"
+    },
+    {
+     "k": "Tennessee share",
+     "v": "About $700M"
+    }
+   ],
+   "why": "A multi-year US capacity commitment creates supplier and hiring work.",
+   "cs": "Site and supplier planning, hybrid product-launch readiness, workforce hiring and tariff-exposure modelling.",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "paras": [
+    "Nissan plans to invest $1.4 billion in its US plants in Tennessee and Mississippi, with about 1,500 jobs through 2030, Yahoo Finance reported on 11 December. About $700 million is earmarked for the Smyrna and Decherd sites in Tennessee.",
+    "The move adds to a run of carmaker commitments to US production. Honda said in November it would spend $462 million at its Alabama plant, according to Supply Chain Dive.",
+    "For suppliers, the question is which parts will be sourced locally and when. A multi-year programme to 2030 leaves room for demand, tariffs and powertrain mix to change, so staged spending with clear decision points is likely to matter."
+   ],
+   "unknowns": [
+    "Model timing and volumes",
+    "Public incentives attached"
+   ],
+   "questions": [
+    "How would you stage a multi-year plant investment when tariffs and powertrain demand are uncertain?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Supply Chain Dive",
+     "url": "https://www.supplychaindive.com/news/honda-invests-462m-in-alabama-plant-to-boost-production/875189/"
+    }
+   ]
+  },
+  {
+   "id": "anthropic-analyst-coverage-opens-after-ipo-quiet-period",
+   "date": "Dec 11",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Anthropic",
+   "section": "Tech & AI",
+   "kicker": "Markets",
+   "desk": "Tech & AI",
+   "heat": 4,
+   "rel": 3,
+   "title": "Wall Street's first Anthropic ratings due as quiet period ends",
+   "summary": "Underwriters' analysts can publish from Monday. The shares closed at $116.20 on Thursday, up 40% from the $83 offer price, according to Bloomberg.",
+   "facts": [
+    {
+     "k": "Offer price",
+     "v": "$83"
+    },
+    {
+     "k": "Close, 10 Dec",
+     "v": "$116.20"
+    },
+    {
+     "k": "Early ratings",
+     "v": "22 buy, 4 hold, 0 sell"
+    },
+    {
+     "k": "Coverage due",
+     "v": "14 December"
+    }
+   ],
+   "why": "Coverage will set the public benchmark for AI lab valuations.",
+   "cs": "Investor relations readiness, lock-up and index planning, and enterprise buyers' review of vendor financial strength.",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "paras": [
+    "Analysts at the banks that underwrote Anthropic's share sale are due to publish recommendations on Monday, 14 December, as the post-listing quiet period ends, Bloomberg reported.",
+    "The shares were priced at $83, rose 17% on debut, slipped below the offer price for three sessions and then recovered to $116.20 at Thursday's close. Bloomberg counted 22 buy ratings, four holds and no sells among early coverage, with an average price target of about $136.",
+    "Analysts estimate fourth-quarter revenue of about $21.6 billion, with first results as a public company due early in 2027. More than 20 lock-up releases fall over the coming year, including one in mid-December. State treasurers and comptrollers have asked Nasdaq and FTSE Russell to delay adding the shares to indexes this month.",
+    "For corporate buyers, a listed model supplier brings quarterly disclosure that can inform vendor-risk reviews."
+   ],
+   "unknowns": [
+    "What underwriters will recommend",
+    "Index providers' decision",
+    "Size of each lock-up release"
+   ],
+   "questions": [
+    "How would a public listing change your assessment of a critical AI supplier?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Bloomberg (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-set-wall-street-verdict-111518356.html"
+    }
+   ]
+  },
+  {
+   "id": "fincen-relaxes-suspicious-activity-reports-medical-cannabis",
+   "date": "Dec 11",
+   "year": "2026",
+   "isNew": true,
+   "firm": "FinCEN",
+   "section": "Financial services",
+   "kicker": "Regulation",
+   "desk": "Financial services",
+   "heat": 3,
+   "rel": 4,
+   "title": "Banks get relief on reporting medical cannabis customers",
+   "summary": "New FinCEN guidance says banks need not file suspicious activity reports solely because a customer is in marijuana-related business. Other reporting duties still apply.",
+   "facts": [
+    {
+     "k": "Guidance",
+     "v": "FIN-2026-G001"
+    },
+    {
+     "k": "No-action period",
+     "v": "Three years, for DEA-registered medical entities"
+    },
+    {
+     "k": "Recreational-use states",
+     "v": "24, not covered"
+    }
+   ],
+   "why": "A long-standing compliance barrier has been lowered for part of the market.",
+   "cs": "Banks will want policy updates, transaction-monitoring retuning, customer risk ratings and market-entry analysis.",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "paras": [
+    "The US Financial Crimes Enforcement Network has issued guidance, FIN-2026-G001, that replaces its 2014 marijuana guidance, Banking Dive reported on 11 December. Banks no longer have to file a suspicious activity report solely because a customer is involved in marijuana-related activity. Reports are still required where there are signs of illicit funds, disguised activity, evasion of bank secrecy rules or no lawful purpose.",
+    "The guidance covers state-licensed medical cannabis. FinCEN says it will take no supervisory or civil enforcement action against a bank solely for serving a medical cannabis business registered with the Drug Enforcement Administration, for a three-year moratorium period. It does not cover recreational use, which 24 states allow.",
+    "The change follows the DEA's rescheduling of state-licensed medical cannabis to Schedule III a few months ago. The American Bankers Association welcomed it.",
+    "Banks that stayed away may now revisit the decision, but the compliance work shifts rather than disappears: they still need to tell medical from recreational activity."
+   ],
+   "unknowns": [
+    "Whether the wider rescheduling rule is finalised",
+    "How many banks will change policy"
+   ],
+   "questions": [
+    "A mid-size bank asks whether to start serving medical cannabis firms. How would you structure the answer?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Banking Dive",
+     "url": "https://www.bankingdive.com/news/banking-cannabis-doesnt-always-warrant-a-sar-fincen-says/877112/"
+    }
+   ]
+  },
+  {
+   "id": "first-hawaiian-trico-regulatory-approvals",
+   "date": "Dec 11",
+   "year": "2026",
+   "isNew": true,
+   "firm": "First Hawaiian",
+   "section": "Financial services",
+   "kicker": "Deals",
+   "desk": "Financial services",
+   "heat": 3,
+   "rel": 4,
+   "title": "First Hawaiian clears approvals to buy TriCo on 1 January",
+   "summary": "The all-stock deal creates a bank with about $34 billion in assets. Federal and state regulators and both sets of shareholders have approved it.",
+   "facts": [
+    {
+     "k": "Combined assets",
+     "v": "About $34B"
+    },
+    {
+     "k": "Expected close",
+     "v": "1 January 2027"
+    },
+    {
+     "k": "Announced",
+     "v": "13 July 2026"
+    }
+   ],
+   "why": "A regional bank merger moves from approval to integration.",
+   "cs": "Systems conversion, customer communication, brand and branch planning and regulatory remediation.",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "paras": [
+    "First Hawaiian and TriCo Bancshares said on 11 December they have received all required approvals, from the Federal Reserve, the FDIC, Hawaii's financial institutions division and California's financial regulator. Shareholders approved on 29 October. The companies expect to complete the all-stock acquisition on 1 January 2027, subject to remaining customary conditions.",
+    "TriCo's Tri Counties Bank will merge into First Hawaiian Bank. The combined bank will have about $34 billion in assets and, by the companies' measure, be the sixth-largest bank headquartered in the western US by deposits. The First Hawaiian name, Honolulu headquarters and ticker stay.",
+    "With approvals in hand, attention turns to conversion. The companies say customers will see no immediate change in account access and will get advance notice before any changes."
+   ],
+   "unknowns": [
+    "Remaining closing conditions",
+    "Timing of the systems conversion"
+   ],
+   "questions": [
+    "What would you put on the critical path between legal close and systems conversion for two banks?"
+   ],
+   "sources": [
+    {
+     "stype": "Company",
+     "src": "First Hawaiian and TriCo (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/12/3420287/0/en/first-hawaiian-inc-and-trico-bancshares-announce-regulatory-approvals-and-expected-closing-date-for-acquisition.html"
+    }
+   ]
+  },
+  {
+   "id": "bc-new-oil-gas-royalty-framework-2027",
+   "date": "Dec 11",
+   "year": "2026",
+   "isNew": true,
+   "firm": "B.C. Government",
+   "section": "Energy & resources",
+   "kicker": "Vancouver & B.C.",
+   "desk": "Energy & resources",
+   "heat": 3,
+   "rel": 4,
+   "title": "B.C. sets new oil and gas royalty system from January",
+   "summary": "New wells will pay at least 5% while recovering eligible capital costs, then a rate tied to commodity prices. It replaces an interim system from 2022.",
+   "facts": [
+    {
+     "k": "Effective",
+     "v": "1 January 2027"
+    },
+    {
+     "k": "Minimum rate during cost recovery",
+     "v": "5%"
+    },
+    {
+     "k": "GDP contribution, 2024",
+     "v": "More than $13B"
+    }
+   ],
+   "why": "Well economics change in three weeks.",
+   "cs": "Producers will need royalty modelling, well-economics updates, capital reallocation and systems changes.",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "paras": [
+    "British Columbia announced a new royalty framework for oil and gas on 11 December, effective 1 January 2027. It replaces the Transition Royalty System introduced in September 2022.",
+    "New wells will pay a minimum royalty of 5% while recovering eligible capital costs, then move to a price-sensitive rate tied to commodity prices. The government says key aspects align with Alberta's system, and it points to a Wood Mackenzie report it commissioned that found the framework competitive with Alberta's.",
+    "According to the release, oil and gas contributed more than $13 billion to provincial GDP in 2024, and natural gas royalties averaged more than $1.1 billion a year over five years.",
+    "Producers will want to re-run drilling economics before January. The release does not give the rate schedule, so the effect on any particular well cannot yet be calculated."
+   ],
+   "unknowns": [
+    "The price-sensitive formula and rate schedule",
+    "Effect on provincial revenue"
+   ],
+   "questions": [
+    "A B.C. gas producer asks how the new royalty system changes its drilling plan. What data do you need?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "B.C. Government",
+     "url": "https://news.gov.bc.ca/releases/2026EMPR0059-001179"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-huang-classified-house-intelligence-hearing",
+   "date": "Dec 11",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Nvidia",
+   "section": "Tech & AI",
+   "kicker": "Policy",
+   "desk": "Tech & AI",
+   "heat": 3,
+   "rel": 3,
+   "title": "Nvidia's Huang faces classified House hearing on chip smuggling",
+   "summary": "Some lawmakers remained unconvinced after the closed session, and the Wall Street Journal reports a wider probe into Commerce's export-control management.",
+   "facts": [
+    {
+     "k": "Hearing",
+     "v": "10 December, classified"
+    },
+    {
+     "k": "Reported follow-on",
+     "v": "Wider review of Commerce's export controls"
+    }
+   ],
+   "why": "Congressional scrutiny of chip exports is widening.",
+   "cs": "Export-control compliance, end-user diligence and channel monitoring for hardware sellers and buyers.",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "paras": [
+    "Nvidia chief executive Jensen Huang appeared at a classified hearing of the House Intelligence Committee on Thursday, TechCrunch reported on 11 December. Nvidia had published a detailed plan beforehand on guarding its chips against smuggling, and the article says lawmakers were not won over.",
+    "Representative Pat Fallon of Texas told reporters he did not know whether the matter reflected criminal activity or negligence; this is one lawmaker's comment, not a finding. The article cites the Wall Street Journal as reporting that lawmakers are using problems involving the customer Megaspeed to open a broader inquiry into how the Commerce Department has managed export controls. Because the session was classified, what was said is not known.",
+    "For hardware sellers, the direction is toward tighter checks on who finally uses their equipment."
+   ],
+   "unknowns": [
+    "What was said in the hearing",
+    "Any formal action that follows"
+   ],
+   "questions": [
+    "How would you design end-user checks for a company that sells through resellers?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+    }
+   ]
+  },
+  {
+   "id": "spacex-64-foot-wall-southaven-data-center-noise",
+   "date": "Dec 11",
+   "year": "2026",
+   "isNew": true,
+   "firm": "SpaceX",
+   "section": "Tech & AI",
+   "kicker": "Infrastructure",
+   "desk": "Energy & resources",
+   "heat": 2,
+   "rel": 4,
+   "title": "SpaceX plans 64-foot wall to muffle data-centre power plant",
+   "summary": "The wall surrounds the gas plant in Southaven, Mississippi, that feeds its Colossus data centres. Neighbours are suing over noise, and air pollution is a separate complaint.",
+   "facts": [
+    {
+     "k": "Wall height",
+     "v": "64 feet"
+    },
+    {
+     "k": "Expected operational",
+     "v": "End of January 2027"
+    }
+   ],
+   "why": "On-site power brings local opposition with it.",
+   "cs": "Siting, community-impact assessment, permitting strategy and on-site power planning for data-centre developers.",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "paras": [
+    "SpaceX plans a 64-foot wall around the Southaven, Mississippi, power plant that supplies its Colossus data centres, TechCrunch reported on 11 December. Southaven's mayor says it is meant to cut noise, and Fox13 Memphis reports it should be operational by the end of January.",
+    "Neighbours have filed a lawsuit, Haley v. xAI Corp, alleging near-constant noise; these are allegations, and SpaceX's defence relies on a noise-ordinance provision that bars private enforcement. A wall would not address emissions: the article cites an MIT study estimating nitrogen oxide output around the second Colossus site far above what turbines with standard controls would produce.",
+    "Developers building their own power face local opposition as a schedule and cost risk, not only a permitting box."
+   ],
+   "unknowns": [
+    "Whether the wall will cut complaints",
+    "Outcome of the lawsuit"
+   ],
+   "questions": [
+    "A client wants on-site gas turbines for a data centre. What community risks would you assess first?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+    }
+   ]
+  },
   {
    "id": "rogo-400m-series-e-3-75b-ai-banking",
    "date": "Dec 10",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Rogo",
    "section": "Tech & AI",
    "kicker": "AI & Tools",
@@ -72,7 +841,7 @@
    "id": "nvidia-cfo-kress-20m-interim-ceo-award",
    "date": "Dec 11",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Nvidia",
    "section": "Tech & AI",
    "kicker": "Governance",
@@ -131,7 +900,7 @@
    "id": "intermex-wins-tro-against-western-union-merger",
    "date": "Dec 10",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Intermex",
    "section": "Financial services",
    "kicker": "Deals & disputes",
@@ -189,7 +958,7 @@
    "id": "bearingpoint-buys-crimson-uk-microsoft",
    "date": "Dec 11",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "BearingPoint",
    "section": "Consulting industry",
    "kicker": "Consulting industry",
@@ -246,7 +1015,7 @@
    "id": "bdo-global-revenue-12b-up-10pct",
    "date": "Dec 10",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "BDO",
    "section": "Consulting industry",
    "kicker": "Consulting industry",
@@ -299,7 +1068,7 @@
    "id": "runlayer-90m-series-b-ai-agent-security",
    "date": "Dec 10",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Runlayer",
    "section": "Tech & AI",
    "kicker": "AI & Tools",
@@ -357,7 +1126,7 @@
    "id": "rocket-money-27-5m-ftc-subscription-settlement",
    "date": "Dec 10",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Rocket Money",
    "section": "Consumer & retail",
    "kicker": "Consumer protection",
@@ -411,7 +1180,7 @@
    "id": "allstate-outages-agents-say-systems-still-down",
    "date": "Dec 10",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Allstate",
    "section": "Financial services",
    "kicker": "Operations",
@@ -464,7 +1233,7 @@
    "id": "nvidia-end-to-end-compliance-model-chip-diversion",
    "date": "Dec 10",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Nvidia",
    "section": "Tech & AI",
    "kicker": "Policy & trade",
@@ -513,7 +1282,7 @@
    "id": "ai-entry-level-job-crunch-implan-11b",
    "date": "Dec 11",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Industry",
    "section": "Consulting industry",
    "kicker": "Talent",
@@ -566,7 +1335,7 @@
    "id": "lululemon-exits-footwear-revenue-down-9",
    "date": "Dec 8",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "lululemon",
    "section": "Consumer & retail",
    "kicker": "Retail strategy",
@@ -637,7 +1406,7 @@
    "id": "microsoft-ai-safety-cant-wait-calls-for-laws",
    "date": "Dec 8",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Microsoft",
    "section": "Tech & AI",
    "kicker": "AI policy",
@@ -696,7 +1465,7 @@
    "id": "us-charges-three-men-nvidia-gpu-diversion-megaspeed",
    "date": "Dec 8",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Nvidia",
    "section": "Tech & AI",
    "kicker": "Export controls",
@@ -755,7 +1524,7 @@
    "id": "openai-ipo-2027-most-likely-brockman",
    "date": "Dec 8",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "OpenAI",
    "section": "Tech & AI",
    "kicker": "IPO watch",
@@ -813,7 +1582,7 @@
    "id": "canva-launches-cora-ai-assistant-after-layoffs",
    "date": "Dec 8",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Canva",
    "section": "AI & Tools",
    "kicker": "AI & Tools",
@@ -869,7 +1638,7 @@
    "id": "anthropic-bars-claude-use-for-cryptanalysis",
    "date": "Dec 8",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Anthropic",
    "section": "AI & Tools",
    "kicker": "AI & Tools",
@@ -925,7 +1694,7 @@
    "id": "ey-parthenon-launches-oneedge-ai-service",
    "date": "Dec 9",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "EY",
    "section": "Consulting industry",
    "kicker": "Consulting industry",
@@ -981,7 +1750,7 @@
    "id": "deloitte-adds-40m-cairo-innovation-hub",
    "date": "Dec 9",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Deloitte",
    "section": "Consulting industry",
    "kicker": "Consulting industry",
@@ -6158,6 +6927,69 @@
  ],
  "wire": [
   {
+   "id": "wire-pcaob-qc-1000-resources-dec-15",
+   "date": "Dec 11",
+   "year": "2026",
+   "tag": "Consulting industry",
+   "text": "PCAOB updates QC 1000 quality-control resources ahead of a 15 December implementation deadline.",
+   "src": "Accounting Today",
+   "desk": "Consulting industry",
+   "url": "https://www.accountingtoday.com/news/pcaob-updates-qc-1000-resources",
+   "firm": "PCAOB",
+   "confidence": "Reported",
+   "paras": [
+    "Accounting Today reported on 11 December that the US audit regulator has updated its resources for QC 1000, its standard on a firm's system of quality control, after SEC approval, and flagged an implementation deadline of 15 December 2026. The short article does not list which resources changed or spell out what the deadline covers, so firms should check the regulator's own material. For audit practices, a quality-control standard touches governance, monitoring and documentation."
+   ],
+   "questions": [
+    "What would a firm need in place to show its quality-control system works?"
+   ],
+   "heat": 2,
+   "rel": 3,
+   "isNew": true
+  },
+  {
+   "id": "wire-principal-financial-cyber-outage",
+   "date": "Dec 11",
+   "year": "2026",
+   "tag": "Tech & AI",
+   "text": "Principal Financial has kept customer account access offline for a ninth day after a cyber incident detected on 2 December.",
+   "src": "Yahoo Finance",
+   "desk": "Financial services",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
+   "firm": "Principal Financial",
+   "confidence": "Reported",
+   "paras": [
+    "Yahoo Finance reported on 11 December that Principal Financial has kept customer account access offline for a ninth day following a cyber incident detected on 2 December. The article puts its eligible retirement plan participants at 11.3 million at the end of last year. It does not set out the cause, the data affected or when service will be restored. A long outage at a retirement provider is a test of recovery planning, customer communication and regulator notification."
+   ],
+   "questions": [
+    "What should a recovery plan promise customers, and by when?"
+   ],
+   "heat": 2,
+   "rel": 3,
+   "isNew": true
+  },
+  {
+   "id": "wire-uk-pharma-rebates-review",
+   "date": "Dec 11",
+   "year": "2026",
+   "tag": "Health",
+   "text": "UK is considering cutting drugmaker rebates to the NHS in return for greater investment, STAT reports.",
+   "src": "STAT",
+   "desk": "Health",
+   "url": "https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/",
+   "firm": "UK government",
+   "confidence": "Developing",
+   "paras": [
+    "STAT reported on 11 December, citing Reuters, that the UK is weighing cuts to the rebates drugmakers pay the National Health Service in return for greater investment. The talks follow a 2025 commitment to raise branded-drug spending made as part of a US tariff-relief deal. A task force of officials and nine drugmakers drafted proposals earlier this year. Nothing is final, and much of the STAT article is behind a paywall."
+   ],
+   "questions": [
+    "How would lower rebates change a drugmaker's UK launch case?"
+   ],
+   "heat": 2,
+   "rel": 3,
+   "isNew": true
+  },
+  {
    "id": "wire-gemini-chrome-saved-skills-auto",
    "date": "Dec 10",
    "year": "2026",
@@ -6176,7 +7008,7 @@
    ],
    "heat": 3,
    "rel": 3,
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "wire-intuit-quickbooks-in-claude",
@@ -6197,7 +7029,7 @@
    ],
    "heat": 3,
    "rel": 3,
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "wire-big-ski-alterra-ma-shift",
@@ -6218,7 +7050,7 @@
    ],
    "heat": 3,
    "rel": 3,
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "wire-week-in-60-seconds-2026-12-11",
@@ -6240,7 +7072,7 @@
    ],
    "heat": 3,
    "rel": 3,
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "wire-cme-securities-clearing-treasury-launch",
@@ -6265,7 +7097,7 @@
    ],
    "heat": 3,
    "rel": 4,
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "wire-fasb-digital-asset-transfer-proposal",
@@ -6289,7 +7121,7 @@
    ],
    "heat": 2,
    "rel": 3,
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "wire-monitoring-group-audit-standard-setting-overhaul",
@@ -6313,7 +7145,7 @@
    ],
    "heat": 2,
    "rel": 3,
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "wire-ai-stocks-sell-off-oracle-bond-yield-record",
@@ -6336,7 +7168,8 @@
     "How would you stress-test a data-centre investment case if financing costs rose?"
    ],
    "heat": 4,
-   "rel": 4
+   "rel": 4,
+   "isNew": false
   },
   {
    "id": "wire-china-november-exports-forecast-30-percent",
@@ -6359,7 +7192,8 @@
     "How would a 10 January truce expiry shape a retailer's buying calendar?"
    ],
    "heat": 3,
-   "rel": 3
+   "rel": 3,
+   "isNew": false
   },
   {
    "id": "wire-bank-of-canada-rate-decision-hike-expected-dec-9",
@@ -6382,7 +7216,8 @@
     "Why might central banks move in the same direction in one week?"
    ],
    "heat": 3,
-   "rel": 3
+   "rel": 3,
+   "isNew": false
   },
   {
    "id": "wire-totalenergies-shell-sarawak-gas-fid-2026",
@@ -6405,7 +7240,8 @@
     "Who is the likely buyer for new Malaysian gas, and why does it matter?"
    ],
    "heat": 2,
-   "rel": 3
+   "rel": 3,
+   "isNew": false
   },
   {
    "id": "wire-q5-pro-bono-1-5-million-2026",
@@ -6428,7 +7264,8 @@
     "What does a firm gain from structured pro bono work?"
    ],
    "heat": 1,
-   "rel": 2
+   "rel": 2,
+   "isNew": false
   },
   {
    "id": "wire-week-in-60-seconds-2026-12-04",
@@ -6445,7 +7282,8 @@
     "Five stories shaped the week. [Cognition raises over $3B at $78B, three months after $48B](#story-cognition-78b-valuation-3bn-round): the Devin maker says run-rate revenue passed $1.4B, a company claim.",
     "[Cenovus closes Athabasca Oil takeover: $4.3B cash plus 31.7M shares](#story-cenovus-closes-athabasca-oil-acquisition) completed a large Canadian energy combination. [Millicom closes US$1.7bn Entel Peru deal at 5.0x EBITDA](#story-millicom-completes-entel-peru-1714m) took the telecom group to 13 markets.",
     "[Huang testifies to Senate panel as Trump backs congressional Nvidia probe](#story-nvidia-huang-senate-banking-hearing-probe) put governance and export controls before Congress, and [Tesla chair says SpaceX merger is not guaranteed](#story-tesla-spacex-merger-not-guaranteed-denholm) showed how far any combination is from signed."
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "wire-kpmg-south-africa-sandton-hq-2027",
@@ -6461,7 +7299,8 @@
    "paras": [
     "KPMG South Africa will relocate its headquarters from Parktown to Sandton, Johannesburg, in May 2027, Consultancy.co.za reported on 4 December. The firm has been at its current site for nearly three decades.",
     "The report says KPMG South Africa has 144 partners and about 2,400 staff across four offices and traces its local roots to 1895. It adds that the Crescent office and parking were sold by Accelerate Property Fund to Rand Mutual Assurance for R385 million, and that KPMG says this does not affect operations. Lease terms, move cost and headcount impact are not stated."
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "wire-surprise-ai-bills-77pct-cfos",
@@ -6477,7 +7316,8 @@
    "paras": [
     "Accounting Today reported on 2 December that a survey found 77% of CFOs have experienced unexpected or unbudgeted agentic AI costs, under a headline saying few firms fully track their AI spend.",
     "We could read only the introduction and that statistic. The survey sponsor, sample size and the share of firms tracking spend fully are not available to us, so treat the figure as a single reported survey result. For consultants, it points to demand for AI cost governance and FinOps-style work."
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "wire-nvidia-wyden-warren-accounting-letter",
@@ -6493,7 +7333,8 @@
    "paras": [
     "Accounting Today reported on 3 December that Senators Ron Wyden and Elizabeth Warren question Nvidia chief executive Jensen Huang about changes to the company's financial accounting and tax reporting practices made last year. The report says they accuse the company of obscuring sales of advanced AI chips to China and cite alleged use of Singapore entities to export restricted chips.",
     "These are the senators' claims. The fetched text did not include the specific accounting changes, dollar amounts or Nvidia's response, which remain unknown."
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "wire-tesla-cybercab-service-centre-conversion",
@@ -6509,7 +7350,8 @@
    "paras": [
     "TechCrunch, citing the Wall Street Journal, reports that Tesla is converting service and delivery centres in Austin, Dallas, Orlando and Fort Lauderdale to focus on the Cybercab, including dedicated Superchargers that existing owners cannot use.",
     "The report says Tesla plans to offer Cybercabs to selected customers by year-end at $29,990, with a $299 monthly subscription required to operate each. TechCrunch adds that vehicle sales are flat and that autonomy spending is forecast around $25 billion this year. We did not read the WSJ original and do not know whether Tesla commented."
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "wire-thoughtworks-jacobs-hka-appointments-dec4",
@@ -6525,7 +7367,8 @@
    "paras": [
     "Consultancy-network sites reported four appointments on 4 December. Thoughtworks hired former AWS executive Nina Kurth to run its Americas business. Jacobs named Mark Fallon, former Aptim chief, president and chief operating officer effective 1 December. HKA hired Suzanne Checkryn as managing director of its construction, claims and expert services practice in Calgary, a firm that also has offices in Toronto, Montreal and Vancouver. PwC named Zia Paton Workforce Transformation leader for South East Asia, based in Bangkok.",
     "Each report is a single trade-press source; start dates are mostly not stated."
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "wire-ibm-aspire-zone-ai-sports-mou",
@@ -6541,7 +7384,8 @@
    "paras": [
     "Doha-based Aspire Zone Foundation signed an agreement with IBM to explore AI, data and digital work across its sports ecosystem, Consultancy-ME reported on 4 December. Focus areas are fan experience, operational efficiency and events, and the two plan to identify use cases and a joint roadmap.",
     "The report ties it to Aspire Zone's ELEVATE 2030 strategy. No value, term or timeline is stated, so this is an exploratory arrangement rather than a signed project."
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "gt-uk-140-partners-160-target",
@@ -6557,7 +7401,8 @@
    "paras": [
     "Grant Thornton's UK firm has appointed 140 of the 160 new partners it plans to have by the end of 2027, according to Consultancy.uk on 30 November 2026. The report says 84 had been appointed by mid-2026 and a further 56 since, some starting later in 2026 and more in 2027. The latest 11 appointments span financial services audit, corporate finance, tax, advisory and technology.",
     "The report gives the firm's 2025 UK revenue as £787 million, up 4% from £759 million, with audit fees up 11% to £267 million. Chief executive Malcolm Gomersall said the firm is \"on course to get there almost a year early\" and that a further significant investment would follow once 160 is reached; its size and nature are not stated. The article does not make clear whether the 11 are inside the 56."
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bespin-global-openai-select-partner",
@@ -6573,7 +7418,8 @@
    "paras": [
     "Bespin Global, a South Korean-founded technology services provider, has been named an OpenAI Select Partner, according to Consultancy.asia on 30 November 2026. The designation gives access to OpenAI technical resources, training and support to help clients adopt GPT models and products. The report says OpenAI's partner network, launched in July 2026, has so far admitted a small number of consulting firms, listing Accenture, Bain & Company, Boston Consulting Group, McKinsey & Company, PwC, Capgemini, EY and Sia.",
     "Bespin's CEO Hur Yang-ho called the designation \"a meaningful milestone\". The criteria for Select Partner status, the date of admission and any commercial terms are not stated, and no OpenAI announcement is linked, so we treat this as a single trade-press report."
-   ]
+   ],
+   "isNew": false
   },
   {
    "date": "Nov 25",
@@ -6588,7 +7434,8 @@
    "paras": [
     "Deloitte & Touche added the most new SEC audit clients in the third quarter of 2026, according to Accounting Today on 25 November 2026. The report says there were 110 new SEC audit engagements across the market in the quarter, the lowest quarterly volume since 2021.",
     "The text we could read did not give Deloitte's own count, peer counts or the data source; those appear to sit in a chart we did not read. For consultants, auditor switches are a lead indicator of audit-committee scrutiny, fee pressure and finance-transformation work at the companies that move."
-   ]
+   ],
+   "isNew": false
   },
   {
    "date": "Nov 27",
@@ -6604,7 +7451,8 @@
     "CrowdStrike agreed to buy Zscaler in an all-stock deal valued at about $43.9 billion, with targets of $500 million in cost savings and $1 billion in revenue synergies, the week's largest transaction and a template for security-platform consolidation. America's Car-Mart filed for Chapter 11 with a $10 million stalking-horse bid, a reminder that subprime auto lending stress creates restructuring work.",
     "Nvidia's board reinstated Jensen Huang as chief executive 11 days after he resigned, putting governance and succession planning in front of every AI-exposed client. Clariant and CD&R confirmed talks to buy Ashland, a possible large chemicals deal that would bring diligence and integration work. EY Canada committed $80 million to AI, quantum and future-of-work bets, a signal of how the large firms are investing in their own capability.",
     "Read each story in full: [CrowdStrike to buy Zscaler in $43.9 billion all-stock deal](#story-crowdstrike-zscaler-43-9b); [America's Car-Mart files Chapter 11 with $10 million stalking-horse bid](#story-americas-car-mart-chapter-11); [Nvidia board reinstates Jensen Huang as CEO 11 days after he resigned](#story-nvidia-reinstates-huang); [Clariant and CD&R confirm talks to buy Ashland](#story-clariant-cdr-ashland-talks); [EY Canada puts $80 million into AI, quantum and future-of-work bets](#story-ey-canada-80m-innovation)."
-   ]
+   ],
+   "isNew": false
   },
   {
    "date": "Nov 26",
@@ -6619,7 +7467,8 @@
    "paras": [
     "Consultancy.uk listed on 26 November 2026 a report that North East England utilities contractor R J Utility Services has changed hands through a management buy-out, with accounting and advisory firm Azets advising the sellers. This item is built from the headline and listing summary only; the full article was not read, so price, financing and the buyers' backing are unknown.",
     "For consultants the signal is steady succession-driven deal flow among owner-managed contractors, which creates valuation, tax structuring and transition-planning work for advisers."
-   ]
+   ],
+   "isNew": false
   },
   {
    "date": "Nov 26",
@@ -6634,7 +7483,8 @@
    "paras": [
     "Consultancy.africa listed on 26 November 2026 a report that trade between Africa and Southeast Asia could rise to about $112 billion by 2035, driven by partnerships, manufacturing and investment. This item is built from the headline and listing summary only; the underlying study, its author and its baseline were not read, so the figure should be treated as a projection of unknown method.",
     "For consultants the signal is demand for market-entry, supply-chain and trade-corridor work between the two regions, if the projection holds."
-   ]
+   ],
+   "isNew": false
   },
   {
    "date": "Nov 26",
@@ -6649,7 +7499,8 @@
    "paras": [
     "Consultancy.uk listed on 26 November 2026 a Gallagher report saying about eight in ten UK businesses have been targeted by commercial crime, with UK firms hit by financial crime more often than the global average. This item is built from the headline and listing summary only; survey size, period and definitions were not read.",
     "For consultants the signal is continued demand for fraud-risk, controls and cyber-resilience work, with the caveat that insurer-sponsored surveys can overstate prevalence."
-   ]
+   ],
+   "isNew": false
   },
   {
    "date": "Nov 26",
@@ -6664,7 +7515,8 @@
    "paras": [
     "Consultancy.asia listed on 26 November 2026 a report that Japanese firm Dirbato has acquired Icon Consulting Group, described as an SAP player. This item is built from the headline and listing summary only; the full article could not be opened, so details such as price, terms and client names are unknown.",
     "For consultants the signal is continued buy-side appetite for SAP implementation capacity, which is scarce as clients move to cloud ERP. Deal value, Icon's size and its markets are not stated in the headline."
-   ]
+   ],
+   "isNew": false
   },
   {
    "date": "Nov 26",
@@ -6679,7 +7531,8 @@
    "paras": [
     "Consultancy-ME listed on 26 November 2026 a report that Grant Thornton has received a registration from Saudi Arabia's Capital Market Authority (CMA) to strengthen its capital-markets capabilities. This item is built from the headline and listing summary only; the full article could not be opened, so details such as price, terms and client names are unknown.",
     "The headline points to advisory demand around listings and capital-markets compliance in the Kingdom. Which activities the registration covers is not known."
-   ]
+   ],
+   "isNew": false
   },
   {
    "date": "Nov 26",
@@ -6694,7 +7547,8 @@
    "paras": [
     "Consulting.ca listed on 26 November 2026 that Ryan Anderson of Canpac Marine has been named Canada's EY Entrepreneur Of The Year. This item is built from the headline and listing summary only; the full article could not be opened, so details such as price, terms and client names are unknown.",
     "The award keeps EY close to owner-managed Canadian growth companies, a client base for succession, financing and scaling advice. Judging criteria and the company's figures are not covered here."
-   ]
+   ],
+   "isNew": false
   },
   {
    "date": "Nov 26",
@@ -6709,7 +7563,8 @@
    "paras": [
     "Consultancy.asia listed on 26 November 2026 that Japanese consultancy Baycurrent is partnering with Treasure AI to launch an offering called BAYVO in Japan. This item is built from the headline and listing summary only; the full article could not be opened, so details such as price, terms and client names are unknown.",
     "It is another example of consultancies packaging AI products with technology partners rather than selling hours alone."
-   ]
+   ],
+   "isNew": false
   },
   {
    "date": "Nov 26",
@@ -6724,7 +7579,8 @@
    "paras": [
     "Consultancy.asia listed on 26 November 2026 that Google Cloud has named Valtech a Premier Tier partner in Singapore. This item is built from the headline and listing summary only; the full article could not be opened, so details such as price, terms and client names are unknown.",
     "Partner tiers matter to consultancies because they decide access to co-selling and funding for cloud and AI projects."
-   ]
+   ],
+   "isNew": false
   },
   {
    "date": "Nov 25",
@@ -6740,7 +7596,8 @@
     "Teneo has hired Steve Kovach as a managing director in its strategy and communications practice in New York, according to Consulting.us on 25 November 2026. The report says he has more than 15 years of experience, including over seven years at CNBC as technology correspondent and technology editor for CNBC.com and nearly eight years at Business Insider.",
     "Andrea Calise, president of Teneo's US strategy and communications practice, is quoted in the report welcoming him. Teneo describes itself as having more than 1,800 people in over 50 offices.",
     "The hire fits a pattern of advisory firms recruiting former journalists and public-sector insiders to sell communications and stakeholder advice around technology, deals and regulation. This item relies on a single trade-press report; no Teneo release was read."
-   ]
+   ],
+   "isNew": false
   },
   {
    "date": "Nov 26",
@@ -6756,7 +7613,8 @@
     "Continuum Advisory Partners has appointed Graham Davidson as a senior managing director in its UK team, according to Consultancy.uk on 26 November 2026. The report says he has more than 25 years in debt, equity and M&A, and was previously a managing director at Jefferies and a partner at Perella Weinberg Partners.",
     "The article says Continuum has completed 18 transactions in 2026 and is advising Sumer and Penta Capital on the recapitalisation of Sumer by TPG, which it describes as valuing the UK mid-market accountancy at 1 billion pounds enterprise value. The hire brings the team to 50 professionals, ahead of a stated target of 50 by January 2027.",
     "The Sumer figure comes from the trade report only; no deal release was read, so terms and timing are unconfirmed."
-   ]
+   ],
+   "isNew": false
   },
   {
    "date": "Nov 25",
@@ -6772,7 +7630,8 @@
     "Singapore-based customer-experience and outsourcing group TDCX has opened a campus in Foshan, its sixth centre in China, according to Consultancy.asia on 25 November 2026. The site offers Cantonese and Mandarin service and starts with about 100 positions, with headcount expected to grow quickly over two years.",
     "The report quotes Tony Chen, TDCX's China country director, saying a Cantonese or Mandarin pod can be set up in 60 to 90 days. It describes TDCX as founded in 1995, with more than 20,000 employees across 37 locations.",
     "The move shows outsourcers adding capacity close to Greater Bay Area clients. Contract values and client names were not given."
-   ]
+   ],
+   "isNew": false
   },
   {
    "date": "Nov 25",
@@ -6794,7 +7653,8 @@
      "src": "Consulting.ca",
      "url": "https://www.consulting.ca/news/5347/teneo-hires-elder-marques-to-lead-expansion-in-ottawa"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "date": "Nov 24",
@@ -6809,7 +7669,8 @@
    "paras": [
     "The US Commerce Department added Megaspeed and six affiliates in Singapore, Malaysia and Thailand to its Entity List, according to Tech Times on 23 November 2026. Licences are needed to supply them, with a presumption of denial.",
     "The rule is scheduled for Federal Register publication on 25 November, and shipments under earlier orders may continue for 30 days. Megaspeed denies wrongdoing, according to Tech Times. See the Policy page for the full item."
-   ]
+   ],
+   "isNew": false
   },
   {
    "date": "Nov 20",
@@ -6823,7 +7684,8 @@
    "confidence": "Reported",
    "paras": [
     "Valterra Platinum, formerly Anglo American Platinum, has signed an outsourcing agreement under which Deloitte will run its finance, HR and payroll functions, according to Consultancy.co.za on 20 November 2026. More than 130 employees move to Deloitte's South African operations. The deal followed a competitive process, and Deloitte's Africa chief says it advances a goal of more than 30% of revenue from outsourcing. Value and term were not reported."
-   ]
+   ],
+   "isNew": false
   },
   {
    "date": "Nov 20",
@@ -6839,7 +7701,8 @@
     "Anthropic priced its IPO at $83 a share, the week's biggest capital-markets event and a reference point for every AI valuation conversation clients now have. Oliver Wyman agreed to buy Synpulse, its largest deal, adding about 1,200 people to its financial-services practice.",
     "Nvidia reported fiscal third-quarter results that kept AI infrastructure spending at the centre of client budgets. Home Depot named a new chief executive, a transition that tends to bring operating-model and cost reviews. IBM's survey of Canadian AI leaders found about three in four fear falling behind, which points to demand for adoption and governance work.",
     "Read each story in full: [Anthropic prices IPO at $83 a share, valuing it near $1.5 trillion](#story-anthropic-ipo-priced); [Oliver Wyman to buy 1,200-person Synpulse in its largest deal](#story-oliver-wyman-synpulse); [Nvidia posts $115.8B quarter and guides to $130B, minus China](#story-nvidia-q3-fy27-results); [Home Depot promotes CFO Richard McPhail to CEO](#story-home-depot-new-ceo-mcphail); [Three in four Canadian AI leaders fear falling behind, IBM survey finds](#story-ibm-canada-ai-leaders-survey)."
-   ]
+   ],
+   "isNew": false
   },
   {
    "date": "Nov 20",
@@ -6854,7 +7717,8 @@
    "paras": [
     "Optima Partners, an AI and data consultancy founded in 2013 by Alan Crawley, has appointed Rob Ward as chief executive to lead its next phase of growth, according to Consultancy.uk on 20 November 2026. The article says Ward has more than 25 years in consulting and strategy, including senior roles at Accenture and Baringa, with depth in financial services and energy.",
     "The firm works with financial services, energy and life sciences clients. Consultancy.uk cites 40% year-on-year revenue growth and recent investor backing, and says Optima plans to expand its offer and presence across the UK and Europe. Ward is quoted saying organisations do not need AI for AI's sake. The report does not give a start date, say whether Crawley keeps a role, or name a predecessor."
-   ]
+   ],
+   "isNew": false
   },
   {
    "date": "Nov 20",
@@ -6869,7 +7733,8 @@
    "paras": [
     "BDO has hired Thomas Gaughan, from EY, and Daniel Martinez, from PwC, as directors in its London-based US-UK private client tax practice, according to Consultancy.uk on 20 November 2026. Gaughan focuses on pre-arrival and departure planning, residence and asset structuring and succession; Martinez on US and UK taxation of private equity and investment professionals, including carried interest and pensions.",
     "The article cites Oliver Wyman research that cross-border M&A is up 31% year to date, with more than half of it, worth $461 billion in the first half, running through the transatlantic corridor. Those figures are Oliver Wyman's, as reported, not BDO's. Start dates were not stated."
-   ]
+   ],
+   "isNew": false
   },
   {
    "date": "Nov 18",
@@ -6885,7 +7750,8 @@
     "Alexander Haas, an Atlanta-based fundraising consultancy for nonprofits, has promoted Jaci Thiede to president and chief executive effective 1 January 2027, according to Consulting.us on 18 November 2026. She succeeds David King, who led the firm for more than 20 years and remains as a senior partner.",
     "The firm was founded in 1987 and says it has advised more than 2,000 clients. It was acquired in 2024 by Collegium, a New York holding company for nonprofit-sector consultancies. Thiede, based in Denver, rejoined the firm as a partner in 2023 after starting her career there in 1994, and is its third leader and first woman in the role.",
     "Collegium's founder and chief executive, Craig Leach, backed the choice in a statement. The report gives no detail on strategy changes."
-   ]
+   ],
+   "isNew": false
   },
   {
    "date": "Nov 11",
@@ -6902,7 +7768,8 @@
     "According to the company's release, the bid covers up to 7 million common shares, about 1.6% of the 433,458,865 shares outstanding at 31 October 2026. It runs from 13 November 2026 to 12 November 2027, and purchases can be made on the TSX, the Nasdaq Global Select Market and other eligible venues. The TSX daily limit is 181,938 shares.",
     "Woodbridge, which holds about 70% of the company, will take part proportionally, with purchases from it starting on 13 November under a TSX exemption. The release says the company bought 6,155,886 shares for US$600 million, an average of US$97.48, under its previous bid. It describes the programme as a flexible way to return capital and says keeping a healthy float is in all shareholders' interest.",
     "For advisers: capital-return policy, float management and the treatment of a controlling holder in a buyback are recurring questions for Canadian listed groups with a dominant shareholder."
-   ]
+   ],
+   "isNew": false
   },
   {
    "date": "Nov 18",
@@ -6911,7 +7778,8 @@
    "src": "DealRoom",
    "url": "https://dealroom.net/blog/upcoming-m-a",
    "id": "wire-opposition-comments-due-on-the-85b-union-pacific-n",
-   "juris": "US"
+   "juris": "US",
+   "isNew": false
   },
   {
    "date": "Nov 13",
@@ -6919,7 +7787,8 @@
    "text": "UK accountant Menzies switches on Dayshape's AI resourcing platform as it reorganises by service line.",
    "src": "Consultancy.org",
    "url": "https://www.consultancy.org/",
-   "id": "wire-uk-accountant-menzies-switches-on-dayshape-s-ai-re"
+   "id": "wire-uk-accountant-menzies-switches-on-dayshape-s-ai-re",
+   "isNew": false
   },
   {
    "date": "Nov 11",
@@ -6927,7 +7796,8 @@
    "text": "13 AI acquisitions announced in the first 11 days of November alone.",
    "src": "FourWeekMBA",
    "url": "https://fourweekmba.com/ai-13-ai-deals-in-november-openai-and-meta-named-no-price/",
-   "id": "wire-13-ai-acquisitions-announced-in-the-first-11-days-"
+   "id": "wire-13-ai-acquisitions-announced-in-the-first-11-days-",
+   "isNew": false
   },
   {
    "date": "Nov 10",
@@ -6935,7 +7805,8 @@
    "text": "Nvidia's board hires Joon H. Kim and Wachtell Lipton to run the CEO investigation.",
    "src": "INDmoney",
    "url": "https://www.indmoney.com/blog/us-stocks/why-is-nvidia-stock-falling-jensen-huang-affair-china-chip-claims",
-   "id": "wire-nvidia-s-board-hires-joon-h-kim-and-wachtell-lipto"
+   "id": "wire-nvidia-s-board-hires-joon-h-kim-and-wachtell-lipto",
+   "isNew": false
   },
   {
    "date": "Nov 9",
@@ -6943,14 +7814,701 @@
    "text": "AMD, Broadcom and Marvell rallied as investors treated Nvidia's probe as company-specific.",
    "src": "Beinsure",
    "url": "https://beinsure.com/news/nvidia-board-investigates-ceo-jensen-huang-allegations/",
-   "id": "wire-amd-broadcom-and-marvell-rallied-as-investors-trea"
+   "id": "wire-amd-broadcom-and-marvell-rallied-as-investors-trea",
+   "isNew": false
   }
  ],
  "caseOfDay": {
-  "q": "A bank's analyst class is being augmented by AI tools that draft models and memos. As adviser, what would you analyse first to decide how many analysts the bank needs, and how would you control errors?",
-  "basedOn": "rogo-400m-series-e-3-75b-ai-banking"
+  "q": "A software company wants to let an AI agent run day-long coding jobs without supervision. How would you decide which actions it may take alone, what it may spend and how you would catch errors?",
+  "basedOn": "openai-gpt-6-3-astra-persistent-mode"
  },
  "bigMoves": [
+  {
+   "id": "bm-kirkbi-merlin",
+   "type": "M&A",
+   "co": "Kirkbi / Merlin",
+   "firm": "Kirkbi",
+   "desk": "Consumer & retail",
+   "date": "Dec 11",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "52.5%",
+   "vlabel": "Stake being bought",
+   "title": "Lego family to take full ownership of Legoland operator Merlin",
+   "cs": "Buyers and sellers will need separation and integration planning, portfolio review of non-Lego attractions, capital plans for parks and regulatory filings.",
+   "stype": "Trade press",
+   "src": "Attractions Magazine",
+   "url": "https://attractionsmagazine.com/lego-family-merlin-legoland-acquisition/",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "Kirkbi, which already holds 47.5% of Merlin, agreed to buy the other 52.5% from Blackstone, CPP Investments and another shareholder. Closing is expected in the first half of 2027.",
+   "paras": [
+    "Kirkbi, which already holds 47.5% of Merlin, agreed to buy the other 52.5% from Blackstone, CPP Investments and another shareholder. Closing is expected in the first half of 2027. See the full story: [Lego family to take full ownership of Legoland operator Merlin](#story-lego-family-kirkbi-buys-rest-of-merlin-legoland).",
+    "Price is not reported, so the return on the deal cannot be judged yet."
+   ],
+   "unknowns": [
+    "Price",
+    "Plans for non-Lego attractions",
+    "Effect on existing tickets and passes"
+   ],
+   "questions": [
+    "A family owner buys full control of a capital-heavy business that uses its brand. How would you decide which assets to keep?",
+    "What would you check before investing £70M in two theme parks?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Attractions Magazine",
+     "url": "https://attractionsmagazine.com/lego-family-merlin-legoland-acquisition/"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-sun-pharma-organon-close",
+   "type": "M&A",
+   "co": "Sun Pharma / Organon",
+   "firm": "Sun Pharma",
+   "desk": "Health",
+   "date": "Dec 11",
+   "year": 2026,
+   "heat": 4,
+   "rel": 5,
+   "value": "$14",
+   "vlabel": "Cash per share",
+   "title": "Sun Pharma completes all-cash purchase of Organon",
+   "cs": "Integration management office work, portfolio and site rationalisation, synergy tracking, financing and culture programmes across 150 countries.",
+   "stype": "Company",
+   "src": "Sun Pharma (PR Newswire)",
+   "url": "https://www.prnewswire.com/news-releases/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company-302964592.html",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "body": "India's Sun Pharma now owns Organon outright after a $14-a-share cash deal announced in April. The combined company reports more than 55,000 people in 150 countries.",
+   "paras": [
+    "India's Sun Pharma now owns Organon outright after a $14-a-share cash deal announced in April. The combined company reports more than 55,000 people in 150 countries. See the full story: [Sun Pharma completes all-cash purchase of Organon](#story-sun-pharma-completes-organon-acquisition).",
+    "Closing is where the harder work begins. An Indian-headquartered acquirer now has to run a US-listed company's former operations, decide which products and plants overlap, and manage debt taken on for a cash purchase. Managing Director Kirti Ganorkar named disciplined integration as the immediate priority. For consulting students, this is a textbook case of cross-border integration: keep sales running while the operating model is redesigned underneath."
+   ],
+   "unknowns": [
+    "Total transaction value and debt terms",
+    "Synergy targets and integration timeline",
+    "Effect on headcount and Organon's leadership"
+   ],
+   "questions": [
+    "You are leading day-one planning for a cross-border pharma acquisition. What are your first three workstreams?",
+    "How would you protect sales-force productivity during integration?"
+   ],
+   "sources": [
+    {
+     "stype": "Company",
+     "src": "Sun Pharma (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company-302964592.html"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-first-hawaiian-trico-approvals",
+   "type": "M&A",
+   "co": "First Hawaiian / TriCo",
+   "firm": "First Hawaiian",
+   "desk": "Financial services",
+   "date": "Dec 11",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "$34B",
+   "vlabel": "Combined assets",
+   "title": "First Hawaiian clears approvals to buy TriCo on 1 January",
+   "cs": "Systems conversion, customer communication, brand and branch planning and regulatory remediation.",
+   "stype": "Company",
+   "src": "First Hawaiian and TriCo (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/12/3420287/0/en/first-hawaiian-inc-and-trico-bancshares-announce-regulatory-approvals-and-expected-closing-date-for-acquisition.html",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "body": "The all-stock deal creates a bank with about $34 billion in assets. Federal and state regulators and both sets of shareholders have approved it.",
+   "paras": [
+    "The all-stock deal creates a bank with about $34 billion in assets. Federal and state regulators and both sets of shareholders have approved it. See the full story: [First Hawaiian clears approvals to buy TriCo on 1 January](#story-first-hawaiian-trico-regulatory-approvals).",
+    "With approvals in hand, attention turns to conversion. The companies say customers will see no immediate change in account access and will get advance notice before any changes."
+   ],
+   "unknowns": [
+    "Remaining closing conditions",
+    "Timing of the systems conversion"
+   ],
+   "questions": [
+    "What would you put on the critical path between legal close and systems conversion for two banks?"
+   ],
+   "sources": [
+    {
+     "stype": "Company",
+     "src": "First Hawaiian and TriCo (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/12/3420287/0/en/first-hawaiian-inc-and-trico-bancshares-announce-regulatory-approvals-and-expected-closing-date-for-acquisition.html"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-karman-320m",
+   "type": "Funding",
+   "co": "Karman Industries",
+   "firm": "Karman Industries",
+   "desk": "Industrials & logistics",
+   "date": "Dec 11",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "$320M",
+   "vlabel": "Series B at $1.6B",
+   "title": "Karman raises $320M to cool AI data centres with CO2",
+   "cs": "Data-centre owners need cooling technology assessments, supplier qualification and capital plans; industrial firms need market sizing for AI infrastructure.",
+   "stype": "Trade press",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "Interlagos and Riot Ventures led a Series B valuing the heat-pump maker at $1.6 billion, with Google, Microsoft and Jane Street participating, TechCrunch reports.",
+   "paras": [
+    "Interlagos and Riot Ventures led a Series B valuing the heat-pump maker at $1.6 billion, with Google, Microsoft and Jane Street participating, TechCrunch reports. See the full story: [Karman raises $320M to cool AI data centres with CO2](#story-karman-320m-series-b-data-center-cooling).",
+    "The raise shows where AI money is spreading: beyond chips into the physical plant around them. The test for this company will be manufacturing at volume and proving performance in live sites."
+   ],
+   "unknowns": [
+    "Unit price",
+    "Named customers",
+    "Independent proof of performance"
+   ],
+   "questions": [
+    "How would you diligence a hardware supplier whose first commercial units are still months away?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-boeing-500-layoff-notices",
+   "type": "Restructuring",
+   "co": "Boeing",
+   "firm": "Boeing",
+   "desk": "Industrials & logistics",
+   "date": "Dec 11",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "500",
+   "vlabel": "Notified",
+   "title": "Boeing starts layoffs, notifying about 500 in commercial planes",
+   "cs": "Cost programmes that must not slow production: organisation design, indirect-spend review, knowledge retention and supplier ramp readiness.",
+   "stype": "Major press",
+   "src": "TheStreet",
+   "url": "https://www.thestreet.com/employment/boeing-begins-sweeping-layoffs-hundreds-to-stop-working-before-christmas",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "Notices follow a November plan to cut about 2,500 roles, roughly 5%, in the commercial airplanes unit through layoffs and attrition while the company raises 737 output.",
+   "paras": [
+    "Notices follow a November plan to cut about 2,500 roles, roughly 5%, in the commercial airplanes unit through layoffs and attrition while the company raises 737 output. See the full story: [Boeing starts layoffs, notifying about 500 in commercial planes](#story-boeing-notifies-about-500-employees-of-layoffs).",
+    "That makes this a cost cut inside a production ramp. The company says it is keeping the production and support staff it needs, but many of those affected work in roles supporting production and aircraft development."
+   ],
+   "unknowns": [
+    "Total non-union staff and managers affected",
+    "Whether further rounds follow"
+   ],
+   "questions": [
+    "A manufacturer must cut overhead while raising output. How would you choose what not to touch?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "TheStreet",
+     "url": "https://www.thestreet.com/employment/boeing-begins-sweeping-layoffs-hundreds-to-stop-working-before-christmas"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-nissan-1-4b-us",
+   "type": "Market Entry",
+   "co": "Nissan",
+   "firm": "Nissan",
+   "desk": "Industrials & logistics",
+   "date": "Dec 11",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "$1.4B",
+   "vlabel": "US plant investment",
+   "title": "Nissan plans $1.4B US plant investment, about 1,500 jobs",
+   "cs": "Site and supplier planning, hybrid product-launch readiness, workforce hiring and tariff-exposure modelling.",
+   "stype": "Major press",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "The spending across Tennessee and Mississippi runs through 2030, with about $700 million going to the Smyrna and Decherd sites in Tennessee.",
+   "paras": [
+    "The spending across Tennessee and Mississippi runs through 2030, with about $700 million going to the Smyrna and Decherd sites in Tennessee. See the full story: [Nissan plans $1.4B US plant investment, about 1,500 jobs](#story-nissan-1-4b-us-plants-hybrid-suvs-1500-jobs).",
+    "For suppliers, the question is which parts will be sourced locally and when. A multi-year programme to 2030 leaves room for demand, tariffs and powertrain mix to change, so staged spending with clear decision points is likely to matter."
+   ],
+   "unknowns": [
+    "Model timing and volumes",
+    "Public incentives attached"
+   ],
+   "questions": [
+    "How would you stage a multi-year plant investment when tariffs and powertrain demand are uncertain?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Supply Chain Dive",
+     "url": "https://www.supplychaindive.com/news/honda-invests-462m-in-alabama-plant-to-boost-production/875189/"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-anthropic-analyst-coverage",
+   "type": "IPO",
+   "co": "Anthropic",
+   "firm": "Anthropic",
+   "desk": "Tech & AI",
+   "date": "Dec 11",
+   "year": 2026,
+   "heat": 4,
+   "rel": 3,
+   "value": "+40%",
+   "vlabel": "Over offer price",
+   "title": "Wall Street's first Anthropic ratings due as quiet period ends",
+   "cs": "Investor relations readiness, lock-up and index planning, and enterprise buyers' review of vendor financial strength.",
+   "stype": "Major press",
+   "src": "Bloomberg (via Yahoo Finance)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-set-wall-street-verdict-111518356.html",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "Underwriters' analysts can publish from Monday. The shares closed at $116.20 on Thursday, up 40% from the $83 offer price, according to Bloomberg.",
+   "paras": [
+    "Underwriters' analysts can publish from Monday. The shares closed at $116.20 on Thursday, up 40% from the $83 offer price, according to Bloomberg. See the full story: [Wall Street's first Anthropic ratings due as quiet period ends](#story-anthropic-analyst-coverage-opens-after-ipo-quiet-period).",
+    "For corporate buyers, a listed model supplier brings quarterly disclosure that can inform vendor-risk reviews."
+   ],
+   "unknowns": [
+    "What underwriters will recommend",
+    "Index providers' decision",
+    "Size of each lock-up release"
+   ],
+   "questions": [
+    "How would a public listing change your assessment of a critical AI supplier?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Bloomberg (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-set-wall-street-verdict-111518356.html"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-norton-mm-industries",
+   "type": "M&A",
+   "co": "Norton Packaging / M&M",
+   "firm": "Platinum Equity",
+   "desk": "Industrials & logistics",
+   "date": "Dec 11",
+   "year": 2026,
+   "heat": 2,
+   "rel": 3,
+   "value": "Undisclosed",
+   "vlabel": "Terms",
+   "title": "Platinum Equity's Norton agrees to combine with M&M Industries",
+   "cs": "Integration planning, plant network optimisation and purchasing synergies.",
+   "stype": "Company",
+   "src": "Norton Packaging (PR Newswire)",
+   "url": "https://www.prnewswire.com/news-releases/norton-packaging-to-merge-with-mm-industries-302964611.html",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "body": "Norton Packaging, backed by Platinum Equity, signed a binding agreement to combine with M&M Industries to form a North American rigid plastic packaging business, the company said on 11 December.",
+   "paras": [
+    "Norton Packaging, backed by Platinum Equity, signed a binding agreement to combine with M&M Industries to form a North American rigid plastic packaging business, the company said on 11 December. M&M, founded in 1985 in Chattanooga, Tennessee, makes pails and closures at four plants.",
+    "Greg Norton will lead the combined company. M&M's founding family keeps a minority stake. The companies point to purchasing scale, manufacturing improvement and systems investment."
+   ],
+   "unknowns": [
+    "Price and financial terms",
+    "Closing timeline and approvals"
+   ],
+   "questions": [
+    "Where would you look first for savings when two packaging makers combine?"
+   ],
+   "sources": [
+    {
+     "stype": "Company",
+     "src": "Norton Packaging (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/norton-packaging-to-merge-with-mm-industries-302964611.html"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-lloyds-oversight-job-cuts",
+   "type": "Restructuring",
+   "co": "Lloyd's of London",
+   "firm": "Lloyd's of London",
+   "desk": "Financial services",
+   "date": "Dec 11",
+   "year": 2026,
+   "heat": 2,
+   "rel": 3,
+   "value": "Single digits",
+   "vlabel": "Redundancies, per source",
+   "title": "Lloyd's cuts a few jobs after oversight restructure",
+   "cs": "Organisation design for market-oversight and risk functions.",
+   "stype": "Trade press",
+   "src": "Investing.com",
+   "url": "https://www.investing.com/news/company-news/lloyds-of-london-cuts-small-number-of-jobs-after-restructure-93CH-5082493",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "Lloyd's of London confirmed a small number of job losses from a restructuring of its market oversight function announced on 4 November, Investing.com reported on 11 December.",
+   "paras": [
+    "Lloyd's of London confirmed a small number of job losses from a restructuring of its market oversight function announced on 4 November, Investing.com reported on 11 December. A source said about 20 roles were at risk at the start and final redundancies were in single digits.",
+    "The chief of market oversight, Caroline Sandeman-Allen, was set to leave. The report relays an earlier account by The Insurer."
+   ],
+   "unknowns": [
+    "Exact number of redundancies"
+   ],
+   "questions": [
+    "How would you redesign an oversight function without weakening control?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Investing.com",
+     "url": "https://www.investing.com/news/company-news/lloyds-of-london-cuts-small-number-of-jobs-after-restructure-93CH-5082493"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-quantum-x-gix-media-sale",
+   "type": "Divestiture",
+   "co": "Quantum X Labs",
+   "firm": "Quantum X Labs",
+   "desk": "Tech & AI",
+   "date": "Dec 11",
+   "year": 2026,
+   "heat": 1,
+   "rel": 3,
+   "value": "19.99%",
+   "vlabel": "Initial stake sold",
+   "title": "Quantum X Labs agrees staged sale of Gix Media unit",
+   "cs": "Carve-out planning, option structuring and transition services for a legacy unit.",
+   "stype": "Company",
+   "src": "Quantum X Labs (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3420247/0/en/quantum-x-labs-deepens-its-focus-on-quantum-technologies-with-agreement-to-sell-gix-media-subsidiary.html",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "body": "Quantum X Labs agreed to sell Gix Media, its legacy digital advertising subsidiary, in stages, the company said on 11 December.",
+   "paras": [
+    "Quantum X Labs agreed to sell Gix Media, its legacy digital advertising subsidiary, in stages, the company said on 11 December. Buyers take 19.99% first, in two steps, for $228,000 paid in two instalments, a sum that also covers an option premium.",
+    "They hold an option on the remaining 80.01%, priced from projected net cash flow. The sale needs consent from Bank Leumi, and the option needs consent from a search engine partner."
+   ],
+   "unknowns": [
+    "Buyer identities",
+    "Whether the option will be exercised"
+   ],
+   "questions": [
+    "When does a staged sale with an option make sense for the seller?"
+   ],
+   "sources": [
+    {
+     "stype": "Company",
+     "src": "Quantum X Labs (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/11/3420247/0/en/quantum-x-labs-deepens-its-focus-on-quantum-technologies-with-agreement-to-sell-gix-media-subsidiary.html"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-novo-schultz-adviser",
+   "type": "Leadership",
+   "co": "Novo Nordisk",
+   "firm": "Novo Nordisk",
+   "desk": "Health",
+   "date": "Dec 11",
+   "year": 2026,
+   "heat": 2,
+   "rel": 3,
+   "value": "Adviser",
+   "vlabel": "To the CEO",
+   "title": "Novo Nordisk brings back Kåre Schultz as CEO adviser",
+   "cs": "Leadership-team design and turnaround support.",
+   "stype": "Trade press",
+   "src": "STAT",
+   "url": "https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "Kåre Schultz, 65, has returned to Novo Nordisk as an executive adviser to chief executive Mike Doustdar, STAT reported on 11 December, citing Finans.",
+   "paras": [
+    "Kåre Schultz, 65, has returned to Novo Nordisk as an executive adviser to chief executive Mike Doustdar, STAT reported on 11 December, citing Finans. Schultz was president and chief operating officer before leaving in 2015 after a reshuffle."
+   ],
+   "unknowns": [
+    "Scope and length of the role"
+   ],
+   "questions": [
+    "Why might a CEO bring back a former operating chief as adviser?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "STAT",
+     "url": "https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-asante-lender-waiver-talks",
+   "type": "Distress",
+   "co": "Asante Gold",
+   "firm": "Asante Gold",
+   "desk": "Energy & resources",
+   "date": "Dec 11",
+   "year": 2026,
+   "heat": 2,
+   "rel": 4,
+   "value": "Talks",
+   "vlabel": "Lender waiver",
+   "title": "Asante Gold still negotiating lender waiver, reviewing options",
+   "cs": "Restructuring advisory, liquidity planning and strategic-alternatives work.",
+   "stype": "Company",
+   "src": "Asante Gold (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3420269/0/en/asante-provides-update-on-financing-arrangements-and-strategic-review.html",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "body": "Asante Gold said on 11 December it is still negotiating a waiver, amendment and deferral agreement with its financing partners, including lenders, a stream purchaser and a hedge counterparty.",
+   "paras": [
+    "Asante Gold said on 11 December it is still negotiating a waiver, amendment and deferral agreement with its financing partners, including lenders, a stream purchaser and a hedge counterparty. A strategic review continues.",
+    "The company operates the Bibiani and Chirano mines in Ghana. It gave no amounts, deadlines or outcomes."
+   ],
+   "unknowns": [
+    "Amounts involved",
+    "Whether agreement will be reached"
+   ],
+   "questions": [
+    "What would you build first for a miner negotiating with several creditor groups?"
+   ],
+   "sources": [
+    {
+     "stype": "Company",
+     "src": "Asante Gold (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/11/3420269/0/en/asante-provides-update-on-financing-arrangements-and-strategic-review.html"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-deepseek-shanghai-ipo-plan",
+   "type": "IPO",
+   "co": "DeepSeek",
+   "firm": "DeepSeek",
+   "desk": "Tech & AI",
+   "date": "Dec 10",
+   "year": 2026,
+   "heat": 4,
+   "rel": 3,
+   "value": "$250B",
+   "vlabel": "Target valuation, reported",
+   "title": "DeepSeek reported to target $250B in Shanghai IPO",
+   "cs": "Listing readiness and competitive analysis of Chinese AI suppliers.",
+   "stype": "Trade press",
+   "src": "Proactive Investors (via Yahoo Finance)",
+   "url": "https://uk.finance.yahoo.com/news/deepseek-targets-250-billion-valuation-154000918.html",
+   "confidence": "Developing",
+   "readTime": "1 min",
+   "body": "DeepSeek is seeking a valuation of about $250 billion in a Shanghai listing and aims to file by 6 February 2027, according to a Proactive Investors report citing Reuters and two people familiar.",
+   "paras": [
+    "DeepSeek is seeking a valuation of about $250 billion in a Shanghai listing and aims to file by 6 February 2027, according to a Proactive Investors report citing Reuters and two people familiar. A debut on the STAR Market could follow around mid-2027.",
+    "The target is nearly three times the roughly $90 billion valuation of an October funding round. The timetable and valuation are not final, and the page carries no company statement."
+   ],
+   "unknowns": [
+    "Company confirmation",
+    "Filing date"
+   ],
+   "questions": [
+    "How would you test a near-tripling of valuation in two months?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Proactive Investors (via Yahoo Finance)",
+     "url": "https://uk.finance.yahoo.com/news/deepseek-targets-250-billion-valuation-154000918.html"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-bkv-offering-withdrawn",
+   "type": "IPO",
+   "co": "BKV",
+   "firm": "BKV",
+   "desk": "Energy & resources",
+   "date": "Dec 8",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "-35.8%",
+   "vlabel": "Shares, 8 Dec",
+   "title": "BKV pulls $475M share sale, stock drops a third",
+   "cs": "Acquisition financing, investor communications and capital-structure advice.",
+   "stype": "Trade press",
+   "src": "24/7 Wall St (via Yahoo Finance)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bkv-stock-just-lost-third-174208083.html",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "BKV withdrew a planned $475 million common stock offering on 7 December, citing adverse market conditions, according to a syndicated 24/7 Wall St article.",
+   "paras": [
+    "BKV withdrew a planned $475 million common stock offering on 7 December, citing adverse market conditions, according to a syndicated 24/7 Wall St article. The shares closed on 8 December 35.8% below their 4 December close.",
+    "The company says its $2 billion purchase of South Texas assets from SM Energy does not depend on the sale. Citigroup had committed up to $1.475 billion in a bridge loan and Banpu $250 million."
+   ],
+   "unknowns": [
+    "How the bridge loan is refinanced"
+   ],
+   "questions": [
+    "A share sale meant to fund an acquisition fails. What options does the buyer have?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "24/7 Wall St (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bkv-stock-just-lost-third-174208083.html"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-teakwood-carter-hatcher",
+   "type": "M&A",
+   "co": "Teakwood / Carter & Hatcher",
+   "firm": "Teakwood Global",
+   "desk": "Consulting industry",
+   "date": "Dec 7",
+   "year": 2026,
+   "heat": 2,
+   "rel": 3,
+   "value": "440+",
+   "vlabel": "Clients added",
+   "title": "Teakwood Global adds Houston bookkeeping firm Carter & Hatcher",
+   "cs": "Practice integration, client retention and operating-model design for accountant-owned roll-ups.",
+   "stype": "Trade press",
+   "src": "Consulting.us",
+   "url": "https://www.consulting.us/news/14317/teakwood-global-acquires-carter-hatcher",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "Teakwood Global, a Houston accounting and consulting firm, acquired outsourced bookkeeping firm Carter & Hatcher with effect from 30 October, Consulting.us reported on 7 December.",
+   "paras": [
+    "Teakwood Global, a Houston accounting and consulting firm, acquired outsourced bookkeeping firm Carter & Hatcher with effect from 30 October, Consulting.us reported on 7 December. The target has more than 440 clients and 33 staff.",
+    "Teakwood says it is accountant-owned and bank financed, without private equity, and that this is its sixth addition in about 18 months."
+   ],
+   "unknowns": [
+    "Price and terms"
+   ],
+   "questions": [
+    "How can a firm grow by acquisition without private equity money?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consulting.us",
+     "url": "https://www.consulting.us/news/14317/teakwood-global-acquires-carter-hatcher"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-cvs-health-split",
+   "type": "Divestiture",
+   "co": "CVS Health",
+   "firm": "CVS Health",
+   "desk": "Health",
+   "date": "Dec 7",
+   "year": 2026,
+   "heat": 4,
+   "rel": 5,
+   "value": "2",
+   "vlabel": "Companies planned",
+   "title": "CVS Health plans to split into two companies",
+   "cs": "Separation programme: transition service agreements, systems, stand-up of two corporate centres.",
+   "stype": "Trade press",
+   "src": "Fierce Healthcare",
+   "url": "https://www.fiercehealthcare.com/finance/healthcare-dealmakers-cvs-healths-breakup-ouras-625m-virtual-care-purchase-and-more",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "CVS Health plans to split into two companies, likely by the first half of 2028, Fierce Healthcare reported in a 7 December roundup of November deals.",
+   "paras": [
+    "CVS Health plans to split into two companies, likely by the first half of 2028, Fierce Healthcare reported in a 7 December roundup of November deals. The legacy company keeps Aetna, Caremark, Oak Street and Signify; CVS Pharmacy keeps retail and the Health 100 technology businesses.",
+    "The board said the move follows a strategic review. For advisers, a separation of this size means untangling shared systems, contracts and staff over more than a year."
+   ],
+   "unknowns": [
+    "Capital structure of each company",
+    "Separation cost"
+   ],
+   "questions": [
+    "What are the first decisions in separating an insurer and benefits manager from a pharmacy chain?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Fierce Healthcare",
+     "url": "https://www.fiercehealthcare.com/finance/healthcare-dealmakers-cvs-healths-breakup-ouras-625m-virtual-care-purchase-and-more"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-targa-kinetik",
+   "type": "M&A",
+   "co": "Targa / Kinetik",
+   "firm": "Targa Resources",
+   "desk": "Energy & resources",
+   "date": "Nov 30",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "$13.3B",
+   "vlabel": "Deal value incl. debt",
+   "title": "Targa agrees to buy Kinetik in $13.3B Permian deal",
+   "cs": "Due diligence, antitrust filings, integration of gathering and processing networks.",
+   "stype": "Company",
+   "src": "Targa Resources (via Yahoo Finance)",
+   "url": "https://finance.yahoo.com/energy/articles/targa-resources-corp-acquire-kinetik-110000227.html",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "body": "Targa Resources agreed to acquire Kinetik Holdings in a cash-and-stock deal valued at about $13.3 billion, including about $4.1 billion of net debt, the company announced on 30 November.",
+   "paras": [
+    "Targa Resources agreed to acquire Kinetik Holdings in a cash-and-stock deal valued at about $13.3 billion, including about $4.1 billion of net debt, the company announced on 30 November. Kinetik brings about 4,000 miles of gathering pipeline and about 2.8 billion cubic feet a day of processing in the Permian Delaware basin.",
+    "Kinetik holders get the equivalent of $56.00 a share. Closing is expected in the first quarter of 2027, subject to a shareholder vote, antitrust waiting period and other conditions."
+   ],
+   "unknowns": [
+    "Termination fees",
+    "Regulatory timing"
+   ],
+   "questions": [
+    "How would you value the synergies between two gas processing networks in the same basin?"
+   ],
+   "sources": [
+    {
+     "stype": "Company",
+     "src": "Targa Resources (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/energy/articles/targa-resources-corp-acquire-kinetik-110000227.html"
+    }
+   ],
+   "isNew": true
+  },
   {
    "id": "bm-rogo-400m-series-e",
    "type": "Funding",
@@ -6989,7 +8547,7 @@
      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-runlayer-90m-series-b",
@@ -7028,7 +8586,7 @@
      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-intermex-western-union-tro",
@@ -7067,7 +8625,7 @@
      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419652/0/en/intermex-granted-temporary-restraining-order-by-delaware-court-of-chancery-in-merger-transaction-suit-against-the-western-union-company.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-rocket-money-ftc-settlement",
@@ -7106,7 +8664,7 @@
      "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-nvidia-kress-interim-ceo-award",
@@ -7144,7 +8702,7 @@
      "url": "https://fortune.com/2026/12/11/could-nvidia-cfo-20-million-stock-award-redefine-interim-ceo-pay/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-bearingpoint-crimson",
@@ -7183,7 +8741,7 @@
      "url": "https://www.consultancy.uk/news/46541/bearingpoint-acquires-crimson-to-strengthen-uk-microsoft-capabilities"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-kr8-advisory-quantuma-merger",
@@ -7223,7 +8781,7 @@
      "url": "https://www.consultancy.uk/news/46502/quantuma-brand-retires-as-kr8-advisory-merger-completes"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-global-e-starlinks-global",
@@ -7262,7 +8820,7 @@
      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419648/0/en/passport-global-a-global-e-company-extends-its-capabilities-and-footprint-to-the-uk-and-eu-with-acquisition-of-uk-based-cross-border-delivery-company-starlinks-global.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-lek-europe-london-leadership",
@@ -7301,7 +8859,7 @@
      "url": "https://www.consultancy.uk/news/46547/lek-consulting-selects-peter-ward-as-europe-head-and-mark-boyd-boland-london-leader"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-lululemon-footwear-exit",
@@ -7346,7 +8904,7 @@
      "url": "https://www.retaildive.com/news/lululemon-exits-footwear-q3-sales-plummet/876752/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-famous-footwear-closing-50-stores",
@@ -7387,7 +8945,7 @@
      "url": "https://www.retaildive.com/news/famous-footwear-to-close-50-stores-caleres-q3/876680/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-mecka-126m-series-c",
@@ -7428,7 +8986,7 @@
      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-uber-backs-mottu-125m",
@@ -7468,7 +9026,7 @@
      "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-openai-ipo-2027-most-likely",
@@ -7508,7 +9066,7 @@
      "url": "https://fortune.com/2026/12/08/openai-greg-brockman-leader-in-waiting-ipo-2027-most-likely-simple-business/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-nvidia-gpu-diversion-indictment",
@@ -7548,7 +9106,7 @@
      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "juris": "US"
   },
   {
@@ -7589,7 +9147,7 @@
      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417796/0/en/tenaris-completes-acquisition-of-artrom-steel-tubes-in-romania.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-mnp-merges-results-business-consultants",
@@ -7630,7 +9188,7 @@
      "url": "https://www.newswire.ca/news-releases/national-professional-services-firm-mnp-expands-consulting-services-with-strategic-merger-in-alberta-875502399.html"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "canada": true
   },
   {
@@ -7671,7 +9229,7 @@
      "url": "https://www.gov.uk/government/news/ofqual-fines-pearson-420000-over-a-14-year-failure-of-automated-moderation-quality-check"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "juris": "UK"
   },
   {
@@ -7723,7 +9281,7 @@
     }
    ],
    "take": "Hours, not headcount, is the lever to watch here. A plant-keeping pact only pays off if the extra time goes into products that sell, so we would test the volume plan behind each site before counting the labour saving.",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-international-paper-ds-smith-spinoff",
@@ -7778,7 +9336,7 @@
      "url": "https://www.ajbell.co.uk/news/articles/international-paper-co-nears-completion-spin-ds-smith"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-gfl-competition-bureau-secure-order",
@@ -7834,7 +9392,7 @@
     }
    ],
    "canada": true,
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-sienna-quebec-retirement-portfolio",
@@ -7880,7 +9438,7 @@
     }
    ],
    "canada": true,
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-childrens-place-all-stores-close",
@@ -7925,7 +9483,7 @@
      "url": "https://www.retaildive.com/news/childrens-place-stores-close-despite-bankruptcy-bid/876541/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-usps-fy2027-loss-forecast",
@@ -7970,7 +9528,7 @@
      "url": "https://www.supplychaindive.com/news/usps-projects-more-package-shipping-revenue-in-fy27-but-a-bigger-net-loss/876276/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-volkswagen-ig-metall-no-deal-2026",
@@ -8015,7 +9573,7 @@
      "url": "https://www.just-auto.com/news/ig-metall-rules-out-volkswagen-agreement/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-toll-brothers-fy2027-fewer-deliveries",
@@ -8061,7 +9619,7 @@
      "url": "https://www.sec.gov/Archives/edgar/data/0000794170/000079417026000118/tol-10312026x8kexh991.htm"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-anthropic-index-entry-delay-request",
@@ -8106,7 +9664,7 @@
      "url": "https://www.investing.com/news/stock-market-news/exclusivefive-us-state-leaders-want-to-delay-anthropicsindex-entry-citing-spacex-volatility-5073100"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-nyt-sues-spacexsi-grok-copyright",
@@ -8151,7 +9709,7 @@
      "url": "https://www.investing.com/news/stock-market-news/nyt-sues-spacexsi-over-grok-seeks-billions-for-alleged-copyright-infringement-5072658"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-nvidia-delaware-suit-huang-reinstatement",
@@ -8201,7 +9759,7 @@
      "url": "https://www.insurancejournal.com/news/national/2026/12/07/894719.htm"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-honda-shikama-president-april-2027",
@@ -8251,7 +9809,7 @@
      "url": "https://www.nippon.com/en/articles/-/58458"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-aimco-ardian-ewe-stake",
@@ -8297,7 +9855,7 @@
     }
    ],
    "canada": true,
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-fullbeauty-destination-xl-vote",
@@ -8341,7 +9899,7 @@
      "url": "https://www.retaildive.com/news/fullbeauty-pushes-destination-xl-merger/876518/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-millicom-costa-rica-asset-swap",
@@ -8386,7 +9944,7 @@
      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417254/0/en/millicom-strengthens-its-central-american-operations-through-strategic-asset-exchange.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-archer-aviation-workforce-cut-boeing-units",
@@ -8431,7 +9989,7 @@
      "url": "https://www.manufacturingdive.com/news/boeing-archer-aviation-evtol-wisk-insitu-skygrid-emirates-workforce/876474/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-core-and-main-q3-residential-softness",
@@ -8476,7 +10034,7 @@
      "url": "https://www.sec.gov/Archives/edgar/data/0001856525/000185652526000099/cnmq32026earningspressrele.htm"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-groupe-dynamite-q3-revenue-up-27",
@@ -8522,7 +10080,7 @@
      "url": "https://retail-insider.com/retail-insider/2026/12/groupe-dynamite-revenue-increases-by-more-than-27-in-q3-to-462-5-million/"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "canada": true
   },
   {
@@ -8568,7 +10126,7 @@
      "url": "https://siliconangle.com/2026/12/08/atom-computing-raises-355m-to-bring-capable-fault-tolerant-quantum-computing-to-the-world"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-tripadvisor-dichter-interim-ceo",
@@ -8613,7 +10171,7 @@
      "url": "https://www.investing.com/news/stock-market-news/tripadvisor-names-board-member-alex-dichter-interim-ceo-5072113"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-clutch-c115m-unicorn",
@@ -8659,7 +10217,7 @@
     }
    ],
    "canada": true,
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-anything-shuts-ai-app-builder",
@@ -8704,7 +10262,7 @@
      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-autozone-q1-fy2027-lifo-margin",
@@ -8750,7 +10308,7 @@
      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417040/3935/en/autozone-1st-quarter-total-company-same-store-sales-increase-3-7-domestic-same-store-sales-increase-3-5-1st-quarter-eps-of-37-51.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-academy-sports-q3-raises-sales-outlook",
@@ -8796,7 +10354,7 @@
      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417131/0/en/academy-sports-outdoors-reports-third-quarter-fiscal-2026-results.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-vivace-140m-series-e-mesothelioma",
@@ -8842,7 +10400,7 @@
      "url": "https://www.prnewswire.com/news-releases/vivace-therapeutics-closes-oversubscribed-140-million-series-e-financing-to-advance-vt3989-into-phase-3-development-for-mesothelioma-and-to-fund-opportunities-for-indication-expansion-302960007.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-us-ipo-2026-gains-concentrated-anthropic",
@@ -8886,7 +10444,7 @@
      "url": "https://www.renaissancecapital.com/IPO-Center/Winners-Losers/1597"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-dangote-refinery-record-african-ipo",
@@ -8936,7 +10494,7 @@
      "url": "https://www.renaissancecapital.com/IPO-Center/News/123004/dangote-refinery%E2%80%99s-blockbuster-ipo-caps-a-record-year-for-africa-linked"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-hong-kong-ipo-proceeds-11-months-410b",
@@ -8980,7 +10538,7 @@
      "url": "https://www.thestandard.com.hk/finance/article/350657/HK-IPO-proceeds-surge-nearly-60-to-4102-bln-despite-market-volatility-Paul-Chan"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-supreme-court-intel-google-patent-review",
@@ -9025,7 +10583,7 @@
      "url": "https://www.investing.com/news/stock-market-news/us-supreme-court-rejects-intel-google-challenge-to-us-agencys-patentreview-policy-5071307"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-doordash-instinct-agent-ordering",
@@ -9070,7 +10628,7 @@
      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-nord-quantique-series-a-second-close",
@@ -9116,7 +10674,7 @@
     }
    ],
    "canada": true,
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-thistle-acquires-dcm",
@@ -9161,7 +10719,7 @@
      "url": "https://www.consultancy.uk/news/46484/dcm-joins-thistle-group-as-part-of-thistle-consulting"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-korn-ferry-abu-dhabi-headquarters",
@@ -9206,7 +10764,7 @@
      "url": "https://www.newswire.ca/news-releases/korn-ferry-opens-abu-dhabi-headquarters-in-adgm-deepening-its-commitment-to-the-emirate-s-rise-as-a-global-hub-for-business-and-talent-808037745.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-petmed-silvercape-poison-pill",
@@ -9251,7 +10809,7 @@
      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417294/0/en/silvercape-calls-on-petmed-express-to-waive-its-new-poison-pill-to-allow-silvercape-to-make-an-offer-and-let-stockholders-determine-the-future-of-the-company.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-baker-tilly-ireland-psc-limerick",
@@ -9296,7 +10854,7 @@
      "url": "https://www.consultancy.uk/news/46496/baker-tilly-ireland-expands-with-acquisition-of-psc-limerick"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-veea-spinoff-novagen-exchange",
@@ -9341,7 +10899,7 @@
      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416824/0/en/veea-and-novagen-longevity-sign-definitive-share-exchange-agreement.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-ash-grove-de-source-progressive-planet",
@@ -9387,7 +10945,7 @@
     }
    ],
    "canada": true,
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-housecanary-exits-chapter-11",
@@ -9432,7 +10990,7 @@
      "url": "https://www.prnewswire.com/news-releases/housecanary-completes-reorganization-and-emerges-from-chapter-11-302959651.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-grove-collaborative-nyse-price-notice",
@@ -9477,7 +11035,7 @@
      "url": "https://www.retaildive.com/news/grove-collaborative-risk-delisting-nyse-notice/876552/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-quobly-series-a-140m-euros",
@@ -9523,7 +11081,7 @@
      "url": "https://www.prnewswire.com/news-releases/quobly-expands-series-a-to-140-million-152-million-to-accelerate-commercialization-of-its-silicon-based-quantum-computers-302959297.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-neural-concept-tokyo-office",
@@ -9568,7 +11126,7 @@
      "url": "https://www.prnewswire.com/apac/news-releases/neural-concept-establishes-direct-presence-in-japan-with-first-tokyo-office-302959311.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-d-spot-dessert-cafe-atlanta",
@@ -9613,7 +11171,7 @@
      "url": "https://retail-insider.com/retail-insider/2026/12/canadian-d-spot-dessert-cafe-expands-u-s-footprint-with-new-atlanta-location/"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "canada": true
   },
   {
@@ -9660,7 +11218,7 @@
     }
    ],
    "canada": true,
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-dave-busters-reid-grandle-cfo",
@@ -9706,7 +11264,7 @@
      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417373/22805/en/dave-buster-s-appoints-reid-grandle-as-chief-financial-officer.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-libertystream-sets-terms-nasdaq-listing",
@@ -9750,7 +11308,7 @@
      "url": "https://www.renaissancecapital.com/IPO-Center/News/123046/lithium-extraction-tech-developer-libertystream-infrastructure-partners"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-interpath-geraint-thomas-turnaround",
@@ -9796,7 +11354,7 @@
      "url": "https://www.consultancy.uk/news/46466/interpath-appoints-geraint-thomas-as-turnaround-managing-director"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-tesla-spacex-end-merger-talks",
@@ -9851,7 +11409,8 @@
      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
     }
    ],
-   "take": "Where one person leads both sides, price is the hardest term to settle. The more useful thing to watch now is how the shared projects are papered, since those need arm's-length terms with or without a merger."
+   "take": "Where one person leads both sides, price is the hardest term to settle. The more useful thing to watch now is how the shared projects are papered, since those need arm's-length terms with or without a merger.",
+   "isNew": false
   },
   {
    "id": "bm-nvidia-investor-suits-huang-disclosures",
@@ -9909,7 +11468,8 @@
      "src": "Bloomberg (headline only)",
      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-oyo-prism-ipo-2-5b-valuation",
@@ -9954,7 +11514,8 @@
      "src": "Reuters via Business Recorder",
      "url": "https://www.brecorder.com/news/40452414/oyo-parent-prism-seeks-25-billion-valuation-in-india-ipo"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-sm-energy-bkv-eagle-ford-2b",
@@ -10002,7 +11563,8 @@
      "src": "BKV release via BOE Report",
      "url": "https://boereport.com/2026/12/07/bkv-corporation-announces-transformative-agreement-to-acquire-eagle-ford-shale-upstream-assets/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-opentext-securonix-800m-cyber-smb",
@@ -10057,7 +11619,8 @@
      "url": "https://bnnbloomberg.ca/business/technology/2026/12/07/open-text-selling-non-core-cybersecurity-business-for-us800m"
     }
    ],
-   "canada": true
+   "canada": true,
+   "isNew": false
   },
   {
    "id": "bm-salesforce-openai-chatgpt-integration",
@@ -10102,7 +11665,8 @@
      "src": "ITPro",
      "url": "https://www.itpro.com/enterprise-applications/crm/salesforce-is-hedging-its-bets-with-ai-integrations"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-syngenta-cuts-2-percent-workforce",
@@ -10147,7 +11711,8 @@
      "src": "Reuters via Investing.com",
      "url": "https://www.investing.com/news/economy-news/syngenta-to-cut-global-workforce-by-2-in-response-to-farming-downturn-source-says-5070397"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-datologyai-100m-series-b",
@@ -10197,7 +11762,8 @@
      "src": "DatologyAI release via Yahoo Finance",
      "url": "https://finance.yahoo.com/technology/ai/articles/datologyai-raises-100m-series-b-120000909.html"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-viktor-100m-series-b-ai-agent",
@@ -10241,7 +11807,8 @@
      "src": "Securities.io",
      "url": "https://www.securities.io/viktor-raises-100-million-series-b-at-2-billion-valuation/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-fibe-ipo-price-band-6800-crore",
@@ -10290,7 +11857,8 @@
      "src": "Entrackr",
      "url": "https://entrackr.com/news/fibe-fixes-ipo-price-band-at-rs-170-179-eyes-rs-6800-cr-valuation-12872777"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-boston-scientific-coils-merit-750m",
@@ -10334,7 +11902,8 @@
      "src": "Investing.com",
      "url": "https://www.investing.com/news/company-news/merit-medical-to-buy-boston-scientific-coil-portfolio-for-750m-93CH-5070687"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-nyt-letterboxd-330m",
@@ -10385,7 +11954,8 @@
      "url": "https://whtc.com/2026/12/07/new-york-times-to-buy-film-community-platform-letterboxd-for-330-million/"
     }
    ],
-   "canada": true
+   "canada": true,
+   "isNew": false
   },
   {
    "id": "bm-thomson-reuters-qive-brazil",
@@ -10430,7 +12000,8 @@
      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/07/thomson-reuters-buying-brazilian-e-invoice-management-company-qive/"
     }
    ],
-   "canada": true
+   "canada": true,
+   "isNew": false
   },
   {
    "id": "bm-avenrock-artis-duvernay-c800m",
@@ -10475,7 +12046,8 @@
     "How would you test whether roll-up economics hold in a shale play like the Duvernay?",
     "What would your first 100 days look like when combining two private producers?"
    ],
-   "canada": true
+   "canada": true,
+   "isNew": false
   },
   {
    "id": "bm-encube-ethicals-ipo-subscribed",
@@ -10524,7 +12096,8 @@
      "src": "India Infoline",
      "url": "https://www.indiainfoline.com/news/ipo/encube-ethicals-ipo-gmp-trades-at-32-premium-subscribed-4-02x-so-far"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-wing-doordash-drone-10-metros",
@@ -10569,7 +12142,8 @@
      "src": "Reuters via WHTC",
      "url": "https://whtc.com/2026/12/07/alphabet-drone-unit-wing-doordash-expand-partnership-for-faster-deliveries/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-cpp-investments-investa-residential-jv",
@@ -10615,7 +12189,8 @@
      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/07/cpp-investments-forms-australian-joint-venture-with-investa/"
     }
    ],
-   "canada": true
+   "canada": true,
+   "isNew": false
   },
   {
    "id": "bm-tanboer-hong-kong-ipo",
@@ -10664,7 +12239,8 @@
      "src": "Zhitong Finance via Longbridge",
      "url": "https://longbridge.com/en/news/307867886"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-gedeon-richter-sells-rgb17-zydus",
@@ -10713,7 +12289,8 @@
      "src": "Reuters via WTVB",
      "url": "https://wtvbam.com/2026/12/07/indias-zydus-life-to-buy-global-rights-to-richters-proposed-copy-of-blood-disorder-drug-nplate/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-wunder-cleargen-200m-solar",
@@ -10757,7 +12334,8 @@
      "src": "Wunder release via PR Newswire",
      "url": "https://www.prnewswire.com/news-releases/wunder-announces-follow-on-200-million-partnership-with-cleargen-and-cbre-investment-management-to-scale-up-commercial-solar-302958479.html"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-liverpool-bezos-backed-minority-stake-approved",
@@ -10801,7 +12379,8 @@
      "src": "Reuters via WTVB",
      "url": "https://wtvbam.com/2026/12/07/soccer-bezos-backed-minority-investment-in-liverpool-receives-regulatory-approval/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-promise-robotics-series-b-c40m",
@@ -10847,7 +12426,8 @@
     "How would you build the unit-economics case for a robotic homebuilding factory against site framing?",
     "What demand risk sits with a factory model when housing starts fall?"
    ],
-   "canada": true
+   "canada": true,
+   "isNew": false
   },
   {
    "id": "bm-b2gold-operations-exploration-succession-2027",
@@ -10893,7 +12473,8 @@
     "How would you de-risk a simultaneous handover of operations and exploration leadership across four countries?",
     "What would you assess before choosing between an internal and external COO candidate?"
    ],
-   "canada": true
+   "canada": true,
+   "isNew": false
   },
   {
    "id": "bm-gramercy-abu-dhabi-in-principle-approval",
@@ -10943,7 +12524,8 @@
    "questions": [
     "A mid-size asset manager asks whether it needs an Abu Dhabi office: how would you size the case?",
     "What distinguishes a distribution office from a genuine investment hub, and why does it matter for cost?"
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-rtw-investments-abu-dhabi-office",
@@ -10987,7 +12569,8 @@
    "questions": [
     "How would you assess whether a Gulf life-sciences cluster can attract specialist investors beyond licensing?",
     "What milestones would show that Abu Dhabi's 2045 health-cluster targets are on track?"
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-greenwood-mushrooms-ccaa-187m",
@@ -11032,7 +12615,8 @@
      "url": "https://insolvencyinsider.ca/p/ontario-mushroom-producer-enters-creditor-led-ccaa-proceedings-owing-lenders-187-million"
     }
    ],
-   "canada": true
+   "canada": true,
+   "isNew": false
   },
   {
    "id": "bm-stellantis-windsor-third-shift-at-risk",
@@ -11083,7 +12667,8 @@
      "url": "https://www.am800cklw.com/news/unifor-warns-windsor-assembly-plant-could-lose-third-shift/"
     }
    ],
-   "canada": true
+   "canada": true,
+   "isNew": false
   },
   {
    "id": "bm-lukoil-international-assets-consortium-terms",
@@ -11127,7 +12712,8 @@
      "src": "Yahoo Finance (citing AP)",
      "url": "https://finance.yahoo.com/energy/articles/trump-officials-claim-u-could-220000308.html"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-covenant-500m-series-c-defence",
@@ -11172,7 +12758,8 @@
      "src": "Covenant release (Business Wire) via Yahoo Finance",
      "url": "https://finance.yahoo.com/technology/articles/covenant-raises-500m-series-c-143000539.html"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-poundland-administration-buyer-search",
@@ -11221,7 +12808,8 @@
      "src": "Padlock Report",
      "url": "https://padlockreport.com/story/poundland-administration-alixpartners-stores-jobs/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-incred-holdings-ipo-price-band",
@@ -11271,7 +12859,8 @@
      "src": "Business Today",
      "url": "https://www.businesstoday.in/markets/ipo-corner/story/incred-holdings-ipo-price-band-announced-check-issue-opening-date-571262-2026-12-04"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-asml-dutch-job-cuts-revised-441",
@@ -11315,7 +12904,8 @@
      "src": "NL Times",
      "url": "https://nltimes.nl/2026/12/04/asml-layoffs-coming-lower-expected-441-jobs-cut-technology-department"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-skydance-warner-up-to-8000-job-cuts-reported",
@@ -11358,7 +12948,8 @@
      "src": "Benzinga via Yahoo Finance",
      "url": "https://finance.yahoo.com/media-advertising/articles/skydance-reportedly-weighs-8-000-104507327.html"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-capital-power-apollo-cpp-14b-take-private",
@@ -11402,7 +12993,8 @@
     "How would you diligence the data-centre demand case behind a C$21 billion power-company buyout?",
     "Which approvals would you put on the critical path for a 2027 close, and why?"
    ],
-   "canada": true
+   "canada": true,
+   "isNew": false
   },
   {
    "id": "bm-baseten-3b-series-g-30b",
@@ -11447,7 +13039,8 @@
      "src": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/?amp="
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-meta-eu-dsa-scam-ads-preliminary-findings",
@@ -11491,7 +13084,8 @@
      "src": "Help Net Security",
      "url": "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-td-q4-2026-miss-targets-raised",
@@ -11536,7 +13130,8 @@
      "url": "https://uk.investing.com/news/stock-market-news/td-bank-q4-2026-slides-record-year-ends-with-quarterly-miss-outlook-raised-93CH-5016949"
     }
    ],
-   "canada": true
+   "canada": true,
+   "isNew": false
   },
   {
    "id": "bm-cibc-q4-2026-beat-dividend-19-percent",
@@ -11586,7 +13181,8 @@
      "url": "https://uk.investing.com/news/stock-market-news/td-bank-q4-2026-slides-record-year-ends-with-quarterly-miss-outlook-raised-93CH-5016949"
     }
    ],
-   "canada": true
+   "canada": true,
+   "isNew": false
   },
   {
    "id": "bm-dollar-general-q3-outlook-shares-fall",
@@ -11631,7 +13227,8 @@
      "src": "RTTNews",
      "url": "https://www.rttnews.com/story.aspx?Id=3720204"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-ulta-beauty-q3-raises-fy2026-guidance",
@@ -11674,7 +13271,8 @@
      "src": "Ulta Beauty release via Yahoo Finance",
      "url": "https://finance.yahoo.com/markets/stocks/articles/ulta-beauty-announces-third-quarter-210500676.html"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-twitch-names-stephen-gillett-ceo",
@@ -11724,7 +13322,8 @@
      "src": "Deadline via Yahoo Finance UK",
      "url": "https://uk.finance.yahoo.com/news/twitch-names-ceo-one-day-005301484.html"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-via-transportation-cfo-handover-lavoie",
@@ -11768,7 +13367,8 @@
      "src": "SEC filing (Via Form 8-K)",
      "url": "https://www.sec.gov/Archives/edgar/data/0001603015/000160301526000037/via-20261203.htm"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-sukoshi-mart-ccaa-store-closures",
@@ -11814,7 +13414,8 @@
     "How would you decide which stores survive when a growing retailer is loss-making?",
     "What are the risks of funding holiday inventory through consignment during restructuring?"
    ],
-   "canada": true
+   "canada": true,
+   "isNew": false
   },
   {
    "id": "bm-nvidia-late-10q-controls",
@@ -11850,7 +13451,8 @@
      "src": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-tsmc-arizona-100b",
@@ -11886,7 +13488,8 @@
      "src": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-curaleaf-aurora-extension",
@@ -11924,7 +13527,8 @@
      "url": "https://www.newswire.ca/news-releases/curaleaf-announces-extension-of-its-offer-to-purchase-the-shares-of-aurora-cannabis-871588756.html"
     }
    ],
-   "canada": true
+   "canada": true,
+   "isNew": false
   },
   {
    "id": "bm-cognition-78b-round",
@@ -11965,7 +13569,8 @@
      "src": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-cenovus-athabasca-close",
@@ -12007,7 +13612,8 @@
      "url": "https://www.globenewswire.com/news-release/2026/12/03/3415058/0/en/athabasca-oil-announces-closing-of-arrangement-with-cenovus-and-form-of-consideration-to-be-received-by-athabasca-shareholders.html"
     }
    ],
-   "canada": true
+   "canada": true,
+   "isNew": false
   },
   {
    "id": "bm-nvidia-senate-hearing-trump-probe",
@@ -12058,7 +13664,8 @@
      "src": "Accounting Today",
      "url": "https://www.accountingtoday.com/news/senate-democrats-question-nvidia-s-accounting-and-tax-reporting"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-tesla-spacex-merger-talks",
@@ -12099,7 +13706,8 @@
      "src": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-aikido-series-c",
@@ -12135,7 +13743,8 @@
      "src": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-rsm-crowe-malaysia",
@@ -12171,7 +13780,8 @@
      "src": "Consultancy.asia",
      "url": "https://www.consultancy.asia/news/7182/rsm-to-become-malaysias-largest-player-outside-the-big-four-following-crowe-deal"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-mckinsey-uzbekistan-office",
@@ -12207,7 +13817,8 @@
      "src": "Consultancy.asia",
      "url": "https://www.consultancy.asia/news/7176/mckinsey-expands-its-presence-in-uzbekistan-amid-central-asia-growth-ambitions"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-thoughtworks-nina-kurth-americas",
@@ -12243,7 +13854,8 @@
      "src": "Consulting.us",
      "url": "https://www.consulting.us/news/14314/thoughtworks-hires-aws-executive-nina-kurth-to-run-its-americas-business"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-jacobs-mark-fallon-president-coo",
@@ -12278,7 +13890,8 @@
      "src": "Consulting.us",
      "url": "https://www.consulting.us/news/14311/jacobs-taps-ex-aptim-chief-mark-fallon-as-president-and-coo"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-millicom-entel-peru",
@@ -12314,7 +13927,8 @@
      "src": "Millicom (GlobeNewswire)",
      "url": "https://www.globenewswire.com/news-release/2026/12/01/3413389/0/en/millicom-tigo-completes-acquisition-of-entel-peru-strengthening-its-regional-footprint-across-13-markets.html"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-cpcs-lei",
@@ -12350,7 +13964,8 @@
      "url": "https://www.consulting.ca/news/5368/cpcs-adds-energy-advisory-firm-london-economics-international"
     }
    ],
-   "canada": true
+   "canada": true,
+   "isNew": false
   },
   {
    "id": "bm-td-cowles-cao",
@@ -12386,7 +14001,8 @@
      "url": "https://www.newswire.ca/news-releases/td-bank-group-appoints-jason-cowles-chief-ai-officer-808561345.html"
     }
    ],
-   "canada": true
+   "canada": true,
+   "isNew": false
   },
   {
    "id": "bm-character-ai-data-sale",
@@ -12422,7 +14038,8 @@
      "src": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-eon-250m",
@@ -12457,7 +14074,8 @@
      "src": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-stanpac-tariffs",
@@ -12494,7 +14112,8 @@
      "url": "https://fortune.com/2026/12/02/canadian-company-stanpac-500000-dollars-tariffs-weekly-layoffs-niagara-facility/"
     }
    ],
-   "canada": true
+   "canada": true,
+   "isNew": false
   },
   {
    "id": "bm-bombardier-mhica",
@@ -12530,7 +14149,8 @@
      "url": "https://www.globenewswire.com/news-release/2026/12/01/3413361/0/en/bombardier-completes-acquisition-of-mhica-assets-in-mississauga-ontario-strengthening-aerostructures-expertise.html"
     }
    ],
-   "canada": true
+   "canada": true,
+   "isNew": false
   },
   {
    "id": "bm-js-held-contents",
@@ -12565,7 +14185,8 @@
      "src": "Consulting.us",
      "url": "https://www.consulting.us/news/14302/js-held-acquires-contents-claims-specialist-contents-consulting"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-rra-boardspan",
@@ -12600,7 +14221,8 @@
      "src": "Consulting.us",
      "url": "https://www.consulting.us/news/14299/russell-reynolds-associates-buys-boardspan-adds-digital-platform-to-its-board-effectiveness-practice"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-am-japan",
@@ -12635,7 +14257,8 @@
      "src": "Consultancy.asia",
      "url": "https://www.consultancy.asia/news/6944/alvarez-marsal-expands-portfolio-in-japan-with-restructuring-services"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-fractal-india",
@@ -12670,7 +14293,8 @@
      "src": "Consultancy.asia",
      "url": "https://www.consultancy.asia/news/7004/fractal-launches-new-business-unit-for-enterprise-ai-market-in-india"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-misr-life-egx-ipo",
@@ -12706,7 +14330,8 @@
      "src": "Consultancy-ME",
      "url": "https://www.consultancy-me.com/news/15036/misr-life-insurance-and-its-advisors-head-to-egyptian-exchange-in-landmark-200-million-ipo"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-rohto-thann-oryza",
@@ -12742,7 +14367,8 @@
      "src": "Consultancy.asia",
      "url": "https://www.consultancy.asia/news/7124/tractus-and-kudun-partners-advise-rohto-on-skincare-acquisition-in-thailand"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-dgt-rennie-financial",
@@ -12779,7 +14405,8 @@
      "url": "https://www.consulting.ca/news/5357/doane-grant-thornton-adds-teams-in-moncton-and-vancouver"
     }
    ],
-   "canada": true
+   "canada": true,
+   "isNew": false
   },
   {
    "id": "bm-albert-ko-henry-schein-one",
@@ -12815,7 +14442,8 @@
      "src": "Consulting.us",
      "url": "https://www.consulting.us/news/14290/former-big-three-consultant-albert-ko-named-ceo-of-henry-schein-one"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-accenture-uae-agentic-ai",
@@ -12851,7 +14479,8 @@
      "src": "Consultancy-ME",
      "url": "https://www.consultancy-me.com/news/15063/uae-government-partners-with-accenture-to-advance-agentic-ai-capabilities"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-openai-apple-countersuit",
@@ -12888,7 +14517,8 @@
      "src": "TechCrunch (citing Bloomberg and the Financial Times)",
      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-dirbato-icon-consulting",
@@ -12926,7 +14556,8 @@
      "src": "Consultancy.asia",
      "url": "https://www.consultancy.asia/news/6998/japanese-firm-dirbato-acquires-sap-player-icon-consulting-group"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-euronext-athens-merger",
@@ -12973,7 +14604,8 @@
      "iso": "2027-01-26",
      "label": "Euronext and Euronext Athens extraordinary general meetings"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-arup-schneider-ai-energy",
@@ -13011,7 +14643,8 @@
      "src": "Consultancy.uk",
      "url": "https://www.consultancy.uk/news/46344/arup-and-schneider-electric-partner-for-ai-energy-infrastructure-software"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-capita-ceo-resigns",
@@ -13050,7 +14683,8 @@
      "src": "Consultancy.uk",
      "url": "https://www.consultancy.uk/news/46341/capita-ceo-resigns-as-company-faces-heat-for-civil-service-pension-scheme-debacle"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-lego-portugal-factory",
@@ -13095,7 +14729,8 @@
      "src": "Fortune (earlier LEGO Vietnam plant)",
      "url": "https://fortune.com/europe/2025/04/09/lego-1-billion-factory-vietnam-demand-brick-toys/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-crowdstrike-zscaler",
@@ -13137,7 +14772,8 @@
      "src": "Cybersecurity Dive",
      "url": "https://www.cybersecuritydive.com/news/crowdstrike-acquire-zscaler-439-billion-turbulent-threat/875477/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-nvidia-huang-reinstated",
@@ -13178,7 +14814,8 @@
      "src": "Engadget",
      "url": "https://www.engadget.com/2326638/commerce-department-adds-megaspeed-to-trade-blacklist/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-clariant-cdr-ashland",
@@ -13220,7 +14857,8 @@
      "src": "Reuters via Global Banking & Finance Review",
      "url": "https://www.globalbankingandfinance.com/switzerlands-clariant-cd-r-talks-buy-chemicals-firm-ashland/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-americas-car-mart-chapter-11",
@@ -13262,7 +14900,8 @@
      "src": "Bloomberg Law",
      "url": "https://news.bloomberglaw.com/bankruptcy-law/americas-car-mart-files-for-chapter-11-bankruptcy"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-ey-canada-80m",
@@ -13300,7 +14939,8 @@
      "url": "https://www.consulting.ca/news/5341/ey-canada-invests-80-million-in-innovation"
     }
    ],
-   "canada": true
+   "canada": true,
+   "isNew": false
   },
   {
    "id": "bm-nvidia-huang-resigns-ceo",
@@ -13350,7 +14990,8 @@
      "src": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/11/12/ai-titan-jensen-huang-out-as-nvidia-ceo"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-cisco-november-layoffs",
@@ -13388,7 +15029,8 @@
      "src": "People Matters",
      "url": "https://www.peoplematters.in/news/strategic-hr/cisco-reduces-workforce-by-88percent-in-two-years-reports-fresh-layoffs-in-november-53462"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-us-ipo-debuts-2026-factbox",
@@ -13426,7 +15068,8 @@
      "src": "Reuters (via WHTC)",
      "url": "https://whtc.com/2026/11/19/factbox-hot-and-cold-starts-how-major-us-ipos-fared-on-debut-in-2026/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-intuit-mailchimp-bending-spoons",
@@ -13469,7 +15112,8 @@
      "src": "Bending Spoons newsroom",
      "url": "https://investors.bendingspoons.com/newsroom/bending-spoons-to-acquire-mailchimp"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-plus-ultra-creditor-protection",
@@ -13512,7 +15156,8 @@
      "src": "AeroTime",
      "url": "https://www.aerotime.aero/articles/spanish-airline-plus-ultra-files-for-creditor-protection-drops-most-routes/amp"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-liv-golf-wind-down-plan",
@@ -13550,7 +15195,8 @@
      "src": "AP via Arizona's Family",
      "url": "https://www.azfamily.com/2026/11/10/liv-golf-files-bankruptcy-plan-sets-sight-january-liquidation/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-childrens-place-chapter-11",
@@ -13588,7 +15234,8 @@
      "src": "Bloomberg Law",
      "url": "https://news.bgov.com/bankruptcy-law/childrens-place-files-for-chapter-11-bankruptcy-in-new-jersey"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-textron-industrial-exit",
@@ -13636,7 +15283,8 @@
      "src": "Finchannel",
      "url": "https://finchannel.com/textron-agrees-to-1-2-billion-industrial-sale-in-aerospace-pivot/142118/american-business-trends/2026/11/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-deloitte-valterra-bpo",
@@ -13673,7 +15321,8 @@
      "src": "Consultancy.co.za",
      "url": "https://www.consultancy.co.za/news/2616/mining-group-valterra-platinumajor-signs-major-bpo-deal-with-deloitte"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-teneo-granowski",
@@ -13710,7 +15359,8 @@
      "src": "Consulting.us",
      "url": "https://www.consulting.us/news/14260/teneo-hires-mike-granowski-as-senior-managing-director-in-energy-and-infrastructure"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-oliver-wyman-synpulse",
@@ -13747,7 +15397,8 @@
      "src": "Consultancy.eu",
      "url": "https://www.consultancy.eu/news/14664/oliver-wyman-to-acquire-1200-person-financial-services-consultancy-synpulse"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-bishop-fleming-kilsby-williams",
@@ -13786,7 +15437,8 @@
      "src": "Consultancy.uk",
      "url": "https://www.consultancy.uk/news/46299/bishop-fleming-acquires-kilsby-williams-and-establishes-presence-in-south-wales"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-steer-mercator",
@@ -13823,7 +15475,8 @@
      "src": "Consultancy.uk",
      "url": "https://www.consultancy.uk/news/46261/steer-acquires-us-based-maritime-and-ports-consultancy-mercator"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-finyx-entec-si",
@@ -13860,7 +15513,8 @@
      "src": "Consultancy.uk",
      "url": "https://www.consultancy.uk/news/46264/birmingham-based-business-consultancy-entec-si-acquired-by-finyx"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "tasty-chickn-chapter-11",
@@ -13909,7 +15563,8 @@
      "src": "TheStreet (via Yahoo Finance)",
      "url": "https://finance.yahoo.com/small-business/articles/major-fried-chicken-chain-franchisee-161700582.html"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "mckinsey-cognition-alliance",
@@ -13954,7 +15609,8 @@
      "src": "The Next Web",
      "url": "https://thenextweb.com/news/cognition-mckinsey-alliance-devin-ai-software-engineering"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "merck-kgaa-rapid-micro-biosystems",
@@ -14001,7 +15657,8 @@
      "src": "InsideArbitrage",
      "url": "https://www.insidearbitrage.com/2026/11/insidearbitrage-event-driven-monitor-november-17-2026/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "rosemont-aytu-biopharma",
@@ -14048,7 +15705,8 @@
      "src": "InsideArbitrage",
      "url": "https://www.insidearbitrage.com/2026/11/insidearbitrage-event-driven-monitor-november-17-2026/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "nvidia-probe",
@@ -14067,7 +15725,8 @@
    "take": "Whatever the probe finds, every board just got a reminder to have a real succession plan.",
    "stype": "Press",
    "src": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/11/9/nvidia-shares-slump-amid-investigation-into-ceo-jensen-huang"
+   "url": "https://www.aljazeera.com/economy/2026/11/9/nvidia-shares-slump-amid-investigation-into-ceo-jensen-huang",
+   "isNew": false
   },
   {
    "id": "anthropic-ipo",
@@ -14112,7 +15771,8 @@
      "src": "StockAnalysis (Bloomberg report)",
      "url": "https://stockanalysis.com/news/anthropic-ipo-multiple-times-oversubscribed/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "marvell-lumentum",
@@ -14129,7 +15789,8 @@
    "cs": "Chip supply chains are consolidating. Integration at this scale is huge advisory work.",
    "stype": "Aggregator",
    "src": "FourWeekMBA",
-   "url": "https://fourweekmba.com/ai-13-ai-deals-in-november-openai-and-meta-named-no-price/"
+   "url": "https://fourweekmba.com/ai-13-ai-deals-in-november-openai-and-meta-named-no-price/",
+   "isNew": false
   },
   {
    "id": "cohere-canada",
@@ -14148,7 +15809,8 @@
    "src": "AI Tools Recap",
    "url": "https://aitoolsrecap.com/Blog/ai-news-november-09-2026",
    "juris": "Canada",
-   "canada": true
+   "canada": true,
+   "isNew": false
   },
   {
    "id": "shield-ai",
@@ -14165,7 +15827,8 @@
    "cs": "Defence tech is consolidating fast, a growing niche for strategy and deal teams.",
    "stype": "Aggregator",
    "src": "AI Tools Recap",
-   "url": "https://aitoolsrecap.com/Blog/ai-news-november-09-2026"
+   "url": "https://aitoolsrecap.com/Blog/ai-news-november-09-2026",
+   "isNew": false
   },
   {
    "id": "bell-towerco",
@@ -14185,7 +15848,8 @@
    "stype": "Press",
    "src": "BNN Bloomberg",
    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/11/05/bce-reports-q3-profit-down-from-year-ago-revenue-edged-higher/",
-   "canada": true
+   "canada": true,
+   "isNew": false
   },
   {
    "id": "bm-walmart-q3-raise",
@@ -14227,7 +15891,8 @@
      "src": "StockAnalysis",
      "url": "https://stockanalysis.com/news/wmt-q3-fy2027-earnings-raises-outlook/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-lowes-q3-refund",
@@ -14269,7 +15934,8 @@
      "src": "Zacks via Finviz",
      "url": "https://finviz.com/news/424752/lowes-beat-comes-with-a-refund-inside-it"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-cisco-q1-fy27",
@@ -14311,7 +15977,8 @@
      "src": "Constellation Research",
      "url": "https://www.constellationr.com/insights/news/cisco-delivers-strong-q1-raises-outlook-fiscal-2027"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-yeti-q3-cut",
@@ -14353,7 +16020,8 @@
      "src": "Stocktwits",
      "url": "https://stocktwits.com/news-articles/markets/equity/yeti-stock-slides-after-q3-revenue-miss-company-cuts-2026-sales-and-eps-outlook/cNGzvl8R9ag"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-meta-italy-gallery-fine",
@@ -14395,7 +16063,8 @@
      "src": "CyberInsider",
      "url": "https://cyberinsider.com/meta-italy-fine-facebook-android-photo-access/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-alibaba-megaspeed-suit",
@@ -14437,7 +16106,8 @@
      "src": "FourWeekMBA",
      "url": "https://fourweekmba.com/ai-alibaba-investors-sue-over-nvidia-chip-risks-after-14-fall/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-openai-ontario-appeal",
@@ -14479,7 +16149,8 @@
      "src": "Tech Times",
      "url": "https://www.techtimes.com/articles/330797/20261116/ontario-appeal-court-keeps-openai-copyright-suit-canada-where-us-fair-use-does-not-apply.htm"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-sonoco-ceo-succession",
@@ -14522,7 +16193,8 @@
      "src": "Paper Age",
      "url": "https://www.paperage.com/2026news/11-09-2026sonoco-president-and-ceo-howard-coker-to-retire-ernest-haynes-elected-successor.html"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-aci-worldwide-ceo-exit",
@@ -14570,7 +16242,8 @@
      "src": "Fintech Futures",
      "url": "https://www.fintechfutures.com/job-cuts-new-hires/aci-worldwide-names-cfo-robert-leibrock-interim-ceo"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-ugi-lpg-spin",
@@ -14613,7 +16286,8 @@
      "src": "The Philadelphia Inquirer",
      "url": "https://www.inquirer.com/business/ugi-king-of-prussia-amerigas-split-20261119.html"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-airtrunk-andhra",
@@ -14657,7 +16331,8 @@
      "src": "W.Media",
      "url": "https://w.media/?p=45370"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-toyota-scion-kei",
@@ -14700,7 +16375,8 @@
      "src": "Honolulu Star-Advertiser",
      "url": "https://www.staradvertiser.com/2026/11/11/breaking-news/toyota-to-bring-mini-trucks-to-u-s-market/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-nscale-s1a",
@@ -14744,7 +16420,8 @@
      "src": "Fierce Network",
      "url": "https://www.fierce-network.com/newswire/neocloud-nscale-files-ipo"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-metka-athens-ipo",
@@ -14787,7 +16464,8 @@
      "src": "Dnews",
      "url": "https://www.dnews.gr/eidhseis/news-in-english/623209/metlen-takes-metka-public-in-bid-to-finance-next-phase-of-growth"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-payhawk-seriesc",
@@ -14830,7 +16508,8 @@
      "src": "The Next Web",
      "url": "https://thenextweb.com/news/payhawk-raises-280m-at-a-2bn-valuation-in-round-led-by-goldman-sachs"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bm-sila-panasonic",
@@ -14873,7 +16552,8 @@
      "src": "Battery-Tech.net",
      "url": "https://battery-tech.net/battery-markets-news/sila-panasonic-anode-offtake/"
     }
-   ]
+   ],
+   "isNew": false
   }
  ],
  "radar": [
@@ -14922,6 +16602,39 @@
  "vancouver": {
   "stories": [
    {
+    "id": "van-bc-royalty-framework-2027",
+    "tag": "Policy",
+    "date": "Dec 11",
+    "year": "2026",
+    "num": "5%",
+    "title": "B.C. overhauls oil and gas royalties from January",
+    "summary": "New wells will pay at least 5% while recovering eligible capital costs, then a rate tied to commodity prices. It replaces an interim system from 2022.",
+    "cs": "Producers will need royalty modelling, well-economics updates, capital reallocation and systems changes.",
+    "stype": "Official",
+    "src": "B.C. Government",
+    "url": "https://news.gov.bc.ca/releases/2026EMPR0059-001179",
+    "desk": "Energy & resources",
+    "firm": "B.C. Government",
+    "heat": 3,
+    "rel": 4,
+    "confidence": "Confirmed",
+    "readTime": "2 min",
+    "paras": [
+     "British Columbia announced a new royalty framework for oil and gas on 11 December, effective 1 January 2027. It replaces the Transition Royalty System introduced in September 2022.",
+     "New wells will pay a minimum royalty of 5% while recovering eligible capital costs, then move to a price-sensitive rate tied to commodity prices. The government says key aspects align with Alberta's system, and it points to a Wood Mackenzie report it commissioned that found the framework competitive with Alberta's.",
+     "According to the release, oil and gas contributed more than $13 billion to provincial GDP in 2024, and natural gas royalties averaged more than $1.1 billion a year over five years.",
+     "Producers will want to re-run drilling economics before January. The release does not give the rate schedule, so the effect on any particular well cannot yet be calculated."
+    ],
+    "sources": [
+     {
+      "stype": "Official",
+      "src": "B.C. Government",
+      "url": "https://news.gov.bc.ca/releases/2026EMPR0059-001179"
+     }
+    ],
+    "isNew": true
+   },
+   {
     "id": "van-tiny-letterboxd-sale-nyt-330-million",
     "tag": "Deals",
     "date": "Dec 7",
@@ -14967,7 +16680,7 @@
       "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
      }
     ],
-    "isNew": true
+    "isNew": false
    },
    {
     "id": "van-premier-doerkson-carney-pacific-link-permits",
@@ -15020,7 +16733,7 @@
       "url": "https://news.gov.bc.ca/releases/2026ECON0039-001160"
      }
     ],
-    "isNew": true
+    "isNew": false
    },
    {
     "id": "van-light-ai-shareholder-requisition-meeting",
@@ -15063,7 +16776,7 @@
       "url": "https://www.newswire.ca/news-releases/light-ai-calls-special-meeting-of-shareholders-in-response-to-requisition-822451556.html"
      }
     ],
-    "isNew": true
+    "isNew": false
    },
    {
     "id": "van-cairu-sophie-ai-companion-seniors",
@@ -15107,7 +16820,7 @@
       "url": "https://vantechjournal.com/p/meet-sophie-the-ai-owl-filling-the-quiet-hours-for-seniors"
      }
     ],
-    "isNew": true
+    "isNew": false
    },
    {
     "id": "van-lululemon-q3-results-preview-dec-8",
@@ -15154,7 +16867,8 @@
     "questions": [
      "What are the first three analyses you would run on a premium apparel brand with falling comparable sales?",
      "How would you separate a one-off tariff refund from underlying margin performance?"
-    ]
+    ],
+    "isNew": false
    },
    {
     "id": "van-city-proposed-2027-budget-10-5-percent-tax",
@@ -15194,7 +16908,8 @@
     "questions": [
      "How would you help a city find savings before it asks for a double-digit tax increase?",
      "What are the second-year risks of freezing property taxes for one year?"
-    ]
+    ],
+    "isNew": false
    },
    {
     "id": "van-eldorado-gold-skouries-first-shipments",
@@ -15236,7 +16951,8 @@
     "questions": [
      "How would you judge whether a mine ramp-up is on track in its first quarter?",
      "What does an EU Strategic Project designation change for a miner's financing and permitting?"
-    ]
+    ],
+    "isNew": false
    },
    {
     "id": "van-latin-metals-minsur-lacsha-copper-option",
@@ -15278,7 +16994,8 @@
     "questions": [
      "How would you value an option agreement where most payments are conditional and years away?",
      "When is it better for a junior explorer to partner than to raise equity and drill itself?"
-    ]
+    ],
+    "isNew": false
    },
    {
     "id": "van-bc-startups-to-watch-year-end-progress",
@@ -15320,7 +17037,8 @@
     "questions": [
      "How would you help a hard-tech startup decide whether its lab process can be manufactured economically?",
      "Which milestones would you use to separate a promising pilot from a scalable business?"
-    ]
+    ],
+    "isNew": false
    },
    {
     "id": "van-province-backs-vancouver-dsrb-bank-bid",
@@ -15331,7 +17049,8 @@
     "cs": "Host-city bid support, economic-impact modelling and defence-sector cluster strategy for Vancouver business and public-sector bodies.",
     "stype": "Official",
     "src": "B.C. Government",
-    "url": "https://news.gov.bc.ca/releases/2026ECON0039-001160"
+    "url": "https://news.gov.bc.ca/releases/2026ECON0039-001160",
+    "isNew": false
    },
    {
     "id": "van-fortisbc-long-term-electric-resource-plan",
@@ -15342,7 +17061,8 @@
     "cs": "Load forecasting, grid-investment cases and large-user energy planning across the B.C. Interior.",
     "stype": "Official",
     "src": "FortisBC (Newswire.ca)",
-    "url": "https://www.newswire.ca/news-releases/fortisbc-submits-long-term-resource-plan-to-reliably-meet-customers-growing-electricity-needs-while-supporting-economic-growth-832430683.html"
+    "url": "https://www.newswire.ca/news-releases/fortisbc-submits-long-term-resource-plan-to-reliably-meet-customers-growing-electricity-needs-while-supporting-economic-growth-832430683.html",
+    "isNew": false
    },
    {
     "id": "van-dgt-buys-rennie-financial",
@@ -15353,7 +17073,8 @@
     "cs": "B.C. owner-managed businesses get a larger national advisory firm; mid-market firms face consolidation, retention and integration decisions.",
     "stype": "Trade press",
     "src": "Consulting.ca",
-    "url": "https://www.consulting.ca/news/5357/doane-grant-thornton-adds-teams-in-moncton-and-vancouver"
+    "url": "https://www.consulting.ca/news/5357/doane-grant-thornton-adds-teams-in-moncton-and-vancouver",
+    "isNew": false
    },
    {
     "tag": "Real estate",
@@ -15364,7 +17085,8 @@
     "stype": "Press",
     "src": "Castanet",
     "url": "https://www.castanetkamloops.net/edition/news-story-633101-6-.htm",
-    "id": "van-metro-vancouver-home-prices-are-down-5-5-from-a-ye"
+    "id": "van-metro-vancouver-home-prices-are-down-5-5-from-a-ye",
+    "isNew": false
    },
    {
     "tag": "Life sciences",
@@ -15375,7 +17097,8 @@
     "stype": "Newsletter",
     "src": "Vancouver Tech Journal",
     "url": "https://vantechjournal.com/p/federal-dollars-land-in-b-c-life-sciences",
-    "id": "van-ottawa-backs-b-c-life-sciences-including-burnaby-s"
+    "id": "van-ottawa-backs-b-c-life-sciences-including-burnaby-s",
+    "isNew": false
    },
    {
     "tag": "Talent",
@@ -15386,7 +17109,8 @@
     "stype": "Research",
     "src": "CBRE via VTJ",
     "url": "https://vantechjournal.com/p/federal-dollars-land-in-b-c-life-sciences",
-    "id": "van-vancouver-ranks-9th-in-north-america-for-tech-tale"
+    "id": "van-vancouver-ranks-9th-in-north-america-for-tech-tale",
+    "isNew": false
    },
    {
     "tag": "Ports & trade",
@@ -15397,7 +17121,8 @@
     "stype": "Press",
     "src": "AJOT",
     "url": "https://www.ajot.com/news/strong-commodity-exports-drive-record-cargo-volumes-at-port-of-vancouver",
-    "id": "van-port-record-h1-2026"
+    "id": "van-port-record-h1-2026",
+    "isNew": false
    },
    {
     "tag": "Ports & trade",
@@ -15408,7 +17133,8 @@
     "stype": "Press",
     "src": "Western Producer",
     "url": "https://www.producer.com/?p=328190",
-    "id": "van-port-grain-record"
+    "id": "van-port-grain-record",
+    "isNew": false
    },
    {
     "tag": "Public finance",
@@ -15419,7 +17145,8 @@
     "stype": "Press",
     "src": "BC Business",
     "url": "https://bcbusiness.ca/?p=55721",
-    "id": "van-bc-budget-deficit"
+    "id": "van-bc-budget-deficit",
+    "isNew": false
    },
    {
     "tag": "Public finance",
@@ -15430,7 +17157,8 @@
     "stype": "Primary",
     "src": "B.C. Budget 2026 backgrounder",
     "url": "https://www.bcbudget.gov.bc.ca/2026/accessibility/2026_Backgrounder_2.htm",
-    "id": "van-bc-special-account"
+    "id": "van-bc-special-account",
+    "isNew": false
    },
    {
     "tag": "Economy",
@@ -15441,7 +17169,8 @@
     "stype": "Press",
     "src": "Daily Hive",
     "url": "https://dailyhive.com/vancouver/bc-government-look-west-economic-growth-additional-major-projects",
-    "id": "van-look-west-200b"
+    "id": "van-look-west-200b",
+    "isNew": false
    },
    {
     "tag": "Energy",
@@ -15452,7 +17181,8 @@
     "stype": "Press",
     "src": "The Hub",
     "url": "https://thehub.ca/2026/09/29/lng-canada-approves-phase-2-expansion-at-kitimat-terminal-doubling-export-capacity/",
-    "id": "van-lng-canada-phase-2"
+    "id": "van-lng-canada-phase-2",
+    "isNew": false
    },
    {
     "tag": "Ports & trade",
@@ -15463,7 +17193,8 @@
     "stype": "Press",
     "src": "Baird Maritime",
     "url": "https://www.bairdmaritime.com/offshore/transport/canada-designates-pacific-link-pipeline",
-    "id": "van-pacific-link-delta"
+    "id": "van-pacific-link-delta",
+    "isNew": false
    }
   ],
   "jobs": [
@@ -15970,6 +17701,127 @@
  "corrections": [],
  "policy": [
   {
+   "id": "pol-bc-royalty-framework-2027",
+   "kicker": "Regulation",
+   "firm": "Industry",
+   "desk": "Energy & resources",
+   "juris": "B.C.",
+   "date": "Dec 11",
+   "year": "2026",
+   "confidence": "Confirmed",
+   "readTime": "2 min",
+   "heat": 3,
+   "rel": 4,
+   "title": "B.C. royalty framework for oil and gas starts 1 January",
+   "summary": "New wells will pay at least 5% while recovering eligible capital costs, then a rate tied to commodity prices. It replaces an interim system from 2022.",
+   "cs": "Producers will need royalty modelling, well-economics updates, capital reallocation and systems changes.",
+   "paras": [
+    "British Columbia announced a new royalty framework for oil and gas on 11 December, effective 1 January 2027. It replaces the Transition Royalty System introduced in September 2022.",
+    "New wells will pay a minimum royalty of 5% while recovering eligible capital costs, then move to a price-sensitive rate tied to commodity prices. The government says key aspects align with Alberta's system, and it points to a Wood Mackenzie report it commissioned that found the framework competitive with Alberta's.",
+    "According to the release, oil and gas contributed more than $13 billion to provincial GDP in 2024, and natural gas royalties averaged more than $1.1 billion a year over five years.",
+    "Full story: [B.C. sets new oil and gas royalty system from January](#story-bc-new-oil-gas-royalty-framework-2027)."
+   ],
+   "unknowns": [
+    "The price-sensitive formula and rate schedule",
+    "Effect on provincial revenue"
+   ],
+   "dates": [
+    {
+     "iso": "2027-01-01",
+     "label": "New B.C. oil and gas royalty framework takes effect"
+    }
+   ],
+   "questions": [
+    "A B.C. gas producer asks how the new royalty system changes its drilling plan. What data do you need?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "B.C. Government",
+     "url": "https://news.gov.bc.ca/releases/2026EMPR0059-001179"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "pol-fincen-cannabis-guidance",
+   "kicker": "Regulation",
+   "firm": "Industry",
+   "desk": "Financial services",
+   "juris": "US",
+   "date": "Dec 11",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "heat": 3,
+   "rel": 4,
+   "title": "FinCEN replaces 2014 marijuana banking guidance",
+   "summary": "New FinCEN guidance says banks need not file suspicious activity reports solely because a customer is in marijuana-related business. Other reporting duties still apply.",
+   "cs": "Banks will want policy updates, transaction-monitoring retuning, customer risk ratings and market-entry analysis.",
+   "paras": [
+    "The US Financial Crimes Enforcement Network has issued guidance, FIN-2026-G001, that replaces its 2014 marijuana guidance, Banking Dive reported on 11 December. Banks no longer have to file a suspicious activity report solely because a customer is involved in marijuana-related activity. Reports are still required where there are signs of illicit funds, disguised activity, evasion of bank secrecy rules or no lawful purpose.",
+    "The guidance covers state-licensed medical cannabis. FinCEN says it will take no supervisory or civil enforcement action against a bank solely for serving a medical cannabis business registered with the Drug Enforcement Administration, for a three-year moratorium period. It does not cover recreational use, which 24 states allow.",
+    "The change follows the DEA's rescheduling of state-licensed medical cannabis to Schedule III a few months ago. The American Bankers Association welcomed it.",
+    "Full story: [Banks get relief on reporting medical cannabis customers](#story-fincen-relaxes-suspicious-activity-reports-medical-cannabis)."
+   ],
+   "unknowns": [
+    "Whether the wider rescheduling rule is finalised",
+    "How many banks will change policy"
+   ],
+   "dates": [],
+   "questions": [
+    "A mid-size bank asks whether to start serving medical cannabis firms. How would you structure the answer?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Banking Dive",
+     "url": "https://www.bankingdive.com/news/banking-cannabis-doesnt-always-warrant-a-sar-fincen-says/877112/"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "pol-dol-kroger-perm-suspension",
+   "kicker": "Regulation",
+   "firm": "Industry",
+   "desk": "Consumer & retail",
+   "juris": "US",
+   "date": "Dec 11",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "heat": 4,
+   "rel": 4,
+   "title": "Labor Department suspends Kroger PERM applications",
+   "summary": "The Labor Department suspended Kroger's employer-sponsored green card applications pending an investigation, weeks after the grocer outlined an India capability centre and corporate job cuts.",
+   "cs": "Employers moving work offshore will want location strategy, workforce planning, immigration-compliance review and communications support.",
+   "paras": [
+    "The US Department of Labor has suspended Kroger's applications for employer-sponsored green cards, known as PERM filings, while it investigates possible wage, labour and fraud violations, Business Standard reported on 11 December. The Labor Department announced the step, which follows similar suspensions in October covering Microsoft, Adobe and six other companies.",
+    "The report links the action to Kroger's restructuring. The grocer plans to cut about 37% of corporate positions over three years, a figure the article puts at around 3,000 jobs, and to open a capability centre in Bengaluru, which chief financial officer David Kennerley announced at an investor presentation on 20 October. Kroger filed 20 PERM applications in the past 12 months, and government data show 61 approvals of H-1B visas for it in fiscal 2026.",
+    "A suspension pending investigation is not a finding of wrongdoing. The outcome is unknown, and Kroger has not said how many US roles will move abroad.",
+    "Full story: [US freezes Kroger green card filings as it shifts jobs](#story-us-suspends-kroger-green-card-filings)."
+   ],
+   "unknowns": [
+    "Kroger's response to the suspension",
+    "How many US roles move overseas",
+    "What the investigation will find"
+   ],
+   "dates": [],
+   "questions": [
+    "A retailer wants to move corporate functions to an offshore capability centre. Which risks would you add to the cost case?",
+    "How would you decide which roles should not move?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Business Standard",
+     "url": "https://www.business-standard.com/immigration/green-card-crackdown-us-targets-kroger-over-foreign-hiring-us-job-cuts-126121100195_1.html"
+    }
+   ],
+   "isNew": true
+  },
+  {
    "id": "uk-national-cyber-action-plan-ransomware-ban",
    "kicker": "Regulation",
    "firm": "Industry",
@@ -16007,7 +17859,7 @@
      "url": "https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "uk-ai-hardware-plan-300m-delivered-dec-2026",
@@ -16046,7 +17898,7 @@
      "url": "https://www.gov.uk/government/news/over-300-million-of-investment-delivered-in-six-months-to-reindustrialise-britain-through-advanced-computing-hardware"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "canada-eccc-briefing-ai-farm-gap-warning",
@@ -16086,7 +17938,7 @@
      "url": "https://thelogic.co/news/artificial-intelligence-agriculture-inequality-environment-canada/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "canada-internal-trade-alcohol-safety-training-2027",
@@ -16136,7 +17988,7 @@
      "url": "https://thelogic.co/news/premiers-internal-free-trade-next-steps/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "uk-building-safety-regime-review-2027",
@@ -16180,7 +18032,7 @@
      "url": "https://www.gov.uk/government/news/government-launches-review-of-building-safety-system"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "new-york-hochul-tax-hikes-childcare-3-billion",
@@ -16219,7 +18071,7 @@
      "url": "https://www.accountingtoday.com/external-article/ny-governor-proposes-tax-hikes-on-large-firms-and-wealthy"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "eu-new-merger-guidelines-innovation-scale-2027",
@@ -16263,7 +18115,8 @@
      "src": "Eunews",
      "url": "https://www.eunews.it/en/2026/12/07/eu-commission-gives-the-green-light-to-corporate-mergers-to-create-european-champions/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "uk-tokenised-securities-roadmap-2028",
@@ -16316,7 +18169,8 @@
      "src": "Cointelegraph",
      "url": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "canada-mutual-recognition-services-deal-2027",
@@ -16364,7 +18218,8 @@
    "questions": [
     "A professional-services firm asks which provinces to enter first once mutual recognition applies: how would you decide?",
     "How would you estimate the economic effect of a deal whose exemption list is not yet published?"
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "bc-first-job-tax-credit-promise",
@@ -16413,7 +18268,8 @@
    "questions": [
     "How would you design a hiring credit so it creates jobs that would not otherwise exist?",
     "Which B.C. sectors would you expect to respond most to a youth hiring incentive, and why?"
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "us-hipaa-privacy-rule-15-day-records-access-2027",
@@ -16460,7 +18316,8 @@
      "src": "American Medical Association",
      "url": "https://www.ama-assn.org/health-care-advocacy/advocacy-update/dec-4-2026-national-advocacy-update"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "eu-pharma-reform-published-180-day-reviews",
@@ -16516,7 +18373,8 @@
      "src": "PharmTech",
      "url": "https://www.pharmtech.com/view/eu-pharma-law-cuts-drug-reviews-to-180-days"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "canada-competition-bureau-two-tier-merger-fees",
@@ -16565,7 +18423,8 @@
    "questions": [
     "How would two-tier filing fees change the way you plan a deal timetable?",
     "What criteria would you propose to define a complex merger review?"
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "canada-evap-incentives-held-2027",
@@ -16606,7 +18465,8 @@
      "src": "Transport Canada via Newswire.ca",
      "url": "https://www.newswire.ca/news-releases/federal-government-maintains-electric-vehicle-affordability-program-incentive-amounts-in-2027-827372901.html"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "alberta-securities-act-amendments-bill-41",
@@ -16638,7 +18498,8 @@
      "src": "Alberta Securities Commission via Newswire.ca",
      "url": "https://www.newswire.ca/news-releases/alberta-securities-laws-amended-to-increase-regulatory-efficiency-and-strengthen-investor-protection-843352410.html"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "pol-bc-backs-vancouver-dsrb-bank-hq-bid",
@@ -16670,7 +18531,8 @@
      "src": "B.C. Government",
      "url": "https://news.gov.bc.ca/releases/2026ECON0039-001160"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "pol-us-farm-bill-expired-lame-duck",
@@ -16704,7 +18566,8 @@
      "src": "Fortune",
      "url": "https://fortune.com/2026/11/30/farm-bill-trump-republicans-save-our-bacon-hog-farmers-ranchers-climate/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "pol-us-states-tax-prediction-markets",
@@ -16736,7 +18599,8 @@
      "src": "Fortune",
      "url": "https://fortune.com/2026/11/29/states-tax-prediction-markets-legal-fight/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "pol-aicpa-soc2-description-criteria-feedback",
@@ -16773,7 +18637,8 @@
      "src": "Accounting Today",
      "url": "https://www.accountingtoday.com/news/proposed-soc-2-changes-lower-disclosure-threshold-add-ai-disclosures"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "pol-uk-basel-3-1-jan-2027",
@@ -16819,7 +18684,8 @@
      "src": "Consultancy.uk",
      "url": "https://www.consultancy.uk/news/46329/what-basel-31-will-change-for-uk-banks-in-2027"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "pol-us-megaspeed-entity-list",
@@ -16874,7 +18740,8 @@
      "src": "Engadget",
      "url": "https://www.engadget.com/2326638/commerce-department-adds-megaspeed-to-trade-blacklist/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "pol-eu-ai-act-delay",
@@ -16935,7 +18802,8 @@
      "src": "The Science Talk: Omnibus delay, relief or trap",
      "url": "https://pranoti.thesciencetalk.com/perspectives/eu-ai-act-omnibus-delay-relief-or-trap/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "pol-pacific-link-national-interest",
@@ -16980,7 +18848,8 @@
      "src": "Wealth Professional: first national interest project",
      "url": "https://www.wealthprofessional.ca/news/industry-news/west-coast-oil-pipeline-becomes-canadas-first-national-interest-project/393679"
     }
-   ]
+   ],
+   "isNew": false
   }
  ],
  "deskNews": [
@@ -17034,7 +18903,7 @@
      "url": "https://fortune.com/2026/12/11/big-ski-mergers-acquisitions-away-from-resorts-kelly-vohs-alterra-mountain-interview/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-colocation-revenue-18pct-q3-synergy",
@@ -17085,7 +18954,7 @@
      "url": "https://www.ciodive.com/news/colocation-revenues-boom-hyperscaler-demand/876742/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-txu-enphase-battery-saver-60-vpp",
@@ -17136,7 +19005,7 @@
      "url": "https://www.utilitydive.com/news/txu-energy-taps-enphase-for-battery-based-retail-choice-plan/876714/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-dollar-general-sku-cuts-1600",
@@ -17187,7 +19056,7 @@
      "url": "https://www.supplychaindive.com/news/dollar-generals-sku-cuts-hit-1600/876543/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-dataiku-survey-industry-specific-ai-2027",
@@ -17238,7 +19107,7 @@
      "url": "https://www.ciodive.com/news/industry-specific-AI-seeking-ROI/876613/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-aws-quick-usage-datasets-ai-assistant-adoption",
@@ -17290,7 +19159,7 @@
      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-cohere-transcribe-2-open-source-nano",
@@ -17341,7 +19210,7 @@
      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-accountancy-firms-ai-growth-not-just-efficiency",
@@ -17392,7 +19261,7 @@
      "url": "https://www.consultancy.uk/news/46463/uk-and-european-accountancy-firms-look-to-ai-for-growth-not-just-automation"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-uk-under-16-social-media-rules-may-2027",
@@ -17444,7 +19313,7 @@
      "url": "https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-uk-defence-jobs-plan-40000-opportunities",
@@ -17496,7 +19365,7 @@
      "url": "https://www.gov.uk/government/news/defence-jobs-plan-to-tackle-youth-unemployment"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-fdic-unbanked-households-4-1-percent-2025",
@@ -17548,7 +19417,7 @@
      "url": "https://www.bankingdive.com/news/fdic-survey-unbanked-fintech-credit-checking-savings-accounts-cash/876580/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-bank-of-america-cashpro-treasury-self-service",
@@ -17600,7 +19469,7 @@
      "url": "https://www.bankingdive.com/news/bank-of-america-cashpro-digital-business-banking-treasury-teams/876571/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-ppl-mill-creek-gas-plant-cost-up-19-percent",
@@ -17652,7 +19521,7 @@
      "url": "https://www.utilitydive.com/news/ppl-utilities-disclose-19-cost-increase-for-kentucky-gas-fired-power-proje/876540/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-texas-advanced-nuclear-plan-78-applications",
@@ -17704,7 +19573,7 @@
      "url": "https://www.utilitydive.com/news/texas-agency-strategic-plan-commercializing-advanced-nuclear/876569/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-unilever-ai-marketing-research-documents",
@@ -17756,7 +19625,7 @@
      "url": "https://www.consultancy.uk/news/46490/what-companies-can-learn-from-unilevers-ai-first-marketing-strategy"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-340b-rebate-pilot-court-allows-january-start",
@@ -17807,7 +19676,7 @@
      "url": "https://www.healthcaredive.com/news/hospitals-lose-bid-to-stop-340b-rebate-model/876557/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-us-healthcare-job-growth-slows-november",
@@ -17859,7 +19728,7 @@
      "url": "https://www.healthcaredive.com/news/healthcare-job-growth-slows-amid-sluggish-economy/876559/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-early-lunar-new-year-2027-shipping-squeeze",
@@ -17911,7 +19780,7 @@
      "url": "https://www.supplychaindive.com/news/earlier-lunar-new-year-could-squeeze-supply-chains-in-q1/876095/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-suno-human-input-label-ai-music",
@@ -17963,7 +19832,7 @@
      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-reddit-teen-restrictions-age-prediction",
@@ -18015,7 +19884,7 @@
      "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-chevron-2027-capex-shale-down-international-up",
@@ -18065,7 +19934,8 @@
      "src": "Petroleum Economist",
      "url": "https://www.petroleum-economist.com/magazine/2026/december-2026january-2027/digital-exclusives/the-stories-that-matter-7-december-2026/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "desk-eu-gas-storage-63-percent-december",
@@ -18115,7 +19985,8 @@
      "src": "Petroleum Economist",
      "url": "https://www.petroleum-economist.com/magazine/2026/december-2026january-2027/digital-exclusives/the-stories-that-matter-7-december-2026/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "desk-us-discretionary-spending-under-40-percent",
@@ -18164,7 +20035,8 @@
      "src": "Retail Dive",
      "url": "https://retaildive.com/news/consumer-discretionary-spending-behavior-beyond-holiday-season-inflation-budgets/875997"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "desk-german-factory-orders-fall-october-2026",
@@ -18213,7 +20085,8 @@
      "src": "Reuters via Euronext",
      "url": "https://live.euronext.com/en/financial-news/german-industrial-orders-fall-unexpectedly-october"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "desk-air-cargo-november-rates-up-31-percent",
@@ -18263,7 +20136,8 @@
      "src": "Air Cargo News",
      "url": "https://www.aircargonews.net/data/2026/12/air-cargo-rates-and-volumes-diverge-in-november/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "desk-curve-apervia-ai-built-app-security",
@@ -18314,7 +20188,8 @@
      "src": "Consultancy.uk",
      "url": "https://www.consultancy.uk/news/46432/the-curve-platform-targets-security-gaps-in-ai-built-business-apps"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "desk-standard-chartered-digital-banking-suspension",
@@ -18370,7 +20245,8 @@
      "src": "The Standard",
      "url": "https://www.thestandard.com.hk/news/article/350592/Standard-Chartered-pauses-online-banking-services-to-tighten-security-as-mobile-app-resumes"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "desk-youtube-ai-music-excluded-subscription-payouts",
@@ -18431,7 +20307,8 @@
      "iso": "2026-12-09",
      "label": "Tidal ban on fully AI-generated music takes effect"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "desk-dea-telemedicine-prescribing-rule-2027",
@@ -18487,7 +20364,8 @@
      "iso": "2027-08-15",
      "label": "DEA special telemedicine registration deadline"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "desk-electronic-prior-authorization-mandate-january-2027",
@@ -18543,7 +20421,8 @@
      "iso": "2027-01-01",
      "label": "Electronic prior authorisation requirement starts"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "desk-gb-news-high-court-ofcom-fine-upheld",
@@ -18592,7 +20471,8 @@
      "src": "Broadband TV News",
      "url": "https://broadbandtvnews.com/2026/12/07/high-court-upholds-ofcoms-100000-fine-against-gb-news"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "desk-agentic-ai-bank-model-risk-ss123",
@@ -18641,7 +20521,8 @@
      "src": "Consultancy.uk (contributed)",
      "url": "https://www.consultancy.uk/news/46426/agentic-ai-in-financial-services-what-changes-for-risk-teams"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "desk-telus-crtc-pause-evcom-wireless-access",
@@ -18696,7 +20577,8 @@
      "iso": "2026-12-08",
      "label": "Ev-Com response to Telus pause request due"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "desk-cbp-ctpat-foreign-importer-rule-january-2027",
@@ -18751,7 +20633,8 @@
      "iso": "2027-01-05",
      "label": "CBP foreign importer validation requirement takes effect"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "desk-and-digital-claude-select-partner-2026",
@@ -18801,7 +20684,8 @@
      "src": "Consultancy.uk",
      "url": "https://www.consultancy.uk/news/46404/and-digital-achieves-select-partner-status-in-anthropics-claude-partner-network"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "desk-hka-investor-state-awards-97-billion",
@@ -18851,7 +20735,8 @@
      "src": "Consulting.us",
      "url": "https://consulting.us/news/14305/forty-three-percent-of-investor-state-disputes-had-finding-of-liability-finds-hka-study"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "desk-us-equities-23-5-trading-december-2026",
@@ -18905,7 +20790,8 @@
      "src": "Fortune",
      "url": "https://fortune.com/2026/12/04/stock-trading-goes-23-5-starting-this-sunday-but-not-every-broker-is-getting-on-board/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "desk-us-banks-ssn-ad-trackers-melurna",
@@ -18955,7 +20841,8 @@
      "src": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "desk-youtube-tv-price-rise-89-99",
@@ -19003,7 +20890,8 @@
      "src": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "desk-fortisbc-long-term-electric-resource-plan-2026",
@@ -19052,7 +20940,8 @@
      "src": "FortisBC (Newswire.ca)",
      "url": "https://www.newswire.ca/news-releases/fortisbc-submits-long-term-resource-plan-to-reliably-meet-customers-growing-electricity-needs-while-supporting-economic-growth-832430683.html"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "desk-retail-investors-ipo-allocations-2026",
@@ -19104,7 +20993,8 @@
      "src": "Fortune",
      "url": "https://fortune.com/2026/11/29/rise-of-retail-investors-ipo-market-spacex-robinhood-wall-street-investment-banks/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "desk-gallagher-uk-commercial-crime-2026",
@@ -19157,7 +21047,8 @@
      "src": "Consultancy.uk",
      "url": "https://www.consultancy.uk/news/46305/eight-in-10-uk-businesses-targeted-by-commercial-crime"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "desk-simon-kucher-software-ai-2026",
@@ -19215,7 +21106,8 @@
      "src": "Simon-Kucher (UK software study release)",
      "url": "https://news.cision.com/simon-kucher---partners/r/growth-optimism-vs--ai-reality--uk-software-firms-struggle-to-monetize-ai,c4240132"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "ci-deloitte-bfcm-2026",
@@ -19268,7 +21160,8 @@
      "src": "Deloitte via PR Newswire (Yahoo Finance)",
      "url": "https://finance.yahoo.com/markets/articles/deloitte-participation-black-friday-cyber-123000204.html"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "ci-pwc-critical-thinking-cert",
@@ -19326,7 +21219,8 @@
      "src": "CPA Practice Advisor",
      "url": "https://www.cpapracticeadvisor.com/2026/10/19/pwc-global-revenue-exceeds-60-billion-in-fy-2026/191937/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "fs-pnc-usdc",
@@ -19392,7 +21286,8 @@
      "src": "The Block",
      "url": "https://www.theblock.co/news/business/2026-11-09-coinbase-pnc-bank-expand-partnership-with-usdc-payments-corporate-clients-436466"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "fs-stablecoin-volume",
@@ -19455,7 +21350,8 @@
      "src": "Crypto Briefing",
      "url": "https://cryptobriefing.com/banks-shift-stablecoin-payment-rails/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "en-opec-hold",
@@ -19517,7 +21413,8 @@
      "iso": "2026-11-29",
      "label": "OPEC+ core members' next monthly meeting"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "cr-holiday-forecast-earnings",
@@ -19610,7 +21507,8 @@
      "iso": "2026-11-24",
      "label": "Best Buy earnings (first under new CEO)"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "he-medicare-glp1-bridge",
@@ -19688,7 +21586,8 @@
      "iso": "2027-12-31",
      "label": "Medicare GLP-1 Bridge ends"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "il-up-ns-comment-round",
@@ -19761,7 +21660,8 @@
      "iso": "2027-02-16",
      "label": "STB: responses to comments due"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "ci-strategy-industry-2026",
@@ -19818,7 +21718,8 @@
      "src": "Avasant, Strategic Consulting and Big Four market update 2026",
      "url": "https://avasant.com/?p=288706"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "ci-fees-ai-pricing",
@@ -19869,7 +21770,8 @@
      "src": "Management Consulted summary of Bloomberg, Aug 2026",
      "url": "https://managementconsulted.com/media/publication/bloomberg/"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "he-lilly-novo-q3-2026",
@@ -19937,7 +21839,8 @@
    ],
    "kicker": "Industry desk",
    "year": "2026",
-   "firm": "Industry"
+   "firm": "Industry",
+   "isNew": false
   },
   {
    "id": "he-fda-november-calendar",
@@ -20021,7 +21924,8 @@
    ],
    "kicker": "Industry desk",
    "year": "2026",
-   "firm": "Industry"
+   "firm": "Industry",
+   "isNew": false
   },
   {
    "id": "fs-boc-oct-hike",
@@ -20097,7 +22001,8 @@
      "iso": "2027-01-27",
      "label": "Bank of Canada Monetary Policy Report"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "en-wcs-discount",
@@ -20148,7 +22053,8 @@
    ],
    "kicker": "Industry desk",
    "year": "2026",
-   "firm": "Industry"
+   "firm": "Industry",
+   "isNew": false
   },
   {
    "id": "ind-up-ns-merger-review",
@@ -20213,7 +22119,8 @@
      "iso": "2027-05-28",
      "label": "STB: final briefs due"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "id": "cr-grocery-capacity-q3",
@@ -20279,7 +22186,8 @@
      "iso": "2026-11-19",
      "label": "Loblaw releases Q3 2026 results"
     }
-   ]
+   ],
+   "isNew": false
   }
  ]
 }

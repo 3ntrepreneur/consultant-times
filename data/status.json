@@ -1,37 +1,37 @@
 {
- "last_run": "2026-12-11T10:00:00-08:00",
+ "last_run": "2026-12-12T10:00:00-08:00",
  "result": "ok",
- "edition": "2026-12-11-1000",
+ "edition": "2026-12-12-1000",
  "held": 0,
  "counts": {
   "desks": {
-   "Tech & AI": 101,
-   "Financial services": 49,
-   "Consulting industry": 71,
-   "Consumer & retail": 48,
-   "Industrials & logistics": 49,
-   "Media & telecom": 20,
-   "Health": 18,
-   "Energy & resources": 27,
-   "Public sector": 31
+   "Tech & AI": 108,
+   "Financial services": 55,
+   "Consulting industry": 73,
+   "Consumer & retail": 53,
+   "Industrials & logistics": 57,
+   "Media & telecom": 21,
+   "Health": 25,
+   "Energy & resources": 36,
+   "Public sector": 33
   },
-  "policy": 23,
-  "vancouver": 22,
+  "policy": 26,
+  "vancouver": 23,
   "bigMoves": {
-   "Funding": 20,
+   "M&A": 44,
+   "Funding": 21,
+   "Restructuring": 14,
+   "Market Entry": 13,
+   "IPO": 19,
+   "Divestiture": 14,
+   "Leadership": 20,
+   "Distress": 14,
    "Legal & Governance": 18,
-   "Leadership": 19,
-   "M&A": 38,
-   "Restructuring": 12,
-   "IPO": 16,
-   "Divestiture": 12,
-   "Distress": 13,
    "Earnings": 13,
    "Partnerships": 12,
-   "Market Entry": 12,
    "Canada": 1
   },
   "canada": 33
  },
- "note": "Fri 11 Dec: fetches worked (TechCrunch, Fortune, consultancy.org network, GlobeNewswire, B.C. gov feed, Accounting Today). 17 candidates read; 10 front-page stories plus 9 Big Moves, 3 wire items, 1 desk item and the Friday Week in 60 seconds added. MNP/Results already published, skipped. Huang personal-conduct details from the Nvidia compliance article deliberately left out (RULES 7). Intuit/Accounting Today and BDO pages gave only lead text, so those pieces are short. Careers board not re-verified; no How It Works (Monday only); no WebSearch gap-fill or per-desk searches this run, so Health, Energy, Media, Public sector and Vancouver have no fresh items. Gmail: no new suggestions. LinkedIn draft saved to Gmail. No items held."
+ "note": "Sat 12 Dec: direct feed-URL fetches returned PROVENANCE_REQUIRED (unattended permission prompt), so research used WebSearch and fetches of returned pages; CNBC pages could not be opened. 14 front-page stories, 17 Big Moves, 3 wire, 3 policy, 1 Vancouver item added; independent fact check run and fixes applied. New items fall short of 5 per Big Moves tab: Funding, Restructuring, IPO, Leadership, Distress, Market Entry, Divestiture, Earnings (none), Partnerships (none), Legal (none), Canada (none); all tabs still hold 5+ from earlier items. No new items for Media & telecom or AI & Tools. Vancouver has one fresh item (B.C. royalty framework). Careers: CPABC posting URL still returned by search, page not re-opened. Gmail: no new suggestions. No items held."
 }
