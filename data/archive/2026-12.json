@@ -1,6 +1,705 @@
 {
  "items": [
   {
+   "id": "mercor-750m",
+   "date": "Nov 12",
+   "year": "2026",
+   "firm": "Industry",
+   "section": "AI & Tools",
+   "kicker": "Workforce",
+   "desk": "Tech & AI",
+   "heat": 3,
+   "rel": 4,
+   "title": "Mercor raises $750M to have human experts test AI agents",
+   "summary": "Mercor, which started as an AI hiring platform and now connects professionals with companies training AI, raised $750M to expand evaluation of agents that do professional work.",
+   "cs": "HR and L&D leaders will need plans for junior roles as experts train the agents that do the work.",
+   "confidence": "Developing",
+   "sources": [
+    {
+     "stype": "Aggregator",
+     "src": "bcombinator",
+     "url": "https://bcombinator.com/en/2026/11/12/whats-happening-in-tech-this-weeks-deals-and-trends/"
+    }
+   ],
+   "isNew": false,
+   "kind": "story",
+   "archivedOn": "2026-12-13"
+  },
+  {
+   "id": "bcg-ai-spend",
+   "date": "Nov 9",
+   "year": "2026",
+   "firm": "BCG",
+   "section": "AI & Tools",
+   "kicker": "Research",
+   "desk": "Tech & AI",
+   "heat": 3,
+   "rel": 5,
+   "title": "BCG: companies now spend 3.3% of revenue on AI, almost double late 2025",
+   "summary": "BCG estimates AI investment has climbed to 3.3% of revenue from 1.7% in late 2025, but payoffs stay patchy because human sign-offs remain after AI does the task.",
+   "cs": "Every CFO funding AI will ask where the payoff is: workflow redesign and ROI-tracking work.",
+   "confidence": "Reported",
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "SHRM",
+     "url": "https://www.shrm.org/topics-tools/news/ai-unlocked-4-essential-things-to-know-this-week-november-9"
+    }
+   ],
+   "isNew": false,
+   "kind": "story",
+   "archivedOn": "2026-12-13"
+  },
+  {
+   "id": "anthropic-models-52",
+   "date": "Nov 9",
+   "year": "2026",
+   "firm": "Industry",
+   "section": "AI & Tools",
+   "kicker": "Models",
+   "desk": "Tech & AI",
+   "heat": 4,
+   "rel": 3,
+   "title": "Anthropic ships Claude Fable 5.2 and Mythos 5.2",
+   "summary": "New models aimed at complex engineering, agent coordination and technical work. Accenture's Cyber.AI security service already runs on Claude.",
+   "cs": "Clients will re-run build-vs-buy decisions on agents: expect vendor-selection work.",
+   "confidence": "Reported",
+   "sources": [
+    {
+     "stype": "Aggregator",
+     "src": "bcombinator",
+     "url": "https://bcombinator.com/en/2026/11/12/whats-happening-in-tech-this-weeks-deals-and-trends/"
+    }
+   ],
+   "isNew": false,
+   "kind": "story",
+   "archivedOn": "2026-12-13"
+  },
+  {
+   "id": "powerbi-copilot-retire",
+   "date": "Nov 10",
+   "title": "Power BI retires its standalone Copilot preview and makes Microsoft 365 Copilot default-on",
+   "summary": "Microsoft's Message Center says the standalone Copilot in Power BI preview retires in mid-January 2027. Microsoft 365 Copilot in Power BI becomes the default from 8 December.",
+   "cs": "Analytics teams and consultants running Power BI should check tenant settings and plan the switch before 8 December.",
+   "heat": 3,
+   "rel": 5,
+   "kicker": "Analytics tools",
+   "sources": [
+    {
+     "stype": "Primary",
+     "src": "Microsoft Message Center MC1546429",
+     "url": "https://mc.merill.net/message/MC1546429"
+    },
+    {
+     "stype": "Press",
+     "src": "Born City",
+     "url": "https://borncity.com/news/power-bi-copilot-microsoft-stellt-standalone-preview-im-januar-2027-ein/"
+    }
+   ],
+   "year": "2026",
+   "firm": "Industry",
+   "section": "AI & Tools",
+   "desk": "Tech & AI",
+   "confidence": "Reported",
+   "isNew": false,
+   "kind": "story",
+   "archivedOn": "2026-12-13"
+  },
+  {
+   "id": "claude-sheets-whiteboards",
+   "date": "Nov 10",
+   "title": "Anthropic launches Claude Sheets, Whiteboards and Meetings in beta",
+   "summary": "Sheets and Whiteboards are in beta for paid plans on web, desktop and mobile, and Claude Data is generally available. Meetings joins Google Meet calls for Team and Enterprise.",
+   "cs": "Consultants can build shared models, boards and meeting follow-ups in one tool, with Excel export. Expect clients to ask how this fits alongside Microsoft and Google suites.",
+   "heat": 4,
+   "rel": 4,
+   "kicker": "Office tools",
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "TechCrunch: Claude Meetings",
+     "url": "https://techcrunch.com/?p=3186876"
+    },
+    {
+     "stype": "Press",
+     "src": "SD Times: Anthropic launches tools for team collaboration",
+     "url": "https://sdtimes.com/?p=61743"
+    },
+    {
+     "stype": "Aggregator",
+     "src": "AI Weekly: Claude Sheets, Meetings and Whiteboards",
+     "url": "https://aiweekly.co/alerts/anthropic-rolls-out-claude-sheets-meetings-and-whiteboards"
+    }
+   ],
+   "year": "2026",
+   "firm": "Industry",
+   "section": "AI & Tools",
+   "desk": "Tech & AI",
+   "confidence": "Reported",
+   "isNew": false,
+   "kind": "story",
+   "archivedOn": "2026-12-13"
+  },
+  {
+   "id": "bm-nvidia-huang-resigns-ceo",
+   "type": "Leadership",
+   "co": "Nvidia",
+   "firm": "Nvidia",
+   "desk": "Tech & AI",
+   "date": "Nov 12",
+   "year": 2026,
+   "heat": 5,
+   "rel": 5,
+   "value": "CEO exit",
+   "vlabel": "Jensen Huang resigned; Colette Kress interim CEO",
+   "title": "Nvidia CEO Jensen Huang resigns; CFO Colette Kress named interim CEO",
+   "cs": "CEO-succession and governance advisory, board-effectiveness reviews, investor-communications and risk work for AI-supply-chain customers asking about continuity at their largest chip supplier.",
+   "stype": "Company release",
+   "src": "NVIDIA newsroom",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+   "updated": "2026-11-21",
+   "confidence": "Confirmed",
+   "readTime": "3 min",
+   "body": "Nvidia said on 12 November that Jensen Huang resigned as president, CEO and director with immediate effect; CFO Colette Kress is interim CEO.",
+   "paras": [
+    "Nvidia announced on 12 November 2026 that Jensen Huang resigned as president, chief executive and board member, effective immediately. Chief financial officer Colette Kress, who has held that role since September 2013, is interim CEO and remains CFO. The board is searching for a permanent chief executive and will consider internal and external candidates. Harvey C. Jones, a former chief executive and executive chairman of Synopsys, was appointed the company's first chair of the board.",
+    "Nvidia's announcement gives no reason for the resignation. The departure follows a board investigation that the company announced days earlier into reports that Huang had been targeted by a foreign intelligence effort; the board said then it had no reason to believe national security or company secrets were compromised.",
+    "Fortune and Al Jazeera, both citing other reporting, say Huang acknowledged being unfaithful to his wife and describe reported relationships, including one with a woman U.S. officials reportedly viewed as a Chinese spy. These are reports and allegations. Nvidia has not confirmed them, and whether any intelligence link exists has not been established. Fortune reports that shares fell more than 6% at first on the news. Al Jazeera reports that the market value dipped below $4 trillion, that a shareholder class action has been filed, and that Huang has reportedly agreed to testify before Congress.",
+    "Nvidia still reported record third-quarter results on 17 November, covered elsewhere on this site. The unanswered questions are who becomes permanent CEO, how long the interim period lasts, and what the board's investigation finds."
+   ],
+   "unknowns": [
+    "Reason for the resignation not given by Nvidia",
+    "Outcome of the board's investigation and timing of a permanent CEO not known",
+    "Allegations about personal conduct and any intelligence link are reported, not established"
+   ],
+   "sources": [
+    {
+     "stype": "Company release",
+     "src": "NVIDIA newsroom",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
+    },
+    {
+     "stype": "Major press",
+     "src": "Fortune",
+     "url": "https://fortune.com/2026/11/11/nvidia-oust-jensen-huang-spy-affairs/"
+    },
+    {
+     "stype": "Major press",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/12/ai-titan-jensen-huang-out-as-nvidia-ceo"
+    }
+   ],
+   "isNew": false,
+   "kind": "move",
+   "archivedOn": "2026-12-13"
+  },
+  {
+   "id": "bm-liv-golf-wind-down-plan",
+   "type": "Distress",
+   "co": "LIV Golf",
+   "firm": "Industry",
+   "desk": "Media & telecom",
+   "date": "Nov 10",
+   "year": 2026,
+   "heat": 3,
+   "rel": 3,
+   "value": "$300M",
+   "vlabel": "Pledged by BC Partners Credit; deal failed",
+   "title": "LIV Golf files Chapter 11 plan for orderly wind-down",
+   "cs": "Wind-down and liquidation-trust advisory, creditor and contract unwinding, and sports-media rights repricing as a major league funder exits.",
+   "stype": "Major press",
+   "src": "AP via Arizona's Family",
+   "url": "https://www.azfamily.com/2026/11/10/liv-golf-files-bankruptcy-plan-sets-sight-january-liquidation/",
+   "updated": "2026-11-21",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "body": "LIV Golf has filed a Chapter 11 plan in New Jersey for an orderly wind-down after its main backer stopped funding it, according to the Associated Press.",
+   "paras": [
+    "LIV Golf filed a Chapter 11 plan in New Jersey on 10 November 2026 setting out an orderly wind-down, according to the Associated Press. The league entered bankruptcy on 8 September after Saudi Arabia's Public Investment Fund stopped funding it following the 2026 season. A restructuring deal with BC Partners Credit, which had pledged $300 million, did not win enough support to create a new version of the league, the AP reports.",
+    "The filing says the Public Investment Fund put in about $5 billion of equity, the AP reports. It also says 289 employees were laid off and 22 furloughed about a week before the filing, and that $15.6 million in retention bonuses went to seven executives. LIV's own summary says no viable restructuring transaction remains, according to the report.",
+    "The plan would route proceeds to creditors through a wind-down trust. The AP's account of court hearing dates is unclear, so the schedule should be checked against the court docket. Creditor claim totals and the final liquidation timeline are not stated in the article."
+   ],
+   "unknowns": [
+    "Creditor claim totals and liquidation timing not stated",
+    "Court hearing dates need checking against the docket"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "AP via Arizona's Family",
+     "url": "https://www.azfamily.com/2026/11/10/liv-golf-files-bankruptcy-plan-sets-sight-january-liquidation/"
+    }
+   ],
+   "isNew": false,
+   "kind": "move",
+   "archivedOn": "2026-12-13"
+  },
+  {
+   "id": "bm-childrens-place-chapter-11",
+   "type": "Distress",
+   "co": "The Children's Place",
+   "firm": "Industry",
+   "desk": "Consumer & retail",
+   "date": "Nov 9",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "Dec 9",
+   "vlabel": "Bid deadline in sale process",
+   "title": "Children's Place files Chapter 11 and seeks to sell its assets",
+   "cs": "Retail restructuring and liquidation advisory, lease and store-portfolio decisions, and carve-out and bid support for buyers of a kids' apparel brand.",
+   "stype": "Major press",
+   "src": "Bloomberg Law",
+   "url": "https://news.bgov.com/bankruptcy-law/childrens-place-files-for-chapter-11-bankruptcy-in-new-jersey",
+   "updated": "2026-11-21",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "body": "The Children's Place has filed Chapter 11 in New Jersey and plans to sell substantially all of its assets by the end of December 2026.",
+   "paras": [
+    "The Children's Place filed Chapter 11 petitions in the U.S. Bankruptcy Court for the District of New Jersey, according to a company release cited by Bloomberg Law on 9 November 2026. The retailer says it intends to sell substantially all of its assets and expects the sale process to finish by the end of December 2026. Bids are due on 9 December.",
+    "The company says it is talking with multiple parties about transactions that would let the business keep operating, and plans a new term loan from its existing secured lenders. Its stores and e-commerce sites remain open during the process, according to the report.",
+    "The readable part of the article does not give debt totals, store counts or the reasons for the filing, so those details are unknown here. For consultants, a sale on this timetable means fast work on store-by-store economics, lease negotiations, inventory valuation and transition planning for whoever buys the brand."
+   ],
+   "unknowns": [
+    "Debt totals, store counts and stated reasons for the filing were not available",
+    "Identity of bidders not disclosed"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Bloomberg Law",
+     "url": "https://news.bgov.com/bankruptcy-law/childrens-place-files-for-chapter-11-bankruptcy-in-new-jersey"
+    }
+   ],
+   "isNew": false,
+   "kind": "move",
+   "archivedOn": "2026-12-13"
+  },
+  {
+   "id": "anthropic-ipo",
+   "type": "IPO",
+   "co": "Anthropic",
+   "firm": "Industry",
+   "desk": "Financial services",
+   "date": "Nov 10",
+   "heat": 5,
+   "rel": 4,
+   "value": "$70–78",
+   "vlabel": "roadshow range; priced Nov 18 at $83 (see lead story)",
+   "title": "Anthropic roadshow launches at $70–78; IPO later priced at $83",
+   "cs": "Mega-IPOs mean months of readiness work: governance, controls and investor storytelling.",
+   "stype": "Official",
+   "src": "Anthropic",
+   "url": "https://anthropic.com/news/roadshow-launch",
+   "updated": "2026-11-18",
+   "body": "Anthropic launched its roadshow on 10 November for about 825 million Class A shares. On 18 November AP reported pricing at $83 a share, above the range, for 980 million shares.",
+   "paras": [
+    "Anthropic announced on 10 November that it has launched the roadshow for its initial public offering. The company says it is offering 825,000,000 Class A shares, about 801 million from the company and about 24 million from selling stockholders, with underwriters holding a 30-day option on up to 123.75 million more. The expected range is $70 to $78 a share, for a Nasdaq Global Select listing under the ticker ANT. The registration statement has been filed but is not yet effective.",
+    "RTTNews reports a concurrent $26 billion private placement of Class N stock at the IPO price to partners including AMD, Broadcom, Google, Micron, Microsoft, NVIDIA and TSMC. Bloomberg, as relayed by StockAnalysis, says the book is several times oversubscribed and reports implied valuations of roughly $1.0 trillion on shares outstanding and $1.4 trillion fully diluted. These oversubscription and valuation figures are press-reported, not company statements.",
+    "Update, 18 November: AP reports the IPO priced at $83 a share, above the range, for 980 million shares and about $81 billion, valuing the company at about $1.5 trillion. See the separate pricing story.",
+    "Disclosure: The Consultant Times' automated editor is built on Anthropic's Claude."
+   ],
+   "unknowns": [
+    "First-day trading, which comes after Nov 18"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Anthropic",
+     "url": "https://anthropic.com/news/roadshow-launch"
+    },
+    {
+     "stype": "Press",
+     "src": "RTTNews",
+     "url": "https://www.rttnews.com/3712632/anthropic-sets-ipo-price-range-at-70-78-per-share-launches-roadshow.aspx?type=bn"
+    },
+    {
+     "stype": "Aggregator",
+     "src": "StockAnalysis (Bloomberg report)",
+     "url": "https://stockanalysis.com/news/anthropic-ipo-multiple-times-oversubscribed/"
+    }
+   ],
+   "isNew": false,
+   "kind": "move",
+   "archivedOn": "2026-12-13"
+  },
+  {
+   "id": "shield-ai",
+   "type": "Funding",
+   "co": "Shield AI",
+   "firm": "Industry",
+   "desk": "Industrials & logistics",
+   "date": "Nov 9",
+   "heat": 3,
+   "rel": 3,
+   "value": "$28.8B",
+   "vlabel": "new valuation, up from $12.7B",
+   "title": "Shield AI buys Echodyne for $5.3B and more than doubles its valuation",
+   "cs": "Defence tech is consolidating fast, a growing niche for strategy and deal teams.",
+   "stype": "Aggregator",
+   "src": "AI Tools Recap",
+   "url": "https://aitoolsrecap.com/Blog/ai-news-november-09-2026",
+   "isNew": false,
+   "kind": "move",
+   "archivedOn": "2026-12-13"
+  },
+  {
+   "id": "bm-cisco-q1-fy27",
+   "type": "Earnings",
+   "co": "Cisco",
+   "firm": "Industry",
+   "desk": "Tech & AI",
+   "date": "Nov 12",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "$9B",
+   "vlabel": "Expected FY27 hyperscaler AI revenue",
+   "title": "Cisco posts record $18.5 billion quarter and raises FY27 guidance on AI networking demand",
+   "cs": "AI data-centre and network-modernisation programmes for enterprises and telcos, supply-chain sourcing work around optics, and vendor-selection support as networking spend recovers.",
+   "stype": "Trade press",
+   "src": "Fierce Network",
+   "url": "https://www.fierce-network.com/broadband/cisco-posts-strongest-revenue-growth-15-years-ai-demand-fuels-networking-rebound",
+   "updated": "2026-11-22",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Cisco reported record first-quarter revenue of $18.5 billion, up 24%, and raised its fiscal 2027 outlook, according to Fierce Network.",
+   "paras": [
+    "Cisco reported first-quarter fiscal 2027 revenue of $18.5 billion, up 24% year on year, with networking product orders up 28%, according to Fierce Network and Constellation Research. Non-GAAP EPS was $1.40, seven cents above Wall Street estimates, per Constellation.",
+    "Cisco guided fiscal 2027 revenue to $74.8-75.8 billion and non-GAAP EPS to $5.47-5.53, against consensus of about $73.2 billion and $5.15, according to Constellation. Fierce Network reports that hyperscaler AI infrastructure revenue is expected to reach about $9 billion in fiscal 2027, more than double fiscal 2026. Orders excluding hyperscalers rose 14%, the outlet says, and CEO Chuck Robbins described a multi-year networking supercycle. CFO Mark Patterson said optics is the tightest part of the supply chain, per the same report."
+   ],
+   "unknowns": [
+    "How much of the growth reaches enterprise buyers rather than hyperscalers and service providers",
+    "Share-price reaction was not confirmed"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Fierce Network",
+     "url": "https://www.fierce-network.com/broadband/cisco-posts-strongest-revenue-growth-15-years-ai-demand-fuels-networking-rebound"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Constellation Research",
+     "url": "https://www.constellationr.com/insights/news/cisco-delivers-strong-q1-raises-outlook-fiscal-2027"
+    }
+   ],
+   "isNew": false,
+   "kind": "move",
+   "archivedOn": "2026-12-13"
+  },
+  {
+   "id": "bm-yeti-q3-cut",
+   "type": "Earnings",
+   "co": "YETI",
+   "firm": "Industry",
+   "desk": "Consumer & retail",
+   "date": "Nov 12",
+   "year": 2026,
+   "heat": 2,
+   "rel": 3,
+   "value": "-11%",
+   "vlabel": "Premarket share move after first 2026 guidance cut",
+   "title": "YETI trims its 2026 outlook as U.S. direct-to-consumer demand softens",
+   "cs": "Channel-mix and direct-to-consumer reviews, international expansion planning, and pricing and promotion strategy as a premium brand loses online momentum.",
+   "stype": "Primary",
+   "src": "YETI (SEC filing)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001670592/000167059226000043/yeti-20261112xex991pressre.htm",
+   "updated": "2026-11-22",
+   "confidence": "Confirmed",
+   "readTime": "2 min",
+   "body": "YETI reported third-quarter sales of $509.4 million, up 4%, and cut its 2026 adjusted sales growth outlook to about 6% from 7-8%, according to its release.",
+   "paras": [
+    "YETI reported third-quarter sales of $509.4 million on 12 November 2026, up 4%, with wholesale up 19% but direct-to-consumer down 6%, according to its earnings release. Adjusted EPS rose 49% to $0.91 on adjusted gross margin of 59%.",
+    "The company cut 2026 adjusted sales growth to about 6% from 7-8%, and adjusted EPS to $2.90-2.95 from $2.94-3.00, per the release. Stocktwits reports the shares fell about 11% premarket and quotes CEO Matt Reintjes citing uneven demand in the U.S. and Canada, weak online and Amazon channels, and a cautious consumer who could weigh on the fourth quarter. International sales rose 19% and U.S. sales 1%, the release shows. YETI also changed how it reports adjusted results, excluding recall reserve adjustments and a tariff refund benefit, so comparisons with earlier periods are not like for like."
+   ],
+   "unknowns": [
+    "Where the closing share price settled was not confirmed",
+    "Fourth-quarter trend after the holiday season is unknown"
+   ],
+   "sources": [
+    {
+     "stype": "Primary",
+     "src": "YETI (SEC filing)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001670592/000167059226000043/yeti-20261112xex991pressre.htm"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/yeti-stock-slides-after-q3-revenue-miss-company-cuts-2026-sales-and-eps-outlook/cNGzvl8R9ag"
+    }
+   ],
+   "isNew": false,
+   "kind": "move",
+   "archivedOn": "2026-12-13"
+  },
+  {
+   "id": "bm-sonoco-ceo-succession",
+   "type": "Leadership",
+   "co": "Sonoco",
+   "firm": "Industry",
+   "desk": "Industrials & logistics",
+   "date": "Nov 9",
+   "year": 2026,
+   "heat": 2,
+   "rel": 3,
+   "value": "Jan 1, 2027",
+   "vlabel": "Haynes succeeds Coker as CEO",
+   "title": "Sonoco names insider Ernest Haynes to succeed retiring CEO Howard Coker",
+   "cs": "Leadership-transition support, 100-day planning and portfolio review for a new CEO at a packaging group refocused on consumer and industrial segments.",
+   "stype": "Primary",
+   "src": "Sonoco (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/11/09/3398356/26553/en/sonoco-announces-ceo-succession-plan.html",
+   "updated": "2026-11-22",
+   "confidence": "Confirmed",
+   "readTime": "2 min",
+   "body": "Sonoco said on 9 November that CEO Howard Coker will retire and Ernest Haynes III, head of its global consumer packaging business, has been elected to succeed him.",
+   "paras": [
+    "According to Sonoco's release, R. Howard Coker, CEO since 2020 and a 41-year company veteran, will stay in the role through 31 December 2026. Ernest D. Haynes III, president of Global Consumer Packaging since August 2026, succeeds him as president, CEO and director. Chairman John Haley described the change as the result of a planned succession process, per the release.",
+    "Haynes joined Sonoco in 1997 and has held roles across both its Consumer and Industrial segments, including leading metal and rigid paper packaging through the integration of major acquisitions, the company says. Paper Age carried the same announcement. Sonoco reported $7.5 billion of 2025 sales from continuing operations and has about 22,000 employees, according to the release.",
+    "The handover comes as Sonoco presents itself as a more focused business built around consumer and industrial packaging, which makes the new CEO's portfolio and capital-allocation choices the thing to watch."
+   ],
+   "unknowns": [
+    "Haynes's strategic priorities and any portfolio changes were not set out in the release",
+    "Whether the succession is accompanied by other executive changes was not stated"
+   ],
+   "sources": [
+    {
+     "stype": "Primary",
+     "src": "Sonoco (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/11/09/3398356/26553/en/sonoco-announces-ceo-succession-plan.html"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Paper Age",
+     "url": "https://www.paperage.com/2026news/11-09-2026sonoco-president-and-ceo-howard-coker-to-retire-ernest-haynes-elected-successor.html"
+    }
+   ],
+   "isNew": false,
+   "kind": "move",
+   "archivedOn": "2026-12-13"
+  },
+  {
+   "id": "bm-toyota-scion-kei",
+   "type": "Market Entry",
+   "co": "Toyota Motor North America",
+   "firm": "Industry",
+   "desk": "Industrials & logistics",
+   "date": "Nov 10",
+   "year": 2026,
+   "heat": 3,
+   "rel": 3,
+   "value": "$34M",
+   "vlabel": "Indiana investment; about 50 jobs",
+   "title": "Toyota relaunches Scion and brings its KEI-01 mini truck to the US in 2027",
+   "cs": "Go-to-market, dealer-network and fleet-channel strategy for a new vehicle category; regulatory and low-speed-vehicle compliance work; business-case and pricing studies for niche mobility products.",
+   "stype": "Primary",
+   "src": "Toyota Motor North America (via Finviz)",
+   "url": "https://finviz.com/news/420313/toyota-says-okei-to-america-introducing-the-scion-by-toyota-brand-and-kei-01",
+   "updated": "2026-11-22",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Toyota Motor North America unveiled a relaunched Scion by Toyota brand and said its ultra-compact KEI-01 utility truck will reach US fleet customers in the second half of 2027.",
+   "paras": [
+    "Toyota Motor North America presented the Scion by Toyota brand and the KEI-01 on 9 November, with a press release dated 10 November, according to a distributed Toyota release. The KEI-01 is a kei-style truck with a 660cc three-cylinder engine, selectable four-wheel drive, a top speed of 25 mph and design aimed at federal low-speed-vehicle rules.",
+    "Initial sales will be a fleet-focused pilot through selected dealers from the existing Toyota network, with limited retail possible later depending on market conditions, according to the release and the Honolulu Star-Advertiser. Assembly will take place at Toyota Motor Manufacturing Indiana from the second half of 2027, with a $34 million investment expected to add about 50 jobs.",
+    "Toyota describes Scion as a \"freedom lab\" for new mobility ideas and also showed side-by-side and compact personal-mobility concepts, per the release. Neither source gave a price or volume target."
+   ],
+   "unknowns": [
+    "No price, volume target or retail timetable was disclosed",
+    "Which dealers will join the Scion pilot was not stated"
+   ],
+   "sources": [
+    {
+     "stype": "Primary",
+     "src": "Toyota Motor North America (via Finviz)",
+     "url": "https://finviz.com/news/420313/toyota-says-okei-to-america-introducing-the-scion-by-toyota-brand-and-kei-01"
+    },
+    {
+     "stype": "Major outlet",
+     "src": "Honolulu Star-Advertiser",
+     "url": "https://www.staradvertiser.com/2026/11/11/breaking-news/toyota-to-bring-mini-trucks-to-u-s-market/"
+    }
+   ],
+   "isNew": false,
+   "kind": "move",
+   "archivedOn": "2026-12-13"
+  },
+  {
+   "id": "bm-nscale-s1a",
+   "type": "IPO",
+   "co": "Nscale",
+   "firm": "Industry",
+   "desk": "Tech & AI",
+   "date": "Nov 12",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "$1.69B",
+   "vlabel": "Nine-month net loss on $307.5M revenue",
+   "title": "Nscale updates its NYSE IPO filing, showing revenue up 14-fold and a $1.69 billion loss",
+   "cs": "IPO readiness, equity-story and investor-communications work for AI infrastructure firms; diligence on contracted-backlog quality, customer concentration and power-access risk.",
+   "stype": "Trade press",
+   "src": "Let's Data Science",
+   "url": "https://letsdatascience.com/news/nscales-updated-ipo-prospectus-shows-q3-revenue-surge-and-wi-ca5258b5",
+   "updated": "2026-11-22",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "UK AI cloud provider Nscale filed an amended US registration statement on 12 November showing nine-month revenue of $307.5 million and a net loss of $1.69 billion, according to Let's Data Science.",
+   "paras": [
+    "Nscale's S-1/A, filed on 12 November for a planned NYSE listing, reports revenue of $307.5 million for the nine months to 30 September, against $21.3 million a year earlier, and a net loss of $1,691.9 million versus $433.3 million, per Let's Data Science. Adjusted EBITDA was minus $289.5 million. The outlet notes CNBC described these as quarterly figures when the filing presents nine- and six-month totals.",
+    "Neither source gives offer terms: the share count and price range have not been set, according to Let's Data Science and Fierce Network. Fierce describes Nscale as a UK neocloud spun out of Arkon Energy with infrastructure and cloud units, and says a $103 billion figure refers to total contracted value rather than valuation.",
+    "Let's Data Science adds that Microsoft and Anthropic are expected to be significant customers, and cites reports that Microsoft walked away from a planned English site over electricity access. Renaissance Capital's earlier coverage, which this run did not open, was returned in search for the original filing."
+   ],
+   "unknowns": [
+    "Offer size, price range and timing were not set in the filing",
+    "Possible slip into 2027 is reported elsewhere and was not confirmed here",
+    "Customer contract terms and backlog were not itemised in the sources read"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Let's Data Science",
+     "url": "https://letsdatascience.com/news/nscales-updated-ipo-prospectus-shows-q3-revenue-surge-and-wi-ca5258b5"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Fierce Network",
+     "url": "https://www.fierce-network.com/newswire/neocloud-nscale-files-ipo"
+    }
+   ],
+   "isNew": false,
+   "kind": "move",
+   "archivedOn": "2026-12-13"
+  },
+  {
+   "id": "bm-metka-athens-ipo",
+   "type": "IPO",
+   "co": "METKA (Metlen)",
+   "firm": "Industry",
+   "desk": "Industrials & logistics",
+   "date": "Nov 11",
+   "year": 2026,
+   "heat": 2,
+   "rel": 3,
+   "value": "€250M",
+   "vlabel": "New shares offered; value up to €1.4B post-money",
+   "title": "Metlen takes construction arm METKA public on Euronext Athens with up to €250 million of new shares",
+   "cs": "Carve-out and listing readiness for conglomerate units, equity-story and valuation work, and infrastructure-concession strategy for the PPP pipeline METKA says it will fund.",
+   "stype": "Primary",
+   "src": "London Stock Exchange RNS (Metlen)",
+   "url": "https://www.londonstockexchange.com/en/news/article/MTLN/metka-intention-to-float-on-euronext-athens/d5a6-92-c5-b8-5f-4103ac",
+   "updated": "2026-11-22",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Metlen announced an intention to float its construction and infrastructure unit METKA on Euronext Athens, with an offer running 18 to 20 November and trading expected from 26 November, according to Dnews.",
+   "paras": [
+    "Metlen published its intention to float on 11 November, per the London Stock Exchange RNS listing. Dnews reports up to 25 million new shares, with Metlen selling 5 million existing shares and an option for 5 million more, so the total could reach about €365 million. The indicative range is €10 to €11.50, valuing METKA at roughly €1.25 to €1.4 billion after the capital increase.",
+    "METKA's new money is earmarked, per Dnews, for up to €84 million of existing PPP and concession commitments, including a Crete highway and student housing, and €166 million for new infrastructure investments from 2027 to 2030. It reported a construction backlog of about €2.1 billion at 30 June. Metlen would keep 76% to 78% after the offer.",
+    "Dnews carried headlines saying the price was set at €10 with demand more than twice the offer; this run could not confirm them from a primary document, and the RNS body was not readable."
+   ],
+   "unknowns": [
+    "Final price and allocation were not confirmed from a primary document",
+    "Revenue and profit figures were not in the sources read"
+   ],
+   "sources": [
+    {
+     "stype": "Primary",
+     "src": "London Stock Exchange RNS (Metlen)",
+     "url": "https://www.londonstockexchange.com/en/news/article/MTLN/metka-intention-to-float-on-euronext-athens/d5a6-92-c5-b8-5f-4103ac"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Dnews",
+     "url": "https://www.dnews.gr/eidhseis/news-in-english/623209/metlen-takes-metka-public-in-bid-to-finance-next-phase-of-growth"
+    }
+   ],
+   "isNew": false,
+   "kind": "move",
+   "archivedOn": "2026-12-13"
+  },
+  {
+   "date": "Nov 11",
+   "tag": "Capital",
+   "text": "Thomson Reuters launches a US$500M share buyback and a new normal course issuer bid for up to 7 million shares.",
+   "src": "Thomson Reuters",
+   "desk": "Media & telecom",
+   "url": "https://www.thomsonreuters.com/en/press-releases/2026/november/thomson-reuters-announces-500-million-dollar-share-repurchase-program-and-new-normal-course-issuer-bid",
+   "id": "wire-thomson-reuters-buyback-nov-2026",
+   "firm": "Industry",
+   "confidence": "Confirmed",
+   "paras": [
+    "Thomson Reuters said on 11 November 2026 that it will repurchase up to US$500 million of its shares and has set up a new normal course issuer bid (NCIB), the Canadian mechanism that lets a listed company buy back stock on the open market within set limits.",
+    "According to the company's release, the bid covers up to 7 million common shares, about 1.6% of the 433,458,865 shares outstanding at 31 October 2026. It runs from 13 November 2026 to 12 November 2027, and purchases can be made on the TSX, the Nasdaq Global Select Market and other eligible venues. The TSX daily limit is 181,938 shares.",
+    "Woodbridge, which holds about 70% of the company, will take part proportionally, with purchases from it starting on 13 November under a TSX exemption. The release says the company bought 6,155,886 shares for US$600 million, an average of US$97.48, under its previous bid. It describes the programme as a flexible way to return capital and says keeping a healthy float is in all shareholders' interest.",
+    "For advisers: capital-return policy, float management and the treatment of a controlling holder in a buyback are recurring questions for Canadian listed groups with a dominant shareholder."
+   ],
+   "isNew": false,
+   "kind": "wire",
+   "archivedOn": "2026-12-13"
+  },
+  {
+   "date": "Nov 11",
+   "tag": "Deals",
+   "text": "13 AI acquisitions announced in the first 11 days of November alone.",
+   "src": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-13-ai-deals-in-november-openai-and-meta-named-no-price/",
+   "id": "wire-13-ai-acquisitions-announced-in-the-first-11-days-",
+   "isNew": false,
+   "kind": "wire",
+   "archivedOn": "2026-12-13"
+  },
+  {
+   "date": "Nov 10",
+   "tag": "Nvidia",
+   "text": "Nvidia's board hires Joon H. Kim and Wachtell Lipton to run the CEO investigation.",
+   "src": "INDmoney",
+   "url": "https://www.indmoney.com/blog/us-stocks/why-is-nvidia-stock-falling-jensen-huang-affair-china-chip-claims",
+   "id": "wire-nvidia-s-board-hires-joon-h-kim-and-wachtell-lipto",
+   "isNew": false,
+   "kind": "wire",
+   "archivedOn": "2026-12-13"
+  },
+  {
+   "date": "Nov 9",
+   "tag": "Markets",
+   "text": "AMD, Broadcom and Marvell rallied as investors treated Nvidia's probe as company-specific.",
+   "src": "Beinsure",
+   "url": "https://beinsure.com/news/nvidia-board-investigates-ceo-jensen-huang-allegations/",
+   "id": "wire-amd-broadcom-and-marvell-rallied-as-investors-trea",
+   "isNew": false,
+   "kind": "wire",
+   "archivedOn": "2026-12-13"
+  },
+  {
+   "tag": "Energy",
+   "date": "Sep 29",
+   "num": "$32B",
+   "title": "Ottawa values the LNG Canada Phase 2 build at $32 billion of private investment",
+   "cs": "Contractors, labour suppliers and Kitimat-area service firms should plan for a multi-year build. Port, rail and housing pressure follow.",
+   "stype": "Press",
+   "src": "The Hub",
+   "url": "https://thehub.ca/2026/09/29/lng-canada-approves-phase-2-expansion-at-kitimat-terminal-doubling-export-capacity/",
+   "id": "van-lng-canada-phase-2",
+   "isNew": false,
+   "kind": "van",
+   "archivedOn": "2026-12-13"
+  },
+  {
+   "tag": "Ports & trade",
+   "date": "Oct 1",
+   "num": "1M b/d",
+   "title": "Pacific Link would end near Delta, about 35 km south of Vancouver",
+   "cs": "Port, terminal and marine-services clients face a decade of permitting and consultation. B.C.'s position and tanker-ban rules are the swing factors.",
+   "stype": "Press",
+   "src": "Baird Maritime",
+   "url": "https://www.bairdmaritime.com/offshore/transport/canada-designates-pacific-link-pipeline",
+   "id": "van-pacific-link-delta",
+   "isNew": false,
+   "kind": "van",
+   "archivedOn": "2026-12-13"
+  },
+  {
    "id": "mt-corus-recap",
    "kicker": "Industry desk",
    "firm": "Corus",

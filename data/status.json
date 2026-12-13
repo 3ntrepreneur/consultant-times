@@ -1,37 +1,37 @@
 {
- "last_run": "2026-12-12T10:00:00-08:00",
+ "last_run": "2026-12-13T10:00:00-08:00",
  "result": "ok",
- "edition": "2026-12-12-1000",
+ "edition": "2026-12-13-1000",
  "held": 0,
  "counts": {
   "desks": {
-   "Tech & AI": 108,
-   "Financial services": 55,
-   "Consulting industry": 73,
-   "Consumer & retail": 53,
-   "Industrials & logistics": 57,
-   "Media & telecom": 21,
+   "Public sector": 35,
    "Health": 25,
-   "Energy & resources": 36,
-   "Public sector": 33
+   "Tech & AI": 105,
+   "Energy & resources": 35,
+   "Industrials & logistics": 57,
+   "Consumer & retail": 51,
+   "Financial services": 56,
+   "Consulting industry": 73,
+   "Media & telecom": 19
   },
-  "policy": 26,
-  "vancouver": 23,
+  "policy": 30,
+  "vancouver": 22,
   "bigMoves": {
-   "M&A": 44,
+   "M&A": 49,
    "Funding": 21,
-   "Restructuring": 14,
-   "Market Entry": 13,
-   "IPO": 19,
+   "Earnings": 12,
+   "Restructuring": 16,
+   "Leadership": 19,
+   "Market Entry": 12,
+   "IPO": 16,
    "Divestiture": 14,
-   "Leadership": 20,
-   "Distress": 14,
+   "Distress": 12,
    "Legal & Governance": 18,
-   "Earnings": 13,
    "Partnerships": 12,
    "Canada": 1
   },
-  "canada": 33
+  "canada": 34
  },
- "note": "Sat 12 Dec: direct feed-URL fetches returned PROVENANCE_REQUIRED (unattended permission prompt), so research used WebSearch and fetches of returned pages; CNBC pages could not be opened. 14 front-page stories, 17 Big Moves, 3 wire, 3 policy, 1 Vancouver item added; independent fact check run and fixes applied. New items fall short of 5 per Big Moves tab: Funding, Restructuring, IPO, Leadership, Distress, Market Entry, Divestiture, Earnings (none), Partnerships (none), Legal (none), Canada (none); all tabs still hold 5+ from earlier items. No new items for Media & telecom or AI & Tools. Vancouver has one fresh item (B.C. royalty framework). Careers: CPABC posting URL still returned by search, page not re-opened. Gmail: no new suggestions. No items held."
+ "note": "Sun 13 Dec: direct feed fetches returned PROVENANCE_REQUIRED (unanswered permission prompt on the unattended run), so research used WebSearch and fetches of returned pages. 7 front-page stories, 10 Big Moves, 4 policy, 1 wire, 1 Vancouver item added; 22 items older than 30 days archived; independent fact check run and fixes applied. Weekend slot note (RULES 17c): the Newsom order card (11 Dec) is older than 24h but within 72h. Big Moves tabs with no new item: IPO, Partnerships, Legal & Governance, Divestiture, Distress, Market Entry (all still hold 5+); most other tabs added fewer than 5. No new desk item for Consulting industry. Careers: CPABC posting could not be re-opened (fetch blocked); closing date 22 Jan 2027 has not passed. Gmail: no new suggestions. No items held."
 }
