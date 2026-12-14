@@ -1,6 +1,494 @@
 {
  "items": [
   {
+   "id": "how-mining-works",
+   "type": "Industry",
+   "sector": "Mining",
+   "title": "How mining makes money when it cannot set prices",
+   "body": "A miner cannot set the price of what it sells, so profit rides on the gap between the metal price and the cost of getting it out of the ground. At B.C.'s Gibraltar mine that gap was about US$3.68 a pound in the third quarter of 2026 (computed).",
+   "summary": "Copper averaged US$6.40 a pound last quarter and B.C. mines earned a 27% pre-tax margin in 2025. Here is how cycles, unit costs, capital, debt and labour decide who keeps the money.",
+   "ai": "PwC says mining scored lowest of any sector on its AI fitness index. Core-sample re-analysis is a live use, but the company filings we read give no savings figure. On our assumption, a 10% cut in Teck's employment costs would equal roughly a 10-cent move in copper (computed).",
+   "caseq": "A mid-sized B.C. copper producer is earning record margins. Management wants to approve a C$2 billion expansion now, while diesel costs are up and its union agreement expires within a year. The board asks whether to go ahead. What do you recommend?",
+   "caseAnswer": "Treat value as (price minus unit cost) x volume, less capital and the cost of surviving the low part of the cycle. Test four branches. 1) Price: run a base, high and low case, with the low case well below today's spot; use history (Moody's assumed US$2.35 copper in 2015) as a stress test and note the study group's forecast surplus for 2027. 2) Cost and volume: place the new pounds on the cost curve, including grade, strip ratio, recovery, by-product credits, diesel and smelter charges; check all-in cost with sustaining capital and stripping, not C1 alone. 3) Capital and financing: calculate NPV, IRR and payback at each price, then the peak debt and covenant headroom if prices fall during construction; consider put options, streaming or a partner. 4) Delivery: permits, First Nations partnership, power, rail, and labour bargaining timed so a stoppage does not hit commissioning. Recommend staging: fund engineering and permitting now, set explicit gates for the full build (downside NPV still acceptable, funding secured, labour agreement settled), and use today's cash first to cut debt and improve recovery at the existing mine.",
+   "cheat": [
+    "B.C. 2025: net mining revenue C$16.4B, pre-tax income C$4.6B (27%); met coal 41% and copper 24% of commodity revenue (PwC BC Mine 2025).",
+    "Teck Q3 2026: revenue C$4,517M, adjusted EBITDA C$2,305M (about 51%, computed); copper realised US$6.41/lb vs net cash unit cost US$1.77/lb.",
+    "Teck sensitivity: US$0.01/lb of copper is about C$14M of annual adjusted EBITDA; C$0.01 on the exchange rate is about C$59M.",
+    "Gibraltar Q3 2026: 33.9M lb, grade 0.28%, recovery 77.1%, C1 cost US$2.72/lb vs US$6.40 realised price (Trekor release).",
+    "Teck 2025 expense mix (computed): depreciation 19%, employment 17%, contractors 11%, fuel and energy 10% (annual financial statements).",
+    "Cycle memory: in 2015 Teck cut its dividend by two-thirds and Moody's downgraded it below investment grade.",
+    "Copper study group, October 2026: refined surplus about 104,000 t in 2026 and 368,000 t in 2027.",
+    "Highland Valley: more than 1,200 workers on strike since 24 October 2026; bargaining scheduled from 7 December."
+   ],
+   "kicker": "How It Works",
+   "firm": "Mining",
+   "date": "Dec 7",
+   "year": "2026",
+   "confidence": "Confirmed",
+   "readTime": "9 min read",
+   "read": 9,
+   "status": "9 min read · deep dive",
+   "facts": [
+    {
+     "k": "London copper average, Q3 2026",
+     "v": "US$6.40/lb"
+    },
+    {
+     "k": "B.C. net mining revenue, 2025",
+     "v": "C$16.4B"
+    },
+    {
+     "k": "B.C. mining pre-tax margin, 2025",
+     "v": "27%"
+    },
+    {
+     "k": "Teck copper net cash unit cost, Q3 2026",
+     "v": "US$1.77/lb"
+    },
+    {
+     "k": "Gibraltar price less C1 cost, Q3 2026 (computed)",
+     "v": "US$3.68/lb"
+    },
+    {
+     "k": "Teck EBITDA per US$0.01/lb of copper, annual",
+     "v": "C$14M"
+    }
+   ],
+   "cs": "Copper, gold and coal producers face expansion approvals, merger integration, cost inflation and labour bargaining at once, so they need price-scenario capital cases, cost and recovery programmes, hedging policy and workforce strategy. Lenders, suppliers and mine towns need downside scenarios.",
+   "sections": [
+    {
+     "h": "The short version",
+     "paras": [
+      "A mine sells something it cannot brand, at a price it does not set. A pound of copper from British Columbia fetches much the same as a pound from Chile or Peru, so a producer cannot charge more for being good at its job. What it can control is the cost of getting that pound out of the ground, the volume it ships and the amount it owes when prices fall. Everything else in mining follows from that.",
+      "Right now the price is doing the work. Teck, the Vancouver-based producer, reported that London Metal Exchange copper averaged US$6.40 a pound in the third quarter of 2026. PwC's BC Mine report puts the 2025 average at US$4.51 and 2024 at US$4.15. Teck's quarterly revenue was C$4,517 million and adjusted EBITDA C$2,305 million, a margin of about 51% (computed).",
+      "British Columbia is a good place to watch the cycle because its basket is mixed. PwC reports net mining revenue of C$16.4 billion in 2025 and pre-tax income of C$4.6 billion, or 27% of revenue. The same measure was 34% in 2021, 33% in 2022, 21% in 2023 and 23% in 2024. Steelmaking coal was 41% of commodity revenue in 2025, down from just over 60% in 2023, while copper reached 24%.",
+      "Data as of 7 December 2026. Company results are for the quarter to 30 September, and the provincial figures cover calendar 2025."
+     ]
+    },
+    {
+     "h": "How it makes money",
+     "paras": [
+      "The chain starts with exploration, which mostly spends money, then moves through permitting and construction to the operating mine. A copper mine blasts rock, crushes it and produces a concentrate, which is shipped to a smelter. The smelter takes a treatment and refining charge. The miner also gets paid for by-products found in the same rock, such as molybdenum, gold or silver.",
+      "Gibraltar, a B.C. copper mine run by Trekor Metals, shows how thin the raw material is. Its head grade in the third quarter of 2026 was 0.28%, which is about 5.6 pounds of copper in each ton of ore (computed). It recovered 77.1% of that, and moved 2.2 tons of waste for every ton of ore. Production was 33.9 million pounds, sold at a realised price of US$6.40.",
+      "By-products matter more than they look. At Gibraltar, molybdenum credits cut the unit cost by US$0.35 a pound in the quarter. At Teck, by-product cash margin took US$0.52 a pound off copper costs. A producer with a rich by-product stream can look low-cost on copper partly because another metal is paying some of the bill.",
+      "The players range widely. Teck runs Highland Valley Copper, which BCBusiness reports earned more than C$1.8 billion of revenue in 2025. Newmont is majority owner of the Red Chris copper-gold mine, and Artemis Gold started up the Blackwater gold mine in 2025. Teck closed the sale of its coal business to Glencore in July 2024. Teck itself has agreed to merge with Anglo American, a deal Anglo still expected to complete by March 2027 as of an October filing, with China's competition approval then outstanding. The companies target about US$800 million of annual pre-tax synergies.",
+      "Gold is the useful counterweight. PwC reports that B.C. gold revenue rose by C$1.7 billion in 2025, while metallurgical coal revenue fell from C$7.4 billion to C$6.7 billion. A province, or a company, with several metals is rarely at the top or bottom of every cycle at once."
+     ]
+    },
+    {
+     "h": "The economics",
+     "paras": [
+      "Teck's audited 2025 accounts give a clear picture of where the money goes. Before inventory and stripping adjustments, expenses by nature totalled C$8,876 million. The shares below are computed from that total: depreciation 19%, employment 17%, contractors and consultants 11%, fuel and energy 10%, raw material purchases 10%, operating supplies 8%, maintenance supplies 8%, transportation 7%, royalties 6% and overhead 5%. The figures are rounded and cover the whole company, including zinc and the Trail smelting operation, not a single copper mine.",
+      "After adjustments, cost of sales, administration, exploration and research came to C$8,493 million against revenue of C$10,756 million. That left about 21 cents of each revenue dollar (computed), before financing costs, tax and other items.",
+      "The counter-intuitive part is leverage. Trekor's realised copper price was US$6.40 a pound in the third quarter of 2026, against a Gibraltar C1 cost (operating cost net of by-products plus off-property charges) of US$2.72, down from US$2.87 a year earlier. The gap was about US$3.68 a pound (computed), and every extra cent of price widens it without adding a cent of cost. Company revenue roughly doubled, from C$174 million to C$342 million, and adjusted EBITDA went from C$62 million to C$164 million. A higher grade helped too, 0.28% against 0.22%, so this was not price alone.",
+      "Costs do not stand still in a boom. Trekor says diesel and explosives added about US$0.30 a pound to unit costs compared with a year earlier. Gibraltar's site cost per ton milled rose from C$14.98 to C$17.79, up about 19% (computed). Off-property costs rose to US$0.24 a pound from US$0.17, mainly because of higher smelter charges under a long-term contract in its final year.",
+      "Then comes capital. PwC counts C$3.8 billion of capital spending at B.C.'s operating mines in 2025. Teck puts the cost of extending Highland Valley's life at C$2.1 billion to C$2.4 billion over 2025 to 2028. Trekor's proposed Yellowhead project in B.C. carries an initial capital estimate of C$2.0 billion. The money goes in years before the metal comes out, at prices nobody knows.",
+      "That is how busts happen. In April 2015, with coal prices falling, Teck cut its dividend from 45 cents to 15 cents a share. That September, Moody's lowered its credit rating below investment grade, citing prolonged price weakness and heavy capital spending, including an oil sands project. Moody's assumed copper at US$2.35 a pound and metallurgical coal at US$95 a tonne."
+     ]
+    },
+    {
+     "h": "The number that runs the business",
+     "paras": [
+      "The number is the margin between the realised price and the cash cost of a unit of metal. Teck's third-quarter 2026 copper net cash unit cost was US$1.77 a pound against a realised price of US$6.41, a spread of about US$4.64 (computed). Its total cash cost before by-product margin was US$2.29. The spread differs by mine: Teck's Quebrada Blanca in Chile had a net cash cost of US$2.48.",
+      "Read that spread with care. Cash cost measures leave out items such as depreciation and much of the capital needed to keep a mine going. Teck spent C$330 million on sustaining capital and C$157 million on capitalised stripping in the quarter alone. A mine can show a healthy cash margin and still fail to earn back what it cost to build.",
+      "Teck also publishes how sensitive it is. On its 2026 mid-range production, a one-cent move in copper changes annual adjusted EBITDA by about C$14 million, so a 10-cent move is worth about C$140 million (computed). A one-cent move in the Canadian-U.S. exchange rate is worth about C$59 million. Metal is priced in U.S. dollars while many Canadian costs are paid in Canadian dollars, so the currency is a second commodity.",
+      "The balance sheet decides who survives the downturn. Teck moved to net cash of C$1,899 million at 30 September 2026, from C$150 million at the end of 2025. Smaller producers often buy insurance instead. Trekor holds put options that protect a price of US$4.75 a pound on 27 million pounds in the fourth quarter of 2026 and US$5.00 on 45 million pounds in the first half of 2027.",
+      "Labour is the other thing that can switch the margin off. More than 1,200 United Steelworkers members at Highland Valley have been on strike since 24 October, with the mine running at reduced capacity. Five days of bargaining were scheduled to start on 7 December, according to CFJC Today. Pay, pensions and safety are among the issues. Gibraltar's union agreement expires in May 2027."
+     ]
+    },
+    {
+     "h": "Where AI and automation hit",
+     "paras": [
+      "Mining has a long history of automating big, repetitive work, and Rio Tinto's autonomous haulage programme has had almost two decades of investment, according to PwC. AI is a different story. PwC's 2026 global mining report says the sector had the lowest score of any in its AI fitness index, and that 40% of mining chief executives said technology performance was below expectations.",
+      "There are live uses. The Mining Association of Canada notes that AI is being used to re-examine old core sample libraries for resources that were missed. The Teck results and filing passages we read give no figure for savings from AI or autonomy, so we do not claim one.",
+      "A scale check helps. Teck's employment costs were C$1,465 million in 2025. If automation saved 10% of that (an assumption for illustration), the gain would be about C$147 million, roughly what a 10-cent move in copper does to annual EBITDA (computed from Teck's 2026 sensitivity). That is worth having, but the price can move by that much without asking anyone. The better targets are likely those that lift tonnes and recovery: Gibraltar's recovery slipped from 82.6% in the first quarter to 77.1% in the third."
+     ]
+    },
+    {
+     "h": "Who wins and why",
+     "paras": [
+      "Low-cost mines with long lives win, because they still earn cash when the price drops and capture the full upside when it rises. High-cost mines look brilliant at the top and are the first to shut. Diversified producers get some shelter, and companies with little debt can buy or build when others are selling.",
+      "Do not assume today's copper price is the new floor. The International Copper Study Group forecast in October a refined copper surplus of about 104,000 tonnes in 2026, widening to 368,000 tonnes in 2027, with mine output up 1.3% and then 3.1%. PwC's consensus 2026 average of US$5.68, published in May, sat well below the third-quarter level. Forecasts are often wrong in both directions, which is the point of testing a range.",
+      "The global industry is investing again. PwC reports that the 40 largest miners earned a 27% EBITDA margin in 2025, up from 23%, spent US$95 billion on capital and are forecast to spend US$109 billion in 2026. Capacity approved in good years often arrives after the price has turned.",
+      "Canada's case is about speed and access. The Mining Association of Canada reports that mineral exports were C$152 billion in 2024, 21% of merchandise exports, yet Canadian copper production has fallen 23% since 2015. It also notes that CN and CPKC held 93% of freight rail revenue in 2023. Permits, power, rail and Indigenous partnership can matter as much as geology.",
+      "For consultants in Vancouver, the work sits in cost and recovery programmes, stage-gated capital cases, merger integration, labour strategy and hedging policy. The plain version for a case interview: mining is a price-taking business with high fixed costs, so the winner is the low-cost producer that is still solvent when the cycle turns."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Teck, Q3 2026 results news release",
+     "url": "https://www.teck.com/media/2026-Q3-Teck.pdf"
+    },
+    {
+     "stype": "Official",
+     "src": "Teck, 2025 annual financial statements",
+     "url": "https://www.teck.com/media/Teck-Annual-Financial-Statements-2025.pdf"
+    },
+    {
+     "stype": "Official",
+     "src": "Teck, 2025 Management's Discussion and Analysis",
+     "url": "https://www.teck.com/media/Teck-MD&A-2025.pdf"
+    },
+    {
+     "stype": "Official",
+     "src": "Trekor Metals, Q3 2026 results release",
+     "url": "https://www.globenewswire.com/news-release/2026/11/04/3395954/0/en/trekor-announces-164-million-of-adjusted-ebitda-in-third-quarter.html"
+    },
+    {
+     "stype": "Research",
+     "src": "PwC Canada, BC Mine 2025",
+     "url": "https://www.pwc.com/ca/en/industries/mining/bc-mine.html"
+    },
+    {
+     "stype": "Research",
+     "src": "PwC, Mine 2026: Ambition to action",
+     "url": "https://www.pwc.com/gx/en/industries/energy-utilities-resources/global-mine-2026.pdf"
+    },
+    {
+     "stype": "Official",
+     "src": "Mining Association of Canada, Facts & Figures 2026",
+     "url": "https://mining.ca/wp-content/uploads/dlm_uploads/2026/05/MAC-Facts-and-Figures-Report_2026-FINAL-for-screen.pdf"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Mining Weekly, ICSG sees refined copper surplus widening in 2027",
+     "url": "https://www.miningweekly.com/article/icsg-sees-global-refined-copper-surplus-widening-in-2027-2026-10-15"
+    },
+    {
+     "stype": "Trade press",
+     "src": "BCBusiness, the giant mines driving billions into B.C.",
+     "url": "https://bcbusiness.ca/business/natural-resources/bc-mining-industry-giant-mines/"
+    },
+    {
+     "stype": "Press",
+     "src": "CFJC Today, five days of bargaining scheduled at Highland Valley",
+     "url": "https://cfjctoday.com/2026/12/02/five-days-of-bargaining-scheduled-as-usw-7619-teck-resources-prepare-for-discussions/"
+    },
+    {
+     "stype": "Press",
+     "src": "Investing News Network, Teck committed to reaching agreement",
+     "url": "https://investingnews.com/teck-committed-to-reaching-agreement/"
+    },
+    {
+     "stype": "Trade press",
+     "src": "MLex, Anglo American still sees Teck deal completing by March",
+     "url": "https://www.mlex.com/mlex/articles/2539928"
+    },
+    {
+     "stype": "Press",
+     "src": "BNN Bloomberg, Teck closes sale of coal business to Glencore",
+     "url": "https://www.bnnbloomberg.ca/business/company-news/2024/07/11/teck-closes-sale-of-coal-business-to-glencore-in-wake-of-federal-approval/"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Mining.com, Teck cuts dividend as coal continues downward slide",
+     "url": "https://mining.com/web/teck-cuts-dividend-as-coal-continues-downward-slide/"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Mining Weekly, Moody's downgrades Teck below investment grade",
+     "url": "https://www.miningweekly.com/article/moodys-downgrades-tecks-rating-to-below-investment-grade-2015-09-14"
+    }
+   ]
+  },
+  {
+   "id": "how-shopify-works",
+   "type": "Business",
+   "sector": "Commerce software and payments",
+   "title": "How Shopify works",
+   "body": "Shopify merchants sold $378.4 billion of goods in 2025, and the company kept about $3.05 of every $100 as revenue (computed). Most of that now comes from payments and other merchant services, not from the software subscription.",
+   "summary": "Shopify sells merchants software, then earns more when they take payments. We break down its two revenue engines, their very different margins, the take rate, payments penetration, lending losses and what AI shopping agents could change.",
+   "ai": "AI is both a new sales channel and a new cost. Shopify reported AI-driven orders up 3.3 times year on year in Q3 2026, from a base still described as small, and agreed to put Shop Pay inside Meta's Muse agent. Higher AI-related infrastructure spending helped push subscription gross margin down to 79.1%.",
+   "caseq": "A commerce platform earns three quarters of its revenue from payments and other merchant services. Gross profit is growing more slowly than revenue, loan balances are rising, and shoppers are starting to buy through AI agents. How would you protect and grow gross profit over the next three years?",
+   "caseAnswer": "Define the goal as gross profit dollars, not margin percentage, and split it into GMV x revenue take rate x gross margin. 1) GMV: grow existing merchants' sales, win larger Plus and enterprise accounts, and expand outside the United States (63.4% of 2025 revenue); test retention among small merchants. 2) Take rate: raise payments penetration (68% in Q3 2026) country by country, and attach lending, shipping and advertising where merchants gain; check price sensitivity before changing fees. 3) Gross margin: renegotiate processor economics with Stripe and PayPal, manage payment mix, and set a cost per use for AI features. 4) Risk: underwrite the loan book ($2.35B at Sept 30, 2026) against a consumer downturn and track transaction and loan losses by cohort. 5) Channel shift: be the checkout and product catalogue behind AI agents, avoid dependence on any one agent owner, and measure whether agent orders are new or moved from existing stores. Prioritise GMV retention and payments penetration first because they use existing assets; treat agents as an option with staged spending. Watch gross profit per $100 of GMV ($1.49 in Q3 2026, computed).",
+   "cheat": [
+    "2025: GMV $378.4B, revenue $11.56B, gross profit $5.56B, operating income $1.47B, free cash flow $2.01B (Q4 2025 release).",
+    "Q3 2026: GMV $119.1B (+29%), revenue $3.74B (+32%), operating income $568M (+66%), free cash flow margin 22% (Q3 release).",
+    "2025 gross margin: subscriptions 81.1%, merchant solutions 37.7%, total 48.1% (all computed from the Q4 release).",
+    "Take rate (revenue/GMV, computed): 3.04% in 2024, 3.05% in 2025, 3.14% in Q3 2026.",
+    "Shopify Payments penetration: 61.9% (2024), 65.6% (2025) per 10-K; 68% in Q3 2026 per sec-api.io.",
+    "US online card rates: 2.9% Basic to 2.25% Plus, each plus 30 cents (Shopify pricing page).",
+    "Transaction and loan losses: $417M in 2025, up 84% (10-K).",
+    "Q4 2026 guidance: revenue growth low thirties, gross profit growth high twenties, operating expenses 29% to 30% of revenue (Q3 release)."
+   ],
+   "kicker": "How It Works",
+   "firm": "Shopify",
+   "date": "Dec 7",
+   "year": "2026",
+   "confidence": "Confirmed",
+   "readTime": "10 min read",
+   "read": 10,
+   "status": "10 min read · deep dive",
+   "facts": [
+    {
+     "k": "GMV, 2025",
+     "v": "$378.4B"
+    },
+    {
+     "k": "Revenue, 2025",
+     "v": "$11.56B"
+    },
+    {
+     "k": "Take rate, Q3 2026 (computed)",
+     "v": "3.14%"
+    },
+    {
+     "k": "Payments share of GMV, Q3 2026",
+     "v": "68%"
+    }
+   ],
+   "cs": "Shopify's model shows how software firms earn from transactions. Retailers and brands hire consultants for platform selection and migration, payments cost and checkout design, and AI-agent readiness of product data; banks, processors and investors for take-rate, partnership and credit-risk analysis.",
+   "sections": [
+    {
+     "h": "The short version",
+     "paras": [
+      "Shopify sells businesses the software to run a shop, online and in person, then earns most of its money when that shop takes a payment. In 2025 merchants sold $378.4 billion of goods through the platform, a figure the company calls gross merchandise volume (GMV). Shopify's own revenue was $11.56 billion, according to its fourth-quarter release. Gross profit was $5.56 billion, operating income $1.47 billion and free cash flow $2.01 billion.",
+      "Growth has not slowed. In the third quarter of 2026 GMV rose 29% to $119.1 billion, revenue rose 32% to $3.74 billion and operating income rose 66% to $568 million, per the company's November 3 release. Free cash flow was $816 million, a 22% margin.",
+      "The shares still fell 8.7% that day, according to a Yahoo Finance report. It said GMV came in below the StreetAccount estimate of $120.03 billion and subscription gross profit was about $19 million short of expectations. That gap between strong growth and a harsh reaction is a reason to look closely at how the money is made.",
+      "The master question for a company piece is where the profit actually comes from. For Shopify, the monthly software fee is the richest revenue per dollar, but payments are now the larger pool of gross profit. If merchants kept their subscriptions and moved their payments elsewhere, the company would be far smaller."
+     ]
+    },
+    {
+     "h": "How it makes money",
+     "paras": [
+      "The customer is the merchant, not the shopper. Shopify reported millions of merchants in more than 175 countries at the end of 2025, and its annual report says no single merchant has ever supplied more than 5% of revenue in a reporting period. It splits revenue into two engines.",
+      "The first is subscription solutions: $2.75 billion in 2025, mainly the plans merchants pay for. US list prices on Shopify's pricing page run from $29 a month for Basic, $79 for Grow and $299 for Advanced, all billed yearly, to a starting price of $2,300 a month for Plus, the tier for large merchants. The annual report says most merchants are on Basic or Grow, but most GMV comes from Plus and enterprise customers.",
+      "The second is merchant solutions: $8.80 billion in 2025, or 76.2% of revenue (computed). Its core is Shopify Payments, which earns processing and currency conversion fees. It also includes lending, referral fees from partners, shipping labels, point-of-sale hardware, app store advertising and Shop Campaigns, a marketing product.",
+      "The price list shows how the two engines interlock. The standard US online card rate is 2.9% plus 30 cents on Basic, 2.7% on Grow, 2.5% on Advanced and 2.25% on Plus, each plus 30 cents. On a $100 order that is $3.20 on Basic and $2.55 on Plus (computed). Merchants who use an outside payment provider pay Shopify an extra fee of 2%, 1%, 0.6% or 0.2% by tier. A bigger plan therefore buys cheaper transactions. At yearly billing, the 0.2-point card saving from Basic to Grow covers the $50 difference in monthly price at $25,000 of monthly card sales (computed, ignoring other plan features).",
+      "Run the quick business-model test. Revenue is recurring in two senses: the subscription renews, and payments repeat with every sale. The locked-in consumable is checkout. Shopify is asset-light, though it now lends its own money. What would break it is merchants failing, leaving, or routing the sale somewhere Shopify cannot charge for it."
+     ]
+    },
+    {
+     "h": "The economics",
+     "paras": [
+      "The two engines have very different margins. In 2025 subscription revenue carried a gross margin of 81.1%, while merchant solutions carried 37.7% (both computed from the fourth-quarter release). Payments are expensive to deliver because much of each fee goes to third parties. Even so, merchant solutions produced $3.32 billion of gross profit, 59.8% of the total, against $2.23 billion from subscriptions (computed).",
+      "Success in payments therefore pulls down the headline percentage. Total gross margin slid from 50.4% in 2024 to 48.1% in 2025 (computed), which the annual report attributes to the shift toward merchant solutions. Gross profit dollars still rose from $4.47 billion to $5.56 billion. A client who looks only at the margin percentage would misread this business.",
+      "Below gross profit, the notable cost is losses. Transaction and loan losses reached $417 million in 2025, up 84% from $227 million. The annual report cites a $124 million rise in Shopify Payments losses and $61 million from lending as offerings expanded. In the third quarter of 2026 the line fell to $120 million from $148 million a year earlier.",
+      "Operating leverage showed in that quarter. Total operating expenses were 32.4% of revenue, down from 36.8% (computed). Sales and marketing rose about 14% and research and development about 33% (computed), against 32% revenue growth. Operating margin was 15.2%, up from 12.1% (computed).",
+      "Capital use is changing too. Loans and merchant cash advances on the balance sheet rose to $2.35 billion at September 30, 2026 from $1.78 billion at the end of 2025. The company held $1.87 billion of cash and $2.86 billion of marketable securities, and bought back $562 million of stock in the quarter. Read GAAP net income with care: it was $2.02 billion in 2024 and $1.23 billion in 2025 even as operating income rose. The company also reports a figure that strips out equity investments, which went from $1.24 billion to $1.53 billion."
+     ]
+    },
+    {
+     "h": "The number that runs the business",
+     "paras": [
+      "Take rate: revenue divided by GMV. Shopify does not headline it, so these are our computations. It was 3.04% in 2024, 3.05% in 2025 and 3.14% in the third quarter of 2026, up from 3.09% a year earlier. Of the 2025 figure, about 0.73 points came from subscriptions and 2.33 points from merchant solutions.",
+      "This is not a pure transaction toll, since subscription fees sit in the numerator. It is best read as how much Shopify collects for each $100 its merchants sell: about $3.14 in the latest quarter. Gross profit per $100 is the sterner test, and it was $1.47 in 2025 against $1.53 in 2024, and $1.49 in the latest quarter against $1.51 (all computed). Revenue yield is edging up while gross profit yield is slightly down.",
+      "The lever underneath is payments penetration, the share of GMV that runs through Shopify Payments. It was 61.9% in 2024 and 65.6% in 2025, when $248.1 billion went through the product. It reached 68% in the third quarter of 2026, from 65% a year earlier, according to an sec-api.io analysis of the filings.",
+      "So revenue can grow in three ways: merchants sell more, more of those sales use Shopify Payments, or Shopify sells each merchant more services. The first depends on consumers. The second has a ceiling, because penetration cannot exceed 100% and some merchants or countries will use other processors. The third includes lending, which brings credit risk with it.",
+      "The subscription base is the anchor. Monthly recurring revenue, the value of plans in force on the last day of a period, was $230 million at the end of September 2026, up from $193 million, about 19% (computed). It excludes variable platform fees."
+     ]
+    },
+    {
+     "h": "Where AI and automation hit",
+     "paras": [
+      "The near-term question is where shopping starts. If buyers ask an AI assistant instead of browsing, the storefront matters less and the product data and checkout matter more. A Yahoo Finance summary of the third-quarter call reported AI-driven traffic up 2.6 times year on year and AI-driven orders up 3.3 times, while noting that the volume is still small.",
+      "President Harley Finkelstein said the quarter \"was the first time we saw shoppers experimenting with delegated purchasing through personal agents.\" In September Shopify agreed to put its Shop Pay checkout inside Muse, Meta's personal AI agent. Yahoo Finance reports that agent checkouts run on Shopify's payment rails at merchants' usual rates, and that Shopify has not disclosed a dollar figure for agentic sales.",
+      "AI also has a cost. Subscription gross margin was 79.1% in the third quarter, down from 81.7% (computed), and sec-api.io points partly to higher infrastructure costs, including large language model usage. The call summary links the pressure to Sidekick, the company's AI assistant for merchants, and says Sidekick created about two-thirds of Shopify Flow automations in the quarter.",
+      "Our judgment, labelled as such: agents are an opportunity if Shopify remains the checkout behind them, and a threat if an assistant's owner can steer the sale to its own payment system or demand a cut. The company's own annual report adds risk factors on turning its agentic commerce plans into products merchants adopt, and on reliance on third-party AI models."
+     ]
+    },
+    {
+     "h": "Who wins and why",
+     "paras": [
+      "Start with the moat checklist. Switching costs are the strongest: a merchant that runs its catalogue, checkout, point of sale, payments and perhaps a loan on one system faces real work to move. Scale is real; the company put its share of US e-commerce above 14% in 2025. Shop Pay gives it a brand with buyers. Network effects are partial. Price is not a moat, since the annual report lists rivals ranging from e-commerce software and payment processors to point-of-sale firms, lenders and marketplaces.",
+      "The weak point is dependence. Shopify Payments relies on two payment service providers, Stripe and PayPal, under agreements that renew every 12 months. The annual report warns that disruption with either could hurt results. Part of the economics of the biggest engine is therefore negotiated with suppliers.",
+      "The second weak point is the customer base. Merchants have no obligation to renew, and the filing says smaller businesses are more exposed to the economy, which has contributed to turnover. It gives no churn rate. A consumer downturn would hit GMV, payment fees and loan repayments together.",
+      "Geography offers room. The United States supplied 63.4% of 2025 revenue, Europe, the Middle East and Africa 21.0% with growth of 42.1%, and Canada $567 million, according to the annual report. Control is concentrated: the annual report puts the voting power tied to chief executive Tobi Lütke at about 40%.",
+      "What to watch: payments penetration, gross profit per $100 of GMV, loan losses against the growing loan book, and subscription margin as AI use rises. For the fourth quarter Shopify guides to revenue growth in the low thirties and gross profit growth in the high twenties, so it expects gross profit to keep growing more slowly than sales.",
+      "For a case interview: this is a software business that earns like a payments company, where the subscription gets the merchant in the door and the take rate on every sale pays the bills."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "stype": "Primary",
+     "src": "Shopify, Q3 2026 results, SEC Form 8-K Exhibit 99.1",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001594805/000159480526000067/exhibit991pressreleaseq320.htm"
+    },
+    {
+     "stype": "Primary",
+     "src": "Shopify, Q4 and full-year 2025 results, SEC Form 8-K Exhibit 99.1",
+     "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000006/exhibit991pressreleaseq420.htm"
+    },
+    {
+     "stype": "Primary",
+     "src": "Shopify, Form 10-K for 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/shop-20251231.htm"
+    },
+    {
+     "stype": "Primary",
+     "src": "Shopify, US pricing page",
+     "url": "https://www.shopify.com/pricing?section=1"
+    },
+    {
+     "stype": "Trade press",
+     "src": "sec-api.io, Shopify Q3 2026 filing analysis",
+     "url": "https://sec-api.io/insights/shopify-shop-q3-2026-earnings-sec-filing-analysis-119bn-gmv-68-on-shopify-payments"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Yahoo Finance, Shopify Q3 2026 earnings call highlights",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-inc-shop-q3-2026-210823609.html"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Yahoo Finance, Shopify's president on AI agents and the stock fall",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-president-q3-first-time-071313287.html"
+    }
+   ]
+  },
+  {
+   "id": "how-market-sizing-works",
+   "type": "Strategy",
+   "sector": "Strategy framework",
+   "title": "Market sizing: TAM, SAM and SOM, tested on pet insurance",
+   "body": "Market sizing asks how big a market could be, how much of it a business can serve and how much it can win. We run top-down and bottom-up estimates on Canadian pet insurance and find the easy C$13.4 billion answer is far softer than it looks.",
+   "summary": "Counting every dog and cat gives a computed C$13.4 billion ceiling; actual in-force premium was C$660.5 million in 2025. How to build TAM, SAM and SOM, cross-check them and turn them into decisions.",
+   "ai": "AI is good at gathering statistics, building the factor table and rerunning sensitivities; it is weaker at choosing an independent cross-check and can mix premiums with revenue or state market sizes it cannot source.",
+   "caseq": "An insurer asks whether to launch pet health insurance in Ontario and British Columbia. How would you size the opportunity and decide?",
+   "caseAnswer": "Verdict: do not decide on the headline TAM; size what the channel can sell and pilot it. 1) Define the market: accident-and-illness cover for dogs and cats, annual premium, Ontario and B.C., stated year. 2) Bottom-up ceiling: dogs and cats separately, times premium. 3) Top-down check: vet spending times insurable share, divided by the claims ratio; explain any gap and carry a range. 4) SAM: apply penetration scenarios and the provincial split, labelled as assumptions. 5) SOM: sales outlets times new policies per month, net of churn; compare with national net additions and incumbent concentration. 6) Economics: acquisition cost, claims ratio, margin and capital needed. 7) Decide: fund a clinic pilot with thresholds for sign-up rate, acquisition cost and retention, and scale or stop on the results.",
+   "cheat": [
+    "TAM is every possible buyer's spend; SAM is what you could serve; SOM is what you can win in a set period.",
+    "Top-down cuts a published total; bottom-up multiplies units by purchase rate and price. Run both and explain the gap.",
+    "Canada had an estimated 7.2 million dogs and 8.2 million cats in 2024 (CAHI).",
+    "Canadian pet insurance: C$660.5 million in-force premium, more than 643,000 insured pets, 3.72 percent penetration at end-2025 (NAPHIA).",
+    "2025 average accident-and-illness premium: C$1,176 for dogs, C$601 for cats (NAPHIA).",
+    "Computed: TAM is about C$13.4 billion bottom-up and C$6.7 billion top-down, assuming half of vet spending is insurable.",
+    "Computed: SAM at 8.6 to 28 percent penetration is about C$1.15 billion to C$3.75 billion nationally.",
+    "Build SOM from channel capacity and churn, never from a hopeful percentage of TAM."
+   ],
+   "kicker": "How It Works",
+   "firm": "Trupanion",
+   "date": "Dec 7",
+   "year": "2026",
+   "confidence": "Confirmed",
+   "readTime": "10 min read",
+   "read": 10,
+   "status": "10 min read · deep dive",
+   "facts": [
+    {
+     "k": "Bottom-up ceiling",
+     "v": "About C$13.4 billion if every dog and cat were insured (computed)"
+    },
+    {
+     "k": "Actual market, end-2025",
+     "v": "C$660.5 million in-force premium (NAPHIA)"
+    },
+    {
+     "k": "Pets insured",
+     "v": "3.72 percent in Canada, 2025 (NAPHIA)"
+    },
+    {
+     "k": "Vet spending",
+     "v": "About C$9.3 billion (2023 report cited by Competition Bureau)"
+    }
+   ],
+   "cs": "Case-interview use: define the market in one sentence, size it two ways, reconcile the gap, then build SOM from channel capacity and churn and name the assumption you would test first.",
+   "sections": [
+    {
+     "h": "The short version",
+     "paras": [
+      "Market sizing answers a plain question before anyone spends money: how big could this be, and how much of it could we win? Three labels keep the answer honest. TAM, the total addressable market, is the revenue available if every possible buyer bought. SAM, the serviceable available market, is the part a business could actually serve given its product, geography and customers. SOM, the serviceable obtainable market, is what it can realistically win within a set period. Salesforce's small-business guide uses essentially these definitions.",
+      "There are two routes to the number. Top-down starts with a large published total and cuts it down. Bottom-up starts with units, such as customers, pets or stores, and multiplies by price and purchase rate. Neither is automatically right. The useful work is running both and explaining the gap.",
+      "Our test case is pet health insurance in Canada, where the US-listed insurer Trupanion is a large seller. It looks like an easy market to size: count the dogs and cats, multiply by the premium, done. That shortcut gives about C$13.4 billion (computed). The market actually wrote C$660.5 million of in-force premium at the end of 2025. Most of this article is about what sits between those two numbers."
+     ]
+    },
+    {
+     "h": "How to do it properly",
+     "paras": [
+      "Define the market in one sentence before opening a spreadsheet: product, buyer, place, year and unit of measure. Ours is accident-and-illness insurance for dogs and cats, bought by Canadian households, measured in annual premium in Canadian dollars. Change any of those words and the answer changes. A market that includes routine wellness plans, or measures all pet spending, is a different market.",
+      "Next, build the bottom-up version as a chain of factors that someone else can check: number of potential units, times the share that buys, times how often, times price. Keep each factor on its own line with its source and date. Split the units where behaviour differs. Dogs and cats have very different premiums and very different rates of insurance, so a single blended \"pet\" would hide both.",
+      "Then build the top-down version from an independent starting point. If the second route reuses the first route's inputs, agreement proves nothing. For an insurer, a good independent anchor is the bill being insured: what owners spend on veterinary care. Premiums exist to pay a slice of that bill plus the insurer's costs and profit.",
+      "Now narrow. TAM to SAM is about who could buy: geography, eligibility, willingness to pay and channel reach. SAM to SOM is about what one firm can win against named rivals with a real budget and a real sales force. SOM should be built from capacity (salespeople, outlets, marketing spend, churn), not by picking a percentage of SAM that sounds modest.",
+      "Finally, mark every input as a fact, a computed figure or an assumption, and move the shakiest assumptions up and down to see whether the decision changes. Report a range where the evidence supports only a range. A single precise figure usually signals that someone stopped checking."
+     ]
+    },
+    {
+     "h": "A worked example (real company, sourced numbers)",
+     "paras": [
+      "Start with units. The Canadian Animal Health Institute (CAHI) estimated 7.2 million dogs and 8.2 million cats in 2024. The North American Pet Health Insurance Association (NAPHIA) reports 2025 average annual accident-and-illness premiums of C$1,176 for dogs and C$601 for cats. Insure every animal at those prices and dogs are worth about C$8.5 billion and cats C$4.9 billion, a total of C$13.4 billion (computed). Applying the accident-and-illness average to every pet is an assumption.",
+      "Which pet count? NAPHIA's own penetration figures use a Statista estimate from May 2026 of 8.4 million dogs and 8.9 million cats. On that base the same arithmetic gives about C$15.2 billion (computed). Two reputable-looking inputs move the ceiling by nearly C$2 billion. We use CAHI below and note the difference.",
+      "Check the machinery against what is already sold. NAPHIA counted more than 643,000 insured pets, of which about 73.6% were dogs, or roughly 473,000 dogs and 170,000 cats (computed). Multiplying by the two premiums gives about C$659 million (computed), very close to the reported C$660.5 million. The inputs share a source, so this is not independent proof, but it shows the units and prices are consistent.",
+      "Now the top-down test. Canada's Competition Bureau, citing a 2023 Canadian Veterinary Medical Association report, says Canadians spent about C$9.3 billion at the vet. Not all of that is insurable under an accident-and-illness policy; check-ups and other routine care usually sit outside it. Assume half is insurable (assumption). Trupanion's subscription business paid 69.7 percent of its revenue out in veterinary invoices in the third quarter of 2026. If a market-wide book looked similar (assumption), the premium needed to cover half the national vet bill would be C$9.3 billion times 0.5, divided by 0.697, or about C$6.7 billion (computed).",
+      "That is half the bottom-up figure. Even if the whole vet bill were insurable, the same sum gives only about C$13.3 billion (computed), roughly the bottom-up total. In other words, C$13.4 billion quietly assumes that insurance reimburses almost everything Canadians spend at the vet. The likely culprit is that the average premium of today's insured pets does not describe all pets, though we have no data to test that. The years also differ, 2023 spending against 2025 prices. A fair TAM is a range of about C$6.7 billion to C$13.4 billion, and the upper end is a ceiling, not a forecast. Moving the insurable share to 40 or 70 percent puts the top-down figure at about C$5.3 billion or C$9.3 billion (computed).",
+      "For SAM, ask how many owners could plausibly buy. Trupanion's 2025 annual report puts penetration near 8.6 percent in Continental Europe and about 28 percent in the United Kingdom, which it treats as a long-term benchmark. NAPHIA puts Canada at 3.72 percent (dogs 5.64, cats 1.91). Applying the European and British rates to the CAHI population gives about C$1.15 billion and C$3.75 billion (computed). Transferring either rate to Canada is an assumption. Even the lower marker is well above today's C$660.5 million.",
+      "Suppose a new entrant sells only in Ontario and British Columbia, which held 37.6 and 25.5 percent of premiums in NAPHIA's member data. Its SAM is about 63.1 percent of the national figure: roughly C$0.7 billion to C$2.4 billion (computed, assuming potential follows today's split).",
+      "SOM comes from the sales engine. Assume the entrant signs 200 veterinary clinics and each produces four new policies a month (both assumptions). Assume it keeps customers as well as Trupanion, whose average monthly retention was 98.34 percent in 2025, which compounds to about 82 percent a year (computed). After three years it would hold about 21,800 pets (computed). At NAPHIA's species mix of 73.6 percent dogs, the blended premium is about C$1,024, so the annual run-rate is about C$22 million (computed). That is roughly 1 to 3 percent of the regional SAM.",
+      "Then ask whether even that is believable. Insured pets grew 3.9 percent in 2025, which implies about 24,000 net additions across the whole country (computed). Our entrant's three-year book is nearly one year of national net growth. Insurance Business, citing a 2025 global pet insurance barometer, says Trupanion, Petsecure and Desjardins write more than 80 percent of Canadian premiums. The entrant must either take customers from them or make the market grow faster."
+     ]
+    },
+    {
+     "h": "From analysis to choices",
+     "paras": [
+      "A sizing exercise earns its keep when it changes a decision. Here the headline TAM should not drive anything. Whether the ceiling is C$7 billion or C$13 billion, a firm selling C$22 million after three years is limited by its channel, not by the number of dogs.",
+      "So the questions move down the funnel. Can clinics really produce four policies a month? A pilot in a few dozen clinics answers that more cheaply than another research report. What does a customer cost? Trupanion reported a pet acquisition cost of US$279 in the third quarter of 2026. About 28,800 sign-ups over three years at that cost would be roughly US$8 million (computed), and a newcomer without an established brand should expect to pay more (assumption). What is left over? Trupanion's subscription adjusted operating margin, a company-defined measure, was 15.8 percent that quarter. That leaves limited room for expensive acquisition or poor pricing.",
+      "The segment choice follows too. Cats are 8.2 million animals with 1.91 percent insured and lower premiums. NAPHIA shows cat premium volume growing 18 percent in 2025 against 12.2 percent for dogs. That is a reason to test a cat offer, not proof that one will work, since low penetration can also mean low willingness to pay.",
+      "Then ask the ten-year question: why would the winner still be winning? A big market attracts entrants; it protects nobody. Durable advantage here would have to come from clinic relationships, claims data that sharpens pricing, retention and capital. Trupanion's own filing frames North America, with about 180.7 million dogs and cats and under 4 percent insured, as the opportunity. Read that as a company's case for headroom, and check what it converts: its subscription pets stood at 1,145,160 on 30 September 2026, up 6 percent in a year, across all its markets.",
+      "The sentence to take into a case interview: \"The ceiling is large but soft, so I would size what our channel can sell and test that first.\""
+     ]
+    },
+    {
+     "h": "Common mistakes",
+     "paras": [
+      "Presenting TAM as if it were the opportunity. \"We only need 1 percent of a huge market\" skips every question about why anyone would switch or buy.",
+      "Mixing units. Gross written premium, company revenue and household spending are different things. Trupanion reported US$241.5 million of 2025 revenue from \"Canada and other\"; setting that straight against a Canadian-dollar premium total would mix currencies, definitions and geographies, so we do not compute its share.",
+      "Grabbing the broadest category. The Competition Bureau also cites Statistics Canada figures of nearly C$7.4 billion spent by households on pets and pet food in 2022. It is a real number and the wrong one for sizing insurance.",
+      "Letting one population figure pass unexamined. Using CAHI's count, insured penetration works out to about 4.2 percent (computed) rather than NAPHIA's 3.72 percent.",
+      "Treating penetration abroad as destiny. A British or Swedish rate shows what has happened somewhere, under particular habits and prices. It does not give Canada a date.",
+      "Forgetting churn. Without it, our entrant's 28,800 sign-ups would look like 28,800 customers. The book is closer to 21,800.",
+      "False precision. Say \"about C$0.7 billion to C$2.4 billion, driven mainly by penetration\", not a figure to the nearest dollar."
+     ]
+    },
+    {
+     "h": "Where AI and automation hit",
+     "paras": [
+      "AI shortens the gathering. It can find candidate statistics, pull figures from filings and reports, convert them into one table, run the multiplication and redo the sensitivities in seconds. It is also a useful critic: ask it to list every assumption hidden in a chain of factors.",
+      "It is weaker at the part that mattered most here. Noticing that a ceiling implies insuring the entire vet bill requires choosing an independent cross-check and knowing what a premium pays for. A model can blend gross premium with revenue, mix survey years or supply a confident market size with no traceable origin. Open every source, confirm the unit and date, and keep the arithmetic visible.",
+      "For analysts, that shifts the value from producing a number to defending it. The person who can say which assumption would change the decision, and how to test it next month, is doing the work a client pays for."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Trupanion Form 10-K for 2025 (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1371285/000137128526000018/trup-20251231.htm"
+    },
+    {
+     "stype": "Official",
+     "src": "Trupanion Q3 2026 earnings release, Exhibit 99.1 (SEC, 5 Nov 2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001371285/000137128526000236/ex991q32026.htm"
+    },
+    {
+     "stype": "Research",
+     "src": "NAPHIA: Pet Health Insurance Market Intelligence Report, 2026 highlights",
+     "url": "https://naphia.org/wp-content/uploads/2026/06/NAPHIA_SOI2026_Report_HIGHLIGHTS_26-06-24.pdf?ftag=YHF4eb9d17"
+    },
+    {
+     "stype": "Research",
+     "src": "CAHI: Canadian Pet Population Survey release (carried by Yahoo Finance, 2025)",
+     "url": "https://finance.yahoo.com/news/canadian-pet-population-survey-highlights-171800036.html"
+    },
+    {
+     "stype": "Official",
+     "src": "Competition Bureau Canada: Pets, vets and meds (30 Oct 2024)",
+     "url": "https://competition-bureau.canada.ca/en/how-we-foster-competition/education-and-outreach/pets-vets-and-meds-case-more-competition"
+    },
+    {
+     "stype": "Press",
+     "src": "Insurance Business Canada: Canada's pet insurance gap (NAPHIA data)",
+     "url": "https://www.insurancebusinessmag.com/ca/news/breaking-news/canadas-pet-insurance-gap-widens-as-us-premiums-jump-almost-20-596666.aspx"
+    },
+    {
+     "stype": "Research",
+     "src": "Salesforce: TAM, SAM and SOM guide",
+     "url": "https://www.salesforce.com/blog/small-business/tam-sam-som/"
+    }
+   ]
+  },
+  {
    "id": "how-ports-and-shipping-work",
    "type": "Industry",
    "sector": "Ports & Shipping",

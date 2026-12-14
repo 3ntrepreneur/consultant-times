@@ -1,18 +1,490 @@
 {
  "schema": 1,
  "edition": {
-  "id": "2026-12-12-1000",
-  "label": "SATURDAY 12 DECEMBER 2026",
-  "published": "2026-12-12T10:00:00-08:00",
-  "next": "SUN 10:00 AM PT"
+  "id": "2026-12-13-1000",
+  "label": "SUNDAY 13 DECEMBER 2026",
+  "published": "2026-12-13T10:00:00-08:00",
+  "next": "MON 10:00 AM PT"
  },
- "lead": "openai-gpt-6-3-astra-persistent-mode",
+ "lead": "canada-india-cepa-negotiations-concluded",
  "stories": [
+  {
+   "id": "canada-india-cepa-negotiations-concluded",
+   "date": "Dec 12",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Industry",
+   "section": "Public sector",
+   "kicker": "Trade",
+   "desk": "Public sector",
+   "heat": 5,
+   "rel": 5,
+   "title": "Canada and India conclude trade talks, aim to sign in 2027",
+   "summary": "Ottawa says the deal will cut or remove barriers on more than 95% of trade once in force. The two sides want C$70 billion in two-way trade by 2030.",
+   "facts": [
+    {
+     "k": "Trade covered",
+     "v": "Over 95% (Ottawa)"
+    },
+    {
+     "k": "Two-way trade target",
+     "v": "C$70 billion by 2030"
+    },
+    {
+     "k": "Negotiating rounds",
+     "v": "7, from March 2026"
+    },
+    {
+     "k": "Signature",
+     "v": "Targeted for 2027"
+    }
+   ],
+   "why": "A large new market would open on preferential terms to Canadian exporters and service firms, but only after signature and entry into force.",
+   "cs": "Exporters, pension funds, resource producers, colleges and service firms will need tariff-line analysis, market entry plans, rules-of-origin work and partner searches.",
+   "confidence": "Confirmed",
+   "readTime": "3 min",
+   "paras": [
+    "Prime Minister Mark Carney and India's Prime Minister Narendra Modi announced in Ottawa on 12 December that negotiations on a Comprehensive Economic Partnership Agreement, or CEPA, are finished. A joint statement from the two trade ministers says talks formally began on 2 March 2026 and ended after seven rounds. The two governments want two-way trade of C$70 billion by 2030 and say they will work towards signing in 2027 so the agreement can take effect in good time.",
+    "Concluded is not the same as in force. Nothing has been signed, no entry-into-force date has been given, and The Logic reported that the federal government did not immediately publish the text. Companies cannot yet check how their own tariff lines are treated, so any plan built today rests on summaries.",
+    "The headline claim from the Prime Minister's Office is that, once implemented, the agreement will remove or reduce tariff and non-tariff barriers on more than 95% of trade. The office also says it adds nearly 1.5 billion people to Canada's free-trade network. The trade ministers list chapters or commitments on goods, technical barriers, food and plant health rules, services, temporary movement of people, digital trade and investment promotion. Named areas for market access include manufactured goods, textiles, leather and footwear, gems and jewellery, agriculture, fish and seafood, energy, critical minerals and industrial goods.",
+    "Both sides kept protections. India shielded agriculture and dairy, and Canada kept supply management.",
+    "Some product detail has emerged from other reporting. The Logic reported that India will remove its tariff on Canadian potash, which Carney put at above 8%, and will let in Canadian agricultural equipment duty-free. Al Jazeera, reporting the schedules, said Canada would eliminate duties on 97.77% of product categories from India, and India would give preferential access on 84% of its tariff lines, covering 96.6% of the value of current Canadian imports, with many cuts phased over five to ten years. Those figures do not appear in the Canadian releases read for this article. Al Jazeera also quoted economist Biswajit Dhar, who said India would take a fixed quantity of Canadian lentils duty-free and expected farmers' groups to object; the quantity has not been set out.",
+    "The visit carried more than the trade pact. Ottawa counted more than 27 commercial agreements worth up to C$10 billion. The joint statement records a reinstated nuclear cooperation working group covering small modular reactors, a ministerial energy dialogue spanning crude oil, liquefied natural gas and refined products, and conclusion of a security-of-information agreement and defence cooperation talks. It puts existing Canadian investment in India at about C$110 billion and sets a target of 50% more two-way investment by 2031. An investment treaty was only discussed as a possibility.",
+    "The base is modest. Ottawa says two-way trade was more than C$30 billion in 2025, and The Logic put it at C$33 billion, with services larger than goods. Reaching C$70 billion by 2030 means more than doubling that figure in about five years (computed). That will depend on when the agreement starts, how fast tariffs phase out and whether firms invest in distribution and relationships.",
+    "The political backdrop matters for risk planning. The Logic notes that talks stalled in 2023, shortly before Ottawa raised allegations over the killing of Hardeep Singh Nijjar, which India denies and which led to tit-for-tat expulsions. The relationship was reset at the 2025 G7 and talks relaunched in November 2025. A business case that depends on India should test what happens if relations cool again.",
+    "Several items sit alongside the trade pact and could create work sooner. The leaders signed a migration and mobility arrangement, a civil aviation understanding and a food safety memorandum between the two countries' food regulators, and India welcomed Canada's stated intention to streamline student visas for designated institutions. In energy, Canada's Petroleum Technology Research Centre and Oil India signed an agreement covering enhanced oil recovery, heavy oil, geothermal and clean technologies. The Prime Minister's Office also recalled a March agreement for Cameco to supply nearly 22 million pounds of uranium to India from 2027 to 2035, valued at C$2.6 billion. A renewable energy and storage summit is planned for 2027.",
+    "For consultants, the near-term work is preparation: mapping which products gain, when, and against which competitors; checking origin rules once the text appears; and choosing partners in sectors the governments have named, including potash, energy, critical minerals, education and technology. Carney is due to visit India in 2027."
+   ],
+   "unknowns": [
+    "The full legal text and tariff schedules, not yet published by Ottawa",
+    "Signature date, ratification steps and entry into force",
+    "The lentil quota quantity",
+    "Rules of origin and services commitments in detail"
+   ],
+   "questions": [
+    "A Canadian potash or equipment maker asks how the India deal changes its five-year plan. How would you size the gain and what would you wait to confirm?",
+    "Which parts of a market entry plan can a company start before the text is published?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Global Affairs Canada",
+     "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/india-inde/cepa-apeg/2026-12-12-joint-statement.aspx?lang=eng"
+    },
+    {
+     "stype": "Official",
+     "src": "Prime Minister of Canada",
+     "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security"
+    },
+    {
+     "stype": "Official",
+     "src": "Prime Minister of Canada",
+     "url": "https://www.pm.gc.ca/en/news/statements/2026/12/12/joint-statement-prime-minister-carney-and-prime-minister"
+    },
+    {
+     "stype": "Press",
+     "src": "The Logic",
+     "url": "https://thelogic.co/news/canada-india-cepa-deals/"
+    },
+    {
+     "stype": "Press",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
+    }
+   ],
+   "take": "The announcement is real progress, but the value sits in schedules nobody outside government has published. Companies that map their exposure now will move first; those that commit capital before signature are taking a political bet."
+  },
+  {
+   "id": "astrazeneca-nears-10-billion-rhythm-deal-ft",
+   "date": "Dec 13",
+   "year": "2026",
+   "isNew": true,
+   "firm": "AstraZeneca",
+   "section": "Health",
+   "kicker": "Deals",
+   "desk": "Health",
+   "heat": 4,
+   "rel": 4,
+   "title": "AstraZeneca nears $10 billion Rhythm deal, FT reports",
+   "summary": "The Financial Times reports an agreement for the obesity drug maker could come next week. Nothing has been announced and talks could still fail.",
+   "facts": [
+    {
+     "k": "Reported value",
+     "v": "About $10 billion"
+    },
+    {
+     "k": "Rhythm Friday close",
+     "v": "About $125.70"
+    },
+    {
+     "k": "Rhythm Q3 product revenue",
+     "v": "$92.1 million"
+    },
+    {
+     "k": "Status",
+     "v": "Not agreed"
+    }
+   ],
+   "why": "It would be AstraZeneca's largest purchase since Alexion and would deepen its rare disease business.",
+   "cs": "If agreed, both sides will need diligence, integration planning, launch-market sequencing and pipeline portfolio review.",
+   "confidence": "Developing",
+   "readTime": "2 min",
+   "paras": [
+    "AstraZeneca is close to buying Rhythm Pharmaceuticals for roughly $10 billion, the Financial Times reported on 13 December, according to Investing.com. An agreement could be announced as early as next week. AstraZeneca has lined up a multibillion-dollar financing package from several Wall Street banks. No deal has been announced, the talks are continuing and they could still fail. Reuters said it could not immediately verify the report, The Company Chronicle noted.",
+    "The report says the terms under discussion are better than AstraZeneca's initial $10 billion approach in October, which offered $124 a share up front plus $10 a share tied to development milestones. Rhythm's shares closed on Friday at a record, about $125.70 (the two accounts differ by a few cents). The Chronicle put the market value at about $8.7 billion, which would make a $10 billion price around 15% higher. Reuters had reported in early November a proposal of up to $134 a share including milestones.",
+    "Rhythm sells Imcivree, a drug for rare forms of obesity. It won US approval in March for acquired hypothalamic obesity, a wider use. The company reported third-quarter product revenue of $92.1 million, up 29% on the previous quarter, with $67.5 million from the United States, and more than 700 patient start forms for the new use by 30 September. William Blair estimates peak annual sales of $4.3 billion by 2032. That is an analyst forecast, not company guidance.",
+    "For AstraZeneca the asset would sit with Alexion, its rare disease unit, the Chronicle reported in line with earlier Reuters coverage. The company targets $80 billion of annual revenue by 2030, against a projected $62.8 billion this year. It would be its largest acquisition since Alexion itself, a deal worth up to $39 billion announced in 2020.",
+    "The diligence questions are specific. A buyer would test how many patients with the newly approved condition can be found and kept on treatment, how payers will reimburse it, and what the next-generation candidate, bivamelagon, is worth as it heads into pivotal trials. It would also weigh obligations Rhythm already carries, including payments of $350 million over four years to LG Chem to cut a royalty on that portfolio to 1%."
+   ],
+   "unknowns": [
+    "Whether the boards will agree, and at what price per share",
+    "The split between cash up front and milestone payments",
+    "Any company comment from AstraZeneca or Rhythm"
+   ],
+   "questions": [
+    "How would you value a rare disease drug whose newest use was approved only this year?",
+    "What would make you walk away from a deal priced above the current share price?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "Investing.com (citing the FT)",
+     "url": "https://uk.investing.com/news/company-news/astrazeneca-eyes-10-billion-rhythm-deal-to-boost-rare-disease-business--ft-5034070"
+    },
+    {
+     "stype": "Press",
+     "src": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/astrazeneca-rhythm-10-billion-ft-december-13-2026"
+    }
+   ]
+  },
+  {
+   "id": "california-newsom-ai-shutdown-encryption-order",
+   "date": "Dec 11",
+   "year": "2026",
+   "isNew": true,
+   "firm": "California",
+   "section": "Public sector",
+   "kicker": "Regulation",
+   "desk": "Public sector",
+   "heat": 4,
+   "rel": 4,
+   "title": "California orders AI shutdown guidance and a 72-hour encryption directive",
+   "summary": "Governor Gavin Newsom's order gives the technology department 72 hours to order agencies to retire weak encryption, and starts work on AI shutdowns.",
+   "facts": [
+    {
+     "k": "Order",
+     "v": "N-16-26, signed 11 Dec"
+    },
+    {
+     "k": "Deadline to issue directive",
+     "v": "72 hours"
+    },
+    {
+     "k": "Applies to",
+     "v": "State agencies, not private labs"
+    },
+    {
+     "k": "Follows",
+     "v": "N-9-26 of 18 Sep"
+    }
+   ],
+   "why": "California is setting up the machinery it would use if lawmakers require shutdown ability or limits on self-improving AI.",
+   "cs": "State agencies and their suppliers need encryption inventories, AI risk frameworks, incident and shutdown playbooks and infrastructure assessments.",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "paras": [
+    "California Governor Gavin Newsom signed an executive order on 11 December aimed at emergency shutdown of AI systems, limits on recursive self-improvement (AI used to build better AI) and stronger encryption. His office said the order is meant to prepare the state for pending legislation. \"AI is moving fast, and so are the dangers that come with it,\" Newsom said in the release.",
+    "The one hard deadline concerns cryptography. The order gives the California Department of Technology 72 hours to direct state bodies to retire encryption protocols known or suspected to be weak. PPC Land calculated that the window closes on 14 December. It comes days after Anthropic and OpenAI said unreleased models had found weaknesses in some internet encryption, though both said the flaws posed no immediate threat.",
+    "The other tasks carry no stated deadline in the order, according to PPC Land. They cover ways to measure recursive self-improvement, guidance on containment and shutdown led by the Office of Emergency Services, a risk assessment for critical infrastructure and a review of hiring and pay for AI skills.",
+    "The limits are important. The order directs state agencies and does not bind private developers. The research group CASRAI wrote that it gives no new shutdown power. The governor's office also urged Congress and the President to adopt California's approach, or at least treat it as a floor. Bills from state legislators introduced this week could go further.",
+    "Suppliers to the state should expect questions about which encryption they use, where models run and how a system would be stopped."
+   ],
+   "unknowns": [
+    "The guidance on shutdown has not been written",
+    "Whether the next governor will call a special session or back the pending bills",
+    "How agencies will check the 72-hour encryption directive"
+   ],
+   "questions": [
+    "A state agency has 72 hours to retire weak encryption. Where would you start?",
+    "How would you define a workable shutdown plan for a model that many business processes depend on?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "California Governor's Office release (via Forth)",
+     "url": "https://www.forth.news/lists/cagov/ChvDyA6R6i8CAkUihR6Ht"
+    },
+    {
+     "stype": "Research",
+     "src": "CASRAI",
+     "url": "https://casrai.org/news/newsom-ai-executive-order-emergency-shutoff-self-improvement-metrics-2026"
+    },
+    {
+     "stype": "Trade press",
+     "src": "PPC Land",
+     "url": "https://ppc.land/newsom-gives-californias-tech-agency-72-hours-to-order-weak-encryption-out/"
+    }
+   ]
+  },
+  {
+   "id": "cryptographers-ask-anthropic-openai-restore-access",
+   "date": "Dec 13",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Anthropic",
+   "section": "Tech & AI",
+   "kicker": "AI policy",
+   "desk": "Tech & AI",
+   "heat": 4,
+   "rel": 4,
+   "title": "Cryptographers ask Anthropic and OpenAI to lift research limits",
+   "summary": "An open letter says new limits on using AI models for code-breaking research hamper defenders. Anthropic's rules took effect on 8 December.",
+   "facts": [
+    {
+     "k": "Letter dated",
+     "v": "11 December"
+    },
+    {
+     "k": "Group size",
+     "v": "About 200 on Saturday (Business Insider)"
+    },
+    {
+     "k": "Anthropic rules in force",
+     "v": "8 December"
+    },
+    {
+     "k": "Weaknesses disclosed",
+     "v": "5 December"
+    }
+   ],
+   "why": "Access rules set by AI vendors now shape what security researchers can do, which is a supplier risk for any firm that relies on those models.",
+   "cs": "Security, post-quantum migration and AI governance teams will need vendor-policy reviews, cryptography inventories and testing plans.",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "paras": [
+    "A group of cryptographers is asking Anthropic and OpenAI to restore research access that their new rules restrict. The open letter, dated Friday 11 December, asks for access for qualified researchers under narrow safeguards against misuse, not for the general public. Business Insider put the group at about 200 members on Saturday, StockAnalysis reported. Signers, in a personal capacity, include Martin Hellman, Bruce Schneier and Yehuda Lindell, head of cryptography at Coinbase.",
+    "Anthropic's rules took effect on Tuesday 8 December. They bar using Claude to develop new ways to break widely used encryption or to solve the mathematical problems it rests on, and apply to all customers, including members of its Cyber Verification Program.",
+    "The background is a disclosure on 5 December: Anthropic and OpenAI said unreleased models had found weaknesses in some internet encryption, and that the flaws posed no immediate threat.",
+    "The argument is over who benefits. The signers write that \"restrictions that impede defenders can give attackers an advantage.\" Anthropic co-founder Sam McCandlish wrote on X that the aim is to make Claude as hard as possible to misuse while putting more powerful AI in defenders' hands.",
+    "For businesses, the practical issue is dependence. A security team that used a model for cryptographic review may now find that work blocked, and policies can change quickly. PPC Land reported that the two companies also moved their own targets for migrating to post-quantum encryption to the first half of 2027."
+   ],
+   "unknowns": [
+    "Whether either company will change its rules or create a researcher programme",
+    "The details of the weaknesses the models found",
+    "OpenAI's response to the letter"
+   ],
+   "questions": [
+    "Your security vendor changes what its AI model will do overnight. How would you manage that risk?",
+    "How would you prioritise a move to post-quantum encryption with limited budget?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/cryptographers-ask-anthropic-openai-lift-limits"
+    },
+    {
+     "stype": "Trade press",
+     "src": "PPC Land",
+     "url": "https://ppc.land/newsom-gives-californias-tech-agency-72-hours-to-order-weak-encryption-out/"
+    }
+   ]
+  },
+  {
+   "id": "ercot-audit-two-thirds-data-centres-no-customer",
+   "date": "Dec 11",
+   "year": "2026",
+   "isNew": true,
+   "firm": "ERCOT",
+   "section": "Energy & resources",
+   "kicker": "Power and data centres",
+   "desk": "Energy & resources",
+   "heat": 4,
+   "rel": 5,
+   "title": "Two-thirds of proposed Texas data centres lack a contracted customer",
+   "summary": "A state-ordered ERCOT audit covering 429 data centre and crypto sites found requests for about 177 gigawatts, nearly twice the grid's record peak.",
+   "facts": [
+    {
+     "k": "Sites responding",
+     "v": "429"
+    },
+    {
+     "k": "Capacity requested",
+     "v": "About 177 GW"
+    },
+    {
+     "k": "Grid peak record",
+     "v": "91 GW"
+    },
+    {
+     "k": "Without contracted user",
+     "v": "Two-thirds"
+    }
+   ],
+   "why": "Grid planners, utilities and lenders cannot treat a queue request as demand.",
+   "cs": "Utilities, developers, lenders and suppliers will need demand-probability models, counterparty checks, interconnection strategy and on-site power studies.",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "paras": [
+    "Texas's grid operator has checked who is actually behind the rush to connect data centres, and many of the proposed sites have no tenant yet. A report described by Utility Dive found that two-thirds of the proposed facilities have no end-use customer under contract. The audit covered 429 data centre and cryptocurrency mining sites that responded.",
+    "Together they request about 177 gigawatts of grid capacity, nearly double ERCOT's record peak of 91 gigawatts. Respondents plan about $4 trillion of investment at full build-out and expect about $214 billion of state, local and federal assistance. Most want power by the end of 2028. They report about 185 gigawatts of on-site generation, but plan to use only about 60 gigawatts in normal operation, and only 14 sites expect to draw nothing from the grid in 2032.",
+    "ERCOT published the reports on 10 December, after Governor Greg Abbott ordered the audit in August. In a separate screen for its first study batch, 234 of 252 large-load facilities, representing 155,555 of 166,798 megawatts, met the criteria. ERCOT will discuss the findings with the Public Utility Commission on 17 December and resume the batch study in January.",
+    "Chief executive Pablo Vegas said the information gives policymakers a clearer, fact-based picture. Patrick McPadden of the consultancy ScottMadden told Utility Dive that a tenant commitment is one milestone among several. The report did not assess effects on reliability."
+   ],
+   "unknowns": [
+    "How much of the requested load will ever be built",
+    "What rules regulators will draw from the audit",
+    "The effect on reliability, which the report did not assess"
+   ],
+   "questions": [
+    "How would you turn a 177-gigawatt queue into a demand forecast a lender could use?",
+    "Which signals show that a data centre project is real?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Utility Dive",
+     "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/"
+    },
+    {
+     "stype": "Official",
+     "src": "ERCOT",
+     "url": "https://www.ercot.com/news/release/12102026-ercot-publishes-data"
+    }
+   ]
+  },
+  {
+   "id": "ryanair-apexx-payment-provider-breach-500000",
+   "date": "Dec 11",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Ryanair",
+   "section": "Industrials & logistics",
+   "kicker": "Cyber risk",
+   "desk": "Industrials & logistics",
+   "heat": 3,
+   "rel": 4,
+   "title": "Ryanair says supplier breach exposed about 500,000 passengers",
+   "summary": "Ryanair says an intrusion at payment provider APEXX exposed names, contact details and booking references, but not payment information.",
+   "facts": [
+    {
+     "k": "Passengers affected",
+     "v": "About 500,000"
+    },
+    {
+     "k": "Intrusion",
+     "v": "On or around 3 Dec"
+    },
+    {
+     "k": "Payment data",
+     "v": "Not compromised, Ryanair says"
+    },
+    {
+     "k": "Regulator",
+     "v": "Ireland's DPC notified"
+    }
+   ],
+   "why": "A breach at a supplier can disrupt the customer's own operations, even when its systems are untouched.",
+   "cs": "Airlines and retailers will need third-party risk reviews, payment-provider contingency plans, customer notification and scam-response work.",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "paras": [
+    "Ryanair says a breach at APEXX, a third-party payment provider, exposed personal data of about 500,000 passengers. An unauthorised party accessed APEXX's database on or around 3 December. The data included names, contact details and flight booking references, and Ryanair says payment information was not compromised, BleepingComputer reported.",
+    "The airline suspended payment processing through APEXX and limited online changes to affected bookings: names, flight dates, times and routes must now be changed by phone, while bags and seats can still be added online. It reported the incident to Ireland's Data Protection Commission. Ryanair said the incident happened in APEXX's systems and did not affect its own.",
+    "APEXX said independent security specialists have confirmed the incident is contained, and declined to give more detail while the investigation continues.",
+    "The business lesson is concentration on suppliers. Cutting off a provider protects customers but can slow sales and service. Booking references combined with names and contacts can also make follow-up scams more convincing."
+   ],
+   "unknowns": [
+    "How the intruder got in",
+    "Whether other APEXX customers were affected",
+    "Any regulatory finding"
+   ],
+   "questions": [
+    "A key payment supplier is breached. What do you do in the first 48 hours?",
+    "How would you rank third-party vendors by the damage their failure could cause?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Security Affairs",
+     "url": "https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html"
+    }
+   ]
+  },
+  {
+   "id": "nscale-pauses-monarch-anthropic-campus-financing",
+   "date": "Dec 10",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Nscale",
+   "section": "Tech & AI",
+   "kicker": "AI infrastructure",
+   "desk": "Tech & AI",
+   "heat": 4,
+   "rel": 5,
+   "title": "Nscale pauses Anthropic-linked campus while it seeks financing",
+   "summary": "Nscale is winding down construction in stages at its West Virginia Monarch campus and expects to close project financing in the first quarter of 2027.",
+   "facts": [
+    {
+     "k": "Campus cost",
+     "v": "$69 billion"
+    },
+    {
+     "k": "Anthropic capacity deal",
+     "v": "About $44.6 billion"
+    },
+    {
+     "k": "First phase",
+     "v": "About 1.38 GW"
+    },
+    {
+     "k": "Financing expected",
+     "v": "Q1 2027"
+    }
+   ],
+   "why": "Contracted AI demand does not guarantee that the buildings behind it can be financed on time.",
+   "cs": "Lenders, developers and AI buyers will need project-finance stress tests, contract termination analysis, capacity alternatives and contractor claims work.",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "paras": [
+    "Nscale began winding down construction on 9 December at its $69 billion Monarch Compute Campus in Mason County, West Virginia, Construction Dive reported. It plans to resume once project financing closes, which it expects in the first quarter of 2027. The company said there will not be an immediate sitewide stop and that it is not selling the site.",
+    "The campus matters because of its customer. A filing on 12 November shows Nscale agreed in August to provide Anthropic with dedicated capacity there for about $44.6 billion. Anthropic can end a tranche without liability if it is not delivered within a set period. The first phase is about 1.38 gigawatts on a site of roughly 2,250 acres.",
+    "TechCrunch reported that Nscale has delayed its IPO until next year. It also noted that Nvidia's late quarterly report, filed on 9 December, warned that neocloud partners, the firms that rent out AI computing, may continue to face delays or changes in raising capital.",
+    "Nscale said current market conditions are causing financing to take more time."
+   ],
+   "unknowns": [
+    "Whether financing will close on the new timetable",
+    "Which delivery dates in the Anthropic contract are at risk",
+    "The effect on contractors and local jobs"
+   ],
+   "questions": [
+    "A developer's largest customer can cancel late tranches. How would a lender price that?",
+    "What options does an AI company have if a capacity supplier slips?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Construction Dive",
+     "url": "https://www.constructiondive.com/news/anthropic-data-center-provider-nscale-pauses-west-virginia-project/877153/"
+    },
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    }
+   ]
+  },
   {
    "id": "openai-gpt-6-3-astra-persistent-mode",
    "date": "Dec 11",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "OpenAI",
    "section": "Tech & AI",
    "kicker": "AI models",
@@ -74,7 +546,7 @@
    "id": "lego-family-kirkbi-buys-rest-of-merlin-legoland",
    "date": "Dec 11",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Kirkbi",
    "section": "Consumer & retail",
    "kicker": "Deals",
@@ -133,7 +605,7 @@
    "id": "sun-pharma-completes-organon-acquisition",
    "date": "Dec 11",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Sun Pharma",
    "section": "Health",
    "kicker": "Deals",
@@ -191,7 +663,7 @@
    "id": "us-suspends-kroger-green-card-filings",
    "date": "Dec 11",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Kroger",
    "section": "Consumer & retail",
    "kicker": "Regulation",
@@ -249,7 +721,7 @@
    "id": "karman-320m-series-b-data-center-cooling",
    "date": "Dec 11",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Karman Industries",
    "section": "Tech & AI",
    "kicker": "Funding",
@@ -306,7 +778,7 @@
    "id": "boeing-notifies-about-500-employees-of-layoffs",
    "date": "Dec 11",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Boeing",
    "section": "Industrials & logistics",
    "kicker": "Restructuring",
@@ -362,7 +834,7 @@
    "id": "airlines-surge-as-oil-hits-four-month-low",
    "date": "Dec 11",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "American Airlines",
    "section": "Industrials & logistics",
    "kicker": "Markets",
@@ -419,7 +891,7 @@
    "id": "nissan-1-4b-us-plants-hybrid-suvs-1500-jobs",
    "date": "Dec 11",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Nissan",
    "section": "Industrials & logistics",
    "kicker": "Manufacturing",
@@ -475,7 +947,7 @@
    "id": "anthropic-analyst-coverage-opens-after-ipo-quiet-period",
    "date": "Dec 11",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Anthropic",
    "section": "Tech & AI",
    "kicker": "Markets",
@@ -532,7 +1004,7 @@
    "id": "fincen-relaxes-suspicious-activity-reports-medical-cannabis",
    "date": "Dec 11",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "FinCEN",
    "section": "Financial services",
    "kicker": "Regulation",
@@ -584,7 +1056,7 @@
    "id": "first-hawaiian-trico-regulatory-approvals",
    "date": "Dec 11",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "First Hawaiian",
    "section": "Financial services",
    "kicker": "Deals",
@@ -635,7 +1107,7 @@
    "id": "bc-new-oil-gas-royalty-framework-2027",
    "date": "Dec 11",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "B.C. Government",
    "section": "Energy & resources",
    "kicker": "Vancouver & B.C.",
@@ -687,7 +1159,7 @@
    "id": "nvidia-huang-classified-house-intelligence-hearing",
    "date": "Dec 11",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Nvidia",
    "section": "Tech & AI",
    "kicker": "Policy",
@@ -734,7 +1206,7 @@
    "id": "spacex-64-foot-wall-southaven-data-center-noise",
    "date": "Dec 11",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "SpaceX",
    "section": "Tech & AI",
    "kicker": "Infrastructure",
@@ -6739,103 +7211,6 @@
    "isNew": false
   },
   {
-   "id": "mercor-750m",
-   "date": "Nov 12",
-   "year": "2026",
-   "firm": "Industry",
-   "section": "AI & Tools",
-   "kicker": "Workforce",
-   "desk": "Tech & AI",
-   "heat": 3,
-   "rel": 4,
-   "title": "Mercor raises $750M to have human experts test AI agents",
-   "summary": "Mercor, which started as an AI hiring platform and now connects professionals with companies training AI, raised $750M to expand evaluation of agents that do professional work.",
-   "cs": "HR and L&D leaders will need plans for junior roles as experts train the agents that do the work.",
-   "confidence": "Developing",
-   "sources": [
-    {
-     "stype": "Aggregator",
-     "src": "bcombinator",
-     "url": "https://bcombinator.com/en/2026/11/12/whats-happening-in-tech-this-weeks-deals-and-trends/"
-    }
-   ],
-   "isNew": false
-  },
-  {
-   "id": "bcg-ai-spend",
-   "date": "Nov 9",
-   "year": "2026",
-   "firm": "BCG",
-   "section": "AI & Tools",
-   "kicker": "Research",
-   "desk": "Tech & AI",
-   "heat": 3,
-   "rel": 5,
-   "title": "BCG: companies now spend 3.3% of revenue on AI, almost double late 2025",
-   "summary": "BCG estimates AI investment has climbed to 3.3% of revenue from 1.7% in late 2025, but payoffs stay patchy because human sign-offs remain after AI does the task.",
-   "cs": "Every CFO funding AI will ask where the payoff is: workflow redesign and ROI-tracking work.",
-   "confidence": "Reported",
-   "sources": [
-    {
-     "stype": "Press",
-     "src": "SHRM",
-     "url": "https://www.shrm.org/topics-tools/news/ai-unlocked-4-essential-things-to-know-this-week-november-9"
-    }
-   ],
-   "isNew": false
-  },
-  {
-   "id": "anthropic-models-52",
-   "date": "Nov 9",
-   "year": "2026",
-   "firm": "Industry",
-   "section": "AI & Tools",
-   "kicker": "Models",
-   "desk": "Tech & AI",
-   "heat": 4,
-   "rel": 3,
-   "title": "Anthropic ships Claude Fable 5.2 and Mythos 5.2",
-   "summary": "New models aimed at complex engineering, agent coordination and technical work. Accenture's Cyber.AI security service already runs on Claude.",
-   "cs": "Clients will re-run build-vs-buy decisions on agents: expect vendor-selection work.",
-   "confidence": "Reported",
-   "sources": [
-    {
-     "stype": "Aggregator",
-     "src": "bcombinator",
-     "url": "https://bcombinator.com/en/2026/11/12/whats-happening-in-tech-this-weeks-deals-and-trends/"
-    }
-   ],
-   "isNew": false
-  },
-  {
-   "id": "powerbi-copilot-retire",
-   "date": "Nov 10",
-   "title": "Power BI retires its standalone Copilot preview and makes Microsoft 365 Copilot default-on",
-   "summary": "Microsoft's Message Center says the standalone Copilot in Power BI preview retires in mid-January 2027. Microsoft 365 Copilot in Power BI becomes the default from 8 December.",
-   "cs": "Analytics teams and consultants running Power BI should check tenant settings and plan the switch before 8 December.",
-   "heat": 3,
-   "rel": 5,
-   "kicker": "Analytics tools",
-   "sources": [
-    {
-     "stype": "Primary",
-     "src": "Microsoft Message Center MC1546429",
-     "url": "https://mc.merill.net/message/MC1546429"
-    },
-    {
-     "stype": "Press",
-     "src": "Born City",
-     "url": "https://borncity.com/news/power-bi-copilot-microsoft-stellt-standalone-preview-im-januar-2027-ein/"
-    }
-   ],
-   "year": "2026",
-   "firm": "Industry",
-   "section": "AI & Tools",
-   "desk": "Tech & AI",
-   "confidence": "Reported",
-   "isNew": false
-  },
-  {
    "id": "fabcon-barcelona-fabric-iq",
    "date": "Sep 2026",
    "title": "Microsoft pushes Fabric IQ into Copilot and agent-building into Power BI",
@@ -6890,42 +7265,38 @@
    "desk": "Tech & AI",
    "confidence": "Reported",
    "isNew": false
-  },
-  {
-   "id": "claude-sheets-whiteboards",
-   "date": "Nov 10",
-   "title": "Anthropic launches Claude Sheets, Whiteboards and Meetings in beta",
-   "summary": "Sheets and Whiteboards are in beta for paid plans on web, desktop and mobile, and Claude Data is generally available. Meetings joins Google Meet calls for Team and Enterprise.",
-   "cs": "Consultants can build shared models, boards and meeting follow-ups in one tool, with Excel export. Expect clients to ask how this fits alongside Microsoft and Google suites.",
-   "heat": 4,
-   "rel": 4,
-   "kicker": "Office tools",
-   "sources": [
-    {
-     "stype": "Press",
-     "src": "TechCrunch: Claude Meetings",
-     "url": "https://techcrunch.com/?p=3186876"
-    },
-    {
-     "stype": "Press",
-     "src": "SD Times: Anthropic launches tools for team collaboration",
-     "url": "https://sdtimes.com/?p=61743"
-    },
-    {
-     "stype": "Aggregator",
-     "src": "AI Weekly: Claude Sheets, Meetings and Whiteboards",
-     "url": "https://aiweekly.co/alerts/anthropic-rolls-out-claude-sheets-meetings-and-whiteboards"
-    }
-   ],
-   "year": "2026",
-   "firm": "Industry",
-   "section": "AI & Tools",
-   "desk": "Tech & AI",
-   "confidence": "Reported",
-   "isNew": false
   }
  ],
  "wire": [
+  {
+   "id": "wire-anthropic-nasdaq-100-december-21",
+   "date": "Dec 4",
+   "year": "2026",
+   "tag": "Tech & AI",
+   "desk": "Tech & AI",
+   "firm": "Anthropic",
+   "text": "Anthropic is due to join the Nasdaq-100 before trading opens on 21 December, which index funds will have to reflect.",
+   "src": "Bloomberg News",
+   "url": "https://news.bgov.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review",
+   "confidence": "Reported",
+   "heat": 3,
+   "rel": 3,
+   "isNew": true,
+   "paras": [
+    "Anthropic will be added to the Nasdaq-100 before the market opens on 21 December, Bloomberg News reported on 4 December, citing the index provider's statement. JPMorgan analyst Min Moon estimated that the addition would generate more than $12 billion of demand for the shares.",
+    "Index inclusion matters beyond the share price: funds that track the index must buy, which widens the shareholder base and the scrutiny that comes with it. The company listed only recently, so this is an early test of how it manages public-market expectations."
+   ],
+   "questions": [
+    "What changes for a company when index funds become significant holders?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "Bloomberg News (Bloomberg Government)",
+     "url": "https://news.bgov.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review"
+    }
+   ]
+  },
   {
    "id": "wire-pcaob-qc-1000-resources-dec-15",
    "date": "Dec 11",
@@ -6945,7 +7316,7 @@
    ],
    "heat": 2,
    "rel": 3,
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "wire-principal-financial-cyber-outage",
@@ -6966,7 +7337,7 @@
    ],
    "heat": 2,
    "rel": 3,
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "wire-uk-pharma-rebates-review",
@@ -6987,7 +7358,7 @@
    ],
    "heat": 2,
    "rel": 3,
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "wire-gemini-chrome-saved-skills-auto",
@@ -7754,24 +8125,6 @@
    "isNew": false
   },
   {
-   "date": "Nov 11",
-   "tag": "Capital",
-   "text": "Thomson Reuters launches a US$500M share buyback and a new normal course issuer bid for up to 7 million shares.",
-   "src": "Thomson Reuters",
-   "desk": "Media & telecom",
-   "url": "https://www.thomsonreuters.com/en/press-releases/2026/november/thomson-reuters-announces-500-million-dollar-share-repurchase-program-and-new-normal-course-issuer-bid",
-   "id": "wire-thomson-reuters-buyback-nov-2026",
-   "firm": "Industry",
-   "confidence": "Confirmed",
-   "paras": [
-    "Thomson Reuters said on 11 November 2026 that it will repurchase up to US$500 million of its shares and has set up a new normal course issuer bid (NCIB), the Canadian mechanism that lets a listed company buy back stock on the open market within set limits.",
-    "According to the company's release, the bid covers up to 7 million common shares, about 1.6% of the 433,458,865 shares outstanding at 31 October 2026. It runs from 13 November 2026 to 12 November 2027, and purchases can be made on the TSX, the Nasdaq Global Select Market and other eligible venues. The TSX daily limit is 181,938 shares.",
-    "Woodbridge, which holds about 70% of the company, will take part proportionally, with purchases from it starting on 13 November under a TSX exemption. The release says the company bought 6,155,886 shares for US$600 million, an average of US$97.48, under its previous bid. It describes the programme as a flexible way to return capital and says keeping a healthy float is in all shareholders' interest.",
-    "For advisers: capital-return policy, float management and the treatment of a controlling holder in a buyback are recurring questions for Canadian listed groups with a dominant shareholder."
-   ],
-   "isNew": false
-  },
-  {
    "date": "Nov 18",
    "tag": "Coming up",
    "text": "Opposition comments due on the $85B Union Pacific–Norfolk Southern merger.",
@@ -7789,40 +8142,445 @@
    "url": "https://www.consultancy.org/",
    "id": "wire-uk-accountant-menzies-switches-on-dayshape-s-ai-re",
    "isNew": false
-  },
-  {
-   "date": "Nov 11",
-   "tag": "Deals",
-   "text": "13 AI acquisitions announced in the first 11 days of November alone.",
-   "src": "FourWeekMBA",
-   "url": "https://fourweekmba.com/ai-13-ai-deals-in-november-openai-and-meta-named-no-price/",
-   "id": "wire-13-ai-acquisitions-announced-in-the-first-11-days-",
-   "isNew": false
-  },
-  {
-   "date": "Nov 10",
-   "tag": "Nvidia",
-   "text": "Nvidia's board hires Joon H. Kim and Wachtell Lipton to run the CEO investigation.",
-   "src": "INDmoney",
-   "url": "https://www.indmoney.com/blog/us-stocks/why-is-nvidia-stock-falling-jensen-huang-affair-china-chip-claims",
-   "id": "wire-nvidia-s-board-hires-joon-h-kim-and-wachtell-lipto",
-   "isNew": false
-  },
-  {
-   "date": "Nov 9",
-   "tag": "Markets",
-   "text": "AMD, Broadcom and Marvell rallied as investors treated Nvidia's probe as company-specific.",
-   "src": "Beinsure",
-   "url": "https://beinsure.com/news/nvidia-board-investigates-ceo-jensen-huang-allegations/",
-   "id": "wire-amd-broadcom-and-marvell-rallied-as-investors-trea",
-   "isNew": false
   }
  ],
  "caseOfDay": {
-  "q": "A software company wants to let an AI agent run day-long coding jobs without supervision. How would you decide which actions it may take alone, what it may spend and how you would catch errors?",
-  "basedOn": "openai-gpt-6-3-astra-persistent-mode"
+  "q": "A Saskatchewan farm equipment maker wants to use the concluded Canada-India trade talks to enter India. What would you do now, what would you wait for, and what could make you stop?",
+  "basedOn": "canada-india-cepa-negotiations-concluded"
  },
  "bigMoves": [
+  {
+   "id": "bm-samsung-modexus-agreement",
+   "type": "M&A",
+   "co": "Samsung / Modexus",
+   "firm": "Samsung",
+   "desk": "Industrials & logistics",
+   "date": "Dec 9",
+   "year": 2026,
+   "heat": 5,
+   "rel": 5,
+   "value": "$14.5B",
+   "vlabel": "Cash price",
+   "title": "Samsung agrees to buy cooling maker Modexus for $14.5 billion",
+   "cs": "Both sides will need antitrust and CFIUS filings, integration design, capacity expansion plans and supplier reviews.",
+   "stype": "Press",
+   "src": "Reuters via Khaleej Times",
+   "url": "https://www.khaleejtimes.com/samsung-to-buy-modexus-in-record-145-billion-deal-its-latest-bet-on-data-centre-cooling",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "Samsung Electronics will pay $267.35 a share in cash for Modexus Solutions, a maker of data centre cooling equipment. Closing is expected in mid-2027.",
+   "paras": [
+    "Samsung Electronics agreed to buy Modexus Solutions for $14.5 billion in cash, or $267.35 a share, Reuters reported on 9 December. The price is more than double Modexus's closing level before media reports of interest last month, and about 30 times its estimated EBITDA for fiscal 2027. Reuters called it the largest foreign acquisition ever by a South Korean company.",
+    "Modexus was called Modine Manufacturing until November. Founded 110 years ago, it has 29 manufacturing sites in 10 countries and reported revenue of $2.1 billion for the year to March 2026, excluding a business it spun off. It targets annual data centre revenue growth of 60% to 80% through fiscal 2029.",
+    "The purchase extends Samsung's move into cooling after it bought Germany's FläktGroup in 2025. TM Roh, Samsung Electronics' president and chief executive, said the AI infrastructure segment is poised for sustained expansion. Investors were less sure on the day: Samsung shares fell 2.5%, while Modexus rose more than 20% in extended trading.",
+    "Completion needs approval from two-thirds of Modexus shareholders, US antitrust clearance and a review by the Committee on Foreign Investment in the United States. One analyst quoted by Reuters, Lee Min-hee of BNK Investment Securities, expects infrastructure spending to stay strong through 2027 and said growth could slow considerably from 2028. He also suggested the timing may seem late given the valuation.",
+    "The price makes that timing the central question. A multiple of this size depends on Modexus keeping its growth after the current building wave."
+   ],
+   "unknowns": [
+    "Terms of any break fee",
+    "Expected synergies",
+    "Conditions CFIUS might set"
+   ],
+   "questions": [
+    "How would you defend paying 30 times forward EBITDA for an equipment maker?",
+    "What would you test if AI data centre spending slowed in 2028?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "Reuters via Khaleej Times",
+     "url": "https://www.khaleejtimes.com/samsung-to-buy-modexus-in-record-145-billion-deal-its-latest-bet-on-data-centre-cooling"
+    }
+   ],
+   "isNew": true,
+   "take": "Samsung is buying a position in the physical limits of AI, starting with heat, rather than in chips alone. The price only works if demand stays strong well past 2027."
+  },
+  {
+   "id": "bm-astrazeneca-rhythm-talks",
+   "type": "M&A",
+   "co": "AstraZeneca / Rhythm",
+   "firm": "AstraZeneca",
+   "desk": "Health",
+   "date": "Dec 13",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "~$10B",
+   "vlabel": "Reported value",
+   "title": "AstraZeneca reported close to $10 billion Rhythm purchase",
+   "cs": "Diligence, launch planning for rare disease markets and integration design with Alexion.",
+   "stype": "Press",
+   "src": "Investing.com (citing the FT)",
+   "url": "https://uk.investing.com/news/company-news/astrazeneca-eyes-10-billion-rhythm-deal-to-boost-rare-disease-business--ft-5034070",
+   "confidence": "Developing",
+   "readTime": "1 min",
+   "body": "The FT reports AstraZeneca is near a deal for Rhythm Pharmaceuticals. Nothing is announced and talks could fail.",
+   "paras": [
+    "AstraZeneca is nearing a purchase of Rhythm Pharmaceuticals worth about $10 billion, the Financial Times reported, according to Investing.com. An agreement could come as early as next week, but none has been announced.",
+    "Full story: [AstraZeneca nears $10 billion Rhythm deal, FT reports](#story-astrazeneca-nears-10-billion-rhythm-deal-ft)."
+   ],
+   "unknowns": [
+    "Final price and structure"
+   ],
+   "questions": [
+    "How would you value milestone payments in a biotech deal?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "Investing.com (citing the FT)",
+     "url": "https://uk.investing.com/news/company-news/astrazeneca-eyes-10-billion-rhythm-deal-to-boost-rare-disease-business--ft-5034070"
+    },
+    {
+     "stype": "Press",
+     "src": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/astrazeneca-rhythm-10-billion-ft-december-13-2026"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-nexans-viakable",
+   "type": "M&A",
+   "co": "Nexans / Viakable",
+   "firm": "Nexans",
+   "desk": "Industrials & logistics",
+   "date": "Dec 9",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "$4.4B",
+   "vlabel": "Cash price",
+   "title": "Nexans to buy Mexican cable maker Viakable for $4.4 billion",
+   "cs": "Acquisition financing, plant integration, procurement synergies and North American market planning.",
+   "stype": "Press",
+   "src": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/nexans-to-buy-viakable-4-4-billion/",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "France's Nexans will buy Viakable from Xignux in cash. Its shares fell 20% in Paris on the day.",
+   "paras": [
+    "Nexans agreed to buy Viakable from Xignux for $4.4 billion in cash, about 11 times Viakable's expected 2026 adjusted EBITDA, or 7.8 times with synergies, StockAnalysis reported on 9 December. Closing is expected in the second quarter of 2027.",
+    "Viakable was founded in 1956, has about 4,900 employees and expects 2026 sales of about €3.4 billion and adjusted EBITDA of €370 million. About 65% of its sales are in the United States. Combined sales would rise more than 35% to €12.5 billion, and North America would grow from about 24% to 43% of the total. Nexans expects synergies of about €150 million a year by 2030 and higher earnings per share from 2027.",
+    "The market's first answer was harsh: the shares fell 20% in early Paris trading. Chief executive Julien Hueber said the company is taking its North American platform to a whole new scale. The same day Nexans raised the low end of its 2026 adjusted EBITDA forecast to €810 million from €770 million, keeping the top at €840 million.",
+    "The case to test is whether US demand for grid and building cable justifies the price and the added financing."
+   ],
+   "unknowns": [
+    "Final financing mix",
+    "Regulatory approvals needed"
+   ],
+   "questions": [
+    "Investors marked a buyer down 20% on deal day. How would you read that?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/nexans-to-buy-viakable-4-4-billion/"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-clearlake-troon",
+   "type": "M&A",
+   "co": "Clearlake / Troon",
+   "firm": "Clearlake",
+   "desk": "Consumer & retail",
+   "date": "Dec 10",
+   "year": 2026,
+   "heat": 3,
+   "rel": 3,
+   "value": "~$2B",
+   "vlabel": "Reported value",
+   "title": "Clearlake agrees to buy golf operator Troon for nearly $2 billion",
+   "cs": "Value-creation planning for a multi-site operator: pricing, labour scheduling, technology and add-on acquisitions.",
+   "stype": "Press",
+   "src": "JKN",
+   "url": "https://news.jkn.co.kr/editions/english/post/1160295",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "Clearlake Capital is buying the stakes of TPG and Leonard Green in Troon; Rory McIlroy keeps a minority holding.",
+   "paras": [
+    "Clearlake Capital agreed to acquire Troon, which runs golf courses and clubs, in a deal valued at nearly $2 billion, JKN reported, citing news reports. Clearlake is buying out TPG and Leonard Green & Partners. Rory McIlroy, who first invested in 2021, keeps a minority stake.",
+    "Troon is based in Scottsdale, Arizona, and has operations at more than 1,000 properties in over 40 countries and 45 US states. Chief executive Tim Schantz and the executive team stay. Neither Troon nor Clearlake is quoted in the report, and terms beyond the headline value are not given."
+   ],
+   "unknowns": [
+    "Official terms",
+    "Closing date and approvals"
+   ],
+   "questions": [
+    "How would you grow a business that manages other owners' properties?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "JKN",
+     "url": "https://news.jkn.co.kr/editions/english/post/1160295"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-oceanagold-ausgold-close",
+   "type": "M&A",
+   "co": "OceanaGold / Ausgold",
+   "firm": "OceanaGold",
+   "desk": "Energy & resources",
+   "date": "Dec 11",
+   "year": 2026,
+   "heat": 3,
+   "rel": 3,
+   "value": "US$129M",
+   "vlabel": "Cash paid (plus shares)",
+   "title": "Vancouver's OceanaGold closes purchase of Australian developer Ausgold",
+   "cs": "Project studies, permitting support, capital planning and integration for a new development asset.",
+   "stype": "Official",
+   "src": "OceanaGold release (PR Newswire via Macau Business)",
+   "url": "https://macaubusiness.com/oceanagold-closes-acquisition-of-ausgold/",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "body": "OceanaGold has taken full ownership of Ausgold and its Katanning gold project in Western Australia.",
+   "paras": [
+    "OceanaGold closed its acquisition of all of Ausgold on 11 December. It gains the Katanning gold project, about 275 kilometres southeast of Perth. Ausgold holders received 0.03365 OceanaGold shares for each share, equal to about 6.1% of the company, or could choose cash, with US$129 million paid out.",
+    "The company expects first gold in 2029, about 100,000 ounces a year over more than 10 years. Full story: [OceanaGold closes Ausgold deal, targets first gold in 2029](#story-van-oceanagold-ausgold-close)."
+   ],
+   "unknowns": [
+    "Capital cost of the project"
+   ],
+   "questions": [
+    "What are the main risks between buying a gold project and first production?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "OceanaGold release (PR Newswire via Macau Business)",
+     "url": "https://macaubusiness.com/oceanagold-closes-acquisition-of-ausgold/"
+    }
+   ],
+   "isNew": true,
+   "canada": true
+  },
+  {
+   "id": "bm-conduct-100m-series-b",
+   "type": "Funding",
+   "co": "Conduct",
+   "firm": "Conduct",
+   "desk": "Tech & AI",
+   "date": "Dec 10",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "$100M",
+   "vlabel": "Series B",
+   "title": "Conduct raises $100 million to map companies' enterprise software",
+   "cs": "ERP migration and IT advisory work may be repriced as analysis time falls; delivery partners gain a tool and a pricing question.",
+   "stype": "Trade press",
+   "src": "Pomegra",
+   "url": "https://pomegra.io/startups/conduct-raises-100m-at-1-35b-valuation-in-2026-series-b-2026-12-11",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "The London firm raised at a $1.35 billion valuation, led by ICONIQ, to automate analysis behind big system changes.",
+   "paras": [
+    "Conduct, a London company that uses AI to map how enterprise software is set up, raised a $100 million Series B at a $1.35 billion valuation. ICONIQ led, with Index Ventures and Creandum taking part. The round came less than six months after its Series A, Vestbee reported.",
+    "It was founded by former Palantir employees and names DHL, Daimler Truck, Continental, Heidelberg Materials and Rio Tinto as customers, with SAP, PwC, BCG and NTT DATA Business Solutions among delivery partners, Pomegra reported. The company says mapping takes 80% less time than manual analysis and projects can cost up to 30% less, and that revenue has risen 25 times since January 2026. These are its own figures and have not been independently checked.",
+    "The money will go to engineering and customer teams in London and New York and to support more systems, including Salesforce. For consulting firms the point is that system discovery, long billed by the day, is becoming a software task."
+   ],
+   "unknowns": [
+    "Revenue in dollars",
+    "Independent evidence for the time savings"
+   ],
+   "questions": [
+    "If discovery work takes 80% less time, how should a consultancy price an ERP migration?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Pomegra",
+     "url": "https://pomegra.io/startups/conduct-raises-100m-at-1-35b-valuation-in-2026-series-b-2026-12-11"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Vestbee",
+     "url": "https://www.vestbee.com/insights/articles/conduct-raises-100-m"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-broadcom-q4-fy26",
+   "type": "Earnings",
+   "co": "Broadcom",
+   "firm": "Broadcom",
+   "desk": "Tech & AI",
+   "date": "Dec 9",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "$35.4B",
+   "vlabel": "Quarterly revenue",
+   "title": "Broadcom revenue nearly doubles as AI chip sales jump 245%",
+   "cs": "Customers of custom AI chips will need capacity planning, supplier concentration reviews and total-cost comparisons.",
+   "stype": "Official",
+   "src": "Broadcom filing (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "body": "Fourth-quarter revenue rose 97% to $35.4 billion, and Broadcom guided to about $38.7 billion for the current quarter.",
+   "paras": [
+    "Broadcom reported revenue of $35.4 billion for the quarter ended 1 November, up 97%. AI semiconductor revenue was $22.3 billion, up 245%. Semiconductor revenue totalled $26.5 billion and infrastructure software $8.9 billion. Adjusted earnings were $3.91 a share, against $1.95 a year earlier, and free cash flow was $13.3 billion.",
+    "For the current quarter the company guided to about $38.7 billion of revenue with an adjusted operating margin of about 66%, and chief executive Hock Tan expects AI semiconductor revenue of $26 billion. It raised the quarterly dividend 11% to 72 cents and authorised up to $20 billion of buybacks through 2027.",
+    "SiliconANGLE reported that results beat expectations and that Tan raised the fiscal 2027 AI chip revenue outlook to $125 billion from $115 billion. It named Meta, Google, Anthropic and OpenAI as customers. The thing to watch is how much of that growth depends on a few very large buyers."
+   ],
+   "unknowns": [
+    "Share of revenue from the largest customers this quarter"
+   ],
+   "questions": [
+    "How would you assess a supplier whose growth rests on a handful of buyers?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Broadcom filing (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+    },
+    {
+     "stype": "Trade press",
+     "src": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-spotify-400-job-cuts",
+   "type": "Restructuring",
+   "co": "Spotify",
+   "firm": "Spotify",
+   "desk": "Media & telecom",
+   "date": "Dec 9",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "400",
+   "vlabel": "Jobs cut",
+   "title": "Spotify cuts about 400 jobs, with 250 more possible in 2027",
+   "cs": "Organisation design, works council consultation, office consolidation and AI-era role planning.",
+   "stype": "Trade press",
+   "src": "Music Business Worldwide",
+   "url": "https://musicbusinessworldwide.com/spotify-cuts-around-400-jobs-approximately-5-of-its-global-workforce",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "body": "About 5% of staff are leaving. Spotify proposes closing its Netherlands office and shrinking engineering in Germany.",
+   "paras": [
+    "Spotify is cutting about 400 jobs, roughly 5% of its workforce, and changing its leadership structure, according to a memo from co-chief executives Alex Norström and Gustav Söderström dated 9 December and reported by Music Business Worldwide. A further 250 roles may be affected in 2027, subject to consultation with works councils.",
+    "The company proposes closing its Netherlands office and reducing engineering in Germany. Departing staff keep regular pay to the end of 2026, then severance averaging seven months. A filing puts fourth-quarter charges at about €40 million to €45 million.",
+    "Management says the business is strong and it is acting from that position, with ad-supported revenue up 9% in the third quarter. Spotify had 7,323 employees at the end of 2025, StockAnalysis reported."
+   ],
+   "unknowns": [
+    "Final number of 2027 cuts",
+    "Expected annual savings"
+   ],
+   "questions": [
+    "A company cuts staff while saying business is strong. How would you test that logic?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Music Business Worldwide",
+     "url": "https://musicbusinessworldwide.com/spotify-cuts-around-400-jobs-approximately-5-of-its-global-workforce"
+    },
+    {
+     "stype": "Press",
+     "src": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/spotify-cuts-5-percent-of-jobs/"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-nscale-monarch-pause",
+   "type": "Restructuring",
+   "co": "Nscale",
+   "firm": "Nscale",
+   "desk": "Tech & AI",
+   "date": "Dec 10",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "$69B",
+   "vlabel": "Campus paused",
+   "title": "Nscale winds down Monarch construction until financing closes",
+   "cs": "Project restructuring, lender talks, contractor claims and customer capacity planning.",
+   "stype": "Trade press",
+   "src": "Construction Dive",
+   "url": "https://www.constructiondive.com/news/anthropic-data-center-provider-nscale-pauses-west-virginia-project/877153/",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "Construction on the West Virginia AI campus is pausing in stages; financing is expected in the first quarter of 2027.",
+   "paras": [
+    "Nscale began a staged wind-down of construction at its $69 billion Monarch campus on 9 December, Construction Dive reported, and expects to close financing in the first quarter of 2027. It says it is not selling the site.",
+    "Full story: [Nscale pauses Anthropic-linked campus while it seeks financing](#story-nscale-pauses-monarch-anthropic-campus-financing)."
+   ],
+   "unknowns": [
+    "Restart date"
+   ],
+   "questions": [
+    "How would you keep a paused mega-project financeable?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Construction Dive",
+     "url": "https://www.constructiondive.com/news/anthropic-data-center-provider-nscale-pauses-west-virginia-project/877153/"
+    },
+    {
+     "stype": "Trade press",
+     "src": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-sompo-tajiri-ceo",
+   "type": "Leadership",
+   "co": "Sompo Holdings",
+   "firm": "Sompo",
+   "desk": "Financial services",
+   "date": "Dec 11",
+   "year": 2026,
+   "heat": 3,
+   "rel": 3,
+   "value": "1 Apr 2027",
+   "vlabel": "Takes office",
+   "title": "Japanese insurer Sompo names finance chief Tajiri as next CEO",
+   "cs": "CEO transition planning, strategy refresh and top-team redesign at a large insurer.",
+   "stype": "Trade press",
+   "src": "Insurance Journal",
+   "url": "https://www.insurancejournal.com/news/international/2026/12/11/895553.htm",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "Katsuyuki Tajiri will succeed Mikio Okumura as group chief executive on 1 April, subject to regulatory approval.",
+   "paras": [
+    "Sompo Holdings will make Katsuyuki Tajiri, now group chief financial officer, its group chief executive from 1 April 2027, Insurance Journal reported on 11 December. Mikio Okumura steps down on 31 March and becomes non-executive chairman and senior executive adviser.",
+    "The change comes with wider moves: Shinichi Hara, now group chief human resources officer, becomes finance chief; Yutaka Tokimasa joins from Medley as human resources chief; and Yohei Namiki takes over Sompo Wellbeing. All take effect on 1 April, subject to regulatory approval."
+   ],
+   "unknowns": [
+    "Any change in strategy under the new chief"
+   ],
+   "questions": [
+    "What should a new CEO who was finance chief do differently in the first 100 days?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/11/895553.htm"
+    }
+   ],
+   "isNew": true
+  },
   {
    "id": "bm-kirkbi-merlin",
    "type": "M&A",
@@ -7863,7 +8621,7 @@
      "url": "https://attractionsmagazine.com/lego-family-merlin-legoland-acquisition/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-sun-pharma-organon-close",
@@ -7905,7 +8663,7 @@
      "url": "https://www.prnewswire.com/news-releases/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company-302964592.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-first-hawaiian-trico-approvals",
@@ -7945,7 +8703,7 @@
      "url": "https://www.globenewswire.com/news-release/2026/12/12/3420287/0/en/first-hawaiian-inc-and-trico-bancshares-announce-regulatory-approvals-and-expected-closing-date-for-acquisition.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-karman-320m",
@@ -7986,7 +8744,7 @@
      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-boeing-500-layoff-notices",
@@ -8026,7 +8784,7 @@
      "url": "https://www.thestreet.com/employment/boeing-begins-sweeping-layoffs-hundreds-to-stop-working-before-christmas"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-nissan-1-4b-us",
@@ -8071,7 +8829,7 @@
      "url": "https://www.supplychaindive.com/news/honda-invests-462m-in-alabama-plant-to-boost-production/875189/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-anthropic-analyst-coverage",
@@ -8112,7 +8870,7 @@
      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-set-wall-street-verdict-111518356.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-norton-mm-industries",
@@ -8152,7 +8910,7 @@
      "url": "https://www.prnewswire.com/news-releases/norton-packaging-to-merge-with-mm-industries-302964611.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-lloyds-oversight-job-cuts",
@@ -8191,7 +8949,7 @@
      "url": "https://www.investing.com/news/company-news/lloyds-of-london-cuts-small-number-of-jobs-after-restructure-93CH-5082493"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-quantum-x-gix-media-sale",
@@ -8231,7 +8989,7 @@
      "url": "https://www.globenewswire.com/news-release/2026/12/11/3420247/0/en/quantum-x-labs-deepens-its-focus-on-quantum-technologies-with-agreement-to-sell-gix-media-subsidiary.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-novo-schultz-adviser",
@@ -8269,7 +9027,7 @@
      "url": "https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-asante-lender-waiver-talks",
@@ -8309,7 +9067,7 @@
      "url": "https://www.globenewswire.com/news-release/2026/12/11/3420269/0/en/asante-provides-update-on-financing-arrangements-and-strategic-review.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-deepseek-shanghai-ipo-plan",
@@ -8349,7 +9107,7 @@
      "url": "https://uk.finance.yahoo.com/news/deepseek-targets-250-billion-valuation-154000918.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-bkv-offering-withdrawn",
@@ -8388,7 +9146,7 @@
      "url": "https://finance.yahoo.com/markets/stocks/articles/bkv-stock-just-lost-third-174208083.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-teakwood-carter-hatcher",
@@ -8427,7 +9185,7 @@
      "url": "https://www.consulting.us/news/14317/teakwood-global-acquires-carter-hatcher"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-cvs-health-split",
@@ -8467,7 +9225,7 @@
      "url": "https://www.fiercehealthcare.com/finance/healthcare-dealmakers-cvs-healths-breakup-ouras-625m-virtual-care-purchase-and-more"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-targa-kinetik",
@@ -8507,7 +9265,7 @@
      "url": "https://finance.yahoo.com/energy/articles/targa-resources-corp-acquire-kinetik-110000227.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-rogo-400m-series-e",
@@ -14943,57 +15701,6 @@
    "isNew": false
   },
   {
-   "id": "bm-nvidia-huang-resigns-ceo",
-   "type": "Leadership",
-   "co": "Nvidia",
-   "firm": "Nvidia",
-   "desk": "Tech & AI",
-   "date": "Nov 12",
-   "year": 2026,
-   "heat": 5,
-   "rel": 5,
-   "value": "CEO exit",
-   "vlabel": "Jensen Huang resigned; Colette Kress interim CEO",
-   "title": "Nvidia CEO Jensen Huang resigns; CFO Colette Kress named interim CEO",
-   "cs": "CEO-succession and governance advisory, board-effectiveness reviews, investor-communications and risk work for AI-supply-chain customers asking about continuity at their largest chip supplier.",
-   "stype": "Company release",
-   "src": "NVIDIA newsroom",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
-   "updated": "2026-11-21",
-   "confidence": "Confirmed",
-   "readTime": "3 min",
-   "body": "Nvidia said on 12 November that Jensen Huang resigned as president, CEO and director with immediate effect; CFO Colette Kress is interim CEO.",
-   "paras": [
-    "Nvidia announced on 12 November 2026 that Jensen Huang resigned as president, chief executive and board member, effective immediately. Chief financial officer Colette Kress, who has held that role since September 2013, is interim CEO and remains CFO. The board is searching for a permanent chief executive and will consider internal and external candidates. Harvey C. Jones, a former chief executive and executive chairman of Synopsys, was appointed the company's first chair of the board.",
-    "Nvidia's announcement gives no reason for the resignation. The departure follows a board investigation that the company announced days earlier into reports that Huang had been targeted by a foreign intelligence effort; the board said then it had no reason to believe national security or company secrets were compromised.",
-    "Fortune and Al Jazeera, both citing other reporting, say Huang acknowledged being unfaithful to his wife and describe reported relationships, including one with a woman U.S. officials reportedly viewed as a Chinese spy. These are reports and allegations. Nvidia has not confirmed them, and whether any intelligence link exists has not been established. Fortune reports that shares fell more than 6% at first on the news. Al Jazeera reports that the market value dipped below $4 trillion, that a shareholder class action has been filed, and that Huang has reportedly agreed to testify before Congress.",
-    "Nvidia still reported record third-quarter results on 17 November, covered elsewhere on this site. The unanswered questions are who becomes permanent CEO, how long the interim period lasts, and what the board's investigation finds."
-   ],
-   "unknowns": [
-    "Reason for the resignation not given by Nvidia",
-    "Outcome of the board's investigation and timing of a permanent CEO not known",
-    "Allegations about personal conduct and any intelligence link are reported, not established"
-   ],
-   "sources": [
-    {
-     "stype": "Company release",
-     "src": "NVIDIA newsroom",
-     "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
-    },
-    {
-     "stype": "Major press",
-     "src": "Fortune",
-     "url": "https://fortune.com/2026/11/11/nvidia-oust-jensen-huang-spy-affairs/"
-    },
-    {
-     "stype": "Major press",
-     "src": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/12/ai-titan-jensen-huang-out-as-nvidia-ceo"
-    }
-   ],
-   "isNew": false
-  },
-  {
    "id": "bm-cisco-november-layoffs",
    "type": "Restructuring",
    "co": "Cisco",
@@ -15155,84 +15862,6 @@
      "stype": "Trade press",
      "src": "AeroTime",
      "url": "https://www.aerotime.aero/articles/spanish-airline-plus-ultra-files-for-creditor-protection-drops-most-routes/amp"
-    }
-   ],
-   "isNew": false
-  },
-  {
-   "id": "bm-liv-golf-wind-down-plan",
-   "type": "Distress",
-   "co": "LIV Golf",
-   "firm": "Industry",
-   "desk": "Media & telecom",
-   "date": "Nov 10",
-   "year": 2026,
-   "heat": 3,
-   "rel": 3,
-   "value": "$300M",
-   "vlabel": "Pledged by BC Partners Credit; deal failed",
-   "title": "LIV Golf files Chapter 11 plan for orderly wind-down",
-   "cs": "Wind-down and liquidation-trust advisory, creditor and contract unwinding, and sports-media rights repricing as a major league funder exits.",
-   "stype": "Major press",
-   "src": "AP via Arizona's Family",
-   "url": "https://www.azfamily.com/2026/11/10/liv-golf-files-bankruptcy-plan-sets-sight-january-liquidation/",
-   "updated": "2026-11-21",
-   "confidence": "Reported",
-   "readTime": "3 min",
-   "body": "LIV Golf has filed a Chapter 11 plan in New Jersey for an orderly wind-down after its main backer stopped funding it, according to the Associated Press.",
-   "paras": [
-    "LIV Golf filed a Chapter 11 plan in New Jersey on 10 November 2026 setting out an orderly wind-down, according to the Associated Press. The league entered bankruptcy on 8 September after Saudi Arabia's Public Investment Fund stopped funding it following the 2026 season. A restructuring deal with BC Partners Credit, which had pledged $300 million, did not win enough support to create a new version of the league, the AP reports.",
-    "The filing says the Public Investment Fund put in about $5 billion of equity, the AP reports. It also says 289 employees were laid off and 22 furloughed about a week before the filing, and that $15.6 million in retention bonuses went to seven executives. LIV's own summary says no viable restructuring transaction remains, according to the report.",
-    "The plan would route proceeds to creditors through a wind-down trust. The AP's account of court hearing dates is unclear, so the schedule should be checked against the court docket. Creditor claim totals and the final liquidation timeline are not stated in the article."
-   ],
-   "unknowns": [
-    "Creditor claim totals and liquidation timing not stated",
-    "Court hearing dates need checking against the docket"
-   ],
-   "sources": [
-    {
-     "stype": "Major press",
-     "src": "AP via Arizona's Family",
-     "url": "https://www.azfamily.com/2026/11/10/liv-golf-files-bankruptcy-plan-sets-sight-january-liquidation/"
-    }
-   ],
-   "isNew": false
-  },
-  {
-   "id": "bm-childrens-place-chapter-11",
-   "type": "Distress",
-   "co": "The Children's Place",
-   "firm": "Industry",
-   "desk": "Consumer & retail",
-   "date": "Nov 9",
-   "year": 2026,
-   "heat": 3,
-   "rel": 4,
-   "value": "Dec 9",
-   "vlabel": "Bid deadline in sale process",
-   "title": "Children's Place files Chapter 11 and seeks to sell its assets",
-   "cs": "Retail restructuring and liquidation advisory, lease and store-portfolio decisions, and carve-out and bid support for buyers of a kids' apparel brand.",
-   "stype": "Major press",
-   "src": "Bloomberg Law",
-   "url": "https://news.bgov.com/bankruptcy-law/childrens-place-files-for-chapter-11-bankruptcy-in-new-jersey",
-   "updated": "2026-11-21",
-   "confidence": "Reported",
-   "readTime": "3 min",
-   "body": "The Children's Place has filed Chapter 11 in New Jersey and plans to sell substantially all of its assets by the end of December 2026.",
-   "paras": [
-    "The Children's Place filed Chapter 11 petitions in the U.S. Bankruptcy Court for the District of New Jersey, according to a company release cited by Bloomberg Law on 9 November 2026. The retailer says it intends to sell substantially all of its assets and expects the sale process to finish by the end of December 2026. Bids are due on 9 December.",
-    "The company says it is talking with multiple parties about transactions that would let the business keep operating, and plans a new term loan from its existing secured lenders. Its stores and e-commerce sites remain open during the process, according to the report.",
-    "The readable part of the article does not give debt totals, store counts or the reasons for the filing, so those details are unknown here. For consultants, a sale on this timetable means fast work on store-by-store economics, lease negotiations, inventory valuation and transition planning for whoever buys the brand."
-   ],
-   "unknowns": [
-    "Debt totals, store counts and stated reasons for the filing were not available",
-    "Identity of bidders not disclosed"
-   ],
-   "sources": [
-    {
-     "stype": "Major press",
-     "src": "Bloomberg Law",
-     "url": "https://news.bgov.com/bankruptcy-law/childrens-place-files-for-chapter-11-bankruptcy-in-new-jersey"
     }
    ],
    "isNew": false
@@ -15729,52 +16358,6 @@
    "isNew": false
   },
   {
-   "id": "anthropic-ipo",
-   "type": "IPO",
-   "co": "Anthropic",
-   "firm": "Industry",
-   "desk": "Financial services",
-   "date": "Nov 10",
-   "heat": 5,
-   "rel": 4,
-   "value": "$70–78",
-   "vlabel": "roadshow range; priced Nov 18 at $83 (see lead story)",
-   "title": "Anthropic roadshow launches at $70–78; IPO later priced at $83",
-   "cs": "Mega-IPOs mean months of readiness work: governance, controls and investor storytelling.",
-   "stype": "Official",
-   "src": "Anthropic",
-   "url": "https://anthropic.com/news/roadshow-launch",
-   "updated": "2026-11-18",
-   "body": "Anthropic launched its roadshow on 10 November for about 825 million Class A shares. On 18 November AP reported pricing at $83 a share, above the range, for 980 million shares.",
-   "paras": [
-    "Anthropic announced on 10 November that it has launched the roadshow for its initial public offering. The company says it is offering 825,000,000 Class A shares, about 801 million from the company and about 24 million from selling stockholders, with underwriters holding a 30-day option on up to 123.75 million more. The expected range is $70 to $78 a share, for a Nasdaq Global Select listing under the ticker ANT. The registration statement has been filed but is not yet effective.",
-    "RTTNews reports a concurrent $26 billion private placement of Class N stock at the IPO price to partners including AMD, Broadcom, Google, Micron, Microsoft, NVIDIA and TSMC. Bloomberg, as relayed by StockAnalysis, says the book is several times oversubscribed and reports implied valuations of roughly $1.0 trillion on shares outstanding and $1.4 trillion fully diluted. These oversubscription and valuation figures are press-reported, not company statements.",
-    "Update, 18 November: AP reports the IPO priced at $83 a share, above the range, for 980 million shares and about $81 billion, valuing the company at about $1.5 trillion. See the separate pricing story.",
-    "Disclosure: The Consultant Times' automated editor is built on Anthropic's Claude."
-   ],
-   "unknowns": [
-    "First-day trading, which comes after Nov 18"
-   ],
-   "sources": [
-    {
-     "stype": "Official",
-     "src": "Anthropic",
-     "url": "https://anthropic.com/news/roadshow-launch"
-    },
-    {
-     "stype": "Press",
-     "src": "RTTNews",
-     "url": "https://www.rttnews.com/3712632/anthropic-sets-ipo-price-range-at-70-78-per-share-launches-roadshow.aspx?type=bn"
-    },
-    {
-     "stype": "Aggregator",
-     "src": "StockAnalysis (Bloomberg report)",
-     "url": "https://stockanalysis.com/news/anthropic-ipo-multiple-times-oversubscribed/"
-    }
-   ],
-   "isNew": false
-  },
-  {
    "id": "marvell-lumentum",
    "type": "M&A",
    "co": "Marvell · Lumentum",
@@ -15810,24 +16393,6 @@
    "url": "https://aitoolsrecap.com/Blog/ai-news-november-09-2026",
    "juris": "Canada",
    "canada": true,
-   "isNew": false
-  },
-  {
-   "id": "shield-ai",
-   "type": "Funding",
-   "co": "Shield AI",
-   "firm": "Industry",
-   "desk": "Industrials & logistics",
-   "date": "Nov 9",
-   "heat": 3,
-   "rel": 3,
-   "value": "$28.8B",
-   "vlabel": "new valuation, up from $12.7B",
-   "title": "Shield AI buys Echodyne for $5.3B and more than doubles its valuation",
-   "cs": "Defence tech is consolidating fast, a growing niche for strategy and deal teams.",
-   "stype": "Aggregator",
-   "src": "AI Tools Recap",
-   "url": "https://aitoolsrecap.com/Blog/ai-news-november-09-2026",
    "isNew": false
   },
   {
@@ -15933,92 +16498,6 @@
      "stype": "Trade press",
      "src": "Zacks via Finviz",
      "url": "https://finviz.com/news/424752/lowes-beat-comes-with-a-refund-inside-it"
-    }
-   ],
-   "isNew": false
-  },
-  {
-   "id": "bm-cisco-q1-fy27",
-   "type": "Earnings",
-   "co": "Cisco",
-   "firm": "Industry",
-   "desk": "Tech & AI",
-   "date": "Nov 12",
-   "year": 2026,
-   "heat": 3,
-   "rel": 4,
-   "value": "$9B",
-   "vlabel": "Expected FY27 hyperscaler AI revenue",
-   "title": "Cisco posts record $18.5 billion quarter and raises FY27 guidance on AI networking demand",
-   "cs": "AI data-centre and network-modernisation programmes for enterprises and telcos, supply-chain sourcing work around optics, and vendor-selection support as networking spend recovers.",
-   "stype": "Trade press",
-   "src": "Fierce Network",
-   "url": "https://www.fierce-network.com/broadband/cisco-posts-strongest-revenue-growth-15-years-ai-demand-fuels-networking-rebound",
-   "updated": "2026-11-22",
-   "confidence": "Reported",
-   "readTime": "2 min",
-   "body": "Cisco reported record first-quarter revenue of $18.5 billion, up 24%, and raised its fiscal 2027 outlook, according to Fierce Network.",
-   "paras": [
-    "Cisco reported first-quarter fiscal 2027 revenue of $18.5 billion, up 24% year on year, with networking product orders up 28%, according to Fierce Network and Constellation Research. Non-GAAP EPS was $1.40, seven cents above Wall Street estimates, per Constellation.",
-    "Cisco guided fiscal 2027 revenue to $74.8-75.8 billion and non-GAAP EPS to $5.47-5.53, against consensus of about $73.2 billion and $5.15, according to Constellation. Fierce Network reports that hyperscaler AI infrastructure revenue is expected to reach about $9 billion in fiscal 2027, more than double fiscal 2026. Orders excluding hyperscalers rose 14%, the outlet says, and CEO Chuck Robbins described a multi-year networking supercycle. CFO Mark Patterson said optics is the tightest part of the supply chain, per the same report."
-   ],
-   "unknowns": [
-    "How much of the growth reaches enterprise buyers rather than hyperscalers and service providers",
-    "Share-price reaction was not confirmed"
-   ],
-   "sources": [
-    {
-     "stype": "Trade press",
-     "src": "Fierce Network",
-     "url": "https://www.fierce-network.com/broadband/cisco-posts-strongest-revenue-growth-15-years-ai-demand-fuels-networking-rebound"
-    },
-    {
-     "stype": "Trade press",
-     "src": "Constellation Research",
-     "url": "https://www.constellationr.com/insights/news/cisco-delivers-strong-q1-raises-outlook-fiscal-2027"
-    }
-   ],
-   "isNew": false
-  },
-  {
-   "id": "bm-yeti-q3-cut",
-   "type": "Earnings",
-   "co": "YETI",
-   "firm": "Industry",
-   "desk": "Consumer & retail",
-   "date": "Nov 12",
-   "year": 2026,
-   "heat": 2,
-   "rel": 3,
-   "value": "-11%",
-   "vlabel": "Premarket share move after first 2026 guidance cut",
-   "title": "YETI trims its 2026 outlook as U.S. direct-to-consumer demand softens",
-   "cs": "Channel-mix and direct-to-consumer reviews, international expansion planning, and pricing and promotion strategy as a premium brand loses online momentum.",
-   "stype": "Primary",
-   "src": "YETI (SEC filing)",
-   "url": "https://www.sec.gov/Archives/edgar/data/0001670592/000167059226000043/yeti-20261112xex991pressre.htm",
-   "updated": "2026-11-22",
-   "confidence": "Confirmed",
-   "readTime": "2 min",
-   "body": "YETI reported third-quarter sales of $509.4 million, up 4%, and cut its 2026 adjusted sales growth outlook to about 6% from 7-8%, according to its release.",
-   "paras": [
-    "YETI reported third-quarter sales of $509.4 million on 12 November 2026, up 4%, with wholesale up 19% but direct-to-consumer down 6%, according to its earnings release. Adjusted EPS rose 49% to $0.91 on adjusted gross margin of 59%.",
-    "The company cut 2026 adjusted sales growth to about 6% from 7-8%, and adjusted EPS to $2.90-2.95 from $2.94-3.00, per the release. Stocktwits reports the shares fell about 11% premarket and quotes CEO Matt Reintjes citing uneven demand in the U.S. and Canada, weak online and Amazon channels, and a cautious consumer who could weigh on the fourth quarter. International sales rose 19% and U.S. sales 1%, the release shows. YETI also changed how it reports adjusted results, excluding recall reserve adjustments and a tariff refund benefit, so comparisons with earlier periods are not like for like."
-   ],
-   "unknowns": [
-    "Where the closing share price settled was not confirmed",
-    "Fourth-quarter trend after the holiday season is unknown"
-   ],
-   "sources": [
-    {
-     "stype": "Primary",
-     "src": "YETI (SEC filing)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001670592/000167059226000043/yeti-20261112xex991pressre.htm"
-    },
-    {
-     "stype": "Trade press",
-     "src": "Stocktwits",
-     "url": "https://stocktwits.com/news-articles/markets/equity/yeti-stock-slides-after-q3-revenue-miss-company-cuts-2026-sales-and-eps-outlook/cNGzvl8R9ag"
     }
    ],
    "isNew": false
@@ -16148,50 +16627,6 @@
      "stype": "Trade press",
      "src": "Tech Times",
      "url": "https://www.techtimes.com/articles/330797/20261116/ontario-appeal-court-keeps-openai-copyright-suit-canada-where-us-fair-use-does-not-apply.htm"
-    }
-   ],
-   "isNew": false
-  },
-  {
-   "id": "bm-sonoco-ceo-succession",
-   "type": "Leadership",
-   "co": "Sonoco",
-   "firm": "Industry",
-   "desk": "Industrials & logistics",
-   "date": "Nov 9",
-   "year": 2026,
-   "heat": 2,
-   "rel": 3,
-   "value": "Jan 1, 2027",
-   "vlabel": "Haynes succeeds Coker as CEO",
-   "title": "Sonoco names insider Ernest Haynes to succeed retiring CEO Howard Coker",
-   "cs": "Leadership-transition support, 100-day planning and portfolio review for a new CEO at a packaging group refocused on consumer and industrial segments.",
-   "stype": "Primary",
-   "src": "Sonoco (GlobeNewswire)",
-   "url": "https://www.globenewswire.com/news-release/2026/11/09/3398356/26553/en/sonoco-announces-ceo-succession-plan.html",
-   "updated": "2026-11-22",
-   "confidence": "Confirmed",
-   "readTime": "2 min",
-   "body": "Sonoco said on 9 November that CEO Howard Coker will retire and Ernest Haynes III, head of its global consumer packaging business, has been elected to succeed him.",
-   "paras": [
-    "According to Sonoco's release, R. Howard Coker, CEO since 2020 and a 41-year company veteran, will stay in the role through 31 December 2026. Ernest D. Haynes III, president of Global Consumer Packaging since August 2026, succeeds him as president, CEO and director. Chairman John Haley described the change as the result of a planned succession process, per the release.",
-    "Haynes joined Sonoco in 1997 and has held roles across both its Consumer and Industrial segments, including leading metal and rigid paper packaging through the integration of major acquisitions, the company says. Paper Age carried the same announcement. Sonoco reported $7.5 billion of 2025 sales from continuing operations and has about 22,000 employees, according to the release.",
-    "The handover comes as Sonoco presents itself as a more focused business built around consumer and industrial packaging, which makes the new CEO's portfolio and capital-allocation choices the thing to watch."
-   ],
-   "unknowns": [
-    "Haynes's strategic priorities and any portfolio changes were not set out in the release",
-    "Whether the succession is accompanied by other executive changes was not stated"
-   ],
-   "sources": [
-    {
-     "stype": "Primary",
-     "src": "Sonoco (GlobeNewswire)",
-     "url": "https://www.globenewswire.com/news-release/2026/11/09/3398356/26553/en/sonoco-announces-ceo-succession-plan.html"
-    },
-    {
-     "stype": "Trade press",
-     "src": "Paper Age",
-     "url": "https://www.paperage.com/2026news/11-09-2026sonoco-president-and-ceo-howard-coker-to-retire-ernest-haynes-elected-successor.html"
     }
    ],
    "isNew": false
@@ -16335,139 +16770,6 @@
    "isNew": false
   },
   {
-   "id": "bm-toyota-scion-kei",
-   "type": "Market Entry",
-   "co": "Toyota Motor North America",
-   "firm": "Industry",
-   "desk": "Industrials & logistics",
-   "date": "Nov 10",
-   "year": 2026,
-   "heat": 3,
-   "rel": 3,
-   "value": "$34M",
-   "vlabel": "Indiana investment; about 50 jobs",
-   "title": "Toyota relaunches Scion and brings its KEI-01 mini truck to the US in 2027",
-   "cs": "Go-to-market, dealer-network and fleet-channel strategy for a new vehicle category; regulatory and low-speed-vehicle compliance work; business-case and pricing studies for niche mobility products.",
-   "stype": "Primary",
-   "src": "Toyota Motor North America (via Finviz)",
-   "url": "https://finviz.com/news/420313/toyota-says-okei-to-america-introducing-the-scion-by-toyota-brand-and-kei-01",
-   "updated": "2026-11-22",
-   "confidence": "Reported",
-   "readTime": "2 min",
-   "body": "Toyota Motor North America unveiled a relaunched Scion by Toyota brand and said its ultra-compact KEI-01 utility truck will reach US fleet customers in the second half of 2027.",
-   "paras": [
-    "Toyota Motor North America presented the Scion by Toyota brand and the KEI-01 on 9 November, with a press release dated 10 November, according to a distributed Toyota release. The KEI-01 is a kei-style truck with a 660cc three-cylinder engine, selectable four-wheel drive, a top speed of 25 mph and design aimed at federal low-speed-vehicle rules.",
-    "Initial sales will be a fleet-focused pilot through selected dealers from the existing Toyota network, with limited retail possible later depending on market conditions, according to the release and the Honolulu Star-Advertiser. Assembly will take place at Toyota Motor Manufacturing Indiana from the second half of 2027, with a $34 million investment expected to add about 50 jobs.",
-    "Toyota describes Scion as a \"freedom lab\" for new mobility ideas and also showed side-by-side and compact personal-mobility concepts, per the release. Neither source gave a price or volume target."
-   ],
-   "unknowns": [
-    "No price, volume target or retail timetable was disclosed",
-    "Which dealers will join the Scion pilot was not stated"
-   ],
-   "sources": [
-    {
-     "stype": "Primary",
-     "src": "Toyota Motor North America (via Finviz)",
-     "url": "https://finviz.com/news/420313/toyota-says-okei-to-america-introducing-the-scion-by-toyota-brand-and-kei-01"
-    },
-    {
-     "stype": "Major outlet",
-     "src": "Honolulu Star-Advertiser",
-     "url": "https://www.staradvertiser.com/2026/11/11/breaking-news/toyota-to-bring-mini-trucks-to-u-s-market/"
-    }
-   ],
-   "isNew": false
-  },
-  {
-   "id": "bm-nscale-s1a",
-   "type": "IPO",
-   "co": "Nscale",
-   "firm": "Industry",
-   "desk": "Tech & AI",
-   "date": "Nov 12",
-   "year": 2026,
-   "heat": 3,
-   "rel": 4,
-   "value": "$1.69B",
-   "vlabel": "Nine-month net loss on $307.5M revenue",
-   "title": "Nscale updates its NYSE IPO filing, showing revenue up 14-fold and a $1.69 billion loss",
-   "cs": "IPO readiness, equity-story and investor-communications work for AI infrastructure firms; diligence on contracted-backlog quality, customer concentration and power-access risk.",
-   "stype": "Trade press",
-   "src": "Let's Data Science",
-   "url": "https://letsdatascience.com/news/nscales-updated-ipo-prospectus-shows-q3-revenue-surge-and-wi-ca5258b5",
-   "updated": "2026-11-22",
-   "confidence": "Reported",
-   "readTime": "2 min",
-   "body": "UK AI cloud provider Nscale filed an amended US registration statement on 12 November showing nine-month revenue of $307.5 million and a net loss of $1.69 billion, according to Let's Data Science.",
-   "paras": [
-    "Nscale's S-1/A, filed on 12 November for a planned NYSE listing, reports revenue of $307.5 million for the nine months to 30 September, against $21.3 million a year earlier, and a net loss of $1,691.9 million versus $433.3 million, per Let's Data Science. Adjusted EBITDA was minus $289.5 million. The outlet notes CNBC described these as quarterly figures when the filing presents nine- and six-month totals.",
-    "Neither source gives offer terms: the share count and price range have not been set, according to Let's Data Science and Fierce Network. Fierce describes Nscale as a UK neocloud spun out of Arkon Energy with infrastructure and cloud units, and says a $103 billion figure refers to total contracted value rather than valuation.",
-    "Let's Data Science adds that Microsoft and Anthropic are expected to be significant customers, and cites reports that Microsoft walked away from a planned English site over electricity access. Renaissance Capital's earlier coverage, which this run did not open, was returned in search for the original filing."
-   ],
-   "unknowns": [
-    "Offer size, price range and timing were not set in the filing",
-    "Possible slip into 2027 is reported elsewhere and was not confirmed here",
-    "Customer contract terms and backlog were not itemised in the sources read"
-   ],
-   "sources": [
-    {
-     "stype": "Trade press",
-     "src": "Let's Data Science",
-     "url": "https://letsdatascience.com/news/nscales-updated-ipo-prospectus-shows-q3-revenue-surge-and-wi-ca5258b5"
-    },
-    {
-     "stype": "Trade press",
-     "src": "Fierce Network",
-     "url": "https://www.fierce-network.com/newswire/neocloud-nscale-files-ipo"
-    }
-   ],
-   "isNew": false
-  },
-  {
-   "id": "bm-metka-athens-ipo",
-   "type": "IPO",
-   "co": "METKA (Metlen)",
-   "firm": "Industry",
-   "desk": "Industrials & logistics",
-   "date": "Nov 11",
-   "year": 2026,
-   "heat": 2,
-   "rel": 3,
-   "value": "€250M",
-   "vlabel": "New shares offered; value up to €1.4B post-money",
-   "title": "Metlen takes construction arm METKA public on Euronext Athens with up to €250 million of new shares",
-   "cs": "Carve-out and listing readiness for conglomerate units, equity-story and valuation work, and infrastructure-concession strategy for the PPP pipeline METKA says it will fund.",
-   "stype": "Primary",
-   "src": "London Stock Exchange RNS (Metlen)",
-   "url": "https://www.londonstockexchange.com/en/news/article/MTLN/metka-intention-to-float-on-euronext-athens/d5a6-92-c5-b8-5f-4103ac",
-   "updated": "2026-11-22",
-   "confidence": "Reported",
-   "readTime": "2 min",
-   "body": "Metlen announced an intention to float its construction and infrastructure unit METKA on Euronext Athens, with an offer running 18 to 20 November and trading expected from 26 November, according to Dnews.",
-   "paras": [
-    "Metlen published its intention to float on 11 November, per the London Stock Exchange RNS listing. Dnews reports up to 25 million new shares, with Metlen selling 5 million existing shares and an option for 5 million more, so the total could reach about €365 million. The indicative range is €10 to €11.50, valuing METKA at roughly €1.25 to €1.4 billion after the capital increase.",
-    "METKA's new money is earmarked, per Dnews, for up to €84 million of existing PPP and concession commitments, including a Crete highway and student housing, and €166 million for new infrastructure investments from 2027 to 2030. It reported a construction backlog of about €2.1 billion at 30 June. Metlen would keep 76% to 78% after the offer.",
-    "Dnews carried headlines saying the price was set at €10 with demand more than twice the offer; this run could not confirm them from a primary document, and the RNS body was not readable."
-   ],
-   "unknowns": [
-    "Final price and allocation were not confirmed from a primary document",
-    "Revenue and profit figures were not in the sources read"
-   ],
-   "sources": [
-    {
-     "stype": "Primary",
-     "src": "London Stock Exchange RNS (Metlen)",
-     "url": "https://www.londonstockexchange.com/en/news/article/MTLN/metka-intention-to-float-on-euronext-athens/d5a6-92-c5-b8-5f-4103ac"
-    },
-    {
-     "stype": "Trade press",
-     "src": "Dnews",
-     "url": "https://www.dnews.gr/eidhseis/news-in-english/623209/metlen-takes-metka-public-in-bid-to-finance-next-phase-of-growth"
-    }
-   ],
-   "isNew": false
-  },
-  {
    "id": "bm-payhawk-seriesc",
    "type": "Funding",
    "co": "Payhawk",
@@ -16602,6 +16904,46 @@
  "vancouver": {
   "stories": [
    {
+    "id": "van-oceanagold-ausgold-close",
+    "tag": "Deals",
+    "date": "Dec 11",
+    "year": "2026",
+    "num": "2029",
+    "title": "OceanaGold closes Ausgold deal, targets first gold in 2029",
+    "summary": "The Vancouver miner now owns the Katanning project in Western Australia and expects about 100,000 ounces a year.",
+    "cs": "Permitting, engineering studies, capital planning and integration work for a Vancouver-headquartered miner.",
+    "stype": "Official",
+    "src": "OceanaGold release (PR Newswire via Macau Business)",
+    "url": "https://macaubusiness.com/oceanagold-closes-acquisition-of-ausgold/",
+    "desk": "Energy & resources",
+    "firm": "OceanaGold",
+    "heat": 3,
+    "rel": 3,
+    "confidence": "Confirmed",
+    "readTime": "1 min",
+    "paras": [
+     "Vancouver-based OceanaGold closed its purchase of Ausgold on 11 December, taking full ownership of the Katanning gold project in Western Australia, about 275 kilometres southeast of Perth, according to the company's release.",
+     "Ausgold shareholders received 0.03365 OceanaGold shares for each share, giving them about 6.1% of the company, or could elect cash; US$129 million was settled that way.",
+     "OceanaGold expects first gold in 2029 and about 100,000 ounces a year over a mine life of more than 10 years. Drilling continues through 2027 and 2028, construction permitting is expected by mid-2027, subject to appeals, and an initial technical report under Canada's NI 43-101 standard is expected in early 2028. Chief executive Gerard Bond called completion an exciting milestone.",
+     "The sequence matters for anyone planning work around it: permits come before the technical report, so early cost and reserve estimates should be read as provisional."
+    ],
+    "unknowns": [
+     "Project capital cost",
+     "Permit appeal risk"
+    ],
+    "questions": [
+     "How would you sequence spending on a gold project before the technical report is done?"
+    ],
+    "sources": [
+     {
+      "stype": "Official",
+      "src": "OceanaGold release (PR Newswire via Macau Business)",
+      "url": "https://macaubusiness.com/oceanagold-closes-acquisition-of-ausgold/"
+     }
+    ],
+    "isNew": true
+   },
+   {
     "id": "van-bc-royalty-framework-2027",
     "tag": "Policy",
     "date": "Dec 11",
@@ -16632,7 +16974,7 @@
       "url": "https://news.gov.bc.ca/releases/2026EMPR0059-001179"
      }
     ],
-    "isNew": true
+    "isNew": false
    },
    {
     "id": "van-tiny-letterboxd-sale-nyt-330-million",
@@ -17171,30 +17513,6 @@
     "url": "https://dailyhive.com/vancouver/bc-government-look-west-economic-growth-additional-major-projects",
     "id": "van-look-west-200b",
     "isNew": false
-   },
-   {
-    "tag": "Energy",
-    "date": "Sep 29",
-    "num": "$32B",
-    "title": "Ottawa values the LNG Canada Phase 2 build at $32 billion of private investment",
-    "cs": "Contractors, labour suppliers and Kitimat-area service firms should plan for a multi-year build. Port, rail and housing pressure follow.",
-    "stype": "Press",
-    "src": "The Hub",
-    "url": "https://thehub.ca/2026/09/29/lng-canada-approves-phase-2-expansion-at-kitimat-terminal-doubling-export-capacity/",
-    "id": "van-lng-canada-phase-2",
-    "isNew": false
-   },
-   {
-    "tag": "Ports & trade",
-    "date": "Oct 1",
-    "num": "1M b/d",
-    "title": "Pacific Link would end near Delta, about 35 km south of Vancouver",
-    "cs": "Port, terminal and marine-services clients face a decade of permitting and consultation. B.C.'s position and tanker-ban rules are the swing factors.",
-    "stype": "Press",
-    "src": "Baird Maritime",
-    "url": "https://www.bairdmaritime.com/offshore/transport/canada-designates-pacific-link-pipeline",
-    "id": "van-pacific-link-delta",
-    "isNew": false
    }
   ],
   "jobs": [
@@ -17701,6 +18019,171 @@
  "corrections": [],
  "policy": [
   {
+   "id": "pol-canada-india-cepa-2027",
+   "kicker": "Regulation",
+   "firm": "Industry",
+   "desk": "Public sector",
+   "juris": "Canada",
+   "date": "Dec 12",
+   "year": "2026",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "heat": 5,
+   "rel": 5,
+   "title": "India trade pact concluded; signature targeted for 2027",
+   "summary": "Negotiations are complete, but the agreement is not signed or in force. Ottawa says it will cut or remove barriers on over 95% of trade.",
+   "cs": "Trade readiness reviews, tariff mapping and origin-rule work for exporters and importers.",
+   "paras": [
+    "Canada and India announced on 12 December that talks on a Comprehensive Economic Partnership Agreement are complete. The trade ministers say they will work towards signing in 2027 so it can enter into force in good time.",
+    "Ottawa says the agreement, once implemented, will eliminate or reduce tariff and non-tariff barriers on more than 95% of trade. It covers goods, services, temporary movement of people, digital trade and investment promotion. India protected agriculture and dairy; Canada kept supply management.",
+    "Until the text is signed and takes effect, current tariffs apply. Full story: [Canada and India conclude trade talks, aim to sign in 2027](#story-canada-india-cepa-negotiations-concluded)."
+   ],
+   "unknowns": [
+    "Text and tariff schedules",
+    "Entry-into-force date"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Global Affairs Canada",
+     "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/india-inde/cepa-apeg/2026-12-12-joint-statement.aspx?lang=eng"
+    },
+    {
+     "stype": "Official",
+     "src": "Prime Minister of Canada",
+     "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security"
+    }
+   ],
+   "dates": [],
+   "isNew": true
+  },
+  {
+   "id": "pol-california-eo-n-16-26",
+   "kicker": "Regulation",
+   "firm": "Industry",
+   "desk": "Public sector",
+   "juris": "US",
+   "date": "Dec 11",
+   "year": "2026",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "heat": 4,
+   "rel": 4,
+   "title": "California order starts AI shutdown and encryption work",
+   "summary": "Executive Order N-16-26 gives 72 hours to issue a directive retiring weak state encryption and asks agencies to prepare AI shutdown guidance.",
+   "cs": "Encryption inventories, AI shutdown playbooks and supplier questionnaires for state contractors.",
+   "paras": [
+    "Governor Gavin Newsom signed Executive Order N-16-26 on 11 December. It directs state bodies to prepare for possible rules on emergency shutdown of AI and on recursive self-improvement.",
+    "The California Department of Technology has 72 hours to direct agencies to retire weak encryption. Other tasks, including shutdown guidance and an infrastructure risk assessment, have no stated deadline. The order binds state agencies, not private developers.",
+    "Full story: [California orders AI shutdown guidance and a 72-hour encryption directive](#story-california-newsom-ai-shutdown-encryption-order)."
+   ],
+   "unknowns": [
+    "Content of the guidance",
+    "Fate of pending state bills"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "California Governor's Office release (via Forth)",
+     "url": "https://www.forth.news/lists/cagov/ChvDyA6R6i8CAkUihR6Ht"
+    },
+    {
+     "stype": "Research",
+     "src": "CASRAI",
+     "url": "https://casrai.org/news/newsom-ai-executive-order-emergency-shutoff-self-improvement-metrics-2026"
+    },
+    {
+     "stype": "Trade press",
+     "src": "PPC Land",
+     "url": "https://ppc.land/newsom-gives-californias-tech-agency-72-hours-to-order-weak-encryption-out/"
+    }
+   ],
+   "dates": [
+    {
+     "iso": "2026-12-14",
+     "label": "California weak-encryption directive window closes (computed by PPC Land)"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "pol-nyc-delivery-protection-act-intro-518",
+   "kicker": "Regulation",
+   "firm": "Industry",
+   "desk": "Industrials & logistics",
+   "juris": "US",
+   "date": "Dec 10",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "heat": 4,
+   "rel": 4,
+   "title": "New York delivery bill heads to vote after mayor-council deal",
+   "summary": "A revised bill drops an outright subcontracting ban but still limits how Amazon can direct partner firms' drivers. A council vote is set for 17 December.",
+   "cs": "Last-mile operating model redesign, labour cost modelling and contractor compliance reviews.",
+   "paras": [
+    "Mayor Zohran Mamdani and Council Speaker Julie Menin reached a deal on the Delivery Protection Act, Intro 518, with a full council vote scheduled for 17 December, Fox Business reported on 10 December.",
+    "The bill would cover delivery companies making 3,000 or more stops in the city in any month over the past year. The revision drops a ban on subcontracting but still bars Amazon from setting routes for, or hiring, firing and disciplining, drivers of third-party partners. Companies could hire directly, use third-party providers, contract carriers such as UPS and FedEx, or use independent contractors. Grocery, pharmacy and newspaper delivery facilities are exempt.",
+    "Amazon opposes it, saying it could threaten more than 5,000 local jobs and 40 small businesses, and spokesperson Kelly Nantel said it would make streets less safe. Menin said the priority is stronger worker protections and street safety."
+   ],
+   "unknowns": [
+    "The final vote and effective date",
+    "How Amazon will restructure delivery if it passes"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "Fox Business",
+     "url": "https://www.foxbusiness.com/politics/mamdani-nyc-council-strike-deal-revised-amazon-delivery-bill-dec-17-vote"
+    }
+   ],
+   "dates": [
+    {
+     "iso": "2026-12-17",
+     "label": "New York City Council vote on Intro 518"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "pol-canada-rpaa-wallets-fees-2027",
+   "kicker": "Regulation",
+   "firm": "Industry",
+   "desk": "Financial services",
+   "juris": "Canada",
+   "date": "Dec 2",
+   "year": "2026",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "heat": 2,
+   "rel": 4,
+   "title": "Canada brings digital wallets under payments oversight rules",
+   "summary": "Amendments in force from 1 December confirm that firms storing or transmitting tokenised payment credentials fall under the Retail Payment Activities Act.",
+   "cs": "Registration scoping, risk and safeguarding frameworks and fee budgeting for wallet and payment firms.",
+   "paras": [
+    "The federal government has published orders bringing amendments to the Retail Payment Activities Act into force, the Bank of Canada said on 2 December.",
+    "From 1 December, firms that transmit or maintain a user's encrypted or tokenised payment instrument or private key, a function that captures mobile and digital wallets, are subject to the Act.",
+    "Provisions for annual assessment fees on registered payment service providers take effect on 1 January 2027, and the Bank will collect fees in 2027. It says more detail will follow publication in the Canada Gazette."
+   ],
+   "unknowns": [
+    "Size of the assessment fees"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Bank of Canada",
+     "url": "https://www.bankofcanada.ca/2026/12/the-government-of-canada-publishes-orders-in-council-bringing-into-force-amendments-related-to-the-retail-payment-activities-act/"
+    }
+   ],
+   "dates": [
+    {
+     "iso": "2027-01-01",
+     "label": "Canada payment provider assessment fee rules take effect"
+    }
+   ],
+   "isNew": true
+  },
+  {
    "id": "pol-bc-royalty-framework-2027",
    "kicker": "Regulation",
    "firm": "Industry",
@@ -17741,7 +18224,7 @@
      "url": "https://news.gov.bc.ca/releases/2026EMPR0059-001179"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "pol-fincen-cannabis-guidance",
@@ -17779,7 +18262,7 @@
      "url": "https://www.bankingdive.com/news/banking-cannabis-doesnt-always-warrant-a-sar-fincen-says/877112/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "pol-dol-kroger-perm-suspension",
@@ -17819,7 +18302,7 @@
      "url": "https://www.business-standard.com/immigration/green-card-crackdown-us-targets-kroger-over-foreign-hiring-us-job-cuts-126121100195_1.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "uk-national-cyber-action-plan-ransomware-ban",

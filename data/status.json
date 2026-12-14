@@ -1,37 +1,37 @@
 {
- "last_run": "2026-12-13T10:00:00-08:00",
+ "last_run": "2026-12-14T10:00:00-08:00",
  "result": "ok",
- "edition": "2026-12-13-1000",
+ "edition": "2026-12-14-1000",
  "held": 0,
  "counts": {
   "desks": {
-   "Public sector": 35,
-   "Health": 25,
-   "Tech & AI": 105,
-   "Energy & resources": 35,
-   "Industrials & logistics": 57,
-   "Consumer & retail": 51,
-   "Financial services": 56,
+   "Energy & resources": 45,
+   "Tech & AI": 118,
+   "Industrials & logistics": 61,
    "Consulting industry": 73,
-   "Media & telecom": 19
+   "Health": 35,
+   "Financial services": 60,
+   "Public sector": 43,
+   "Consumer & retail": 57,
+   "Media & telecom": 22
   },
-  "policy": 30,
-  "vancouver": 22,
+  "policy": 35,
+  "vancouver": 26,
   "bigMoves": {
-   "M&A": 49,
-   "Funding": 21,
-   "Earnings": 12,
-   "Restructuring": 16,
-   "Leadership": 19,
-   "Market Entry": 12,
-   "IPO": 16,
-   "Divestiture": 14,
-   "Distress": 12,
+   "Divestiture": 17,
+   "M&A": 54,
+   "Partnerships": 13,
+   "Market Entry": 13,
    "Legal & Governance": 18,
-   "Partnerships": 12,
+   "Funding": 22,
+   "IPO": 17,
+   "Earnings": 13,
+   "Leadership": 21,
+   "Restructuring": 18,
+   "Distress": 11,
    "Canada": 1
   },
-  "canada": 34
+  "canada": 41
  },
- "note": "Sun 13 Dec: direct feed fetches returned PROVENANCE_REQUIRED (unanswered permission prompt on the unattended run), so research used WebSearch and fetches of returned pages. 7 front-page stories, 10 Big Moves, 4 policy, 1 wire, 1 Vancouver item added; 22 items older than 30 days archived; independent fact check run and fixes applied. Weekend slot note (RULES 17c): the Newsom order card (11 Dec) is older than 24h but within 72h. Big Moves tabs with no new item: IPO, Partnerships, Legal & Governance, Divestiture, Distress, Market Entry (all still hold 5+); most other tabs added fewer than 5. No new desk item for Consulting industry. Careers: CPABC posting could not be re-opened (fetch blocked); closing date 22 Jan 2027 has not passed. Gmail: no new suggestions. No items held."
+ "note": "Mon 14 Dec: feeds mostly skipped (PROVENANCE_REQUIRED on unattended runs); research used WebSearch and returned pages. Added 10 stories, 18 Big Moves, 2 radar, 5 policy, 11 desk items, 5 wire, 4 Vancouver, 5 jobs; 3 new How It Works (banking, Tim Hortons, profitability framework); 9 items archived; independent fact check applied. Some front items are from 11 Dec (OpenAI revenue, Claude Duet) and sit below the fresh block. Big Moves tabs with fewer than 5 new items: all except M&A; Distress had none (all tabs hold 5+). One desk item each for Tech & AI, Industrials & logistics. Careers: CPABC posting not re-verified (fetch blocked); Sauder challenge closes 15 Dec. Gmail: no new suggestions. No items held."
 }

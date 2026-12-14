@@ -1,6 +1,448 @@
 {
  "items": [
   {
+   "id": "ci-pwc-critical-thinking-cert",
+   "kicker": "Industry desk",
+   "firm": "PwC",
+   "desk": "Consulting industry",
+   "date": "Nov 9",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "lens": "Talent & operations",
+   "title": "PwC US will certify its 85,000 people in critical thinking for the AI era",
+   "summary": "PwC US is rolling out a critical-thinking certification, with simulations such as challenging an AI-generated controls assessment. Bloomberg Law reports an investment above 00M.",
+   "cs": "Firms are treating judgment as a trainable, certifiable skill. Clients and graduates should expect more questions on how advisers verify AI output.",
+   "paras": [
+    "Bloomberg Law reports that PwC US will launch a certification in critical thinking for its more than 85,000 partners and staff, intended to keep human judgment central as AI tools take on more client work.",
+    "The programme uses personalised simulations, for example reviewing an AI-generated internal-controls assessment and challenging its conclusions, and opens with a diagnostic of each person's thinking style. Rollout starts in December across US and Mexico offices and offshore centres such as India and is due to finish by June 2027. PwC says it plans to offer the framework to universities from early 2027.",
+    "The firm estimates total investment above 00 million, according to the report. For context, CPA Practice Advisor reports PwC's global revenue for the year to 30 June 2026 reached a record 0.2 billion, with about  billion invested mainly in AI and technology."
+   ],
+   "facts": [
+    {
+     "k": "Staff covered",
+     "v": "85,000+ (US firm)"
+    },
+    {
+     "k": "Estimated investment",
+     "v": "Above 00M (PwC estimate, reported)"
+    },
+    {
+     "k": "Rollout",
+     "v": "Dec 2026 to Jun 2027"
+    },
+    {
+     "k": "PwC global revenue FY26",
+     "v": "0.2B (as of 30 Jun 2026)"
+    }
+   ],
+   "questions": [
+    "How would you test whether a team is checking AI output properly rather than trusting it?",
+    "What would you measure to show a training programme like this pays back?"
+   ],
+   "unknowns": [
+    "Whether certification will affect promotion or staffing decisions",
+    "Whether other PwC territories will follow"
+   ],
+   "dates": [],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/esg/pwc-us-to-roll-out-certification-on-critical-thinking-in-ai-era"
+    },
+    {
+     "stype": "Press",
+     "src": "CPA Practice Advisor",
+     "url": "https://www.cpapracticeadvisor.com/2026/10/19/pwc-global-revenue-exceeds-60-billion-in-fy-2026/191937/"
+    }
+   ],
+   "isNew": false,
+   "kind": "desk",
+   "archivedOn": "2026-12-14"
+  },
+  {
+   "id": "fs-pnc-usdc",
+   "kicker": "Industry desk",
+   "firm": "PNC",
+   "desk": "Financial services",
+   "date": "Nov 9",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "lens": "Technology & disruption",
+   "title": "PNC lets corporate clients get paid in USDC, with Coinbase handling the stablecoin leg",
+   "summary": "PNC says eligible corporate and institutional clients can now receive USDC on Ethereum, converted one-to-one into dollars in their PNC accounts. It is a receive-only service, but it puts a large US bank on stablecoin rails.",
+   "cs": "Treasury, payments and cash-management teams at banks now have a live peer to benchmark against. Expect client work on stablecoin operating models: custody, reconciliation, fraud and liquidity, rather than whether to engage at all.",
+   "paras": [
+    "PNC announced on 9 November that clients in its Corporate and Institutional Banking unit can receive payments in USDC, a dollar-backed stablecoin, on the Ethereum network. Coinbase's payment products run the stablecoin side, while PNC provides the deposit account and treasury services.",
+    "The structure matters more than the headline. Funds arrive as USDC but are converted automatically at one-to-one into US dollars, so the client sees a bank balance rather than a crypto position. That keeps accounting, tax and risk treatment close to what the client already does.",
+    "For consultants, the pattern is a bank renting specialist infrastructure instead of building it. The open questions are economics (who earns the fee on conversion), controls (sanctions and fraud screening on-chain) and scope: this is incoming payments only."
+   ],
+   "facts": [
+    {
+     "k": "Asset",
+     "v": "USDC (dollar-backed stablecoin)"
+    },
+    {
+     "k": "Network",
+     "v": "Ethereum"
+    },
+    {
+     "k": "Conversion",
+     "v": "1:1 into US dollars"
+    },
+    {
+     "k": "Who can use it",
+     "v": "Eligible Corporate & Institutional Banking clients"
+    },
+    {
+     "k": "Direction",
+     "v": "Incoming payments only"
+    },
+    {
+     "k": "Partner",
+     "v": "Coinbase payment products"
+    }
+   ],
+   "questions": [
+    "Is this a revenue line or a defensive move for the bank's payments franchise?",
+    "What controls sit between an on-chain deposit and a bank balance?",
+    "Which of our clients' counterparties already pay in stablecoins?"
+   ],
+   "unknowns": [
+    "Pricing and fees were not part of the announcement.",
+    "Whether outgoing payments are planned."
+   ],
+   "sources": [
+    {
+     "stype": "Primary",
+     "src": "PNC Bank, 9 Nov release",
+     "url": "https://pnc.mediaroom.com/2026-11-09-PNC-Bank-Launches-Incoming-Stablecoin-Payments-for-Corporate-and-Institutional-Banking-Clients"
+    },
+    {
+     "stype": "Press",
+     "src": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-11-09-coinbase-pnc-bank-expand-partnership-with-usdc-payments-corporate-clients-436466"
+    }
+   ],
+   "isNew": false,
+   "kind": "desk",
+   "archivedOn": "2026-12-14"
+  },
+  {
+   "id": "en-opec-hold",
+   "kicker": "Industry desk",
+   "firm": "Industry",
+   "desk": "Energy & resources",
+   "date": "Nov 9",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "lens": "Structure & competition",
+   "title": "OPEC+ holds December output steady; the war, not the quota table, sets real supply",
+   "summary": "Seven core OPEC+ producers kept December production targets unchanged and set their next meeting for 29 November. A capacity review that feeds 2027 quotas has slipped to mid-November.",
+   "cs": "Quota decisions are secondary while actual output is constrained. Clients in oil, refining and petrochemicals need planning that does not assume a return to pre-war supply.",
+   "paras": [
+    "The group said it would keep monthly meetings, with the next on 29 November. A report on the October meeting noted the core members were still pumping about 5 million barrels a day below pre-war levels because of the Iran war, so targets above actual output are largely theoretical.",
+    "The capacity review matters because it will shape how quotas are divided in 2027. Delays keep the market guessing about who gets to produce more when supply normalises.",
+    "US data released on 4 November put commercial crude stocks, excluding the strategic reserve, at 409.8 million barrels for the week ending 30 October."
+   ],
+   "facts": [
+    {
+     "k": "Decision",
+     "v": "December targets unchanged"
+    },
+    {
+     "k": "Next meeting",
+     "v": "29 Nov 2026"
+    },
+    {
+     "k": "Core-member output vs pre-war (Oct report)",
+     "v": "About 5M bpd below"
+    },
+    {
+     "k": "US commercial crude stocks, wk to Oct 30",
+     "v": "409.8M barrels (EIA)"
+    }
+   ],
+   "questions": [
+    "When does actual supply recover, and who benefits first?",
+    "How will 2027 quotas be allocated after the capacity review?"
+   ],
+   "unknowns": [
+    "Outcome and timing of the capacity review."
+   ],
+   "sources": [
+    {
+     "stype": "Aggregator",
+     "src": "Oil Market Daily via PR Newswire",
+     "url": "https://finviz.com/news/419317/seven-opec-producers-keep-december-output-unchanged-while-crude-opens-lower"
+    },
+    {
+     "stype": "Press",
+     "src": "InvestingLive (citing Reuters)",
+     "url": "https://investinglive.com/commodities/weekend-opec-holds-november-output-steady-with-core-members-5-million-bpd-below-prewar-levels/"
+    }
+   ],
+   "dates": [
+    {
+     "iso": "2026-11-29",
+     "label": "OPEC+ core members' next monthly meeting"
+    }
+   ],
+   "isNew": false,
+   "kind": "desk",
+   "archivedOn": "2026-12-14"
+  },
+  {
+   "id": "en-wcs-discount",
+   "desk": "Energy & resources",
+   "date": "Nov 9",
+   "lens": "Profit pools & margins",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "title": "Heavy-oil discount blows out to $31, then narrows as freight eases",
+   "summary": "Western Canadian Select traded as wide as $31 under WTI in early November before settling near $25. Freight and constrained export capacity drove the swing.",
+   "cs": "A wide discount hits producer cash flow and royalties. It also raises the value of any spare west-coast export capacity.",
+   "paras": [
+    "Reuters, via the BOE Report, says the WCS discount at Hardisty reached as wide as $31 a barrel below WTI in the first week of November and narrowed to $25 on 9 November. At Houston, WCS hit an all-time wide discount of $23 in late October as high global freight rates cut demand for re-exports.",
+    "Analyst Rory Johnston attributes the retreat mainly to freight rates easing from October highs. Cenovus said on 4 November that exporting off the B.C. coast is currently more attractive than sending barrels to the US Gulf Coast, and expects the wide spread to be temporary. East Daley Analytics notes planned Trans Mountain and Enbridge expansions are not expected before 2027."
+   ],
+   "facts": [
+    {
+     "k": "WCS discount, early Nov (Hardisty)",
+     "v": "Up to $31 under WTI"
+    },
+    {
+     "k": "WCS discount, 9 Nov",
+     "v": "$25 under WTI"
+    },
+    {
+     "k": "WCS at Houston, late Oct",
+     "v": "Record $23 discount"
+    }
+   ],
+   "questions": [
+    "How long do high tanker rates keep the spread wide?",
+    "Does Cenovus's view hold if rates stay elevated?"
+   ],
+   "unknowns": [
+    "Quotes are from a broker and a newsletter author, relayed by Reuters."
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "BOE Report (Reuters): Discount on WCS narrows, 9 Nov",
+     "url": "https://boereport.com/2026/11/09/discount-on-western-canada-select-narrows-54/"
+    },
+    {
+     "stype": "Press",
+     "src": "BOE Report (Reuters): Discount on WCS narrows, 4 Nov",
+     "url": "https://boereport.com/2026/11/04/discount-on-western-canada-select-narrows-51/"
+    }
+   ],
+   "kicker": "Industry desk",
+   "year": "2026",
+   "firm": "Industry",
+   "isNew": false,
+   "kind": "desk",
+   "archivedOn": "2026-12-14"
+  },
+  {
+   "desk": "Media & telecom",
+   "firm": "Industry",
+   "date": "Nov 9",
+   "title": "Anthropic, Google, Microsoft and OpenAI back a publisher opt-out for AI training",
+   "cs": "Publishers and content-rich companies need a licensing-vs-blocking strategy for their archives.",
+   "stype": "Newsletter",
+   "src": "Women in AI",
+   "url": "https://womeninaibythemarketeergroup.substack.com/p/she-read-it-so-you-dont-have-to-ai-76a",
+   "id": "radar-anthropic-google-microsoft-and-openai-back-a-publi",
+   "kind": "radar",
+   "archivedOn": "2026-12-14"
+  },
+  {
+   "date": "Nov 13",
+   "tag": "Firms",
+   "text": "UK accountant Menzies switches on Dayshape's AI resourcing platform as it reorganises by service line.",
+   "src": "Consultancy.org",
+   "url": "https://www.consultancy.org/",
+   "id": "wire-uk-accountant-menzies-switches-on-dayshape-s-ai-re",
+   "isNew": false,
+   "kind": "wire",
+   "archivedOn": "2026-12-14"
+  },
+  {
+   "id": "bm-openai-ontario-appeal",
+   "type": "Legal & Governance",
+   "co": "OpenAI",
+   "firm": "Industry",
+   "desk": "Media & telecom",
+   "date": "Nov 13",
+   "year": 2026,
+   "heat": 2,
+   "rel": 3,
+   "value": "10.65M",
+   "vlabel": "Works at issue in the Canadian suit",
+   "title": "Ontario appeal court lets Canadian publishers' copyright suit against OpenAI proceed",
+   "cs": "AI training-data provenance and licensing audits, jurisdiction-by-jurisdiction legal-risk mapping for model developers, and content-licensing strategy for publishers.",
+   "stype": "Major outlet",
+   "src": "BNN Bloomberg",
+   "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/11/13/court-allows-news-publishers-copyright-lawsuit-against-openai-to-go-ahead/",
+   "updated": "2026-11-22",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "The Ontario Court of Appeal dismissed OpenAI's appeal, so a copyright suit by Canadian news organisations can proceed in Ontario, according to BNN Bloomberg.",
+   "paras": [
+    "The Ontario Court of Appeal dismissed OpenAI's appeal on 13 November 2026, allowing a copyright lawsuit by Canadian news organisations to proceed in Ontario, according to BNN Bloomberg and Tech Times. The plaintiffs include The Canadian Press, Torstar, The Globe and Mail, Postmedia and CBC/Radio-Canada, and they allege OpenAI used their content to train ChatGPT without permission or payment.",
+    "OpenAI had argued the case belonged in a U.S. court, BNN Bloomberg reports; the appeal court found no evidence that a Canadian judgment would conflict with U.S. law. Tech Times says the panel found a real and substantial connection to Ontario, and that the case will be judged under Canadian law, which has no text-and-data-mining exception like U.S. fair use. The ruling decides venue only, not infringement; Tech Times reports the plaintiffs seek statutory damages of up to $20,000 per work across 10.65 million works, and that OpenAI may seek leave to appeal to the Supreme Court of Canada. The claims are unproven."
+   ],
+   "unknowns": [
+    "Whether OpenAI will seek leave to appeal to the Supreme Court of Canada",
+    "Whether training copying occurred in Canada, which could affect liability"
+   ],
+   "sources": [
+    {
+     "stype": "Major outlet",
+     "src": "BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/11/13/court-allows-news-publishers-copyright-lawsuit-against-openai-to-go-ahead/"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Tech Times",
+     "url": "https://www.techtimes.com/articles/330797/20261116/ontario-appeal-court-keeps-openai-copyright-suit-canada-where-us-fair-use-does-not-apply.htm"
+    }
+   ],
+   "isNew": false,
+   "kind": "move",
+   "archivedOn": "2026-12-14"
+  },
+  {
+   "id": "deloitte-edisyl",
+   "date": "Nov 13",
+   "year": "2026",
+   "firm": "Deloitte",
+   "section": "Big Moves",
+   "kicker": "Deals",
+   "desk": "Consulting industry",
+   "heat": 2,
+   "rel": 5,
+   "title": "Deloitte spins up a new AI company, Edisyl",
+   "pre": "Deloitte spins up a new AI company,",
+   "hl": "Edisyl",
+   "post": "",
+   "summary": "Deloitte's venture arm, D71 Ventures, bought the AI business of Flipside Crypto and relaunched it as Edisyl, a standalone enterprise AI company.",
+   "facts": [
+    {
+     "k": "Buyer",
+     "v": "D71 Ventures"
+    },
+    {
+     "k": "Bought",
+     "v": "Flipside's AI unit"
+    },
+    {
+     "k": "Launched as",
+     "v": "Edisyl"
+    },
+    {
+     "k": "Price",
+     "v": "Undisclosed"
+    }
+   ],
+   "why": [
+    "The Big Four are moving from advising on AI to owning AI products, which earn money outside billable hours.",
+    "Deloitte used its venture arm to buy a ready-made team and technology instead of building from scratch.",
+    "Watch how audit-independence rules apply when an audit firm also owns AI companies it could sell to clients."
+   ],
+   "cs": "Rival firms' boards will ask whether they should buy AI companies too, and acquired AI businesses need integration and go-to-market help.",
+   "take": "The Big Four no longer just advise on AI. They're buying and launching AI companies, and more will follow.",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "paras": [
+    "Deloitte has bought its way into another AI business. Its venture arm, D71 Ventures, has acquired the AI business of Flipside Crypto and relaunched it as Edisyl, a new standalone enterprise AI company, Consultancy.org reported on November 13.",
+    "Flipside is a Boston-based firm best known for blockchain data and analytics tools for crypto organisations. According to CB Insights, it raised about $65.7 million over seven funding rounds and was valued at $350 million in April 2022.",
+    "The deal fits a broader push at Deloitte. Its US arm launched Zora AI, a suite of AI agents, and the firm then set up a Global Agentic Network to build agents for clients. Bloomberg Law reported in September that Deloitte is almost halfway through a five-year commitment to spend $3 billion on AI."
+   ],
+   "unknowns": [
+    "What Deloitte paid. No price has been reported.",
+    "How many Flipside staff are moving to Edisyl.",
+    "What Edisyl will sell, and whether Deloitte audit clients will be allowed to buy it."
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Consultancy.org",
+     "url": "https://www.consultancy.org/"
+    },
+    {
+     "stype": "Data",
+     "src": "CB Insights: Flipside Crypto funding",
+     "url": "https://www.cbinsights.com/company/flipside-crypto/financials"
+    },
+    {
+     "stype": "Press",
+     "src": "Accounting Today: Deloitte's Global Agentic Network",
+     "url": "https://www.accountingtoday.com/news/deloitte-rolls-out-ai-agent-ecosystem"
+    },
+    {
+     "stype": "Press",
+     "src": "Bloomberg Law: Big Four bet on AI's promise",
+     "url": "https://news.bloomberglaw.com/esg/big-four-firms-bet-on-ais-promise-as-technology-threats-escalate"
+    }
+   ],
+   "isNew": false,
+   "kind": "story",
+   "archivedOn": "2026-12-14"
+  },
+  {
+   "id": "bm-plus-ultra-creditor-protection",
+   "type": "Distress",
+   "co": "Plus Ultra Líneas Aéreas",
+   "firm": "Industry",
+   "desk": "Industrials & logistics",
+   "date": "Nov 13",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "679 jobs",
+   "vlabel": "Collective redundancy notice, 12 Nov",
+   "title": "Plus Ultra seeks creditor protection, cuts most routes and 679 jobs",
+   "cs": "Airline restructuring and turnaround work, fleet and ACMI wet-lease strategy, and labour-negotiation support; read-across for carriers exposed to fuel costs.",
+   "stype": "Trade press",
+   "src": "Aviacionline",
+   "url": "https://www.aviacionline.com/english/commercial-aviation/europe/spain/plus-ultra-tells-court-it-has-begun-negotiations-with-its-creditors_a6af71f5f87005f8fa3f50cd6",
+   "updated": "2026-11-21",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "body": "Spanish carrier Plus Ultra has told a Madrid court it has begun creditor talks, and has issued a redundancy notice covering 679 employees.",
+   "paras": [
+    "Plus Ultra Líneas Aéreas filed a pre-insolvency notice with Madrid Commercial Court No. 8 on 13 November 2026, according to Aviacionline, giving it three months, extendable by three, to agree a restructuring plan with creditors. The airline served a collective redundancy notice on 12 November covering 679 employees, the outlet reports, citing the UGT union, and also plans a temporary layoff procedure and a smaller fleet of Airbus A330s.",
+    "AeroTime reports that scheduled flying would shrink to Caracas–Madrid and Tenerife North, with most activity shifting to ACMI wet-leasing, and that the airline blames fuel prices linked to the Middle East conflict. Aviacionline gives operating losses of €31.08 million between February and August and projected 2026 fuel spending of €104.83 million against a €69.13 million budget. AeroTime describes the loss figure as unverified Spanish media reporting.",
+    "Aviacionline adds that the airline asked Spain's state holding company SEPI to defer by two years repayment of the first €19 million of a €53 million 2021 rescue package, and that the chairman and chief executive lost their powers in July and later stepped down. AeroTime says Volotea also filed for creditor protection in September 2026. Both outlets rely partly on unnamed or unverified sources, so the figures are best read as reported."
+   ],
+   "unknowns": [
+    "Final restructuring plan and number of redundancies not known",
+    "Whether the Lima and Buenos Aires route halts become permanent is unclear"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Aviacionline",
+     "url": "https://www.aviacionline.com/english/commercial-aviation/europe/spain/plus-ultra-tells-court-it-has-begun-negotiations-with-its-creditors_a6af71f5f87005f8fa3f50cd6"
+    },
+    {
+     "stype": "Trade press",
+     "src": "AeroTime",
+     "url": "https://www.aerotime.aero/articles/spanish-airline-plus-ultra-files-for-creditor-protection-drops-most-routes/amp"
+    }
+   ],
+   "isNew": false,
+   "kind": "move",
+   "archivedOn": "2026-12-14"
+  },
+  {
    "id": "mercor-750m",
    "date": "Nov 12",
    "year": "2026",

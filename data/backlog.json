@@ -1,10 +1,6 @@
 {
  "industry": [
   {
-   "topic": "Banking",
-   "hook": "Net interest margin and fees"
-  },
-  {
    "topic": "Insurance",
    "hook": "Float, underwriting and claims"
   },
@@ -97,10 +93,6 @@
   {
    "topic": "Starbucks",
    "hook": "Stores, loyalty and the turnaround"
-  },
-  {
-   "topic": "Tim Hortons",
-   "hook": "Franchise model and coffee"
   },
   {
    "topic": "Canada Goose",
@@ -227,10 +219,6 @@
   {
    "topic": "Pricing strategy",
    "hook": "Value-based, cost-plus, competitor-based"
-  },
-  {
-   "topic": "The profitability case framework",
-   "hook": "Revenue minus costs, case interviews"
   },
   {
    "topic": "Customer funnel and conversion",
