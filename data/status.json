@@ -1,21 +1,21 @@
 {
- "last_run": "2026-12-14T10:00:00-08:00",
+ "last_run": "2026-12-15T10:00:00-08:00",
  "result": "ok",
- "edition": "2026-12-14-1000",
+ "edition": "2026-12-15-1000",
  "held": 0,
  "counts": {
   "desks": {
    "Energy & resources": 45,
    "Tech & AI": 118,
    "Industrials & logistics": 61,
-   "Consulting industry": 73,
+   "Consulting industry": 74,
    "Health": 35,
    "Financial services": 60,
-   "Public sector": 43,
+   "Public sector": 44,
    "Consumer & retail": 57,
    "Media & telecom": 22
   },
-  "policy": 35,
+  "policy": 36,
   "vancouver": 26,
   "bigMoves": {
    "Divestiture": 17,
@@ -33,5 +33,5 @@
   },
   "canada": 41
  },
- "note": "Mon 14 Dec: feeds mostly skipped (PROVENANCE_REQUIRED on unattended runs); research used WebSearch and returned pages. Added 10 stories, 18 Big Moves, 2 radar, 5 policy, 11 desk items, 5 wire, 4 Vancouver, 5 jobs; 3 new How It Works (banking, Tim Hortons, profitability framework); 9 items archived; independent fact check applied. Some front items are from 11 Dec (OpenAI revenue, Claude Duet) and sit below the fresh block. Big Moves tabs with fewer than 5 new items: all except M&A; Distress had none (all tabs hold 5+). One desk item each for Tech & AI, Industrials & logistics. Careers: CPABC posting not re-verified (fetch blocked); Sauder challenge closes 15 Dec. Gmail: no new suggestions. No items held."
+ "note": "Tue 15 Dec: all direct feed fetches blocked (PROVENANCE_REQUIRED, unattended run); WebSearch returned mostly stale or irrelevant results, so only two new items could be fully read and verified: US-India trade deal (Reuters via Express Tribune, Newswire.lk, Fox) and Deloitte US payroll breach (People Matters citing Bloomberg; Storyboard18 unreadable). Added 2 stories (front page slots 2-3 after the lead), 1 policy item. Lead (BP North Sea) kept, within 48h. No How It Works (not Monday). All pages remain above 10; every Big Moves tab holds 5+ but no new Big Moves added today (no verified fresh candidates; Samsung-Modexus already published). Morningstar and Samsung newsroom pages unreadable. Gmail: no new suggestions. Careers: Sauder challenge closes 15 Dec (drop tomorrow); other postings not re-verified (fetch blocked). Nothing archived or held."
 }
