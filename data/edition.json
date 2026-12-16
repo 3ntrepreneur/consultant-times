@@ -1,18 +1,639 @@
 {
  "schema": 1,
  "edition": {
-  "id": "2026-12-15-1000",
-  "label": "TUESDAY 15 DECEMBER 2026",
-  "published": "2026-12-15T10:00:00-08:00",
-  "next": "WED 10:00 AM PT"
+  "id": "2026-12-16-1000",
+  "label": "WEDNESDAY 16 DECEMBER 2026",
+  "published": "2026-12-16T10:00:00-08:00",
+  "next": "THU 10:00 AM PT"
  },
- "lead": "bp-sells-north-sea-business-serica-3-6-billion",
+ "lead": "altria-jt-imperial-38-pound-bid",
  "stories": [
+  {
+   "id": "altria-jt-imperial-38-pound-bid",
+   "date": "Dec 16",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Imperial Brands",
+   "section": "Consumer & retail",
+   "kicker": "M&A",
+   "desk": "Consumer & retail",
+   "heat": 5,
+   "rel": 5,
+   "title": "Altria and Japan Tobacco lift Imperial bid to $36 billion",
+   "summary": "After two rejections, the two groups proposed £38 a share for Imperial Brands, with Japan Tobacco to take the US business. The offer is not yet firm.",
+   "facts": [
+    {
+     "k": "Latest proposal",
+     "v": "£38 a share, about £28.5 billion ($36.4 billion)"
+    },
+    {
+     "k": "With permitted dividends",
+     "v": "Up to £38.83 a share"
+    },
+    {
+     "k": "Premium",
+     "v": "25.4% to the 25 November close; 40.1% to the three-month average"
+    },
+    {
+     "k": "Earlier proposals",
+     "v": "£36.40 and £37.40, both rejected"
+    },
+    {
+     "k": "Deadline",
+     "v": "5:00 pm London, 24 December 2026"
+    }
+   ],
+   "why": "A bid that splits a large company between two buyers on day one turns a single takeover into a takeover and a carve-out at once.",
+   "cs": "Separation planning, transaction services, competition and regulatory clearance, tax structuring and bid-defence work on both sides.",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "paras": [
+    "Altria Group and Japan Tobacco said on Wednesday 16 December that they have made a third proposal to buy Imperial Brands, offering £38 a share after the board of the British tobacco company rejected two lower ones. Reuters put the value at about £28.5 billion, or $36.4 billion. Imperial had not responded immediately, according to the report. The proposal is non-binding: it is not a firm offer, and nothing obliges either side to proceed.",
+    "The statement Imperial published sets out a fast sequence. The first proposal, at £36.40 a share, was submitted on 12 December and rejected the next day. A second, at £37.40, was made and rejected on 15 December. The third followed on 16 December. The two bidders said they were disappointed, and Reuters reports their complaint that the earlier approaches were rejected without any engagement.",
+    "On the numbers, £38 is 25.4% above the £30.30 closing price on 25 November and 40.1% above the three-month volume-weighted average of £27.12. It is 13.7% above the five-year high of £33.41, reached on 6 February 2026. Shareholders would also keep permitted dividends: a third interim dividend for the 2026 financial year of 41.68p and a final dividend of up to 41.68p, which the company announced on 17 November. With those included, the bidders say the package is worth up to £38.83. They reserve the right to cut the price if other dividends are paid.",
+    "The structure is what sets this apart. A bid vehicle wholly owned by Altria or an affiliate would make the offer, with the two groups financing it jointly. Japan Tobacco would buy Imperial's US business immediately after completion. In practice that means a buyer is planning a separation before it owns the company. The intended route is a court-approved scheme of arrangement, with a conventional takeover offer as a fallback.",
+    "The bidders argue that Imperial's limited capacity to invest holds back its growth on its own. They also say cost synergies would be modest because there is little geographic overlap, and they raise concerns about stranded costs and tax leakage. Those are candid points for a suitor to make. They suggest that the price rests less on cost savings than on what each buyer can do with the part it takes.",
+    "The offer depends on due diligence and definitive documents, conditions the bid vehicle can waive, and on regulatory approvals that the partners say they expect to obtain in a timely way. Under the UK takeover timetable, Altria and Japan Tobacco have until 5:00 pm London time on 24 December to announce a firm intention to make an offer or to walk away. Deutsche Bank and Perella Weinberg are advising Altria, and Citi is advising Japan Tobacco.",
+    "Markets reacted calmly in the hours after the news. Imperial shares were down 1.2% and Altria up 1.8% late in the London session, according to Reuters.",
+    "What to watch before the deadline: whether Imperial's board opens talks or gives access for due diligence, whether the price moves again, and how the two bidders describe the perimeter of the US business. A US carve-out inside a British takeover raises practical questions early, including which brands, factories, systems and staff go with it, what services one owner must provide to the other after closing, and how long those arrangements last. Regulators in several markets would also look at what the combined holdings mean for competition."
+   ],
+   "unknowns": [
+    "Whether Imperial's board will engage with the £38 proposal",
+    "The value put on the US business that Japan Tobacco would take",
+    "Which competition and tobacco regulators would need to clear the deal",
+    "Whether a firm offer will arrive by 24 December"
+   ],
+   "questions": [
+    "How would you plan the separation of a company's US business before the buyer even owns it?",
+    "What would make a board accept a 25% premium, and what would make it hold out?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Imperial Brands RNS via 6ix",
+     "url": "https://6ix.com/news/statement-re-possible-offer-96"
+    },
+    {
+     "stype": "Press",
+     "src": "Reuters via Global Banking & Finance",
+     "url": "https://www.globalbankingandfinance.com/imperial-brands-gets-36-42-billion-approach-altria-japan/"
+    }
+   ],
+   "take": "Read this as a separation project wearing a takeover's clothes. The bidders themselves say cost synergies are modest and flag stranded costs and tax leakage, so the value case stands or falls on how cleanly the US business comes out. The teams that map that perimeter before 24 December will matter more than the next few pence on the price."
+  },
+  {
+   "id": "tsmc-texas-brazos-22-6-billion-fab",
+   "date": "Dec 15",
+   "year": "2026",
+   "isNew": true,
+   "firm": "TSMC",
+   "section": "Tech & AI",
+   "kicker": "Chips",
+   "desk": "Tech & AI",
+   "heat": 4,
+   "rel": 5,
+   "title": "TSMC picks Texas for $22.6 billion chip campus",
+   "summary": "The world's largest contract chipmaker chose Brazos County for a new campus expected to bring 2,099 jobs in its first phase, backed by more than $261 million in state grants.",
+   "facts": [
+    {
+     "k": "Investment",
+     "v": "$22.6 billion"
+    },
+    {
+     "k": "First-phase jobs",
+     "v": "2,099"
+    },
+    {
+     "k": "Texas Semiconductor Innovation Fund grant",
+     "v": "$230 million"
+    },
+    {
+     "k": "Texas Enterprise Fund grant",
+     "v": "$31,485,000"
+    },
+    {
+     "k": "Announced",
+     "v": "15 December 2026"
+    }
+   ],
+   "why": "It adds a second US base for TSMC outside Arizona and puts a large new construction, supplier and talent programme into Texas.",
+   "cs": "Site and supplier-network planning, workforce strategy, utilities and construction programme management, and incentive advisory.",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "paras": [
+    "TSMC has chosen Brazos County, Texas, for a new semiconductor manufacturing campus, Governor Greg Abbott announced on 15 December. The state puts the investment at $22.6 billion and expects 2,099 new jobs in the first phase.",
+    "Texas is offering a $31,485,000 grant from the Texas Enterprise Fund, a $30,000 veteran job bonus and a $230 million grant from the Texas Semiconductor Innovation Fund, a programme created under the state's CHIPS Act of 2023. The project also qualifies under the JETI tax incentive programme.",
+    "Reuters reports that TSMC had been weighing expansion outside Arizona after large US customers asked for more local capacity, and that a TSMC unit told Texas officials in November that a property tax abatement would decide whether it built the facility. The company announced its first US plant, a $12 billion facility in Phoenix, in 2020. Earlier this month, at an Arizona ceremony, chief executive C.C. Wei announced a further $100 billion of US investment.",
+    "For consultants, the announcement starts a long chain of work: chemical and equipment suppliers deciding whether to follow, local utilities planning power and water, schools and colleges planning technician programmes, and contractors competing for a large build."
+   ],
+   "unknowns": [
+    "The construction start date and production timeline",
+    "Which chip technology the campus will make",
+    "The value of the property tax relief"
+   ],
+   "questions": [
+    "How would you decide whether a chip supplier should follow its customer to a new site?",
+    "What limits a region's ability to staff 2,099 new semiconductor jobs?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Office of the Texas Governor",
+     "url": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county"
+    },
+    {
+     "stype": "Major press",
+     "src": "Reuters via Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/articles/tsmc-picks-texas-22-6-032253288.html"
+    }
+   ]
+  },
+  {
+   "id": "micron-apple-8-5-billion-us-memory-deal",
+   "date": "Dec 16",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Micron",
+   "section": "Tech & AI",
+   "kicker": "Supply deal",
+   "desk": "Tech & AI",
+   "heat": 4,
+   "rel": 4,
+   "title": "Micron and Apple sign $8.5 billion US memory deal",
+   "summary": "Apple will buy US-made advanced memory from Micron, including for its own 5G modems, and Micron will spend more than $1 billion expanding its Virginia plant.",
+   "facts": [
+    {
+     "k": "Deal value",
+     "v": "$8.5 billion (period not specified)"
+    },
+    {
+     "k": "Virginia expansion",
+     "v": "More than $1 billion"
+    },
+    {
+     "k": "Modem chip production",
+     "v": "Expected in 2028"
+    },
+    {
+     "k": "Micron US plan",
+     "v": "More than $250 billion through 2035"
+    },
+    {
+     "k": "Apple US commitment",
+     "v": "$600 billion"
+    }
+   ],
+   "why": "Large buyers are locking in domestic chip supply years ahead, which changes how suppliers plan capacity.",
+   "cs": "Long-term supply contracting, capacity planning, make-or-buy analysis and local-content strategy for hardware makers.",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "paras": [
+    "Micron Technology and Apple expanded their partnership on Wednesday 16 December with an $8.5 billion deal for advanced memory chips made in the United States, Reuters reports. The chips will go into Apple's in-house 5G modems, with production expected in 2028. The period the $8.5 billion covers was not specified.",
+    "The agreement includes purchases from Micron's plant in Manassas, Virginia. Micron will invest more than $1 billion to expand it, taking its Virginia total above $3.5 billion, and the site becomes the first US producer of LPDDR5X memory on the company's 1-alpha process.",
+    "It fits a pattern. Reuters notes Apple's $30 billion-plus agreement with Broadcom, running to 2031, and a $2.5 billion commitment to Corning. Jacob Bourne, an analyst at Emarketer, said the deal reinforces the importance of consumer electronics to Micron's business.",
+    "Micron shares rose more than 5% in early trading while Apple slipped more than 1%. Micron shares have more than doubled this year."
+   ],
+   "unknowns": [
+    "How long the $8.5 billion commitment runs",
+    "Price and volume terms",
+    "How much capacity is reserved for Apple"
+   ],
+   "questions": [
+    "How should a supplier decide how much capacity to commit to one customer?",
+    "What does a buyer give up in return for guaranteed domestic supply?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Reuters via Investing.com",
+     "url": "https://ca.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5017031"
+    }
+   ]
+  },
+  {
+   "id": "ramp-raises-3-billion-78-billion-valuation",
+   "date": "Dec 16",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Ramp",
+   "section": "Financial services",
+   "kicker": "Funding",
+   "desk": "Financial services",
+   "heat": 4,
+   "rel": 4,
+   "title": "Ramp raises $3 billion at a $78 billion valuation",
+   "summary": "The spend-management company says annualised revenue will top $2.5 billion this year. Coatue led the round, with Thrive, Founders Fund and TPG.",
+   "facts": [
+    {
+     "k": "Round",
+     "v": "$3 billion primary"
+    },
+    {
+     "k": "Valuation",
+     "v": "$78 billion"
+    },
+    {
+     "k": "Annualised revenue",
+     "v": "Above $2.5 billion expected at end 2026 (company)"
+    },
+    {
+     "k": "Payment volume",
+     "v": "Above $350 billion annualised, up 170% (company)"
+    },
+    {
+     "k": "Customers",
+     "v": "100,000 businesses"
+    }
+   ],
+   "why": "Finance software with AI built in is attracting very large sums, raising the bar for banks, card issuers and accounting tools.",
+   "cs": "Finance-function redesign, procurement and spend analytics, and vendor selection for CFOs weighing AI finance platforms.",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "paras": [
+    "Ramp, which sells corporate cards, banking and spend-management software, said on 16 December that it raised $3 billion at a $78 billion valuation. Coatue Management led the round, with Thrive Capital, Founders Fund and TPG as co-leads. Quartz reports that the valuation is more than double that of a year earlier and, citing Bloomberg, that this is Ramp's third large financing of 2026.",
+    "The company expects to end the year above $2.5 billion in annualised revenue, more than double a year earlier, and says it is cash-flow positive. It reports more than $350 billion of annualised payment volume, up 170%, and 100,000 business customers. About $8 billion of equity has been raised in total.",
+    "The money will go into the financial platform and its AI products and into serving more companies globally. Co-founder Eric Glyman told Bloomberg, as reported by Quartz, that Ramp plans to move into continental Europe in the first half of 2027 and that some funds could go to acquisitions. Ramp has also lined up extra investor money to fund an employee share sale.",
+    "For finance teams, the practical question is how much of the month-end and purchasing process can move onto one platform. Ramp says its accounting product can cut close time by as much as 60%, a company claim that buyers should test on their own books."
+   ],
+   "unknowns": [
+    "Profitability beyond the cash-flow claim",
+    "Which European markets come first",
+    "Likely acquisition targets"
+   ],
+   "questions": [
+    "How would you test a vendor's claim that it can cut month-end close by 60%?",
+    "When does an expense platform start to compete with a company's bank?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Ramp release (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html"
+    },
+    {
+     "stype": "Press",
+     "src": "Quartz",
+     "url": "https://qz.com/ramp-raises-3-billion-78-billion-valuation-coatue-121626"
+    }
+   ]
+  },
+  {
+   "id": "applovin-offers-1-5-billion-for-criteo",
+   "date": "Dec 16",
+   "year": "2026",
+   "isNew": true,
+   "firm": "AppLovin",
+   "section": "Media & telecom",
+   "kicker": "M&A",
+   "desk": "Media & telecom",
+   "heat": 3,
+   "rel": 4,
+   "title": "AppLovin makes $1.5 billion binding offer for Criteo",
+   "summary": "The offer of $27.50 a share would add about 17,000 performance advertisers to AppLovin's AI advertising engine.",
+   "facts": [
+    {
+     "k": "Offer",
+     "v": "$27.50 a share, all cash"
+    },
+    {
+     "k": "Equity value",
+     "v": "About $1.5 billion ($1.2 billion net of cash and securities)"
+    },
+    {
+     "k": "Criteo close 15 December",
+     "v": "$25.04"
+    },
+    {
+     "k": "Advertisers",
+     "v": "About 17,000"
+    }
+   ],
+   "why": "Advertising technology is consolidating around companies with AI buying engines.",
+   "cs": "Commercial due diligence, ad-tech integration, data-privacy review and go-to-market planning for the EU launch.",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "paras": [
+    "AppLovin has made a binding all-cash offer of $27.50 a share for Criteo, an equity value of about $1.5 billion, or $1.2 billion net of cash and securities, Investing.com reported on 16 December. It would be funded from cash on hand.",
+    "The case is reach. AppLovin says Criteo brings about 17,000 performance advertisers and relationships with brands and publishers, which it would combine with its Axon AI platform, alongside a launch of consumer advertising in the European Union.",
+    "Criteo closed at $25.04 on Tuesday and traded near $26.39 before the open on Wednesday, about 4% below the offer price.",
+    "The offer is made under a put option agreement, according to AppLovin's filing with the US Securities and Exchange Commission. A deal depends on steps including consultation with Criteo's French works council, Criteo moving its domicile to the United States, a shareholder vote and regulatory reviews. If a definitive agreement is reached, closing is expected in mid-2027."
+   ],
+   "unknowns": [
+    "Whether the put option is exercised and a definitive agreement signed",
+    "Timing of shareholder and regulatory approvals"
+   ],
+   "questions": [
+    "How would you value an ad-tech company whose product depends on access to data?",
+    "What would you integrate first after buying 17,000 advertiser relationships?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "Investing.com",
+     "url": "https://ca.investing.com/news/stock-market-news/applovin-to-acquire-criteo-for-15-billion-shares-rally-5016620"
+    },
+    {
+     "stype": "Official",
+     "src": "AppLovin filing (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001751008/000119312526498548/d175026dex991.htm"
+    }
+   ]
+  },
+  {
+   "id": "pif-merges-ea-with-savvy-games",
+   "date": "Dec 16",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Electronic Arts",
+   "section": "Media & telecom",
+   "kicker": "Restructuring",
+   "desk": "Media & telecom",
+   "heat": 4,
+   "rel": 4,
+   "title": "Saudi fund to fold EA into new Savvy Entertainment",
+   "summary": "The Public Investment Fund will merge Electronic Arts with Savvy Games Group under Andrew Wilson, months after a $55 billion buyout.",
+   "facts": [
+    {
+     "k": "New company",
+     "v": "Savvy Entertainment"
+    },
+    {
+     "k": "Chief executive",
+     "v": "Andrew Wilson, EA's long-time CEO"
+    },
+    {
+     "k": "EA buyout",
+     "v": "$55 billion, completed August 2026"
+    },
+    {
+     "k": "Status",
+     "v": "Subject to regulatory approvals"
+    }
+   ],
+   "why": "It combines console, sports and mobile franchises under one owner and one management team.",
+   "cs": "Post-merger integration, portfolio and studio rationalisation, and operating-model design for a games group.",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "paras": [
+    "Saudi Arabia's Public Investment Fund said on 16 December that it will merge Electronic Arts with Savvy Games Group to form Savvy Entertainment, The National reports. Andrew Wilson, EA's long-time chief executive, will run the combined company and EA finance chief Stuart Canfield keeps his role.",
+    "The fund-led consortium completed its $55 billion purchase of EA in August. EA brings Battlefield, Mass Effect and its sports titles; Savvy brings Scopely, whose games include Pokemon Go. The fund says the move fits its 2026 to 2030 strategy. It needs regulatory approvals.",
+    "Turqi Alnowaiser, the fund's deputy governor, said the company will draw on the portfolio's complementary strengths. The integration questions are familiar: overlapping publishing functions, shared technology and how much independence studios keep."
+   ],
+   "unknowns": [
+    "Job or studio changes",
+    "Regulatory timetable",
+    "Ownership and debt structure after the merger"
+   ],
+   "questions": [
+    "How would you integrate a console publisher with a mobile games company?",
+    "Which functions should a games group centralise, and which should stay with studios?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "The National",
+     "url": "https://www.thenationalnews.com/business/2026/12/16/saudi-arabias-pif-to-merge-ea-with-savvy-to-create-video-gaming-major/"
+    }
+   ]
+  },
+  {
+   "id": "france-fines-meta-275-million-ad-verification",
+   "date": "Dec 15",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Meta",
+   "section": "Media & telecom",
+   "kicker": "Antitrust",
+   "desk": "Media & telecom",
+   "heat": 4,
+   "rel": 4,
+   "title": "France fines Meta €275 million over ad verification access",
+   "summary": "The competition authority says Meta unfairly restricted independent ad checkers' access to its data. Meta says it will consider its options.",
+   "facts": [
+    {
+     "k": "Fine",
+     "v": "€275 million"
+    },
+    {
+     "k": "Complainant",
+     "v": "Adloox, now owned by Scope3"
+    },
+    {
+     "k": "Meta share of French social ad spend",
+     "v": "About 60%"
+    },
+    {
+     "k": "Duration",
+     "v": "Almost six years"
+    }
+   ],
+   "why": "Access terms for partners can be an antitrust violation, not just a commercial choice.",
+   "cs": "Competition compliance reviews of partner programmes, data-access policies and ad-measurement contracts.",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "paras": [
+    "France's competition authority fined Meta €275 million on 15 December for abusing its dominant position in online advertising, Reuters reports. The authority found that Meta unfairly restricted independent ad verification companies' access to its data.",
+    "The case began with a 2022 complaint by Adloox. The authority said Meta's invite-only approach let only the largest operators in, and that although Meta changed its admission criteria in July 2023 and admitted Adloox, access conditions remained unfair. It said the practices lasted almost six years. It estimates Meta controls about 60% of French social media advertising spend, a market worth about €4.2 billion last year.",
+    "Meta said it was disappointed and would consider its options once it receives the decision."
+   ],
+   "unknowns": [
+    "Whether Meta will appeal",
+    "Any required changes to access terms"
+   ],
+   "questions": [
+    "How would you audit a partner programme for antitrust risk?",
+    "Why does independent ad verification matter to an advertiser?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Reuters via Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/french-competition-watchdog-fines-meta-275-million-for-abusing-position-in-online-ad-market-5086877"
+    }
+   ]
+  },
+  {
+   "id": "tecsys-haveli-take-private-c897-million",
+   "date": "Dec 15",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Tecsys",
+   "section": "Tech & AI",
+   "kicker": "Take-private",
+   "desk": "Tech & AI",
+   "heat": 3,
+   "rel": 4,
+   "title": "Haveli to take Montreal's Tecsys private for C$897 million",
+   "summary": "The Austin private equity firm agreed to pay C$60 a share in cash, a premium of about 56%, for the supply chain software company.",
+   "facts": [
+    {
+     "k": "Price",
+     "v": "C$60 a share in cash"
+    },
+    {
+     "k": "Equity value",
+     "v": "About C$897 million"
+    },
+    {
+     "k": "Premium",
+     "v": "About 56% to the 14 December close"
+    },
+    {
+     "k": "Expected closing",
+     "v": "First half of 2027"
+    },
+    {
+     "k": "Termination fees",
+     "v": "C$31.4 million (Tecsys), C$47.1 million (Haveli)"
+    }
+   ],
+   "why": "Another Canadian software company is leaving the public market for private equity ownership.",
+   "cs": "Value-creation planning, pricing and AI product strategy, and integration of add-on acquisitions under new ownership.",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "paras": [
+    "Tecsys, a Montreal maker of supply chain software for healthcare and distribution, has agreed to be acquired by Austin-based Haveli Investments for C$60 a share in cash, according to the company's release on 15 December. The equity value is about C$897 million on a fully diluted basis, roughly 56% above the 14 December close and the 30-day average.",
+    "There is no financing condition. The deal needs two-thirds of votes cast and a minority-approval vote, plus court approval in Quebec and US antitrust clearance. A shareholder meeting is expected in the first quarter of 2027 and closing in the first half. Holders of about 14.3% of the shares have agreed to support it.",
+    "Tecsys would pay about C$31.4 million if it walked away in certain cases, including for a superior proposal, and Haveli about C$47.1 million. Chief executive Peter Brereton has pointed to more than tenfold revenue growth since the 1998 listing. The company says new ownership would fund innovation, AI and acquisitions."
+   ],
+   "unknowns": [
+    "Whether a rival bidder appears",
+    "Plans for staff and Montreal operations"
+   ],
+   "questions": [
+    "What would a private equity owner change in a mid-sized software company?",
+    "How does a minority-approval vote protect shareholders?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Tecsys release (Newswire)",
+     "url": "https://www.newswire.ca/news-releases/tecsys-to-be-acquired-by-haveli-investments-for-c-60-00-per-share-in-cash-888190603.html"
+    }
+   ]
+  },
+  {
+   "id": "mckinsey-ai-bank-profit-pools-9-10-percent",
+   "date": "Dec 16",
+   "year": "2026",
+   "isNew": true,
+   "firm": "McKinsey",
+   "section": "Consulting industry",
+   "kicker": "Research",
+   "desk": "Consulting industry",
+   "heat": 3,
+   "rel": 5,
+   "title": "McKinsey: AI could cut bank profit pools 9-10%",
+   "summary": "The firm says competition would pass much of the AI cost savings to customers, lowering average returns on equity by 1 to 2%.",
+   "facts": [
+    {
+     "k": "Profit pool effect",
+     "v": "Down 9-10% (scenario)"
+    },
+    {
+     "k": "Average ROE effect",
+     "v": "Down 1-2% (as reported)"
+    },
+    {
+     "k": "Cost improvement",
+     "v": "20-25% after higher IT spend, in one scenario"
+    },
+    {
+     "k": "Gain per $100 billion of assets",
+     "v": "$250 million to $500 million"
+    }
+   ],
+   "why": "Cost savings alone may not protect bank returns if rivals compete them away.",
+   "cs": "AI operating-model design, deposit pricing strategy and customer-retention work for banks.",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "paras": [
+    "Wider use of AI could shrink banking's total profit pools by 9 to 10% and lower the average bank's return on equity by 1 to 2%, according to McKinsey's December banking outlook as reported by ANI on 16 December. The reason is competition: much of the cost savings would likely pass to customers.",
+    "In one scenario, banks run 20 to 30 AI agents per employee and improve overall costs by 20 to 25% after higher technology spending, worth $250 million to $500 million of extra profit per $100 billion of assets. Those gains could fade as fintechs and new rivals cut prices.",
+    "The report also warns that agents acting for customers could move deposits to better-paying accounts or apply for cards on their behalf. Senior partner Ido Segev said moving quickly is advisable and could be advantageous."
+   ],
+   "unknowns": [
+    "Timing of the profit effect",
+    "How it differs by region and bank type"
+   ],
+   "questions": [
+    "If AI lowers every bank's costs, where does a lasting advantage come from?",
+    "How would you defend a deposit base against customers' AI agents?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "ANI via The Tribune",
+     "url": "https://www.tribuneindia.com/news/ai-adoption-strategy/ai-adoption-could-shrink-bank-profit-pools-by-9-10-cut-average-roe-by-1-2-mckinsey"
+    }
+   ]
+  },
+  {
+   "id": "boeing-835-washington-job-cuts-737-output",
+   "date": "Dec 15",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Boeing",
+   "section": "Industrials & logistics",
+   "kicker": "Jobs",
+   "desk": "Industrials & logistics",
+   "heat": 4,
+   "rel": 4,
+   "title": "Boeing to cut 835 Washington jobs as 737 ramp slows",
+   "summary": "A state notice shows most cuts start on 12 February, part of a plan announced in November to shrink the commercial airplane workforce by about 5%.",
+   "facts": [
+    {
+     "k": "Washington cuts",
+     "v": "835"
+    },
+    {
+     "k": "Most start",
+     "v": "12 February 2027"
+    },
+    {
+     "k": "Wider plan",
+     "v": "About 2,500 positions (5%)"
+    },
+    {
+     "k": "737 MAX output",
+     "v": "About 43 a month; target 47 in early 2027"
+    }
+   ],
+   "why": "Slower output turns into excess staff, with knock-on effects for suppliers.",
+   "cs": "Workforce planning, production-system recovery and supplier risk monitoring.",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "paras": [
+    "Boeing is cutting about 835 jobs in Washington state as it slows the ramp-up of 737 MAX output, according to a state layoff notice dated 10 December and reported by Quartz. Most take effect on 12 February 2027, with four starting on 22 January.",
+    "The cuts follow a November plan to reduce the commercial airplanes workforce by about 5%, roughly 2,500 positions, through layoffs and attrition. Commercial airplanes chief Stephanie Pope said then that lower output left the division overstaffed.",
+    "Production averaged 43 a month in the three months before 9 December. Boeing targets 47 a month in early 2027 and 52 in the second half, having earlier aimed for 47 in summer 2026. Wing production in Renton and fuselage work in Wichita are the bottlenecks. Shares fell 5.4% on 14 December."
+   ],
+   "unknowns": [
+    "Whether more cuts will follow",
+    "When the wing and fuselage bottlenecks clear"
+   ],
+   "questions": [
+    "How should a manufacturer cut staff without weakening the next production ramp?",
+    "Which suppliers are most exposed to a slower ramp?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "Quartz",
+     "url": "https://qz.com/boeing-layoffs-835-washington-737-output-121526"
+    },
+    {
+     "stype": "Press",
+     "src": "American Bazaar",
+     "url": "https://americanbazaaronline.com/2026/12/15/boeing-835-job-cuts-737-max-production-slowdown-494622"
+    }
+   ]
+  },
   {
    "id": "bp-sells-north-sea-business-serica-3-6-billion",
    "date": "Dec 13",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "BP",
    "section": "Energy & resources",
    "kicker": "Deals",
@@ -101,7 +722,7 @@
    "id": "us-india-trade-deal-500-billion-g20",
    "date": "Dec 14",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Industry",
    "section": "Public sector",
    "kicker": "Trade",
@@ -173,7 +794,7 @@
    "id": "deloitte-us-payroll-data-breach",
    "date": "Dec 14",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Deloitte",
    "section": "Consulting industry",
    "kicker": "Consulting industry",
@@ -231,7 +852,7 @@
    "id": "oracle-earnings-ai-debt-test-openai-shortfall",
    "date": "Dec 14",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Oracle",
    "section": "Tech & AI",
    "kicker": "Markets",
@@ -320,7 +941,7 @@
    "id": "boeing-777x-ge9x-seal-fix-fails-shares-fall",
    "date": "Dec 14",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Boeing",
    "section": "Industrials & logistics",
    "kicker": "Aerospace",
@@ -401,7 +1022,7 @@
    "id": "bain-2026-global-m-a-5-6-trillion-ai-deals",
    "date": "Dec 14",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Bain",
    "section": "Consulting industry",
    "kicker": "Consulting research",
@@ -485,7 +1106,7 @@
    "id": "bms-jnj-milvexian-stroke-trial-misses-goal",
    "date": "Dec 14",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Bristol Myers Squibb",
    "section": "Health",
    "kicker": "Pharma",
@@ -554,7 +1175,7 @@
    "id": "brighthouse-reopens-sale-process-after-aquarian-deal-collapse",
    "date": "Dec 14",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Brighthouse Financial",
    "section": "Financial services",
    "kicker": "Deals",
@@ -619,7 +1240,7 @@
    "id": "anthropic-shares-fall-first-lockup-expiry",
    "date": "Dec 14",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Anthropic",
    "section": "Tech & AI",
    "kicker": "Markets",
@@ -682,7 +1303,7 @@
    "id": "azure-storage-outage-37-regions-december-13",
    "date": "Dec 13",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Microsoft",
    "section": "Tech & AI",
    "kicker": "Technology",
@@ -971,7 +1592,7 @@
    "id": "openai-misses-november-revenue-targets-enterprise-42-percent",
    "date": "Dec 11",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "OpenAI",
    "section": "Tech & AI",
    "kicker": "AI business",
@@ -1040,7 +1661,7 @@
    "id": "anthropic-claude-duet-work-agent-paid-plans",
    "date": "Dec 11",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Anthropic",
    "section": "Tech & AI",
    "kicker": "AI tools",
@@ -8069,6 +8690,120 @@
  ],
  "wire": [
   {
+   "id": "wire-xenon-azetukalner-depression-trial",
+   "date": "Dec 16",
+   "year": "2026",
+   "tag": "Health",
+   "desk": "Health",
+   "firm": "Xenon",
+   "text": "Drug developer Xenon says its depression drug met the main goal of a Phase 3 trial.",
+   "src": "Investing.com",
+   "url": "https://ca.investing.com/news/stock-market-news/xenon-shares-jump-20-after-positive-phase-3-depression-trial-results-5016482",
+   "confidence": "Reported",
+   "heat": 3,
+   "rel": 3,
+   "isNew": true,
+   "paras": [
+    "Xenon Pharmaceuticals said azetukalner met the primary endpoint of its X-NOVA2 Phase 3 study in major depressive disorder, Investing.com reports. After six weeks, patients on the drug improved 12.28 points on a standard depression scale against 8.33 on placebo, and shares rose about 20%.",
+    "The company had paused enrolment in its psychiatric studies in September after neuropsychiatric side effects, including confusion and a few cases of psychosis. It now plans to meet the US Food and Drug Administration in the first quarter of 2027 about the results and next steps. That meeting will shape how far the programme can go in psychiatry."
+   ]
+  },
+  {
+   "id": "wire-novartis-khondaya-fda-sjogrens",
+   "date": "Dec 15",
+   "year": "2026",
+   "tag": "Health",
+   "desk": "Health",
+   "firm": "Novartis",
+   "text": "The FDA approves Novartis's Khondaya, the first targeted treatment for severe Sjögren's disease.",
+   "src": "Novartis release (GlobeNewswire)",
+   "url": "https://globenewswire.com/news-release/2026/12/15/3421294/0/en/novartis-receives-fda-approval-for-khondaya-ianalumab-first-targeted-treatment-for-sj%C3%B6gren-s-disease.html",
+   "confidence": "Confirmed",
+   "heat": 3,
+   "rel": 4,
+   "isNew": true,
+   "paras": [
+    "Novartis said on 15 December that the US Food and Drug Administration approved Khondaya, or ianalumab, for adults with severe Sjögren's disease, an autoimmune condition. It is the first approved targeted treatment.",
+    "The company says more than half a million people in the United States are diagnosed with the disease and up to a quarter may have severe illness. Approval rests on two Phase 3 trials, with side-effect rates comparable to placebo. Filings are under way in Europe, China and Japan, so launch and reimbursement planning comes next."
+   ]
+  },
+  {
+   "id": "wire-woolworths-online-delay-2027",
+   "date": "Dec 16",
+   "year": "2026",
+   "tag": "Cyber",
+   "desk": "Consumer & retail",
+   "firm": "Woolworths",
+   "text": "Australia's Woolworths says online shopping will not restart until 2027 after cyber attacks.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788",
+   "confidence": "Reported",
+   "heat": 4,
+   "rel": 4,
+   "isNew": true,
+   "paras": [
+    "Woolworths, the Australian supermarket group, says its online shopping services will not resume until the new year after cyber attacks in early December, ABC News reports. It halted online orders while containing a data breach and says services will return in stages once it knows they are safe.",
+    "For retailers, the case shows the cost of an outage in peak season and the value of tested recovery plans, including how stores absorb demand when digital channels are down."
+   ]
+  },
+  {
+   "id": "wire-cftc-24-states-sue-prediction-markets",
+   "date": "Dec 14",
+   "year": "2026",
+   "tag": "Regulation",
+   "desk": "Financial services",
+   "firm": "CFTC",
+   "text": "Twenty-four US states sue the CFTC to block new prediction-market rules on sports.",
+   "src": "Insurance Journal",
+   "url": "https://www.insurancejournal.com/news/national/2026/12/15/895880.htm",
+   "confidence": "Reported",
+   "heat": 3,
+   "rel": 3,
+   "isNew": true,
+   "paras": [
+    "A bipartisan group of 24 states led by Ohio and New York sued the Commodity Futures Trading Commission on 14 December to block rules that allow many sports-related prediction contracts, Insurance Journal reports.",
+    "The complaint argues the agency, with one sitting commissioner and four vacancies, cannot adopt them. The CFTC did not immediately comment. The outcome decides whether states or the federal regulator control a fast-growing betting-like market."
+   ]
+  },
+  {
+   "id": "wire-carrier-india-1-billion-2030",
+   "date": "Dec 15",
+   "year": "2026",
+   "tag": "Data centres",
+   "desk": "Industrials & logistics",
+   "firm": "Carrier",
+   "text": "Carrier targets $1 billion of India revenue by 2030, leaning on data centre cooling.",
+   "src": "Business Standard",
+   "url": "https://www.business-standard.com/companies/news/carrier-targets-1-billion-india-revenue-by-2030-bets-on-data-centre-boom-126121501285_1.html",
+   "confidence": "Reported",
+   "heat": 2,
+   "rel": 3,
+   "isNew": true,
+   "paras": [
+    "Carrier aims to reach $1 billion of revenue in India by 2030 and expects to get there early, Business Standard reports. The company cites an estimate of about 12 gigawatts of data centre capacity for India, including announced projects, and says it has won, is working on or is close to winning some of those contracts.",
+    "It is investing more than $100 million in a new plant at Sri City in Andhra Pradesh, due before the end of 2027, after which exports will begin."
+   ]
+  },
+  {
+   "id": "wire-pwc-canada-ma-outlook-2027",
+   "date": "Dec 15",
+   "year": "2026",
+   "tag": "Consulting",
+   "desk": "Consulting industry",
+   "firm": "PwC",
+   "text": "PwC Canada expects big deals to drive 2027 M&A after deal counts fell nearly 8%.",
+   "src": "PwC Canada release (Newswire)",
+   "url": "https://newswire.ca/news-releases/big-deals-set-the-pace-for-canadian-m-amp-a-in-2027-pwc-canada-s-m-amp-a-outlook-890826529.html",
+   "confidence": "Confirmed",
+   "heat": 3,
+   "rel": 4,
+   "isNew": true,
+   "paras": [
+    "PwC Canada counts about 2,204 announced deals from January to November 2026, down nearly 8%, with total value holding up because of more transactions above C$1 billion. It projects full-year value of C$427 billion, against C$385 billion in 2025.",
+    "The firm points to founder succession, digital infrastructure and AI, and nation-building projects as catalysts, and says mid-market activity should recover if trade and borrowing costs become more predictable."
+   ]
+  },
+  {
    "id": "wire-adobe-connectors-copilot-claude-muse",
    "date": "Dec 11",
    "year": "2026",
@@ -8081,7 +8816,7 @@
    "confidence": "Reported",
    "heat": 2,
    "rel": 3,
-   "isNew": true,
+   "isNew": false,
    "paras": [
     "Adobe launched Adobe for Muse on 11 December, bringing its tools into Meta's AI agent in the United States first, CXOToday reports. It also set out updates for the two assistants many project teams already use.",
     "For Microsoft Copilot, a unified Adobe connector is available to enterprise customers in Copilot Cowork on desktop and web, and a Microsoft administrator has to enable it. The Claude connector now includes an interactive image editor on web and desktop, on free and paid plans, with controls such as saturation and contrast. Adobe says local integrations with Photoshop, Illustrator, Premiere and After Effects are due in early 2027.",
@@ -8111,7 +8846,7 @@
    "confidence": "Reported",
    "heat": 3,
    "rel": 4,
-   "isNew": true,
+   "isNew": false,
    "paras": [
     "About half of states expect their Medicaid programmes to run a deficit in fiscal 2027, according to a KFF survey of 48 state Medicaid directors reported by Healthcare Dive on 11 December. Total spending is projected to grow by more than 8% while enrolment falls by about 1.7%.",
     "State Medicaid spending rose 9.4% in fiscal 2026 and is projected to rise 8.2% next year, even after enrolment fell 4.4%. Most states are due to start work requirements on 1 January, asking for 80 hours a month of work, training, education or community service. The estimates were collected before federal officials offered a six-month delay. Colorado has already cut provider payment rates by 2%.",
@@ -8141,7 +8876,7 @@
    "confidence": "Reported",
    "heat": 2,
    "rel": 3,
-   "isNew": true,
+   "isNew": false,
    "paras": [
     "Nearly 70% of consumers expect to begin holiday shopping with a general or retailer AI tool, and 47% call AI assistants their most trusted source of gift ideas, according to a release on 11 December from Perfect Corp, which sells AI and augmented-reality software to beauty and fashion brands. It gives no sample size or method, so treat the figures as a vendor's claim.",
     "The same release says more than 40% of shoppers cut their holiday budgets and 36% plan to compare more retailers. Citing NielsenIQ data, it puts online at 44% of US beauty and personal care dollar sales, growing 21.8% against 3.7% in stores.",
@@ -8171,7 +8906,7 @@
    "confidence": "Reported",
    "heat": 3,
    "rel": 4,
-   "isNew": true,
+   "isNew": false,
    "paras": [
     "The Federal Deposit Insurance Corporation finalised a rule under the GENIUS Act on 10 December that treats tokenised deposits, bank deposits recorded on digital ledgers, like other deposits for insurance purposes, according to the Bank Policy Institute, a bank lobby group.",
     "The distinction matters for product design. A tokenised deposit stays a bank liability with deposit treatment, whereas a stablecoin is a separate instrument under its own rules. The institute, with The Clearing House and the Consumer Bankers Association, flagged gaps in anti-money-laundering and sanctions controls for stablecoin intermediaries. In the same week, the head of the Office of the Comptroller of the Currency said stablecoin issuance licences were in their final stages, pending approval of application forms.",
@@ -8201,7 +8936,7 @@
    "confidence": "Reported",
    "heat": 2,
    "rel": 3,
-   "isNew": true,
+   "isNew": false,
    "paras": [
     "Health plans received 72% of prior authorisation requests electronically in the first half of 2026, more than 28 million requests, according to figures from the insurer groups AHIP and the Blue Cross Blue Shield Association reported by Healthcare Dive on 9 December. A little more than two-thirds of electronic requests were approved in real time. The numbers are self-reported from a survey of 53 plans.",
     "The industry says it is on track to approve at least 80% of electronic requests in real time by 2027. Medicaid managed care lags, with a 64% electronic submission rate and 57% real-time approval, compared with 78% electronic submission in fully insured commercial plans. Insurers also say prominent carriers had cut 11% of prior authorisations by April.",
@@ -9086,10 +9821,858 @@
   }
  ],
  "caseOfDay": {
-  "q": "BP is selling its North Sea business to Serica. As adviser to the buyer, how would you test whether the deal creates value, and what would you put in the first 100-day plan?",
-  "basedOn": "bp-sells-north-sea-business-serica-3-6-billion"
+  "q": "Altria and Japan Tobacco want to buy Imperial Brands and split off its US business at completion. As adviser to Imperial's board, how would you test whether £38 a share beats staying independent?",
+  "basedOn": "altria-jt-imperial-38-pound-bid"
  },
  "bigMoves": [
+  {
+   "id": "bm-altria-jt-imperial",
+   "type": "M&A",
+   "co": "Altria and Japan Tobacco / Imperial Brands",
+   "firm": "Imperial Brands",
+   "desk": "Consumer & retail",
+   "date": "Dec 16",
+   "year": 2026,
+   "heat": 5,
+   "rel": 5,
+   "value": "£28.5B",
+   "vlabel": "Proposal value",
+   "title": "Altria and JT raise Imperial proposal to £38 a share",
+   "cs": "Takeover, carve-out and clearance work: two buyers, one target and a US business to separate.",
+   "stype": "Official",
+   "src": "Imperial Brands RNS via 6ix",
+   "url": "https://6ix.com/news/statement-re-possible-offer-96",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "A third, non-binding proposal would have Japan Tobacco take Imperial's US business after completion. The deadline to bid or walk is 24 December.",
+   "paras": [
+    "Altria and Japan Tobacco proposed £38 a share for Imperial Brands on 16 December, their third approach in five days. Reuters values it at about £28.5 billion, or $36.4 billion. Earlier proposals at £36.40 and £37.40 were rejected. With permitted dividends the bidders put the total at up to £38.83.",
+    "A vehicle owned by Altria or an affiliate would make the offer, financed jointly, and Japan Tobacco would buy the US business immediately after completion. The intended route is a scheme of arrangement. The bidders say synergies would be modest given little geographic overlap, and they cite concerns about stranded costs and tax leakage.",
+    "The proposal depends on due diligence, definitive documents and regulatory approvals. The bidders must announce a firm intention or walk away by 5:00 pm London time on 24 December."
+   ],
+   "unknowns": [
+    "Whether the board will engage",
+    "The value of the US business"
+   ],
+   "questions": [
+    "What separation costs would you model for the US business?",
+    "How would you advise the board on the timetable?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Imperial Brands RNS via 6ix",
+     "url": "https://6ix.com/news/statement-re-possible-offer-96"
+    },
+    {
+     "stype": "Press",
+     "src": "Reuters via Global Banking & Finance",
+     "url": "https://www.globalbankingandfinance.com/imperial-brands-gets-36-42-billion-approach-altria-japan/"
+    }
+   ],
+   "isNew": true,
+   "take": "The price is only half the story. This proposal asks a board to sell a company and split it in one move, so the separation plan is where the deal risk sits."
+  },
+  {
+   "id": "bm-tecsys-haveli",
+   "type": "M&A",
+   "co": "Haveli / Tecsys",
+   "firm": "Tecsys",
+   "desk": "Tech & AI",
+   "date": "Dec 15",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "C$897M",
+   "vlabel": "Equity value",
+   "title": "Haveli agrees to take Tecsys private",
+   "cs": "Value-creation and add-on acquisition planning for a Canadian software company under new ownership.",
+   "stype": "Official",
+   "src": "Tecsys release (Newswire)",
+   "url": "https://www.newswire.ca/news-releases/tecsys-to-be-acquired-by-haveli-investments-for-c-60-00-per-share-in-cash-888190603.html",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "body": "Haveli will pay C$60 a share in cash, about 56% above the previous close, with closing expected in the first half of 2027.",
+   "paras": [
+    "Austin-based Haveli Investments agreed to buy Montreal's Tecsys for C$60 a share in cash, an equity value of about C$897 million. The premium is about 56% to the 14 December close. There is no financing condition.",
+    "Shareholders vote at a meeting expected in the first quarter of 2027, and the deal also needs Quebec court approval and US antitrust clearance. Holders of about 14.3% of shares support it. J.P. Morgan and ATB Capital Markets gave fairness opinions, and BMO Capital Markets advises Haveli."
+   ],
+   "unknowns": [
+    "Whether a rival bid emerges"
+   ],
+   "questions": [
+    "How would you set a 100-day plan for a newly private software firm?",
+    "What does the reverse termination fee signal?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Tecsys release (Newswire)",
+     "url": "https://www.newswire.ca/news-releases/tecsys-to-be-acquired-by-haveli-investments-for-c-60-00-per-share-in-cash-888190603.html"
+    }
+   ],
+   "isNew": true,
+   "canada": true
+  },
+  {
+   "id": "bm-applovin-criteo",
+   "type": "M&A",
+   "co": "AppLovin / Criteo",
+   "firm": "AppLovin",
+   "desk": "Media & telecom",
+   "date": "Dec 16",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "$1.5B",
+   "vlabel": "Equity value",
+   "title": "AppLovin offers $27.50 a share for Criteo",
+   "cs": "Ad-tech integration, data-privacy review and EU go-to-market planning.",
+   "stype": "Press",
+   "src": "Investing.com",
+   "url": "https://ca.investing.com/news/stock-market-news/applovin-to-acquire-criteo-for-15-billion-shares-rally-5016620",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "The binding all-cash offer would be funded from AppLovin's cash on hand.",
+   "paras": [
+    "AppLovin made a binding all-cash offer of $27.50 a share for Criteo, about $1.5 billion in equity value, or $1.2 billion net of cash and securities, Investing.com reports. Criteo closed at $25.04 on 15 December.",
+    "AppLovin says about 17,000 performance advertisers would join its Axon AI platform, alongside a consumer advertising launch in the EU."
+   ],
+   "unknowns": [
+    "Whether a definitive agreement is signed"
+   ],
+   "questions": [
+    "What revenue synergies would you test first?",
+    "How does EU privacy law shape the plan?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "Investing.com",
+     "url": "https://ca.investing.com/news/stock-market-news/applovin-to-acquire-criteo-for-15-billion-shares-rally-5016620"
+    },
+    {
+     "stype": "Official",
+     "src": "AppLovin filing (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001751008/000119312526498548/d175026dex991.htm"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-accenture-indigo",
+   "type": "M&A",
+   "co": "Accenture / Indigo Consulting",
+   "firm": "Accenture",
+   "desk": "Consulting industry",
+   "date": "Dec 15",
+   "year": 2026,
+   "heat": 3,
+   "rel": 5,
+   "value": "Undisclosed",
+   "vlabel": "Terms",
+   "title": "Accenture buys Montreal identity security firm Indigo",
+   "cs": "Identity and access management demand is rising with enterprise AI, so expect more capability acquisitions.",
+   "stype": "Official",
+   "src": "Accenture release (Stockhouse)",
+   "url": "https://stockhouse.com/news/press-releases/2026/12/15/accenture-acquires-indigo-consulting-to-expand-identity-cybersecurity",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "body": "Indigo's staff join Accenture's Canadian cybersecurity business.",
+   "paras": [
+    "Accenture has acquired Indigo Canada Technologies, known as Indigo Consulting, a Montreal firm that provides identity and access management consulting and managed services, according to the company's release. Terms were not disclosed.",
+    "Founded in 2006, Indigo works on identity governance, privileged and customer access, and round-the-clock managed services. It follows Accenture's 2025 purchase of Toronto's IAMConcepts. Accenture says it has made 28 cybersecurity acquisitions or majority investments since 2015."
+   ],
+   "unknowns": [
+    "Price and headcount"
+   ],
+   "questions": [
+    "Why buy identity capability rather than hire it?",
+    "How does AI adoption change identity risk?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Accenture release (Stockhouse)",
+     "url": "https://stockhouse.com/news/press-releases/2026/12/15/accenture-acquires-indigo-consulting-to-expand-identity-cybersecurity"
+    }
+   ],
+   "isNew": true,
+   "canada": true
+  },
+  {
+   "id": "bm-trimble-transport-units",
+   "type": "Divestiture",
+   "co": "Trimble",
+   "firm": "Trimble",
+   "desk": "Industrials & logistics",
+   "date": "Dec 15",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "$2.2B",
+   "vlabel": "Cash proceeds",
+   "title": "Trimble sells transportation units for $2.2 billion",
+   "cs": "Separation planning and transition services for two buyers, plus capital-allocation work on the buyback.",
+   "stype": "Press",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9257935/trimble-trmb-sells-transportation-units-for-22b-and-authorizes-17b-buyback",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "Advent and Generation buy three units and Welsh Carson buys Maps; a buyback of up to $1.7 billion follows.",
+   "paras": [
+    "Trimble is selling transportation businesses for $2.2 billion in cash, according to a GuruFocus report on 15 December. Advent International and Generation Investment Management are buying Transporeon, Enterprise and Forestry, and Welsh, Carson, Anderson & Stowe is buying Maps.",
+    "The units had $545 million of revenue, $139 million of EBITDA and $520 million of annual recurring revenue over the twelve months to the third quarter. Trimble also authorised up to $1.7 billion of buybacks."
+   ],
+   "unknowns": [
+    "Expected closing dates",
+    "Transition service terms"
+   ],
+   "questions": [
+    "How would you design services between the seller and two buyers?",
+    "What stranded costs would Trimble face?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "GuruFocus",
+     "url": "https://www.gurufocus.com/news/9257935/trimble-trmb-sells-transportation-units-for-22b-and-authorizes-17b-buyback"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-silvergate-group-spin-off",
+   "type": "Divestiture",
+   "co": "Silvergate Capital / Silvergate Group",
+   "firm": "Silvergate",
+   "desk": "Financial services",
+   "date": "Dec 14",
+   "year": 2026,
+   "heat": 1,
+   "rel": 3,
+   "value": "1-for-1",
+   "vlabel": "Distribution ratio",
+   "title": "Silvergate to spin off former bank entity to holders",
+   "cs": "Separation and claims-recovery work in a wind-down structure.",
+   "stype": "Official",
+   "src": "Silvergate release (Business Wire)",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-12-14-silvergate-capital-corporation-announces-plan-to-separate-silvergate-group-through-spin-off",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "body": "Interests in Silvergate Group go to shareholders on 30 December; a BC Partners fund is evaluating an investment of up to $150 million.",
+   "paras": [
+    "Silvergate Capital approved a taxable spin-off of Silvergate Group, the former Silvergate Bank, with interests distributed one for one on 30 December to holders of record on 16 December, according to its release.",
+    "The spun-off entity holds potential claims against regulators, the Silvergate Exchange Network and about $1.5 million of cash. Under a non-binding term sheet, a BC Partners fund will evaluate up to $150 million in convertible preferred units of a new subsidiary. Rishi Bajaj was named chief executive of the parent."
+   ],
+   "unknowns": [
+    "Whether the BC Partners investment completes"
+   ],
+   "questions": [
+    "What is the value in a spun-off claims portfolio?",
+    "What would make the board abandon the plan?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Silvergate release (Business Wire)",
+     "url": "https://www.financialcontent.com/article/bizwire-2026-12-14-silvergate-capital-corporation-announces-plan-to-separate-silvergate-group-through-spin-off"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-ramp-3b-round",
+   "type": "Funding",
+   "co": "Ramp",
+   "firm": "Ramp",
+   "desk": "Financial services",
+   "date": "Dec 16",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "$3B",
+   "vlabel": "Round size",
+   "title": "Ramp raises $3 billion led by Coatue",
+   "cs": "CFO platform selection and finance-process redesign as AI finance tools scale.",
+   "stype": "Official",
+   "src": "Ramp release (PR Newswire)",
+   "url": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "body": "The round values Ramp at $78 billion.",
+   "paras": [
+    "Ramp raised $3 billion at a $78 billion valuation, led by Coatue with Thrive Capital, Founders Fund and TPG, the company said on 16 December.",
+    "It expects annualised revenue above $2.5 billion at the end of 2026 and reports 100,000 business customers."
+   ],
+   "unknowns": [
+    "Acquisition plans"
+   ],
+   "questions": [
+    "What justifies the valuation?",
+    "Which incumbents are most exposed?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Ramp release (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html"
+    },
+    {
+     "stype": "Press",
+     "src": "Quartz",
+     "url": "https://qz.com/ramp-raises-3-billion-78-billion-valuation-coatue-121626"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-cyera-1b-round",
+   "type": "Funding",
+   "co": "Cyera",
+   "firm": "Cyera",
+   "desk": "Tech & AI",
+   "date": "Dec 16",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "$1B",
+   "vlabel": "Round size",
+   "title": "Cyera raises $1 billion at $20 billion valuation",
+   "cs": "Data security and AI-agent governance programmes, and vendor consolidation reviews.",
+   "stype": "Official",
+   "src": "Cyera release (Business Wire)",
+   "url": "https://markets.financialcontent.com/stocks/article/bizwire-2026-12-16-cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "body": "Cyberstarts led the round, which lifts the valuation from $12 billion.",
+   "paras": [
+    "Data security company Cyera said on 16 December it raised $1 billion at a $20 billion valuation, led by Cyberstarts, with Accel, Blackstone, Coatue, Goldman Sachs Alternatives, Sequoia, Temasek and others. It will spend on research, international expansion and acquisitions, and named Tom Schmit president.",
+    "Calcalist reports a revenue run rate near $400 million and that $100 million to $150 million of the round lets employees sell shares. Cyera says about 40% of the Fortune 50 work with it."
+   ],
+   "unknowns": [
+    "Profitability"
+   ],
+   "questions": [
+    "How does AI adoption raise data-security demand?",
+    "Which tools would a client retire if it standardised on one platform?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Cyera release (Business Wire)",
+     "url": "https://markets.financialcontent.com/stocks/article/bizwire-2026-12-16-cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise"
+    },
+    {
+     "stype": "Trade",
+     "src": "Calcalist CTech",
+     "url": "https://www.calcalistech.com/ctechnews/article/r1uhtklzme"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-halter-255m-series-f",
+   "type": "Funding",
+   "co": "Halter",
+   "firm": "Halter",
+   "desk": "Consumer & retail",
+   "date": "Dec 15",
+   "year": 2026,
+   "heat": 2,
+   "rel": 3,
+   "value": "$255M",
+   "vlabel": "Series F",
+   "title": "Halter raises $255 million for AI cattle collars",
+   "cs": "Agtech adoption cases and farm economics for food producers and lenders.",
+   "stype": "Trade",
+   "src": "Crunchbase News",
+   "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "The New Zealand company's valuation more than doubled to $5.3 billion since March.",
+   "paras": [
+    "New Zealand's Halter raised a $255 million Series F at a $5.3 billion valuation, led by Blackbird with ICONIQ and DST Global joining, Crunchbase News reported on 15 December.",
+    "Its solar-powered collars create virtual fences and let farmers move herds from a phone. Halter says it has sold more than 2.5 million collars. Global agtech funding is running about 20% below last year, Crunchbase says."
+   ],
+   "unknowns": [
+    "Revenue and use of funds"
+   ],
+   "questions": [
+    "What is the payback for a farmer?",
+    "What would slow adoption in North America?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade",
+     "src": "Crunchbase News",
+     "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-micron-apple-memory",
+   "type": "Partnerships",
+   "co": "Micron / Apple",
+   "firm": "Micron",
+   "desk": "Tech & AI",
+   "date": "Dec 16",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "$8.5B",
+   "vlabel": "Deal value",
+   "title": "Micron and Apple expand US memory chip partnership",
+   "cs": "Long-term supply contracting and capacity planning.",
+   "stype": "Major press",
+   "src": "Reuters via Investing.com",
+   "url": "https://ca.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5017031",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "Chips for Apple's modems are due from 2028.",
+   "paras": [
+    "Micron and Apple announced an $8.5 billion deal for US-made advanced memory on 16 December, Reuters reports, with production for Apple's modems expected in 2028.",
+    "Micron will invest more than $1 billion to expand its Manassas, Virginia plant. The period covered by the deal value was not specified."
+   ],
+   "unknowns": [
+    "Contract duration"
+   ],
+   "questions": [
+    "How should the two sides share capacity risk?",
+    "What happens if modem demand falls?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Reuters via Investing.com",
+     "url": "https://ca.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5017031"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-amazon-stmicro-laser-chips",
+   "type": "Partnerships",
+   "co": "Amazon / STMicroelectronics",
+   "firm": "STMicroelectronics",
+   "desk": "Tech & AI",
+   "date": "Dec 16",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "13.6M",
+   "vlabel": "Warrant shares",
+   "title": "Amazon signs multiyear laser chip deal with STMicro",
+   "cs": "Supplier concentration and optical-networking sourcing work for data centre operators.",
+   "stype": "Press",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/article/beyond-gpus-amazons-multibillion-dollar-bet-on-laser-chips-125933561.html",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "Amazon gains warrants for STMicro shares under the agreement.",
+   "paras": [
+    "Amazon is spending billions of dollars on specialised laser chips from STMicroelectronics under a multiyear agreement announced on 16 December, Yahoo Finance reports. Amazon received warrants for up to 13.6 million STMicro shares, taking its potential holding under this and a February agreement to 38.4 million, more than 4%.",
+    "The lasers feed optical links inside data centres, where Nvidia and Meta have also struck large supply deals this year."
+   ],
+   "unknowns": [
+    "Exact contract value"
+   ],
+   "questions": [
+    "Why take equity in a supplier?",
+    "Which other optical suppliers gain?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/article/beyond-gpus-amazons-multibillion-dollar-bet-on-laser-chips-125933561.html"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-tsmc-brazos-market-entry",
+   "type": "Market Entry",
+   "co": "TSMC",
+   "firm": "TSMC",
+   "desk": "Tech & AI",
+   "date": "Dec 15",
+   "year": 2026,
+   "heat": 4,
+   "rel": 5,
+   "value": "$22.6B",
+   "vlabel": "Investment",
+   "title": "TSMC to build a second US chip base in Texas",
+   "cs": "Site, supplier, utilities and workforce planning.",
+   "stype": "Official",
+   "src": "Office of the Texas Governor",
+   "url": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "body": "The Brazos County campus is expected to create 2,099 jobs in phase one.",
+   "paras": [
+    "Texas announced on 15 December that TSMC picked Brazos County for a $22.6 billion semiconductor campus with 2,099 first-phase jobs.",
+    "State support includes $230 million from the Texas Semiconductor Innovation Fund and $31.5 million from the Texas Enterprise Fund."
+   ],
+   "unknowns": [
+    "Production date"
+   ],
+   "questions": [
+    "Which suppliers should follow?",
+    "What could delay the build?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Office of the Texas Governor",
+     "url": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county"
+    },
+    {
+     "stype": "Major press",
+     "src": "Reuters via Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/articles/tsmc-picks-texas-22-6-032253288.html"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-capitaland-osaka-data-centre",
+   "type": "Market Entry",
+   "co": "CapitaLand Investment",
+   "firm": "CapitaLand",
+   "desk": "Tech & AI",
+   "date": "Dec 15",
+   "year": 2026,
+   "heat": 2,
+   "rel": 3,
+   "value": "50 MW",
+   "vlabel": "Secured power",
+   "title": "CapitaLand starts its first data centre in Japan",
+   "cs": "Power access, market sizing and leasing strategy for data centre investors.",
+   "stype": "Trade",
+   "src": "Mingtiandi",
+   "url": "https://www.mingtiandi.com/real-estate/data-centres/capitaland-investment-starts-work-on-700m-osaka-data-centre/",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "The Osaka site is due for completion in the second half of 2029.",
+   "paras": [
+    "CapitaLand Investment has started construction on its first Japanese data centre, in Osaka, with Tokyo Tatemono and other investors, Mingtiandi reports. It has 50 MW of secured power and is due in the second half of 2029.",
+    "JLL projects Greater Osaka's installed capacity will rise 176% from 2025 to 2030, the publication says."
+   ],
+   "unknowns": [
+    "Updated project cost",
+    "Anchor tenants"
+   ],
+   "questions": [
+    "Why Osaka rather than Tokyo?",
+    "What risks come with a 2029 delivery?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade",
+     "src": "Mingtiandi",
+     "url": "https://www.mingtiandi.com/real-estate/data-centres/capitaland-investment-starts-work-on-700m-osaka-data-centre/"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-hostelworld-ceo-morrison",
+   "type": "Leadership",
+   "co": "Hostelworld",
+   "firm": "Hostelworld",
+   "desk": "Consumer & retail",
+   "date": "Dec 15",
+   "year": 2026,
+   "heat": 2,
+   "rel": 3,
+   "value": "€20-21M",
+   "vlabel": "2026 EBITDA guidance",
+   "title": "Hostelworld chief Gary Morrison steps down",
+   "cs": "CEO search support and growth strategy review for an online travel firm.",
+   "stype": "Major press",
+   "src": "The Irish Times",
+   "url": "https://www.irishtimes.com/business/2026/12/15/hostelworld-ceo-steps-down-with-immediate-effect-after-eight-years/",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "Director Wais Shaifta is interim chief executive.",
+   "paras": [
+    "Gary Morrison stepped down as chief executive of Hostelworld with immediate effect on 15 December, The Irish Times reports, with senior independent director Wais Shaifta as interim and a formal search under way.",
+    "The company expects 2026 EBITDA of €20 million to €21 million. Skift notes the midpoint matches 2019, while marketing spending has risen sharply since."
+   ],
+   "unknowns": [
+    "Who the permanent chief will be"
+   ],
+   "questions": [
+    "What should the next CEO fix first?",
+    "How would you test the return on marketing spend?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "The Irish Times",
+     "url": "https://www.irishtimes.com/business/2026/12/15/hostelworld-ceo-steps-down-with-immediate-effect-after-eight-years/"
+    },
+    {
+     "stype": "Trade",
+     "src": "Skift",
+     "url": "https://skift.com/2026/12/15/hostelworld-ceo-steps-down-with-profit-stuck-at-2019-level/"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-chime-cfo-meister",
+   "type": "Leadership",
+   "co": "Chime",
+   "firm": "Chime",
+   "desk": "Financial services",
+   "date": "Dec 15",
+   "year": 2026,
+   "heat": 2,
+   "rel": 3,
+   "value": "Jan 20, 2027",
+   "vlabel": "Start date",
+   "title": "Chime names Intuit's Adam Meister as finance chief",
+   "cs": "Finance transformation and integration readiness ahead of a bank acquisition.",
+   "stype": "Press",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9257463/chime-financial-chym-names-intuit-executive-adam-meister-as-new-cfo",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "Meister succeeds Mark Troughton, who remains president.",
+   "paras": [
+    "Chime will make Adam Meister chief financial officer from 20 January 2027, GuruFocus reports. He was senior vice president of finance for Intuit's consumer group and succeeds Mark Troughton, who stays on as president.",
+    "The change comes as Chime expands its products and prepares to acquire Stride Bank."
+   ],
+   "unknowns": [
+    "Changes to guidance"
+   ],
+   "questions": [
+    "What changes when a fintech owns a bank?",
+    "What should a new CFO review in the first 90 days?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "GuruFocus",
+     "url": "https://www.gurufocus.com/news/9257463/chime-financial-chym-names-intuit-executive-adam-meister-as-new-cfo"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-boeing-835-cuts",
+   "type": "Restructuring",
+   "co": "Boeing",
+   "firm": "Boeing",
+   "desk": "Industrials & logistics",
+   "date": "Dec 15",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "835",
+   "vlabel": "Washington jobs",
+   "title": "Boeing files notice for 835 Washington job cuts",
+   "cs": "Workforce planning and supplier risk monitoring.",
+   "stype": "Press",
+   "src": "Quartz",
+   "url": "https://qz.com/boeing-layoffs-835-washington-737-output-121526",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "Most cuts start on 12 February 2027.",
+   "paras": [
+    "Boeing is cutting about 835 jobs in Washington, according to a state notice reported by Quartz, as 737 MAX output ramps more slowly than planned.",
+    "The cuts form part of a November plan to shrink the commercial airplane workforce by about 2,500 positions."
+   ],
+   "unknowns": [
+    "Whether more rounds follow"
+   ],
+   "questions": [
+    "How do you protect critical skills during cuts?",
+    "What does the slower ramp mean for cash?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "Quartz",
+     "url": "https://qz.com/boeing-layoffs-835-washington-737-output-121526"
+    },
+    {
+     "stype": "Press",
+     "src": "American Bazaar",
+     "url": "https://americanbazaaronline.com/2026/12/15/boeing-835-job-cuts-737-max-production-slowdown-494622"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-iqor-charlotte-536",
+   "type": "Restructuring",
+   "co": "iQor",
+   "firm": "iQor",
+   "desk": "Consulting industry",
+   "date": "Dec 15",
+   "year": 2026,
+   "heat": 2,
+   "rel": 3,
+   "value": "536",
+   "vlabel": "Layoffs",
+   "title": "iQor to cut 536 jobs at Charlotte site",
+   "cs": "Outsourcing transitions and contact-centre footprint reviews.",
+   "stype": "Press",
+   "src": "WBTV",
+   "url": "https://wbtv.com/2026/12/15/global-company-lay-off-500-employees-charlotte-office",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "The cuts take effect in February 2027.",
+   "paras": [
+    "A 9 December letter from iQor to North Carolina officials confirms 536 permanent layoffs at its Carowinds Boulevard site in Charlotte, WBTV reports: 441 on 8 February and 95 on 28 February 2027.",
+    "The letter gave no reason. State records show it is the largest layoff announced in North Carolina this year."
+   ],
+   "unknowns": [
+    "The reason for the closure"
+   ],
+   "questions": [
+    "What should a client of an outsourcer do on notice like this?",
+    "How is AI changing contact-centre staffing?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "WBTV",
+     "url": "https://wbtv.com/2026/12/15/global-company-lay-off-500-employees-charlotte-office"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-klarna-ftc-16m",
+   "type": "Legal & Governance",
+   "co": "Klarna / FTC",
+   "firm": "Klarna",
+   "desk": "Financial services",
+   "date": "Dec 15",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "$16M",
+   "vlabel": "Settlement",
+   "title": "Klarna to pay $16 million to settle FTC case",
+   "cs": "Consumer-claims and disclosure reviews for payment and lending firms.",
+   "stype": "Official",
+   "src": "US Federal Trade Commission",
+   "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/ftc-alleges-klarna-made-misleading-claims-about-buyer-protection",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "body": "The FTC alleged misleading buyer-protection claims; the proposed order needs a judge's approval.",
+   "paras": [
+    "Klarna will pay $16 million to settle US Federal Trade Commission allegations that it misled shoppers about buyer protection. The FTC alleges Klarna said protection was always included while excluding categories such as concert tickets, flights and accommodation.",
+    "Klarna says it has resolved the matter. The proposed order, filed in federal court in New York, bars misleading claims and still needs approval. Klarna had already booked the amount in the quarter to 30 September."
+   ],
+   "unknowns": [
+    "When the court will rule"
+   ],
+   "questions": [
+    "How would you audit marketing claims against actual terms?",
+    "What controls should follow customer complaints?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "US Federal Trade Commission",
+     "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/ftc-alleges-klarna-made-misleading-claims-about-buyer-protection"
+    },
+    {
+     "stype": "Press",
+     "src": "Investing.com via Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/klarna-pay-16-million-settle-215645134.html"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-meta-france-fine",
+   "type": "Legal & Governance",
+   "co": "Meta / Autorité de la concurrence",
+   "firm": "Meta",
+   "desk": "Media & telecom",
+   "date": "Dec 15",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "€275M",
+   "vlabel": "Fine",
+   "title": "French watchdog fines Meta €275 million",
+   "cs": "Antitrust compliance for partner programmes and data access.",
+   "stype": "Major press",
+   "src": "Reuters via Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/french-competition-watchdog-fines-meta-275-million-for-abusing-position-in-online-ad-market-5086877",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "The case centred on independent ad verification companies.",
+   "paras": [
+    "France's competition authority fined Meta €275 million on 15 December for restricting ad verification firms' access to data, Reuters reports.",
+    "Meta said it was disappointed and would consider its options."
+   ],
+   "unknowns": [
+    "Whether Meta appeals"
+   ],
+   "questions": [
+    "What remedy would satisfy the regulator?",
+    "How would you redesign access criteria?"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "Reuters via Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/french-competition-watchdog-fines-meta-275-million-for-abusing-position-in-online-ad-market-5086877"
+    }
+   ],
+   "isNew": true,
+   "juris": "EU"
+  },
+  {
+   "id": "bm-worthington-q2-fy27",
+   "type": "Earnings",
+   "co": "Worthington Enterprises",
+   "firm": "Worthington",
+   "desk": "Industrials & logistics",
+   "date": "Dec 15",
+   "year": 2026,
+   "heat": 2,
+   "rel": 3,
+   "value": "+16%",
+   "vlabel": "Sales growth",
+   "title": "Worthington beats estimates as data-centre cooling lifts sales",
+   "cs": "Capacity planning for industrial suppliers exposed to data-centre cooling demand.",
+   "stype": "Press",
+   "src": "Motley Fool",
+   "url": "https://www.fool.com/investing/2026/12/16/why-worthington-enterprises-stock-surged-today/",
+   "confidence": "Reported",
+   "readTime": "1 min",
+   "body": "Shares rose sharply on 16 December after fiscal second-quarter results.",
+   "paras": [
+    "Worthington Enterprises reported fiscal second-quarter sales up 16% on 15 December, beating expectations, Motley Fool reports. Demand for liquid-cooling tanks for data centres helped its building performance segment.",
+    "About half of the improvement in adjusted EBITDA came from two partly owned joint ventures, free cash flow dipped and the company gave no numeric outlook."
+   ],
+   "unknowns": [
+    "Full-year outlook"
+   ],
+   "questions": [
+    "How durable is cooling-tank demand?",
+    "How should investors treat joint-venture earnings?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/16/why-worthington-enterprises-stock-surged-today/"
+    }
+   ],
+   "isNew": true
+  },
   {
    "id": "bm-bp-serica-north-sea-exit",
    "type": "Divestiture",
@@ -9165,7 +10748,7 @@
      "url": "https://newzino.com/story/bp-announces-3-6bn-deal-to-exit-north-sea-after-more-than-60-years-0a93ec"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "take": "BP is paying for focus with a lower certain price, and Serica is buying scale with a much larger balance sheet risk. The real test is whether cash from the fields outruns decommissioning and financing costs."
   },
   {
@@ -9209,7 +10792,7 @@
      "url": "https://www.sec.gov/Archives/edgar/data/0001701605/000121390026129095/ea031529101ex99-2.htm"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "take": "Taking shares lets Baker Hughes shrink its portfolio while keeping upside. It also means the integration still matters to the seller."
   },
   {
@@ -9257,7 +10840,7 @@
      "url": "https://dealroom.co/news/181583-rio-tinto-raises-over-6b-in-power-boron-deals-to-fund-copper-push/"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "take": "Rio is turning a non-core unit into cash for copper while keeping a share of any improvement the new owners deliver."
   },
   {
@@ -9306,7 +10889,7 @@
      "url": "https://www.universalassetowners.com/intelligence/uao-daily-brief-2026-12-14/"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "take": "This is borrowing that looks like a partnership. The cost of that money is the number to find.",
    "canada": true
   },
@@ -9352,7 +10935,7 @@
      "url": "https://finimize.com/content/bausch-health-weighs-selling-its-central-and-eastern-europe-drug-portfolio"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "take": "Price matters less than what remains: a sale only helps if the retained business is easier to grow and finance.",
    "canada": true
   },
@@ -9401,7 +10984,7 @@
      "url": "https://www.marketscreener.com/news/bausch-health-makes-423-million-takeover-approach-to-vanda-ce7850d8d989f321"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "take": "The premium looks large only against a depressed price. The fight is over what Vanda's newer drugs are worth.",
    "canada": true
   },
@@ -9446,7 +11029,7 @@
      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/14/identos-acquires-2keys-from-interac-terms-of-the-deal-not-disclosed/"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "take": "Interac sheds a services unit; Identos buys people and public-sector access it would take years to build.",
    "canada": true
   },
@@ -9491,7 +11074,7 @@
      "url": "https://finance.yahoo.com/technology/articles/syspro-acquires-phoenix-systems-establish-140000133.html"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "take": "Buying the partner buys the customer relationship, which is where new AI modules have to be sold.",
    "canada": true
   },
@@ -9535,7 +11118,7 @@
      "url": "https://uk.news.yahoo.com/cma-blocks-nexfibres-2bn-takeover-085600712.html"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "take": "Fibre consolidation is still coming, but the regulator has shown it cares who does the consolidating."
   },
   {
@@ -9578,7 +11161,7 @@
      "url": "https://www.globalbankingandfinance.com/uk-bank-monzo-raises-500-million-9-4-billion-valuation/"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "take": "Investors are paying for expansion. The number to watch is whether profit keeps pace with revenue as Monzo leaves home."
   },
   {
@@ -9621,7 +11204,7 @@
      "url": "https://www.businesstoday.in/markets/ipo-corner/story/carlsberg-ipo-opens-on-december-17-check-price-band-issue-size-valuation-key-details-572987-2026-12-14"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "take": "A local listing is a way to take money out of a fast-growing market while staying in it."
   },
   {
@@ -9664,7 +11247,7 @@
      "url": "https://finance.yahoo.com/markets/stocks/articles/puma-shares-plunge-12-wider-151242870.html"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "take": "A second warning in weeks costs credibility that a turnaround needs."
   },
   {
@@ -9707,7 +11290,7 @@
      "url": "https://gazewire.com/energy-climate/oil-gas-petrochemicals/ithaca-energy-names-former-eni-executive-antonio-baldassarre-as-ceo"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "take": "A deal-focused executive arrives as Ithaca shifts part of its growth away from the UK."
   },
   {
@@ -9750,7 +11333,7 @@
      "url": "https://www.advisor.ca/industry-news/koho-names-david-merriby-as-ceo-of-the-future-koho-bank/"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "take": "Koho is staffing for the regulator first. Growth plans will depend on the licence.",
    "canada": true
   },
@@ -9793,7 +11376,7 @@
      "url": "https://www.globalbankingandfinance.com/nokia-cuts-205-jobs-finland/"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "take": "Small in number, but it shows the savings programme running to its deadline."
   },
   {
@@ -9836,7 +11419,7 @@
      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/12/stellantis-to-receive-207m-this-year-in-addition-to-new-477m-funding-deal/"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "take": "The money buys time and keeps the option open. It does not yet buy a production plan.",
    "canada": true
   },
@@ -9880,7 +11463,7 @@
      "url": "https://finchannel.com/rival-interest-in-melrose-airframes-adds-uncertainty-to-advent-bain-talks/144991/american-business-trends/2026/12/"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "take": "Rival interest in one unit gives Melrose a benchmark, not yet an alternative."
   },
   {
@@ -9924,7 +11507,7 @@
      "url": "https://finance.yahoo.com/healthcare/articles/heico-corporation-announces-acquisition-important-133000435.html"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "take": "A small deal that shows how serial acquirers protect what they buy by changing little."
   },
   {
@@ -18562,6 +20145,26 @@
  ],
  "radar": [
   {
+   "id": "radar-maclean-sediver-blackstone",
+   "desk": "Energy & resources",
+   "firm": "Blackstone",
+   "date": "Dec 15",
+   "year": "2026",
+   "title": "Blackstone to merge two grid equipment makers",
+   "cs": "Integration work across transmission hardware and insulators as utilities expand the grid.",
+   "stype": "Press",
+   "src": "Briefs",
+   "url": "https://briefs.co/news/maclean-power-systems-and-sediver-to-combine-under-blackston",
+   "heat": 2,
+   "rel": 4,
+   "isNew": true,
+   "confidence": "Reported",
+   "paras": [
+    "MacLean Power Systems and SEDIVER, both held by Blackstone-linked vehicles, signed an agreement to merge, Briefs reports. Closing is expected in the first quarter of 2027, subject to approvals, and no price was disclosed.",
+    "MacLean makes transmission and substation products. SEDIVER, based in Milan, makes glass insulators. MacLean chief Steve Scharnhorst will lead, with SEDIVER's Erik Göthlin reporting to him. The combination gives utilities one supplier with a wider range of grid hardware."
+   ]
+  },
+  {
    "desk": "Media & telecom",
    "firm": "Cable One",
    "date": "Dec 7",
@@ -18580,7 +20183,7 @@
    ],
    "heat": 2,
    "rel": 4,
-   "isNew": true,
+   "isNew": false,
    "confidence": "Developing",
    "paras": [
     "Cable One faces a payment deadline on 15 December, according to DailyDAC's weekly distress summary for the period to 7 December. If it does not pay, interest that is already unpaid becomes an event of default.",
@@ -18608,7 +20211,7 @@
    ],
    "heat": 2,
    "rel": 4,
-   "isNew": true,
+   "isNew": false,
    "confidence": "Reported",
    "paras": [
     "The consortium of Advent and Bain Capital has until noon US Eastern time (5 pm in London) on 6 January 2027 to announce a firm intention to bid for Melrose or withdraw, unless the Takeover Panel extends the date, according to FinChannel.",
@@ -18633,7 +20236,8 @@
      "iso": "2026-11-18",
      "label": "Deadline for objections to the $85B Union Pacific–Norfolk Southern merger"
     }
-   ]
+   ],
+   "isNew": false
   },
   {
    "desk": "Public sector",
@@ -18645,11 +20249,36 @@
    "src": "Women in AI",
    "url": "https://womeninaibythemarketeergroup.substack.com/p/she-read-it-so-you-dont-have-to-ai-76a",
    "id": "radar-australia-plans-an-ai-regulator-after-an-agent-got",
-   "juris": "Rest of world"
+   "juris": "Rest of world",
+   "isNew": false
   }
  ],
  "vancouver": {
   "stories": [
+   {
+    "id": "van-kelowna-aerospace-defence-investment-dec16",
+    "tag": "Defence",
+    "date": "Dec 16",
+    "year": "2026",
+    "num": "3",
+    "title": "Ottawa to announce Kelowna aerospace and defence funding",
+    "summary": "Three Kelowna organisations are to receive federal investments for training, research and commercialisation, announced today.",
+    "cs": "Funding applications, defence-supply entry and skills planning for B.C. firms.",
+    "stype": "Official",
+    "src": "Government of Canada advisory (CNW via Yahoo)",
+    "url": "https://finance.yahoo.com/economy/policy/articles/media-advisory-government-canada-announcing-173500039.html",
+    "desk": "Industrials & logistics",
+    "firm": "Industry",
+    "heat": 2,
+    "rel": 3,
+    "confidence": "Developing",
+    "readTime": "1 min",
+    "isNew": true,
+    "paras": [
+     "The federal government planned to announce investments in three Kelowna organisations on Wednesday 16 December, according to its media advisory. Stephen Fuhr, the Kelowna MP and Secretary of State for defence procurement, was to make the announcement at the KF Centre for Excellence on behalf of the minister responsible for PacifiCan.",
+     "The advisory says the money is meant to expand skills training, strengthen research capacity and commercialise Canadian technologies. It does not name the recipients or the amounts, so the scale of the funding was not yet known when this edition was prepared."
+    ]
+   },
    {
     "id": "van-oceanagold-haile-rare-earths-agreement",
     "tag": "Critical minerals",
@@ -18690,7 +20319,7 @@
       "url": "https://www.newswire.ca/news-releases/oceanagold-announces-rare-earth-elements-recovery-agreement-and-strong-november-production-at-haile-810246449.html"
      }
     ],
-    "isNew": true
+    "isNew": false
    },
    {
     "id": "van-btq-30-million-registered-direct",
@@ -18731,7 +20360,7 @@
       "url": "https://www.newswire.ca/news-releases/btq-technologies-announces-the-pricing-of-us-30-million-registered-direct-offering-861729913.html"
      }
     ],
-    "isNew": true
+    "isNew": false
    },
    {
     "id": "van-rubicon-organics-20000-kg-capacity",
@@ -18772,7 +20401,7 @@
       "url": "https://www.globenewswire.com/news-release/2026/12/14/3420563/0/en/rubicon-organics-provides-update-on-key-capacity-expansion-and-margin-improvement-projects.html"
      }
     ],
-    "isNew": true
+    "isNew": false
    },
    {
     "id": "van-salescloser-self-learning-sales-agents",
@@ -18813,7 +20442,7 @@
       "url": "https://techcouver.com/2026/12/14/vancouver-salescloser-launches-ai-sales-agents-improve-job/"
      }
     ],
-    "isNew": true
+    "isNew": false
    },
    {
     "id": "van-oceanagold-ausgold-close",
@@ -19462,13 +21091,6 @@
     "start": "Summer 2027; Toronto or Vancouver; posted salary range $40,000-$60,000",
     "url": "https://careers.deloitte.ca/job/Analyst-Intern%2C-Infrastructure-&-Project-Finance-Summer-2027-Multiple-Locations/136315-en_US/",
     "closes": "2027-01-15"
-   },
-   {
-    "role": "Sauder Capital Markets Challenge 2027 (teams of 2-4, any university; $10,000 grand prize)",
-    "firm": "UBC Sauder",
-    "start": "First-round submissions due Dec 15, 2026 at 11:59 p.m. PT; final in Vancouver Jan 25-27, 2027",
-    "url": "https://www.scmc-ubc.ca/2027-challenge",
-    "closes": "2026-12-15"
    }
   ]
  },
@@ -19958,6 +21580,82 @@
  "corrections": [],
  "policy": [
   {
+   "id": "pol-canada-us-trade-talks-auto-tariffs-g20",
+   "kicker": "Regulation",
+   "firm": "Industry",
+   "desk": "Public sector",
+   "juris": "Canada",
+   "date": "Dec 15",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "heat": 5,
+   "rel": 5,
+   "title": "Canada-US talks: no breakthrough at G20, autos still open",
+   "summary": "Trump predicts a deal but gives no timeline; autos, steel and aluminum remain the sticking points and new US auto tariffs are expected on 1 January.",
+   "cs": "Tariff scenario planning for auto, steel, aluminum and lumber exporters before 1 January.",
+   "paras": [
+    "Prime Minister Mark Carney said on Tuesday 15 December that there had not been substantial progress toward a trade deal with the United States, according to a CTV live report carried by BNN Bloomberg. President Donald Trump later said Washington would probably make a deal but gave no timeline, and repeated that Canada is taking advantage of the United States.",
+    "Chief negotiators met on the sidelines of the G20 summit in Florida. Canada's Dominic LeBlanc said the two sides agreed to stay in contact. US Trade Representative Jamieson Greer described the talks as close to the finish, with autos, steel and aluminum still unresolved, and would not commit to a deal before the new year.",
+    "The report says new US auto tariffs are expected to take effect on 1 January, which gives manufacturers little time to plan."
+   ],
+   "unknowns": [
+    "Whether the 1 January auto tariffs take effect as expected",
+    "Terms of any deal"
+   ],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "BNN Bloomberg (CTV live blog)",
+     "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/16/trump-says-canada-ripping-us-off-but-predicts-us-will-make-trade-deal/"
+    }
+   ],
+   "dates": [
+    {
+     "iso": "2027-01-01",
+     "label": "Expected start of new US auto tariffs"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "pol-canada-november-cpi-2-4-percent",
+   "kicker": "Regulation",
+   "firm": "Industry",
+   "desk": "Public sector",
+   "juris": "Canada",
+   "date": "Dec 14",
+   "year": "2026",
+   "confidence": "Confirmed",
+   "readTime": "1 min",
+   "heat": 3,
+   "rel": 3,
+   "title": "Canada inflation slows to 2.4% as gasoline drops",
+   "summary": "Statistics Canada says consumer prices rose 2.4% in the year to November, down from 3.1%, and fell 0.6% on the month.",
+   "cs": "Price, wage and contract-indexation reviews for Canadian clients planning 2027 budgets.",
+   "paras": [
+    "Canada's consumer price index rose 2.4% in the year to November, after 3.1% in October, Statistics Canada reported on 14 December. Excluding gasoline the rate was 2.0%. Prices fell 0.6% on the month, the largest monthly drop since December 2022, mainly because gasoline fell 13.6%.",
+    "Grocery prices rose 1.5% over the year and shelter 1.4%, while transportation rose 5.5%. The agency has stopped publishing CPI-common; CPI-trim and CPI-median continue."
+   ],
+   "unknowns": [
+    "How much of the gasoline relief will persist"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Statistics Canada",
+     "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
+    }
+   ],
+   "dates": [
+    {
+     "iso": "2027-01-18",
+     "label": "Canada December CPI and annual review released"
+    }
+   ],
+   "isNew": true
+  },
+  {
    "id": "pol-us-india-trade-agreement-pending",
    "kicker": "Regulation",
    "firm": "Industry",
@@ -20000,7 +21698,7 @@
      "label": "Approximate end of India-US legal vetting window (Goyal estimate: 2 to 2.5 months)"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "pol-us-baaja-permitting-reform-law",
@@ -20046,7 +21744,7 @@
     }
    ],
    "dates": [],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "pol-eu-dac-recast-council-agreement",
@@ -20101,7 +21799,7 @@
      "label": "EU DAC recast: planned wider mandatory income data exchange"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "pol-uk-fca-investment-cost-disclosure-ps26-29",
@@ -20150,7 +21848,7 @@
      "label": "UK FCA: remaining disclosure rules apply"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "pol-us-canada-auto-tariff-january-warning",
@@ -20190,7 +21888,7 @@
      "label": "Possible start of higher US tariffs on Canadian autos and parts"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "pol-canada-ai-for-all-essentials-course",
@@ -20225,7 +21923,7 @@
     }
    ],
    "dates": [],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "pol-canada-india-cepa-2027",
@@ -21546,6 +23244,206 @@
  ],
  "deskNews": [
   {
+   "id": "desk-novartis-khondaya-launch-sjogrens",
+   "kicker": "Industry desk",
+   "firm": "Novartis",
+   "desk": "Health",
+   "date": "Dec 15",
+   "year": "2026",
+   "confidence": "Confirmed",
+   "readTime": "1 min read",
+   "lens": "Demand & customers",
+   "heat": 3,
+   "rel": 4,
+   "title": "A first targeted drug reaches Sjögren's patients",
+   "summary": "Novartis won FDA approval for a treatment in a disease with no targeted option until now.",
+   "cs": "Launch planning, patient finding, payer evidence and rheumatology market sizing.",
+   "paras": [
+    "Novartis received US approval for Khondaya on 15 December for adults with severe Sjögren's disease. The company says more than 500,000 people in the United States are diagnosed and up to 25% are estimated to have severe disease.",
+    "A first-in-class launch has to build the market: finding eligible patients, setting a way to measure severity in routine practice and showing payers value. Trials in lupus and other conditions could widen the market, with further readouts expected by the end of 2027, the company says."
+   ],
+   "facts": [
+    {
+     "k": "US diagnosed",
+     "v": "More than 500,000 (company)"
+    },
+    {
+     "k": "Severe share",
+     "v": "Up to 25% (estimate)"
+    },
+    {
+     "k": "Approved",
+     "v": "15 December 2026"
+    }
+   ],
+   "questions": [
+    "How would you size the treatable population?",
+    "What evidence will insurers ask for?"
+   ],
+   "unknowns": [
+    "Price and reimbursement"
+   ],
+   "dates": [],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Novartis release (GlobeNewswire)",
+     "url": "https://globenewswire.com/news-release/2026/12/15/3421294/0/en/novartis-receives-fda-approval-for-khondaya-ianalumab-first-targeted-treatment-for-sj%C3%B6gren-s-disease.html"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "desk-pwc-canada-mid-market-deals",
+   "kicker": "Industry desk",
+   "firm": "PwC",
+   "desk": "Consulting industry",
+   "date": "Dec 15",
+   "year": "2026",
+   "confidence": "Confirmed",
+   "readTime": "1 min read",
+   "lens": "Capital & M&A",
+   "heat": 3,
+   "rel": 4,
+   "title": "Canada's smaller deals keep falling, PwC says",
+   "summary": "Deals under C$250 million have dropped for four quarters while large transactions hold up.",
+   "cs": "Valuation, succession and sell-side readiness work for mid-market owners.",
+   "paras": [
+    "PwC Canada says deals under C$250 million have fallen for four straight quarters, with valuation gaps tied to interest rates, trade and geopolitical risk a major cause. Larger deals above C$1 billion have increased.",
+    "For advisers, that shifts the near-term opportunity toward preparing owners for sale: cleaner reporting, a succession plan and a credible view of tariff exposure, so they can move when financing and trade conditions settle."
+   ],
+   "facts": [
+    {
+     "k": "Deals January-November 2026",
+     "v": "About 2,204, down nearly 8%"
+    },
+    {
+     "k": "Projected 2026 value",
+     "v": "C$427 billion (PwC)"
+    },
+    {
+     "k": "2025 value",
+     "v": "C$385 billion"
+    }
+   ],
+   "questions": [
+    "What would close a valuation gap?",
+    "Which owners should prepare to sell now?"
+   ],
+   "unknowns": [
+    "When mid-market activity will recover"
+   ],
+   "dates": [],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "PwC Canada release (Newswire)",
+     "url": "https://newswire.ca/news-releases/big-deals-set-the-pace-for-canadian-m-amp-a-in-2027-pwc-canada-s-m-amp-a-outlook-890826529.html"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "desk-osaka-data-centre-capacity",
+   "kicker": "Industry desk",
+   "firm": "CapitaLand",
+   "desk": "Tech & AI",
+   "date": "Dec 15",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "1 min read",
+   "lens": "Market size & growth",
+   "heat": 3,
+   "rel": 4,
+   "title": "Osaka becomes Japan's next data centre battleground",
+   "summary": "Forecasts show capacity around Osaka rising much faster than the national base.",
+   "cs": "Site selection, power procurement and leasing strategy.",
+   "paras": [
+    "CapitaLand's new Osaka project lands in a market that JLL expects to grow 176% in installed capacity from 2025 to 2030, lifting Osaka's share of Japan's total from 19% to 28%, as reported by Mingtiandi.",
+    "Others are moving too: AirTrunk plans a $4 billion campus of more than 130 MW, and Digital Realty and Mitsubishi are building in Ibaraki. Power access and delivery dates, not demand alone, will decide who captures it."
+   ],
+   "facts": [
+    {
+     "k": "Osaka capacity growth",
+     "v": "176%, 2025-2030 (JLL)"
+    },
+    {
+     "k": "Osaka share of Japan",
+     "v": "19% to 28% (JLL)"
+    },
+    {
+     "k": "Japan co-location demand",
+     "v": "Up 116% by 2030 (JLL)"
+    }
+   ],
+   "questions": [
+    "What limits supply in Osaka?",
+    "When would oversupply appear?"
+   ],
+   "unknowns": [
+    "Grid connection timelines"
+   ],
+   "dates": [],
+   "sources": [
+    {
+     "stype": "Trade",
+     "src": "Mingtiandi",
+     "url": "https://www.mingtiandi.com/real-estate/data-centres/capitaland-investment-starts-work-on-700m-osaka-data-centre/"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "desk-woolworths-cyber-recovery-retail",
+   "kicker": "Industry desk",
+   "firm": "Woolworths",
+   "desk": "Consumer & retail",
+   "date": "Dec 16",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "1 min read",
+   "lens": "Risks & unknowns",
+   "heat": 3,
+   "rel": 4,
+   "title": "A cyber attack takes a grocer offline past Christmas",
+   "summary": "Woolworths' online services stay down until the new year, a test of retail resilience.",
+   "cs": "Cyber recovery planning, crisis operations and customer retention.",
+   "paras": [
+    "Woolworths halted online shopping while containing a data breach from early December attacks and now says it will not restart until 2027, ABC News reports.",
+    "The lesson for retail clients is to plan for a long outage, not a short one: which orders stores can absorb, how loyalty members are reached, and who decides when a system is safe to restore."
+   ],
+   "facts": [
+    {
+     "k": "Attacks",
+     "v": "Early December 2026"
+    },
+    {
+     "k": "Restart",
+     "v": "Not before January 2027"
+    },
+    {
+     "k": "Approach",
+     "v": "Staged return once safe"
+    }
+   ],
+   "questions": [
+    "How would you prioritise systems for restoration?",
+    "What is the cost of a lost peak season?"
+   ],
+   "unknowns": [
+    "Financial impact"
+   ],
+   "dates": [],
+   "sources": [
+    {
+     "stype": "Major press",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788"
+    }
+   ],
+   "isNew": true
+  },
+  {
    "id": "desk-iea-opec-december-2026-oil-demand-gap",
    "kicker": "Industry desk",
    "firm": "Industry",
@@ -21604,7 +23502,7 @@
      "url": "https://edgeconsultancykw.com/opec-momr-december-2026/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-november-retail-monitor-holiday-real-growth",
@@ -21661,7 +23559,7 @@
      "url": "https://www.magnoliareporter.com/living_and_learning/education/article_10d7157d-b112-45c9-aaf2-52a116363885.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-fda-kindosys-first-pdcd-treatment",
@@ -21713,7 +23611,7 @@
      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-us-rail-traffic-week-ended-dec-5-intermodal",
@@ -21765,7 +23663,7 @@
      "url": "https://finance.yahoo.com/economy/articles/rail-volumes-climb-7-7-145311887.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-nspm-19-federal-cyber-inventory-deadlines",
@@ -21839,7 +23737,7 @@
      "url": "https://www.techtimes.com/articles/332536/20261214/after-cyberattacks-17-states-trump-cybersecurity-memo-orders-30-day-system-map-no-new-funding.htm"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-alteryx-designer-2026-3-dedicated-data-plane",
@@ -21896,7 +23794,7 @@
      "url": "https://help.alteryx.com/release-notes/en/designer-release-notes/designer-2026-3-release-notes.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-us-final-bank-capital-rules-2028",
@@ -21967,7 +23865,7 @@
      "url": "https://bpi.com/bpinsights-december-12-2026/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-humana-2027-2028-eps-targets-ma",
@@ -22022,7 +23920,7 @@
      "url": "https://www.healthcaredive.com/news/humana-issues-rosy-earnings-outlook-despite-medicare-advantage-risks/877009/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-tf1-m6-1-9bn-merger-agreement-2026",
@@ -22083,7 +23981,7 @@
      "url": "https://ppc.land/tf1-bids-eur1-9bn-for-m6-four-years-after-the-first-attempt-collapsed/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-global-ad-forecasts-2027-dentsu-wpp",
@@ -22140,7 +24038,7 @@
      "url": "https://digiday.com/media-buying/media-buying-briefing-social-and-search-are-set-to-rise-in-2027-even-as-global-ad-spending-cools/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-mckinsey-ai-use-recap-35000-consultants",
@@ -22197,7 +24095,7 @@
      "url": "https://yourstory.com/ai-story/mckinsey-gives-35000-employees-a-spotify-wrapped-style-ai-report-card"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "desk-big-ski-alterra-vail-ma-shift",

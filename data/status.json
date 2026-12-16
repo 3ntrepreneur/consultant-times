@@ -1,37 +1,37 @@
 {
- "last_run": "2026-12-15T10:00:00-08:00",
+ "last_run": "2026-12-16T10:00:00-08:00",
  "result": "ok",
- "edition": "2026-12-15-1000",
+ "edition": "2026-12-16-1000",
  "held": 0,
  "counts": {
   "desks": {
-   "Energy & resources": 45,
-   "Tech & AI": 118,
-   "Industrials & logistics": 61,
-   "Consulting industry": 74,
-   "Health": 35,
-   "Financial services": 60,
-   "Public sector": 44,
-   "Consumer & retail": 57,
-   "Media & telecom": 22
+   "Consumer & retail": 61,
+   "Tech & AI": 125,
+   "Financial services": 66,
+   "Media & telecom": 26,
+   "Consulting industry": 79,
+   "Industrials & logistics": 66,
+   "Energy & resources": 41,
+   "Public sector": 45,
+   "Health": 36
   },
-  "policy": 36,
-  "vancouver": 26,
+  "policy": 38,
+  "vancouver": 27,
   "bigMoves": {
-   "Divestiture": 17,
-   "M&A": 54,
-   "Partnerships": 13,
-   "Market Entry": 13,
-   "Legal & Governance": 18,
-   "Funding": 22,
+   "M&A": 58,
+   "Divestiture": 19,
+   "Funding": 25,
+   "Partnerships": 15,
+   "Market Entry": 15,
+   "Leadership": 23,
+   "Restructuring": 20,
+   "Legal & Governance": 20,
+   "Earnings": 14,
    "IPO": 17,
-   "Earnings": 13,
-   "Leadership": 21,
-   "Restructuring": 18,
    "Distress": 11,
    "Canada": 1
   },
-  "canada": 41
+  "canada": 43
  },
- "note": "Tue 15 Dec: all direct feed fetches blocked (PROVENANCE_REQUIRED, unattended run); WebSearch returned mostly stale or irrelevant results, so only two new items could be fully read and verified: US-India trade deal (Reuters via Express Tribune, Newswire.lk, Fox) and Deloitte US payroll breach (People Matters citing Bloomberg; Storyboard18 unreadable). Added 2 stories (front page slots 2-3 after the lead), 1 policy item. Lead (BP North Sea) kept, within 48h. No How It Works (not Monday). All pages remain above 10; every Big Moves tab holds 5+ but no new Big Moves added today (no verified fresh candidates; Samsung-Modexus already published). Morningstar and Samsung newsroom pages unreadable. Gmail: no new suggestions. Careers: Sauder challenge closes 15 Dec (drop tomorrow); other postings not re-verified (fetch blocked). Nothing archived or held."
+ "note": "Wed 16 Dec: direct feed fetches blocked (PROVENANCE_REQUIRED, unattended); pages returned by search read normally. 10 new front-page stories, new Big Moves across M&A, Divestiture, Funding, Partnerships, Market Entry, Leadership, Restructuring, Legal, Earnings. No fresh verified IPO or Distress items (carried forward); several tabs have under 5 new items. Five AI funding/product pages and Brightspeed filing unreadable. Lead (Altria/JT-Imperial) is about 500 words: facts did not support the 800-word tier. Careers: expired Sauder challenge dropped; other postings not re-verified (fetch blocked). Gmail: no new suggestions. No How It Works (not Monday). Nothing archived or held."
 }

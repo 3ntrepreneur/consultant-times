@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "edition": {
-  "id": "2026-12-14-1000",
-  "label": "MONDAY 14 DECEMBER 2026",
-  "published": "2026-12-14T10:00:00-08:00",
-  "next": "TUE 10:00 AM PT"
+  "id": "2026-12-15-1000",
+  "label": "TUESDAY 15 DECEMBER 2026",
+  "published": "2026-12-15T10:00:00-08:00",
+  "next": "WED 10:00 AM PT"
  },
  "lead": "bp-sells-north-sea-business-serica-3-6-billion",
  "stories": [
@@ -96,6 +96,136 @@
     }
    ],
    "take": "The telling number is not $3.6 billion. It is that a company that helped open the basin now says it cannot justify putting money there. Serica is betting that lower costs and tax reliefs make the same barrels worth owning, and it is taking on real clean-up obligations to prove it. Advisers should treat the decommissioning and tax clauses as the heart of this deal."
+  },
+  {
+   "id": "us-india-trade-deal-500-billion-g20",
+   "date": "Dec 14",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Industry",
+   "section": "Public sector",
+   "kicker": "Trade",
+   "desk": "Public sector",
+   "heat": 4,
+   "rel": 4,
+   "title": "US and India conclude trade talks, citing $500 billion goal",
+   "summary": "Trump and Modi announced the end of negotiations at the G20. India plans $500 billion of US purchases over five years; final US tariff rates and legal text are still pending.",
+   "facts": [
+    {
+     "k": "Announced",
+     "v": "14 December 2026, G20 sidelines, Florida"
+    },
+    {
+     "k": "Indian purchases of US goods",
+     "v": "About $500 billion over five years (India commerce ministry)"
+    },
+    {
+     "k": "Bilateral trade target",
+     "v": "$500 billion a year by 2030, from $239.8 billion in 2025"
+    },
+    {
+     "k": "US tariff India expects",
+     "v": "17% plus 2%-5% normal duties (India expectation, not confirmed)"
+    },
+    {
+     "k": "Legal vetting",
+     "v": "About 2 to 2.5 months (Goyal)"
+    }
+   ],
+   "why": "It sets the likely terms for energy, aircraft, chips and farm trade between two very large markets, but the numbers that decide client decisions, final tariffs, are not set.",
+   "cs": "Tariff scenario modelling, supply-chain re-routing and market-entry work for exporters in textiles, pharma, electronics and auto parts, and for US energy, aerospace and chip suppliers pricing Indian demand.",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "paras": [
+    "President Donald Trump and Indian Prime Minister Narendra Modi announced the conclusion of trade talks on Monday 14 December, on the sidelines of the G20 summit near Miami, Florida, according to a Reuters report carried by the Express Tribune. Trump called the package worth at least $500 billion and one of the biggest trade deals ever made. India's commerce ministry framed it differently: India plans to buy about $500 billion of US goods over five years and to lift two-way trade to $500 billion a year by 2030, from $239.8 billion in 2025, the figure the US Trade Representative uses.",
+    "The purchases named in the reports are energy products, Boeing aircraft and aircraft engines, advanced chips and GPUs, data centre equipment and coking coal. On tariffs, US Trade Representative Jamieson Greer said India would eliminate or cut duties on all US industrial goods and a wide range of food and farm products. India's own summary says it keeps protection for dairy, meat, poultry, corn, ethanol and genetically modified foods, while seafood, basmati rice, tea, coffee and oilseeds gain access to the US market.",
+    "For India, Commerce Minister Piyush Goyal said smartphones and generic drugs keep zero-duty access, and that about $3 billion of auto-component exports and $3 billion of aircraft parts avoid additional Section 232 tariffs. Preferential rates are promised for labour-intensive goods such as textiles, apparel, leather, footwear and jewellery. India expects its exports to face a 17% US tariff plus normal duties of 2% to 5%, with about half of shipments duty-free, Reuters reported. That 17% is India's expectation, not a confirmed US rate: a US proposal last month would cap India at 17% if a deal is finalised, against 25% without one.",
+    "The deal is not yet in force. Both sides still have to sign a final text and finish domestic legal steps; Goyal said legal vetting would take about two to two and a half months. Final US tariff rates are not announced and depend partly on an unfinished US investigation into alleged Indian excess industrial capacity, and Tribune reports that few details were disclosed at the ceremony. Ajay Srivastava of the Global Trade Research Initiative said the agreement \"appears heavily one-sided\" because India cuts duties while the US keeps its own. The talks had stalled after the US Supreme Court struck down Trump's earlier sweeping tariffs and Washington opened new trade investigations, Reuters said."
+   ],
+   "unknowns": [
+    "Final US tariff rate on Indian goods",
+    "Text of the agreement and entry-into-force date",
+    "Outcome of the US excess-capacity investigation"
+   ],
+   "questions": [
+    "A client exports apparel from India to the US. How would you model the deal when the final tariff rate is still unknown?",
+    "How would you test whether a $500 billion purchase pledge over five years is realistic?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "Express Tribune (Reuters report)",
+     "url": "https://tribune.com.pk/story/2645673/trump-signs-trade-deal-with-india-targets-500b-bilateral-trade-by-2030"
+    },
+    {
+     "stype": "Press",
+     "src": "Newswire.lk",
+     "url": "https://www.newswire.lk/2026/12/15/trump-announces-500-billion-trade-deal-with-india-at-g20-summit/"
+    },
+    {
+     "stype": "Press",
+     "src": "Fox News",
+     "url": "https://www.foxnews.com/live-news/g20-summit-miami-trump-putin-ukraine-december-14"
+    }
+   ]
+  },
+  {
+   "id": "deloitte-us-payroll-data-breach",
+   "date": "Dec 14",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Deloitte",
+   "section": "Consulting industry",
+   "kicker": "Consulting industry",
+   "desk": "Consulting industry",
+   "heat": 3,
+   "rel": 4,
+   "title": "Deloitte discloses breach of US payroll data after September attack",
+   "summary": "Deloitte told US staff an intruder reached internal payroll records on 21 September and that personal data was affected. It says no clients or client systems were hit.",
+   "facts": [
+    {
+     "k": "Attack date",
+     "v": "21 September 2026"
+    },
+    {
+     "k": "Personal data finding",
+     "v": "November 2026"
+    },
+    {
+     "k": "Client systems affected",
+     "v": "None, per Deloitte"
+    },
+    {
+     "k": "Employees affected",
+     "v": "Not disclosed"
+    }
+   ],
+   "why": "A Big Four firm that sells cyber advice has had its own staff data exposed, which raises questions about disclosure timing and third-party risk.",
+   "cs": "Incident response, breach-notification and cyber-governance reviews; clients will also ask their advisers how their own data is protected.",
+   "confidence": "Developing",
+   "readTime": "3 min",
+   "paras": [
+    "Deloitte has told US staff that an attacker gained unauthorised access to internal payroll data, according to a People Matters report on 14 December that cites Bloomberg. The attack is said to have taken place on 21 September. Deloitte concluded in November that some employees' personal information was also affected and then informed staff by email.",
+    "Jonathan Gandal, a managing director at Deloitte, confirmed the incident and said \"No clients or client systems were affected.\" The firm has reported the matter to law enforcement, is notifying regulators and is supporting the employees concerned. It says it has no evidence that the data has been published. The firm's chief risk officer and general counsel described cyber risk as reaching \"unprecedented levels\", People Matters reports.",
+    "The report does not say how many people were affected, which personal details were exposed, or how the intruder got in, and it does not establish what role, if any, AI tools played. The article's wider cyber context, including attack-trend figures from IBM and CrowdStrike, comes from the article itself and was not checked independently here.",
+    "The episode matters beyond Deloitte because professional-services firms hold sensitive client data and are themselves buyers and sellers of cyber advice. The gap of one to two months between the attack and the finding that staff data was affected is the kind of detail clients and regulators tend to probe in breach reviews. Until Deloitte or a regulator publishes more, those details remain unknown."
+   ],
+   "unknowns": [
+    "Number of employees affected",
+    "Which personal details were exposed",
+    "How the intruder gained access"
+   ],
+   "questions": [
+    "A client asks whether its data is safe with a professional-services firm that has just had a breach. What do you tell them?",
+    "What would you check first in a breach review when one to two months pass between an attack and the finding that personal data was affected?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade",
+     "src": "People Matters (citing Bloomberg)",
+     "url": "https://www.peoplematters.in/news/hr-technology/deloitte-hit-by-cyberattack-what-we-know-about-the-breach-of-employee-payroll-data-53918"
+    }
+   ]
   },
   {
    "id": "oracle-earnings-ai-debt-test-openai-shortfall",
@@ -19827,6 +19957,51 @@
  "archive": [],
  "corrections": [],
  "policy": [
+  {
+   "id": "pol-us-india-trade-agreement-pending",
+   "kicker": "Regulation",
+   "firm": "Industry",
+   "desk": "Public sector",
+   "juris": "US",
+   "date": "Dec 14",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "heat": 4,
+   "rel": 4,
+   "title": "US-India trade agreement still needs final text and US tariff rates",
+   "summary": "Talks concluded on 14 December, but the US rate on Indian goods and the agreement text are pending, with legal vetting estimated at two to two and a half months.",
+   "cs": "Customs, sourcing and pricing work for firms trading between the US and India until final tariffs are set.",
+   "paras": [
+    "The United States and India announced the conclusion of trade negotiations on 14 December, according to Reuters. The agreement takes effect only after both countries sign the final text and complete domestic legal procedures. India's commerce minister, Piyush Goyal, said legal vetting would take about two to two and a half months, which points to early 2027.",
+    "Tariff outcomes are not final. A US proposal last month would cap India's rate at 17% if the deal is completed, against 25% without it, and Reuters reports that those rates are not expected to be settled until early 2027. The rate also depends partly on a US investigation into alleged Indian excess industrial capacity that is not yet complete. India says it will cut or remove duties on US industrial goods and many farm products while keeping protection for dairy, meat, poultry, corn, ethanol and genetically modified foods.",
+    "Supporters point to larger flows in energy, aircraft, chips and data centre equipment. A trade think tank, the Global Trade Research Initiative, called the terms heavily one-sided because India reduces its duties while the US keeps its own. Details of the text have not been published."
+   ],
+   "unknowns": [
+    "Final US tariff rate on Indian goods",
+    "Date the agreement enters into force",
+    "Result of the excess-capacity investigation"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "Express Tribune (Reuters report)",
+     "url": "https://tribune.com.pk/story/2645673/trump-signs-trade-deal-with-india-targets-500b-bilateral-trade-by-2030"
+    },
+    {
+     "stype": "Press",
+     "src": "Newswire.lk",
+     "url": "https://www.newswire.lk/2026/12/15/trump-announces-500-billion-trade-deal-with-india-at-g20-summit/"
+    }
+   ],
+   "dates": [
+    {
+     "iso": "2027-02-28",
+     "label": "Approximate end of India-US legal vetting window (Goyal estimate: 2 to 2.5 months)"
+    }
+   ],
+   "isNew": true
+  },
   {
    "id": "pol-us-baaja-permitting-reform-law",
    "kicker": "Regulation",
