@@ -1,37 +1,37 @@
 {
- "last_run": "2026-12-16T10:00:00-08:00",
+ "last_run": "2026-12-17T10:00:00-08:00",
  "result": "ok",
- "edition": "2026-12-16-1000",
- "held": 0,
+ "edition": "2026-12-17-1000",
+ "held": 1,
  "counts": {
   "desks": {
-   "Consumer & retail": 61,
-   "Tech & AI": 125,
-   "Financial services": 66,
-   "Media & telecom": 26,
-   "Consulting industry": 79,
-   "Industrials & logistics": 66,
-   "Energy & resources": 41,
-   "Public sector": 45,
-   "Health": 36
+   "Consulting industry": 81,
+   "Financial services": 70,
+   "Media & telecom": 34,
+   "Tech & AI": 136,
+   "Health": 41,
+   "Consumer & retail": 70,
+   "Industrials & logistics": 74,
+   "Energy & resources": 53,
+   "Public sector": 51
   },
-  "policy": 38,
-  "vancouver": 27,
+  "policy": 42,
+  "vancouver": 30,
   "bigMoves": {
-   "M&A": 58,
-   "Divestiture": 19,
-   "Funding": 25,
-   "Partnerships": 15,
-   "Market Entry": 15,
-   "Leadership": 23,
-   "Restructuring": 20,
-   "Legal & Governance": 20,
-   "Earnings": 14,
-   "IPO": 17,
-   "Distress": 11,
+   "M&A": 61,
+   "Divestiture": 24,
+   "Distress": 14,
+   "Funding": 29,
+   "IPO": 19,
+   "Earnings": 19,
+   "Leadership": 26,
+   "Restructuring": 23,
+   "Partnerships": 17,
+   "Market Entry": 17,
+   "Legal & Governance": 22,
    "Canada": 1
   },
-  "canada": 43
+  "canada": 53
  },
- "note": "Wed 16 Dec: direct feed fetches blocked (PROVENANCE_REQUIRED, unattended); pages returned by search read normally. 10 new front-page stories, new Big Moves across M&A, Divestiture, Funding, Partnerships, Market Entry, Leadership, Restructuring, Legal, Earnings. No fresh verified IPO or Distress items (carried forward); several tabs have under 5 new items. Five AI funding/product pages and Brightspeed filing unreadable. Lead (Altria/JT-Imperial) is about 500 words: facts did not support the 800-word tier. Careers: expired Sauder challenge dropped; other postings not re-verified (fetch blocked). Gmail: no new suggestions. No How It Works (not Monday). Nothing archived or held."
+ "note": "Thu 17 Dec: lead and cards are all Dec 17 news (Accenture, ECB, TikTok fine, Optimum). Research done by four parallel threads plus a separate fact-check pass. New Big Moves under 5 per tab: Funding, IPO, Leadership, Restructuring, Partnerships, Market Entry, Legal, Distress (all tabs still hold 5+ with carried items). Lead is about 620 words: verified facts did not support 800. 8 items archived (older than 30 days or superseded). Gmail: no new suggestions. No How It Works (not Monday). 1 item held for the owner."
 }

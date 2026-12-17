@@ -1,6 +1,431 @@
 {
  "items": [
   {
+   "id": "mckinsey-cognition-alliance",
+   "type": "Partnerships",
+   "co": "McKinsey & Company",
+   "firm": "McKinsey",
+   "desk": "Consulting industry",
+   "date": "Nov 16",
+   "year": 2026,
+   "heat": 3,
+   "rel": 5,
+   "value": "Alliance",
+   "vlabel": "McKinsey and Cognition (Devin) to sell AI software engineering",
+   "title": "McKinsey and Cognition ally to sell AI software engineering",
+   "cs": "Direct read-across for consulting: McKinsey is packaging implementation of AI coding agents, with baselines for cost, speed and quality, as a service line; rivals and clients' engineering leaders must decide who owns that work.",
+   "stype": "Official",
+   "src": "McKinsey & Company",
+   "url": "https://www.mckinsey.com/about-us/overview/alliances/alliances-blog/mckinsey-and-cognition-collaborate-to-scale-agentic-software-development-and-deliver-measurable-business-value",
+   "updated": "2026-11-18",
+   "confidence": "Confirmed",
+   "readTime": "3 min",
+   "body": "McKinsey and Cognition, maker of the Devin AI software engineer, announced an alliance on 16 November to help large companies capture value from AI-driven software engineering.",
+   "paras": [
+    "McKinsey & Company and Cognition, the maker of the Devin autonomous software engineer, announced an alliance on 16 November 2026, according to McKinsey's alliances blog. McKinsey says it will help clients prioritise high-value engineering work, set baselines for cost, speed and quality, and scale new ways of working, while Cognition supplies Devin, which it describes as model-agnostic.",
+    "McKinsey cites its own second-quarter 2026 survey of 334 product and engineering leaders: the top 25% reported productivity gains of more than 2x, while nearly 30% reported declining productivity. The firm also says it has helped more than 50 companies rewire for AI-powered software development. The Next Web, which reported the news the same day, says the two will sell the offering to large companies in the US and Europe. Cognition's claims of lower cost through model routing and of clients among large banks and insurers are the company's own and were not independently verified.",
+    "A McKinsey senior partner, Saptarshi Ganguly, is quoted saying doubling productivity takes more than deploying agents. The page does not state financial terms, an effective date beyond publication, or whether the alliance is exclusive.",
+    "The read-across for the industry is that a leading strategy firm is tying its change-management and baselining work to a specific agent vendor. That is a template other firms are likely to copy with other vendors, and a reason for engineering leaders to ask what independent measurement they get."
+   ],
+   "unknowns": [
+    "Financial terms and exclusivity",
+    "Independent verification of the survey and case results",
+    "Whether other firms announce comparable alliances"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "McKinsey & Company",
+     "url": "https://www.mckinsey.com/about-us/overview/alliances/alliances-blog/mckinsey-and-cognition-collaborate-to-scale-agentic-software-development-and-deliver-measurable-business-value"
+    },
+    {
+     "stype": "Trade press",
+     "src": "The Next Web",
+     "url": "https://thenextweb.com/news/cognition-mckinsey-alliance-devin-ai-software-engineering"
+    }
+   ],
+   "kind": "move",
+   "archivedOn": "2026-12-17"
+  },
+  {
+   "id": "ci-fees-ai-pricing",
+   "kicker": "Industry desk",
+   "firm": "Industry",
+   "desk": "Consulting industry",
+   "date": "Nov 14",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "lens": "Profit pools & margins",
+   "title": "AI is pushing the big firms toward outcome-based fees and expert-heavy teams",
+   "summary": "McKinsey said in November 2025 that about one in four of its global fees now depend on outcomes rather than hours. Bloomberg reported in August that McKinsey, BCG and Bain are emphasising deep technical and industry expertise as AI changes the talent model.",
+   "cs": "If AI compresses analytical hours, pricing tied to hours loses its logic. Firms and clients are renegotiating scope, risk-sharing and value metrics.",
+   "paras": [
+    "McKinsey's UK managing partner, Michael Birshan, told reporters in London that the firm is doing more performance-based work, per Business Insider. That fee mix figure is from late 2025, so check for updates.",
+    "The shift matters for the pyramid. If tools handle first-pass analysis, firms need fewer junior analysts per project and more people with deep domain skills. Bain also moved ahead of BCG into second place in Vault's 2026 North American prestige ranking, a rare change at the top."
+   ],
+   "facts": [
+    {
+     "k": "Outcome-based share of McKinsey fees",
+     "v": "About 25% (stated Nov 2025)"
+    },
+    {
+     "k": "Direction",
+     "v": "More performance-based pricing"
+    },
+    {
+     "k": "Talent model",
+     "v": "Technical and industry experts over generalists"
+    }
+   ],
+   "questions": [
+    "How do outcome-based fees shift risk to the firm?",
+    "How do clients verify attribution of results?"
+   ],
+   "unknowns": [
+    "Current fee mix; the share is from late 2025."
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "Yahoo Finance (citing Business Insider)",
+     "url": "https://finance.yahoo.com/sectors/technology/articles/ai-forcing-mckinsey-bcg-bain-093300265.html"
+    },
+    {
+     "stype": "Newsletter",
+     "src": "Management Consulted summary of Bloomberg, Aug 2026",
+     "url": "https://managementconsulted.com/media/publication/bloomberg/"
+    }
+   ],
+   "kind": "desk",
+   "archivedOn": "2026-12-17"
+  },
+  {
+   "id": "ci-strategy-industry-2026",
+   "kicker": "Industry desk",
+   "firm": "Industry",
+   "desk": "Consulting industry",
+   "date": "Nov 14",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "lens": "Market size & growth",
+   "title": "Strategy firms keep growing but not evenly: BCG up 7%, McKinsey's headcount shrinks, Accenture adds people",
+   "summary": "BCG closed the year at US$14.4 billion, up 7% for a 22nd straight year of growth. At McKinsey, headcount went down for the first time in years, while Accenture ended fiscal 2026 with about 814,000 people.",
+   "cs": "Firm leaders are re-cutting pyramids and pricing. For students and early-career candidates, the entry-level squeeze is the headline.",
+   "paras": [
+    "An industry review notes only BCG discloses revenue among the strategy firms, so comparisons rely on estimates. Revenue kept growing through 2025 across the big firms, but McKinsey's headcount falling was a break from the pattern.",
+    "Accenture is often grouped with the Big Four but is not one of them. It reported about 814,000 people at the end of fiscal 2026 versus about 779,000 a year earlier, and Deloitte says it has nearly 500,000. At the Big Four, tax grew faster than advisory: PwC's advisory revenue rose 3.0% like-for-like versus 6.3% for tax and legal.",
+    "The same review says Bain bought a London financial-crime compliance firm, JJC FinTech, in February 2026."
+   ],
+   "facts": [
+    {
+     "k": "BCG revenue",
+     "v": "US$14.4B, +7%; 22nd year of growth"
+    },
+    {
+     "k": "McKinsey",
+     "v": "Headcount fell; revenue not disclosed"
+    },
+    {
+     "k": "Accenture",
+     "v": "About 814,000 people (FY2026), up from about 779,000"
+    },
+    {
+     "k": "PwC advisory vs tax",
+     "v": "+3.0% vs +6.3%, like-for-like"
+    }
+   ],
+   "questions": [
+    "Where is demand growing: strategy, implementation or tax?",
+    "What does a smaller McKinsey pyramid mean for entry hiring?"
+   ],
+   "unknowns": [
+    "Non-disclosed firms' revenue.",
+    "Which figures are estimates."
+   ],
+   "sources": [
+    {
+     "stype": "Newsletter",
+     "src": "StrategyU, strategy consulting industry in 2026",
+     "url": "https://strategyu.co/strategy-consulting-industry-report/"
+    },
+    {
+     "stype": "Research",
+     "src": "Avasant, Strategic Consulting and Big Four market update 2026",
+     "url": "https://avasant.com/?p=288706"
+    }
+   ],
+   "kind": "desk",
+   "archivedOn": "2026-12-17"
+  },
+  {
+   "id": "cr-holiday-forecast-earnings",
+   "kicker": "Industry desk",
+   "firm": "Industry",
+   "desk": "Consumer & retail",
+   "date": "Nov 14",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "lens": "Demand & customers",
+   "title": "Retailers report into a forecast of a $1 trillion holiday season, the fastest growth since 2021",
+   "summary": "The National Retail Federation expects November and December sales to rise 4.2% to $1.013 trillion. Home Depot, Target, Walmart and others report next week, giving the first read on how that holds up against budget-conscious shoppers.",
+   "cs": "Retail clients will be re-planning inventory, pricing and promotions in real time. Watch guidance language on discretionary categories and low-income shoppers.",
+   "paras": [
+    "NRF released the forecast on 15 October, built with Oxford Economics. Last year holiday sales rose 3.1% to $972 billion, below NRF's own range. It says nearly half of this year's growth is real spending and the rest is higher prices, and that growth would be the fastest since 2021.",
+    "Earnings land in a tight window: Home Depot on 17 November, Target on 18 November, Walmart and Ross on 19 November and Best Buy on 24 November. Lowe's lists 18 November as tentative.",
+    "The forecast is nominal and covers retail excluding autos, gas stations and restaurants, so it will not map neatly onto any single company's results."
+   ],
+   "facts": [
+    {
+     "k": "NRF forecast, Nov to Dec",
+     "v": "+4.2% to $1.013T"
+    },
+    {
+     "k": "Last year",
+     "v": "+3.1% to $972B"
+    },
+    {
+     "k": "Core goods inflation forecast",
+     "v": "2.5% avg in 2026 (NRF)"
+    },
+    {
+     "k": "Home Depot",
+     "v": "Nov 17"
+    },
+    {
+     "k": "Target",
+     "v": "Nov 18"
+    },
+    {
+     "k": "Walmart / Ross",
+     "v": "Nov 19"
+    },
+    {
+     "k": "Best Buy",
+     "v": "Nov 24"
+    }
+   ],
+   "questions": [
+    "Is growth broad or driven by higher-income households?",
+    "How much of sales growth is price versus volume?",
+    "Where are retailers cutting or adding promotions?"
+   ],
+   "unknowns": [
+    "Company guidance for the holiday quarter.",
+    "Earnings dates other than those the companies have confirmed."
+   ],
+   "sources": [
+    {
+     "stype": "Primary",
+     "src": "National Retail Federation",
+     "url": "https://nrf.com/media-center/press-releases/nrf-forecasts-2026-holiday-sales-growth-as-consumers-remain-resilient"
+    },
+    {
+     "stype": "Press",
+     "src": "Retail Dive",
+     "url": "https://retaildive.com/news/nrf-forecasts-2026-holiday-sales-growth-seasonal-hiring/833239"
+    },
+    {
+     "stype": "Aggregator",
+     "src": "IfYouSpent earnings preview",
+     "url": "https://news.ifyouspent.com/en/news/retail-earnings-preview-walmart-home-depot-target-november-2026"
+    }
+   ],
+   "dates": [
+    {
+     "iso": "2026-11-17",
+     "label": "Home Depot earnings"
+    },
+    {
+     "iso": "2026-11-18",
+     "label": "Target earnings"
+    },
+    {
+     "iso": "2026-11-19",
+     "label": "Walmart and Ross Stores earnings"
+    },
+    {
+     "iso": "2026-11-24",
+     "label": "Best Buy earnings (first under new CEO)"
+    }
+   ],
+   "kind": "desk",
+   "archivedOn": "2026-12-17"
+  },
+  {
+   "id": "bm-airtrunk-andhra",
+   "type": "Market Entry",
+   "co": "AirTrunk",
+   "firm": "Industry",
+   "desk": "Tech & AI",
+   "date": "Nov 14",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "1.8 GW",
+   "vlabel": "Planned capacity across two campuses; about $11B",
+   "title": "Blackstone-backed AirTrunk proposes two data centre campuses in Andhra Pradesh, its India entry",
+   "cs": "Site selection, power and water sourcing, regulatory-approval support and market-entry strategy for hyperscale operators; infrastructure financing and EPC advisory for a multi-gigawatt build-out.",
+   "stype": "Major outlet",
+   "src": "Business Today",
+   "url": "https://www.businesstoday.in/latest/corporate/story/blackstone-backed-airtrunk-plans-rs1-03-lakh-crore-investment-in-andhra-pradesh-for-two-data-centre-campuses-567467-2026-11-14",
+   "updated": "2026-11-22",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "body": "AirTrunk, the Blackstone-backed hyperscale data centre operator, has signed a memorandum of understanding with the Andhra Pradesh government for two campuses totalling 1.8 GW, according to Business Today and W.Media.",
+   "paras": [
+    "AirTrunk has submitted a detailed project report to the Andhra Pradesh government for two campuses in Anakapalli district totalling up to 1.8 GW, according to Business Today, which puts the investment at about Rs 1.03 lakh crore (roughly $11 billion). W.Media reports the split as a 1.4 GW campus at Tootipala and a 400 MW campus at Rambilli, and says the MoU was signed with the state government.",
+    "Both outlets say the proposal is still under state review and subject to approvals and infrastructure readiness. AirTrunk told Business Today it would use low-water, air-cooled technology and draw on industrial rather than municipal water, and W.Media adds that it wants to explore renewable power from the state. Chief Minister N. Chandrababu Naidu said the state is expanding renewable capacity and water supply to support large data centres, according to Business Today.",
+    "W.Media notes that the $11 billion figure comes from Bloomberg's reporting and that AirTrunk's own release does not state an investment amount. It also lists competing projects in the state, including Google's separately planned AI hub, which points to a crowded field for power and land in the region."
+   ],
+   "unknowns": [
+    "Final investment decision and construction timetable were not disclosed",
+    "The $11B figure is a media estimate; AirTrunk's release gave no amount",
+    "Power purchase arrangements and customer anchors were not named"
+   ],
+   "sources": [
+    {
+     "stype": "Major outlet",
+     "src": "Business Today",
+     "url": "https://www.businesstoday.in/latest/corporate/story/blackstone-backed-airtrunk-plans-rs1-03-lakh-crore-investment-in-andhra-pradesh-for-two-data-centre-campuses-567467-2026-11-14"
+    },
+    {
+     "stype": "Trade press",
+     "src": "W.Media",
+     "url": "https://w.media/?p=45370"
+    }
+   ],
+   "kind": "move",
+   "archivedOn": "2026-12-17"
+  },
+  {
+   "id": "bm-meta-italy-gallery-fine",
+   "type": "Legal & Governance",
+   "co": "Meta",
+   "firm": "Industry",
+   "desk": "Tech & AI",
+   "date": "Nov 14",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "EUR 805M",
+   "vlabel": "Italian privacy fine; Meta to appeal",
+   "title": "Italy's privacy regulator fines Meta EUR 805 million over Facebook's Android photo-gallery feature",
+   "cs": "Consent-flow and permission-design reviews, privacy-by-default audits of app features, and regulatory-strategy work on which EU authority has jurisdiction over big platforms.",
+   "stype": "Trade press",
+   "src": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-italy-meta-facebook-android-photo-access-emea/",
+   "updated": "2026-11-22",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Italy's data protection authority fined Meta EUR 805 million over a Facebook feature that accessed Android users' photo galleries, according to TechRepublic.",
+   "paras": [
+    "Italy's data protection authority, the Garante, announced on 14 November 2026 a EUR 805 million ($887 million) fine on Meta, according to TechRepublic and CyberInsider. The regulator found Facebook did not clearly explain, or obtain specific consent for, a gallery-suggestion feature that was on by default and affected about 20 million Android users, the outlets report.",
+    "According to CyberInsider, the Garante found a violation of Article 122 of Italy's Privacy Code and ordered Meta to switch the feature off by default and seek separate consent within 60 days. Meta disputes the decision and plans to appeal, the outlets say; TechRepublic reports it argued that Ireland's regulator should handle the case, which Italy rejected, and CyberInsider quotes it calling the fine disproportionate. TechRepublic adds that the regulator denied that the material was used for AI training. The findings are the regulator's; Meta contests them."
+   ],
+   "unknowns": [
+    "Appeal outcome and any stay of the 60-day compliance order",
+    "Whether other EU regulators will examine the same feature"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "TechRepublic",
+     "url": "https://www.techrepublic.com/article/news-italy-meta-facebook-android-photo-access-emea/"
+    },
+    {
+     "stype": "Trade press",
+     "src": "CyberInsider",
+     "url": "https://cyberinsider.com/meta-italy-fine-facebook-android-photo-access/"
+    }
+   ],
+   "kind": "move",
+   "archivedOn": "2026-12-17"
+  },
+  {
+   "id": "van-kelowna-aerospace-defence-investment-dec16",
+   "tag": "Defence",
+   "date": "Dec 16",
+   "year": "2026",
+   "num": "3",
+   "title": "Ottawa to announce Kelowna aerospace and defence funding",
+   "summary": "Three Kelowna organisations are to receive federal investments for training, research and commercialisation, announced today.",
+   "cs": "Funding applications, defence-supply entry and skills planning for B.C. firms.",
+   "stype": "Official",
+   "src": "Government of Canada advisory (CNW via Yahoo)",
+   "url": "https://finance.yahoo.com/economy/policy/articles/media-advisory-government-canada-announcing-173500039.html",
+   "desk": "Industrials & logistics",
+   "firm": "Industry",
+   "heat": 2,
+   "rel": 3,
+   "confidence": "Developing",
+   "readTime": "1 min",
+   "paras": [
+    "The federal government planned to announce investments in three Kelowna organisations on Wednesday 16 December, according to its media advisory. Stephen Fuhr, the Kelowna MP and Secretary of State for defence procurement, was to make the announcement at the KF Centre for Excellence on behalf of the minister responsible for PacifiCan.",
+    "The advisory says the money is meant to expand skills training, strengthen research capacity and commercialise Canadian technologies. It does not name the recipients or the amounts, so the scale of the funding was not yet known when this edition was prepared."
+   ],
+   "kind": "van",
+   "archivedOn": "2026-12-17"
+  },
+  {
+   "id": "bm-astrazeneca-rhythm-talks",
+   "type": "M&A",
+   "co": "AstraZeneca / Rhythm",
+   "firm": "AstraZeneca",
+   "desk": "Health",
+   "date": "Dec 13",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "~$10B",
+   "vlabel": "Reported value",
+   "title": "AstraZeneca reported close to $10 billion Rhythm purchase",
+   "cs": "Diligence, launch planning for rare disease markets and integration design with Alexion.",
+   "stype": "Press",
+   "src": "Investing.com (citing the FT)",
+   "url": "https://uk.investing.com/news/company-news/astrazeneca-eyes-10-billion-rhythm-deal-to-boost-rare-disease-business--ft-5034070",
+   "confidence": "Developing",
+   "readTime": "1 min",
+   "body": "The FT reports AstraZeneca is near a deal for Rhythm Pharmaceuticals. Nothing is announced and talks could fail.",
+   "paras": [
+    "AstraZeneca is nearing a purchase of Rhythm Pharmaceuticals worth about $10 billion, the Financial Times reported, according to Investing.com. An agreement could come as early as this week, but none had been announced on Monday morning. The Wall Street Journal has since reported a value above $10.5 billion, according to Investing.com.",
+    "Full story: [AstraZeneca nears $10 billion Rhythm deal, FT reports](#story-astrazeneca-nears-10-billion-rhythm-deal-ft)."
+   ],
+   "unknowns": [
+    "Final price and structure"
+   ],
+   "questions": [
+    "How would you value milestone payments in a biotech deal?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "Investing.com (citing the FT)",
+     "url": "https://uk.investing.com/news/company-news/astrazeneca-eyes-10-billion-rhythm-deal-to-boost-rare-disease-business--ft-5034070"
+    },
+    {
+     "stype": "Press",
+     "src": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/astrazeneca-rhythm-10-billion-ft-december-13-2026"
+    },
+    {
+     "stype": "Press",
+     "src": "Investing.com",
+     "url": "https://investing.com/news/analyst-ratings/rhythm-pharmaceuticals-stock-price-target-raised-to-140-on-astrazeneca-deal-talks-93CH-5085116"
+    },
+    {
+     "stype": "Press",
+     "src": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-rhythm-pharmaceuticals-stock-surging-144956396.html"
+    }
+   ],
+   "updated": "Dec 14",
+   "kind": "move",
+   "archivedOn": "2026-12-17"
+  },
+  {
    "id": "ci-pwc-critical-thinking-cert",
    "kicker": "Industry desk",
    "firm": "PwC",
