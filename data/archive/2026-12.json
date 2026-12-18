@@ -1,6 +1,655 @@
 {
  "items": [
   {
+   "id": "fabcon-barcelona-fabric-iq",
+   "date": "Sep 2026",
+   "title": "Microsoft pushes Fabric IQ into Copilot and agent-building into Power BI",
+   "summary": "At FabCon Barcelona, Microsoft made Fabric IQ in Copilot Chat generally available and announced Apps in Power BI in preview.",
+   "cs": "Governed Power BI data is becoming the layer AI assistants query. Consultants will be asked how to set up semantic models for that.",
+   "heat": 3,
+   "rel": 5,
+   "kicker": "Analytics tools",
+   "sources": [
+    {
+     "stype": "Primary",
+     "src": "Microsoft Azure blog",
+     "url": "https://azure.microsoft.com/blog/fabcon-and-sqlcon-2026-in-barcelona-building-the-data-foundation-for-microsoft-copilot-and-agents/"
+    },
+    {
+     "stype": "Press",
+     "src": "CIO",
+     "url": "https://cio.com/article/4228492/microsoft-is-pivoting-toward-a-unified-data-and-ai-platform-with-fabric.html"
+    }
+   ],
+   "year": "2026",
+   "firm": "Industry",
+   "section": "AI & Tools",
+   "desk": "Tech & AI",
+   "confidence": "Reported",
+   "isNew": false,
+   "kind": "story",
+   "archivedOn": "2026-12-18"
+  },
+  {
+   "tag": "Real estate",
+   "date": "Oct data",
+   "num": "$1,075,900",
+   "title": "Metro Vancouver home prices are down 5.5% from a year ago",
+   "cs": "Developers, lenders and builders are under margin pressure. Expect restructuring, cost and portfolio work.",
+   "stype": "Press",
+   "src": "Castanet",
+   "url": "https://www.castanetkamloops.net/edition/news-story-633101-6-.htm",
+   "id": "van-metro-vancouver-home-prices-are-down-5-5-from-a-ye",
+   "isNew": false,
+   "kind": "van",
+   "archivedOn": "2026-12-18"
+  },
+  {
+   "id": "bell-towerco",
+   "type": "Partnerships",
+   "co": "BCE / La Caisse",
+   "firm": "BCE",
+   "desk": "Media & telecom",
+   "date": "Oct 2026",
+   "heat": 3,
+   "rel": 4,
+   "value": "C$2.45B",
+   "vlabel": "for a 49.9% stake",
+   "title": "BCE sells almost half of a new wireless-tower company to La Caisse",
+   "body": "The new TowerCo holds more than 5,000 Bell tower sites. BCE keeps control and says the sale supports its goal of cutting net debt leverage to 3.5 times by the end of 2027.",
+   "cs": "A pension fund buys stable infrastructure cash flow while the telco funds AI data centres and fibre. A template for other carriers.",
+   "take": "BCE keeps control but monetizes the asset.",
+   "stype": "Press",
+   "src": "BNN Bloomberg",
+   "url": "https://www.bnnbloomberg.ca/business/company-news/2026/11/05/bce-reports-q3-profit-down-from-year-ago-revenue-edged-higher/",
+   "canada": true,
+   "isNew": false,
+   "kind": "move",
+   "archivedOn": "2026-12-18"
+  },
+  {
+   "id": "cr-grocery-capacity-q3",
+   "desk": "Consumer & retail",
+   "date": "Oct 2026",
+   "lens": "Structure & competition",
+   "confidence": "Reported",
+   "readTime": "3 min read",
+   "title": "Canadian grocers keep adding stores and capital spending while real supermarket volumes stay soft",
+   "summary": "Loblaw alone plans $2.4 billion of 2026 spending, with discount formats and e-commerce taking the investment.",
+   "cs": "Overbuilding capacity into flat volume squeezes the weakest chains. Format, location and price-position decisions decide share.",
+   "paras": [
+    "Retail Insider's Q3 grocery report says Canada's largest grocers kept adding and repositioning capacity even as supermarket data showed limited volume growth. Loblaw announced $2.4 billion of planned Canadian capital spending for 2026 and said in September that about $1.2 billion remained to be deployed. Discount expansion is being adapted to local markets.",
+    "Loblaw also completed the sale of PC Financial on 1 July for total consideration of $1,234 million, including 7.2 million EQB shares valued at $963 million, leaving it with about 19.9% of EQB. Loblaw's third-quarter results are due on 19 November."
+   ],
+   "facts": [
+    {
+     "k": "Loblaw 2026 capex plan",
+     "v": "$2.4 billion, about $1.2bn left as of Sept"
+    },
+    {
+     "k": "PC Financial sale",
+     "v": "$1,234 million, closed 1 Jul 2026"
+    },
+    {
+     "k": "Stake in EQB",
+     "v": "About 19.9%"
+    },
+    {
+     "k": "Loblaw Q3 results",
+     "v": "19 Nov 2026"
+    }
+   ],
+   "questions": [
+    "Which regions are overserved by new grocery space?",
+    "Does discount expansion cannibalize Loblaw's own stores?"
+   ],
+   "unknowns": [
+    "Loblaw's Q3 figures were not out at the time of writing."
+   ],
+   "sources": [
+    {
+     "stype": "Research",
+     "src": "Retail Insider: Q3 2026 grocery report",
+     "url": "https://retail-insider.com/reports/2026/10/q3-2026-grocery-capacity-expands-as-competition-for-the-basket-intensifies/"
+    },
+    {
+     "stype": "Primary",
+     "src": "Loblaw: Q2 2026 report to shareholders (PDF)",
+     "url": "https://dis-prod.assetful.loblaw.ca/content/dam/loblaw-companies-limited/creative-assets/loblaw-ca/investor-relations-reports/annual/2026/LCL_Q2%202026_RTS.pdf"
+    },
+    {
+     "stype": "Primary",
+     "src": "Loblaw: Q3 earnings release timing (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/10/22/3386201/0/en/index.html"
+    }
+   ],
+   "kicker": "Industry desk",
+   "year": "2026",
+   "firm": "Loblaw",
+   "dates": [
+    {
+     "iso": "2026-11-19",
+     "label": "Loblaw releases Q3 2026 results"
+    }
+   ],
+   "isNew": false,
+   "kind": "desk",
+   "archivedOn": "2026-12-18"
+  },
+  {
+   "id": "marvell-lumentum",
+   "type": "M&A",
+   "co": "Marvell · Lumentum",
+   "firm": "Industry",
+   "desk": "Tech & AI",
+   "date": "Nov",
+   "heat": 4,
+   "rel": 4,
+   "value": "$121B",
+   "vlabel": "AI deals, Nov 1–11 (mostly this one)",
+   "title": "Marvell's Lumentum deal dwarfs every other AI acquisition this month",
+   "cs": "Chip supply chains are consolidating. Integration at this scale is huge advisory work.",
+   "stype": "Aggregator",
+   "src": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-13-ai-deals-in-november-openai-and-meta-named-no-price/",
+   "isNew": false,
+   "kind": "move",
+   "archivedOn": "2026-12-18"
+  },
+  {
+   "id": "cohere-canada",
+   "type": "Funding",
+   "co": "Cohere",
+   "firm": "Industry",
+   "desk": "Public sector",
+   "date": "Nov",
+   "heat": 3,
+   "rel": 4,
+   "value": "$1.14B",
+   "vlabel": "Canadian equity stake (up to)",
+   "title": "Ottawa agrees to invest up to $1.14B in Cohere",
+   "cs": "Sovereign AI is now industrial policy. Expect public-sector AI strategy work in Canada.",
+   "stype": "Aggregator",
+   "src": "AI Tools Recap",
+   "url": "https://aitoolsrecap.com/Blog/ai-news-november-09-2026",
+   "juris": "Canada",
+   "canada": true,
+   "isNew": false,
+   "kind": "move",
+   "archivedOn": "2026-12-18"
+  },
+  {
+   "desk": "Public sector",
+   "firm": "Industry",
+   "date": "Nov",
+   "title": "Australia plans an AI regulator after an agent got into a government portal",
+   "cs": "Governments will need AI-agent governance and access controls, so expect public-sector AI risk mandates.",
+   "stype": "Newsletter",
+   "src": "Women in AI",
+   "url": "https://womeninaibythemarketeergroup.substack.com/p/she-read-it-so-you-dont-have-to-ai-76a",
+   "id": "radar-australia-plans-an-ai-regulator-after-an-agent-got",
+   "juris": "Rest of world",
+   "isNew": false,
+   "kind": "radar",
+   "archivedOn": "2026-12-18"
+  },
+  {
+   "id": "fs-stablecoin-volume",
+   "kicker": "Industry desk",
+   "firm": "Industry",
+   "desk": "Financial services",
+   "date": "Nov",
+   "year": "2026",
+   "confidence": "Developing",
+   "readTime": "3 min read",
+   "lens": "Market size & growth",
+   "title": "Stablecoin payments reach about $482 billion in nine months as card networks and banks plug in",
+   "summary": "One analytics firm counts roughly $482 billion of stablecoin payments in the first nine months of 2026, up 45% on a year earlier. Mastercard, Visa and Stripe are all building products that connect stablecoins to ordinary payments.",
+   "cs": "Payments strategy is moving from 'will stablecoins matter' to 'where do we sit in the chain'. Banks, processors and large merchants will want help choosing between building, partnering and staying out.",
+   "paras": [
+    "Figures reported this month attribute the $482 billion payments total and 45% growth to Allium, a blockchain analytics firm. The same coverage says Mastercard launched a platform that combines fiat and stablecoin balances, and Stripe partnered with the Plasma network on cards that span currencies.",
+    "Trackers put the overall stablecoin market at roughly $280 billion at the start of September, though the number depends on methodology. Separately, Coinbase received conditional approval in April for a national trust bank charter from the US Office of the Comptroller of the Currency, a sign regulators are bringing stablecoin infrastructure inside the banking perimeter.",
+    "Treat the payments total with care: analytics firms define 'payments' differently and some volume is trading activity. The direction of travel, incumbents wrapping stablecoins rather than fighting them, is better supported than the exact number."
+   ],
+   "facts": [
+    {
+     "k": "Stablecoin payments, Jan to Sep 2026",
+     "v": "About $482B (Allium, via aggregator)"
+    },
+    {
+     "k": "Growth vs 2025",
+     "v": "+45%"
+    },
+    {
+     "k": "Total market, early Sep 2026",
+     "v": "About $280B (trackers vary)"
+    },
+    {
+     "k": "Coinbase",
+     "v": "Conditional OCC trust charter, Apr 2026"
+    }
+   ],
+   "questions": [
+    "How much of the volume is real commerce versus trading and treasury movement?",
+    "Which layer captures the margin: issuer, network, bank or wallet?",
+    "What does a bank's compliance model look like when settlement is on-chain?"
+   ],
+   "unknowns": [
+    "The payments figure comes from one analytics firm reported by an aggregator; we could not check the method.",
+    "Share of volume that is consumer or business payments."
+   ],
+   "sources": [
+    {
+     "stype": "Aggregator",
+     "src": "KuCoin news flash (citing Allium)",
+     "url": "https://www.kucoin.com/news/flash/mastercard-visa-stripe-expand-stablecoin-payment-services-as-usage-grows"
+    },
+    {
+     "stype": "Press",
+     "src": "Motley Fool research",
+     "url": "https://www.fool.com/research/banks-payment-processors-stablecoins"
+    },
+    {
+     "stype": "Press",
+     "src": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/banks-shift-stablecoin-payment-rails/"
+    }
+   ],
+   "isNew": false,
+   "kind": "desk",
+   "archivedOn": "2026-12-18"
+  },
+  {
+   "id": "nvidia-probe",
+   "type": "Legal & Governance",
+   "co": "Nvidia",
+   "firm": "Industry",
+   "desk": "Tech & AI",
+   "date": "Nov 8–10",
+   "heat": 5,
+   "rel": 4,
+   "value": "−9.5%",
+   "vlabel": "share drop over two sessions",
+   "title": "Nvidia's board opens a probe into CEO Jensen Huang",
+   "body": "Independent directors launched an investigation into reports that Huang was targeted by a foreign intelligence effort. The board says it has no reason to believe company information was compromised, and the allegations have not been established.",
+   "cs": "A live case of key-person risk at a $4.5 trillion company. Boards and their advisers will be stress-testing succession plans.",
+   "take": "Whatever the probe finds, every board just got a reminder to have a real succession plan.",
+   "stype": "Press",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/11/9/nvidia-shares-slump-amid-investigation-into-ceo-jensen-huang",
+   "isNew": false,
+   "kind": "move",
+   "archivedOn": "2026-12-18"
+  },
+  {
+   "id": "nvidia-q3-fy27-results",
+   "date": "Nov 17",
+   "year": "2026",
+   "firm": "Nvidia",
+   "section": "AI & Tools",
+   "kicker": "Earnings",
+   "desk": "Tech & AI",
+   "heat": 5,
+   "rel": 4,
+   "title": "Nvidia posts $115.8B quarter and guides to $130B, minus China",
+   "pre": "Nvidia posts ",
+   "hl": "$115.8B quarter",
+   "post": " and guides to $130B, minus China",
+   "summary": "Nvidia reported revenue of $115.8B, up 103%, and guided next quarter to $130B with no China data-centre compute, in its first report since Jensen Huang resigned as CEO.",
+   "facts": [
+    {
+     "k": "Q3 FY27 revenue",
+     "v": "$115.8B, +103% y/y (company release)"
+    },
+    {
+     "k": "Data Center revenue",
+     "v": "$107.6B, +110% y/y"
+    },
+    {
+     "k": "Q4 guidance",
+     "v": "$130.0B ±3%, no China data-centre compute assumed"
+    },
+    {
+     "k": "GAAP gross margin",
+     "v": "74.8%; Q4 guided 71–72%"
+    }
+   ],
+   "why": "The biggest supplier of AI hardware is growing faster and guiding higher, but does so under an interim CEO and with China excluded from its outlook.",
+   "cs": "Data-centre, power and financing programmes, plus CEO-succession, continuity and export-control scenario work at Nvidia customers and suppliers.",
+   "confidence": "Confirmed",
+   "readTime": "5 min",
+   "paras": [
+    "Nvidia reported record results for its third fiscal quarter of 2027 on 17 November 2026, a quarter ended 25 October. According to the company's release, revenue was $115.8 billion, up 103% from a year earlier and 20% from the previous quarter. Data Center revenue, the segment that sells the accelerators and systems behind AI build-outs, was $107.6 billion, up 110% year on year. CBS News, citing FactSet, reported that Wall Street had expected revenue of nearly $109 billion.",
+    "Profitability was equally striking. Nvidia reports GAAP gross margin of 74.8% and GAAP operating income of $77.5 billion. GAAP net income was $65.3 billion, or $2.70 a diluted share. On those reported numbers, net income was about 56% of revenue (our computed figure), an unusually high ratio for a company that sells hardware at this scale.",
+    "The outlook is the part clients will study. For the fourth quarter, which Nvidia says contains an extra week, it guides to revenue of $130.0 billion, plus or minus 3%, with gross margin of 71.0% to 72.0%. The company says that guidance assumes no Data Center compute revenue from China. Gross margin is therefore guided below the third-quarter level, a point the release does not explain. Nvidia also reports returning $28.1 billion to shareholders in the quarter and says about $227.3 billion remains under its repurchase authorisation, after the board added $150 billion in September. The next quarterly dividend is $0.25 a share.",
+    "This was also Nvidia's first earnings report since a change at the top. In a filing dated 12 November, the company said Jensen Huang had resigned as president, chief executive and director, effective immediately. The filing gives no reason. Chief financial officer Colette Kress is interim CEO while keeping the CFO role, Harvey C. Jones has been appointed the board's first chair, and the board has begun a search that will consider internal and external candidates. Press outlets have reported on the circumstances; because they concern an individual's personal conduct and the company has not addressed them in its filings, we do not repeat them here. CBS reports, citing an unnamed source, that the board is against reinstating Huang; Nvidia has not said so on the record in the documents we reviewed.",
+    "Kress, quoted in the release, said the company's momentum is real and that its new Vera Rubin platform is off to an explosive start. CBS reported shares up almost 3% after hours, to $159.60. It also reported that the board formed a committee to oversee export-control compliance and that questions have been raised about whether advanced chips reached China in breach of rules; CBS does not say Nvidia is accused of any violation.",
+    "For consultants the numbers point in several directions. First, capital intensity: a $130 billion quarterly run-rate means customers' data-centre, power and cooling programmes are being sized in the tens of billions, and the advisory work that follows is site selection, financing structures, grid connection and supply-chain assurance. Second, concentration and governance: a company this central to AI supply chains now has an interim CEO who is also CFO, so boards and procurement teams at its largest customers will ask about continuity, key-person risk and contract terms. Third, trade policy: guidance that excludes China compute revenue shows how much planning now depends on export rules, and clients with exposure will want scenario work rather than a single forecast.",
+    "Context helps here. Nvidia's Data Center segment is now more than 90% of revenue on the company's own figures ($107.6 billion of $115.8 billion, our computed share of about 93%), so the group's results are in effect a read on AI infrastructure spending across hyperscalers, sovereign programmes and enterprises. Guidance of $130 billion for a quarter with an extra week implies further growth, but the release does not break down how much of the step-up comes from the additional week, which is why we list it as unknown. Analysts and clients will look for the company's quarterly report and call commentary for customer concentration, supply constraints and the pace of the Vera Rubin ramp.",
+    "Leadership continuity is the other thread. The 12 November filing describes an orderly structure on paper: an interim chief executive with 13 years at the company, a newly created independent board chair, and a stated search covering internal and external candidates. What it does not say is how long the search will take, which is the practical question for customers signing multi-year supply and capacity agreements.",
+    "Several things remain unknown: who the permanent CEO will be and when, why gross margin is guided down, how much of the Q4 guide is the extra week, and how customers' spending plans hold up if financing conditions tighten. We will update this item as the company files its quarterly report and as further sourced reporting appears."
+   ],
+   "unknowns": [
+    "Who the permanent CEO will be and when",
+    "Why gross margin is guided below Q3",
+    "How much of the Q4 guide comes from the extra week",
+    "Whether the reported export-control questions lead to any action"
+   ],
+   "questions": [
+    "A client plans a $5B AI data-centre build with Nvidia as sole supplier; how do you assess supplier risk during a CEO transition?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Nvidia",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
+    },
+    {
+     "stype": "Official",
+     "src": "Nvidia 8-K (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm"
+    },
+    {
+     "stype": "Press",
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/news/nvidia-earnings-jensen-huang-colette-kress/"
+    }
+   ],
+   "take": "The numbers say Nvidia's business is in excellent shape; the open question is whether a company this central can run on an interim chief executive who is also its CFO. Clients with large Nvidia commitments should ask about continuity and contract terms now, not after the permanent CEO is named.",
+   "isNew": false,
+   "kind": "story",
+   "archivedOn": "2026-12-18"
+  },
+  {
+   "id": "home-depot-new-ceo-mcphail",
+   "date": "Nov 17",
+   "year": "2026",
+   "firm": "Home Depot",
+   "section": "Big Moves",
+   "kicker": "Leadership",
+   "desk": "Consumer & retail",
+   "heat": 4,
+   "rel": 4,
+   "title": "Home Depot promotes CFO Richard McPhail to CEO",
+   "pre": "Home Depot promotes CFO ",
+   "hl": "Richard McPhail",
+   "post": " to CEO",
+   "summary": "Home Depot named CFO Richard McPhail chief executive from 23 November, with Ted Decker staying as chair, on the day it reported third-quarter results.",
+   "facts": [
+    {
+     "k": "Effective",
+     "v": "23 November 2026"
+    },
+    {
+     "k": "New COO",
+     "v": "Ann-Marie Campbell"
+    },
+    {
+     "k": "New CFO",
+     "v": "Jordan Broggi"
+    },
+    {
+     "k": "Q3 sales",
+     "v": "Up about $2B, almost 5% (WSB-TV)"
+    }
+   ],
+   "why": "The nation's largest home-improvement retailer hands all three top roles to long-serving insiders.",
+   "cs": "CFO-office transition, investor-messaging and operating-model work at large retailers; housing-cycle scenario planning for suppliers.",
+   "confidence": "Confirmed",
+   "readTime": "3 min",
+   "paras": [
+    "Home Depot said on 17 November 2026 that chief financial officer Richard McPhail will become chief executive officer, effective 23 November, succeeding Ted Decker. According to the company's release, filed with the US Securities and Exchange Commission, McPhail, who joined Home Depot in 2005 and has been CFO since September 2019, will also be elected to the board. Decker will step down as president and CEO and continue as chair of the board.",
+    "The release names two further changes on the same date. Ann-Marie Campbell, described as a 41-year veteran of the company, becomes president and chief operating officer. Jordan Broggi, a 13-year veteran who was most recently executive vice president of interconnected retail, becomes executive vice president and CFO. In effect the top three roles all pass to long-serving insiders.",
+    "Asked about the reason, the company pointed to succession planning. The Atlanta Journal-Constitution quotes a spokesperson calling the change part of normal and ongoing succession planning, and WSB-TV quotes independent lead director Greg Brenneman referring to the board's ongoing, active succession planning. In the release, Decker says he looks forward to supporting the new team during the transition.",
+    "The announcement came on the morning Home Depot reported third-quarter results. WSB-TV reports that sales rose about $2 billion, almost 5%, from the same period in 2025, and quotes McPhail saying the quarter exceeded the company's expectations. Neither the release nor the two press reports we read gives earnings per share, comparable sales or guidance, so we do not report them here.",
+    "For advisers, a CFO-to-CEO promotion at a $100-billion-plus retailer tends to signal continuity in strategy and capital allocation rather than a reset. It also opens a sequence of work: the new CFO's finance organisation, the operating committee under a new COO, and any change in how the company talks to investors about housing-market sensitivity, professional customers and its acquisition-led supply-chain strategy. These are our readings of the structure, not company statements.",
+    "What we do not yet know: whether strategy, capital-return policy or the company's financial targets will change under McPhail; how investors reacted, since none of the sources we read reports a share-price move; and what Decker's role as chair will involve in practice."
+   ],
+   "unknowns": [
+    "Whether strategy or capital-return policy will change under McPhail",
+    "Investor reaction (not reported in sources read)",
+    "Third-quarter EPS, comparable sales and guidance (not in sources read)"
+   ],
+   "questions": [
+    "How would you advise a retailer whose CFO has just become CEO on structuring the new finance team?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Home Depot (SEC 8-K exhibit 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000354950/000035495026000182/exhibit991november2026.htm"
+    },
+    {
+     "stype": "Press",
+     "src": "Atlanta Journal-Constitution",
+     "url": "https://www.ajc.com/business/2026/11/home-depot-announces-richard-mcphail-as-new-ceo/"
+    },
+    {
+     "stype": "Press",
+     "src": "WSB-TV",
+     "url": "https://www.wsbtv.com/news/local/cobb-county/home-depot-ceo-steps-down-company-reports-strong-earnings-2-billion-sales-increase/BYSK37QIEBHNDNK5WMXGVFHXTA/"
+    }
+   ],
+   "isNew": false,
+   "kind": "story",
+   "archivedOn": "2026-12-18"
+  },
+  {
+   "id": "jpmorgan-cfo-succession",
+   "date": "Nov 17",
+   "year": "2026",
+   "firm": "JPMorgan Chase",
+   "section": "Big Moves",
+   "kicker": "Leadership",
+   "desk": "Financial services",
+   "heat": 4,
+   "rel": 3,
+   "title": "JPMorgan names Bregje de Best to succeed CFO Jeremy Barnum",
+   "pre": "JPMorgan names ",
+   "hl": "Bregje de Best",
+   "post": " to succeed CFO Jeremy Barnum",
+   "summary": "JPMorgan says de Best, CFO of its investment bank, will take over as group CFO after first-quarter 2027 reporting; Barnum becomes Vice Chairman and stays until early 2028.",
+   "facts": [
+    {
+     "k": "Handover",
+     "v": "After Q1 2027 reporting"
+    },
+    {
+     "k": "Barnum",
+     "v": "Vice Chairman, staying to early 2028"
+    },
+    {
+     "k": "Tenure",
+     "v": "Six years as CFO"
+    }
+   ],
+   "why": "A staged succession at the largest US bank, announced alongside continuing speculation about CEO succession.",
+   "cs": "Finance-function and investor-relations work: succession planning, CFO-office transitions and capital-messaging prep at large banks.",
+   "confidence": "Confirmed",
+   "readTime": "3 min",
+   "paras": [
+    "JPMorgan Chase said on 17 November 2026 that Bregje de Best, currently chief financial officer of its Corporate & Investment Bank, will succeed Jeremy Barnum as the firm's chief financial officer. According to the company's release, the handover happens after the first-quarter 2027 financial reporting, at which point de Best joins the firmwide Operating Committee.",
+    "Barnum, who has held the role for six years, told the company he intends to conclude his tenure as CFO. The release says he will become a Vice Chairman at that point and has agreed to stay until early 2028. Until the handover he will lead the January and April earnings announcements and the February Investor Day, so the transition is staged rather than abrupt. In the release, chief executive Jamie Dimon said Barnum asked to transition leadership of Finance to another executive.",
+    "De Best currently oversees Finance, Business Management and Controls for the Corporate & Investment Bank's Global Banking, Markets, Payments and Securities Services businesses, and was previously co-head of Global Corporate Banking, according to JPMorgan. The company says it will name her successor as the investment bank's CFO early next year. American Banker, which also reported the news, gave her age as 43; the release does not state it, so that figure rests on one outlet.",
+    "American Banker framed the announcement against continuing speculation about when Dimon will eventually retire. Neither the company release nor the trade report says anything about a Dimon timetable, so that context is the publication's framing rather than a company statement.",
+    "For advisers, a large-bank CFO change matters less for the individual than for what follows it: the investor-day messaging on capital and expenses, the reshuffle of the investment-bank finance team, and the way peers present their own succession plans to shareholders and supervisors."
+   ],
+   "unknowns": [
+    "Who will succeed de Best as CFO of the Corporate & Investment Bank (to be named early next year)",
+    "Any change to the CEO succession timetable (not addressed in the release)"
+   ],
+   "questions": [
+    "How would you advise a bank preparing its investor day during a CFO handover?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "JPMorgan Chase",
+     "url": "https://www.jpmorganchase.com/newsroom/press-releases/2026/jpmorganchase-announces-bregje-de-best-will-succeed-jeremy-barnum-as-cfo"
+    },
+    {
+     "stype": "Press",
+     "src": "American Banker",
+     "url": "https://www.americanbanker.com/news/jpmorgan-s-cfo-plans-exit-company-names-internal-successor"
+    }
+   ],
+   "isNew": false,
+   "kind": "story",
+   "archivedOn": "2026-12-18"
+  },
+  {
+   "id": "tasty-chickn-chapter-11",
+   "type": "Distress",
+   "co": "Tasty Chick'n",
+   "firm": "Tasty Chick'n",
+   "desk": "Consumer & retail",
+   "date": "Nov 17",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "84 restaurants",
+   "vlabel": "across 10 states; sale process planned",
+   "title": "KFC franchisee Tasty Chick'n files Chapter 11 with 84 restaurants",
+   "cs": "Turnaround, franchise-system and real-estate advisory: franchisee distress, remodel mandates and royalty disputes are a pattern franchisors and lenders must plan for.",
+   "stype": "Trade press",
+   "src": "Nation's Restaurant News",
+   "url": "https://www.nrn.com/quick-service/kfc-franchisee-tasty-chick-n-files-for-chapter-11-bankruptcy",
+   "updated": "2026-11-17",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "body": "Tasty Chick'n, a KFC and Taco Bell franchisee, filed for Chapter 11 on 16 November in Texas, citing falling sales, thin margins and franchisor demands, and plans a court-supervised sale.",
+   "paras": [
+    "Tasty Chick'n LLC and three affiliates filed for Chapter 11 protection on 16 November 2026 in the US Bankruptcy Court for the Southern District of Texas, according to National Restaurant News and TheStreet (via Yahoo). The operator runs 84 restaurants in ten states: 75 KFC units and nine KFC/Taco Bell co-branded units.",
+    "The filings put numbers on the squeeze. NRN reports nearly $73 million of funded debt. TheStreet, citing court papers, reports assets of $50 million to $100 million and liabilities of $100 million to $500 million. The company's papers say sales fell 11.4% in fiscal 2024, 1.4% in 2025 and 2.8% so far in 2026, while restaurant-level margin dropped from 11.8% in fiscal 2023 to 4% this year. Trailing restaurant EBITDA was about $7.1 million against $12.4 million a year earlier, per TheStreet.",
+    "The papers also describe a dispute with the franchisor. Royalty deferrals began in mid-2025, a notice of breach followed in December 2025, and a notice of intent to terminate was issued on 15 September 2026, with unpaid royalties and fees cited at roughly $15.6 million to $15.7 million. The company also points to franchisor-required remodels at nearly 40 restaurants through 2029 as a cost it says it cannot carry.",
+    "To fund the case, the company has arranged a debtor-in-possession facility of up to $20 million from its prepetition lender, MidCap Financial Trust: $5 million of new money and a $15 million roll-up. No reorganisation plan has been described; the stated aim is a court-supervised sale, either as one portfolio or market by market. These are the company's claims in court filings, and the franchisor's position has not been reported in the sources we read.",
+    "For advisers, the case is a template: a mid-size franchisee squeezed between falling traffic, rising costs and brand-mandated capital spending. It points to work for lenders and landlords valuing a sale by market, for franchisors deciding how hard to enforce remodel schedules, and for other multi-unit operators stress-testing their own covenants."
+   ],
+   "unknowns": [
+    "Whether Yum Brands or the franchisor will comment or support the sale",
+    "Bid timeline and the buyer pool",
+    "Final creditor list and recoveries"
+   ],
+   "questions": [
+    "A multi-unit franchisee misses royalty payments while a brand demands remodels; how do you advise its lender?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Nation's Restaurant News",
+     "url": "https://www.nrn.com/quick-service/kfc-franchisee-tasty-chick-n-files-for-chapter-11-bankruptcy"
+    },
+    {
+     "stype": "Press",
+     "src": "TheStreet (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/small-business/articles/major-fried-chicken-chain-franchisee-161700582.html"
+    }
+   ],
+   "isNew": false,
+   "kind": "move",
+   "archivedOn": "2026-12-18"
+  },
+  {
+   "id": "merck-kgaa-rapid-micro-biosystems",
+   "type": "M&A",
+   "co": "Merck KGaA",
+   "firm": "Merck KGaA",
+   "desk": "Health",
+   "date": "Nov 17",
+   "year": 2026,
+   "heat": 2,
+   "rel": 3,
+   "value": "$0.75",
+   "vlabel": "per share, all-cash tender offer",
+   "title": "Merck KGaA agrees to buy Rapid Micro Biosystems at $0.75 a share",
+   "cs": "Deal-readiness, integration and carve-in work for life-science tools buyers; distressed small-cap targets are being absorbed by strategics.",
+   "stype": "Official",
+   "src": "Rapid Micro Biosystems (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/11/16/3403664/33206/en/rapid-micro-biosystems-signs-definitive-agreement-to-be-acquired-by-merck-kgaa-darmstadt-germany.html",
+   "updated": "2026-11-17",
+   "confidence": "Confirmed",
+   "readTime": "3 min",
+   "body": "Merck KGaA signed a definitive agreement on 16 November to buy Rapid Micro Biosystems through a cash tender offer at $0.75 a share, with closing expected in December.",
+   "paras": [
+    "Rapid Micro Biosystems said on 16 November 2026 that it signed a definitive agreement to be acquired by Merck KGaA, Darmstadt, Germany. Under the agreement, a Merck KGaA subsidiary, EMD Holdings NewCo II, Inc., will launch a tender offer for all shares at $0.75 in cash, followed by a merger.",
+    "The company's release says closing is expected in December 2026, subject to a minimum tender condition and customary conditions; it does not specify regulatory approvals. Perella Weinberg Partners is the company's financial adviser and Goodwin Procter LLP its legal counsel. InsideArbitrage, an event-driven deal newsletter, puts the premium at 15.38% and the deal value at about $39 million; the release itself does not state either figure, so we treat them as the newsletter's calculation.",
+    "The deal is small by value but it is a clear pattern: a strategic buyer in life-science tools picking up a quality-control automation business at a low absolute price. For consultants, the work is in integration of manufacturing-quality products into a larger life-science portfolio, customer-overlap analysis and the buyer's own technology roadmap. What the release does not say is why Merck KGaA wants the business or what it plans for the product line, so those are unknowns."
+   ],
+   "unknowns": [
+    "Merck KGaA's strategic rationale and integration plans",
+    "Regulatory approvals required",
+    "Final tender acceptance level"
+   ],
+   "questions": [
+    "A strategic buyer acquires a small automation-tools business at a low price; how do you size the integration opportunity?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Rapid Micro Biosystems (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/11/16/3403664/33206/en/rapid-micro-biosystems-signs-definitive-agreement-to-be-acquired-by-merck-kgaa-darmstadt-germany.html"
+    },
+    {
+     "stype": "Newsletter",
+     "src": "InsideArbitrage",
+     "url": "https://www.insidearbitrage.com/2026/11/insidearbitrage-event-driven-monitor-november-17-2026/"
+    }
+   ],
+   "isNew": false,
+   "kind": "move",
+   "archivedOn": "2026-12-18"
+  },
+  {
+   "id": "rosemont-aytu-biopharma",
+   "type": "M&A",
+   "co": "Rosemont Pharmaceuticals",
+   "firm": "Rosemont Pharmaceuticals",
+   "desk": "Health",
+   "date": "Nov 17",
+   "year": 2026,
+   "heat": 2,
+   "rel": 3,
+   "value": "$2.70",
+   "vlabel": "per share, all-cash tender offer",
+   "title": "Rosemont Pharmaceuticals agrees to buy Aytu BioPharma at $2.70 a share",
+   "cs": "Specialty-pharma integration, portfolio-fit and commercial-model work for acquirers of small branded-drug companies.",
+   "stype": "Official",
+   "src": "Aytu BioPharma (SEC exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1385818/000143774926037155/ex_1046254.htm",
+   "updated": "2026-11-17",
+   "confidence": "Confirmed",
+   "readTime": "3 min",
+   "body": "Rosemont Pharmaceuticals Holdings agreed on 16 November to buy Aytu BioPharma for $2.70 a share in cash via a tender offer, with closing expected by the end of 2026.",
+   "paras": [
+    "Aytu BioPharma announced on 16 November 2026 that it will be acquired by Rosemont Pharmaceuticals Holdings, based in Leeds in the UK, for $2.70 per share in cash. The deal is structured as a tender offer, to be launched within ten business days, followed by a second-step merger at the same price, according to an exhibit filed with the SEC.",
+    "The company's release says the price is a 41.1% premium to the 30-day volume-weighted average price and 51.7% to the 13 November close. InsideArbitrage reports a premium of 48.35%, so the basis differs between sources; we use the company's figures. Aytu's board approved unanimously, and holders including Nantahala Capital Management and Stonepine Capital Management, plus Aytu's officers and directors, signed support agreements. Conditions include a majority tender and the exercise or termination of certain warrants, and closing is expected in late December.",
+    "Canaccord Genuity and Dorsey & Whitney advised Aytu; Bourne Partners and Ropes & Gray advised Rosemont. For advisers, the transaction shows a private specialty-pharma buyer taking a listed small cap private, which typically creates work in commercial integration, supply-chain rationalisation and financing. The release does not describe Rosemont's plans for Aytu's products, so we cannot say more."
+   ],
+   "unknowns": [
+    "Rosemont's plans for the product portfolio",
+    "Financing details",
+    "Final tender acceptance"
+   ],
+   "questions": [
+    "How do you test portfolio fit when a private pharma company acquires a listed specialty-drug business?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Aytu BioPharma (SEC exhibit 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1385818/000143774926037155/ex_1046254.htm"
+    },
+    {
+     "stype": "Newsletter",
+     "src": "InsideArbitrage",
+     "url": "https://www.insidearbitrage.com/2026/11/insidearbitrage-event-driven-monitor-november-17-2026/"
+    }
+   ],
+   "isNew": false,
+   "kind": "move",
+   "archivedOn": "2026-12-18"
+  },
+  {
    "id": "mckinsey-cognition-alliance",
    "type": "Partnerships",
    "co": "McKinsey & Company",
