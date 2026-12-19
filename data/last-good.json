@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "edition": {
-  "id": "2026-12-17-1000",
-  "label": "THURSDAY 17 DECEMBER 2026",
-  "published": "2026-12-17T10:00:00-08:00",
-  "next": "FRI 10:00 AM PT"
+  "id": "2026-12-18-1000",
+  "label": "FRIDAY 18 DECEMBER 2026",
+  "published": "2026-12-18T10:00:00-08:00",
+  "next": "MON 10:00 AM PT"
  },
  "lead": "accenture-q1-fy27-bookings-21-5-billion",
  "stories": [
@@ -12,7 +12,7 @@
    "id": "accenture-q1-fy27-bookings-21-5-billion",
    "date": "Dec 17",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Accenture",
    "section": "Consulting industry",
    "kicker": "Earnings",
@@ -89,10 +89,188 @@
    "take": "Consultant's lens: read the 2.5 points from acquisitions before the headline. Demand is holding rather than recovering, so firms and candidates should look to where Accenture is buying and to health and public service, not to a broad rebound in discretionary work."
   },
   {
-   "id": "ecb-raises-deposit-rate-2-75-december",
+   "id": "renesas-to-buy-aras-2-25-billion",
+   "date": "Dec 18",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Renesas",
+   "section": "Tech & AI",
+   "kicker": "M&A",
+   "desk": "Tech & AI",
+   "heat": 4,
+   "rel": 4,
+   "title": "Renesas to buy Aras for $2.25 billion in software push",
+   "summary": "Renesas will pay $2.25 billion in cash for Aras, a product lifecycle management software maker owned by GI Partners, extending its Altium design software into the wider product data chain. Closing is expected in the first half of 2027.",
+   "facts": [
+    {
+     "k": "Price",
+     "v": "US$2.25B cash"
+    },
+    {
+     "k": "Aras 2025 revenue",
+     "v": "US$175M"
+    },
+    {
+     "k": "Aras customers",
+     "v": "500+"
+    },
+    {
+     "k": "Expected close",
+     "v": "H1 2027"
+    }
+   ],
+   "why": "A chipmaker is paying about 13 times Aras's 2025 revenue (computed) for software, a sign that semiconductor groups want recurring design and product-data revenue, not just chips.",
+   "cs": "Chip and electronics makers weighing software acquisitions; PLM and digital-thread integration, post-merger integration and data-model migration work; sponsors benchmarking software exit multiples.",
+   "confidence": "Confirmed",
+   "readTime": "3 min",
+   "paras": [
+    "Renesas Electronics said on Thursday evening Pacific time (the release carries a Tokyo dateline of 18 December) that it has agreed to acquire Aras Corporation from the US investor GI Partners for US$2.25 billion in cash, subject to customary adjustments for cash, debt, expenses and working capital. Renesas will buy the indirect holding company, so Aras becomes an indirect subsidiary.",
+    "Aras, founded in 2000 and based in Andover, Massachusetts, sells product lifecycle management (PLM) software and a 'digital thread' platform that links product data from design through manufacturing. The release says it has more than 500 customers and 2025 revenue of US$175 million. On those numbers the price is roughly 13 times last year's revenue (computed from the two figures).",
+    "Renesas bought the electronics design software maker Altium in 2024, and says this deal extends that move from designing circuit boards towards managing a product across its whole life. In the near term it plans to use Aras technology to improve electronics lifecycle management inside the Altium portfolio; over time it expects Aras to complement its Renesas 365 offering. The company notes that it is already an Aras customer. Chief executive Hidetoshi Shibata said the group's digitalisation vision began when Altium brought it into electronics design.",
+    "The deal is expected to close in the first half of 2027, subject to regulatory approvals and customary conditions, which the release does not name. Wells Fargo is Renesas's financial adviser, with Skadden and Covington & Burling as legal counsel. Advisers for Aras and GI Partners were not named in the release.",
+    "For consultants the interest is the pattern. Industrial and semiconductor groups are buying software to smooth out cyclical chip revenue and to own the data that sits between design and production. Integrating a PLM platform with a design-tool business is a systems and data-model problem as much as a financial one."
+   ],
+   "unknowns": [
+    "How Renesas will fund the cash price",
+    "Synergy or margin targets",
+    "Which regulators must clear the deal",
+    "Aras profitability, which the release does not give"
+   ],
+   "questions": [
+    "A chipmaker pays about 13x revenue for a PLM software firm. How would you test whether that price is justified?",
+    "What would you prioritise in the first 100 days of integrating a PLM platform with a design-tool business?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Renesas release via Business Wire / Yahoo Finance",
+     "url": "https://ca.finance.yahoo.com/news/renesas-acquire-aras-connect-product-030000933.html"
+    }
+   ]
+  },
+  {
+   "id": "beyond-meat-ceo-ethan-brown-exits-38-jobs-cut",
+   "date": "Dec 18",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Beyond Meat",
+   "section": "Consumer & retail",
+   "kicker": "Leadership",
+   "desk": "Consumer & retail",
+   "heat": 3,
+   "rel": 4,
+   "title": "Beyond Meat CEO Ethan Brown exits as company cuts 38 jobs",
+   "summary": "Beyond Meat named chief operating officer Brijesh Krishnaswamy interim chief executive after Ethan Brown left the role on 17 December, and approved cutting about 38 North American jobs, 7% of its workforce, according to a filing as reported by Kalkine.",
+   "facts": [
+    {
+     "k": "Jobs cut",
+     "v": "About 38 (about 7% of global workforce)"
+    },
+    {
+     "k": "One-time cash charges",
+     "v": "$1.2M-$1.6M"
+    },
+    {
+     "k": "Expected cash savings",
+     "v": "$5.0M-$6.0M over 12 months"
+    },
+    {
+     "k": "Interim CEO",
+     "v": "Brijesh Krishnaswamy, effective 17 Dec"
+    }
+   ],
+   "why": "A small cost cut and a leadership change at a plant-based food company that has been under financial pressure signals a search for a new operating model, not a growth push.",
+   "cs": "Consumer food and CPG boards weighing cost-to-serve, portfolio and leadership transitions; turnaround and interim-management work; CEO search support.",
+   "confidence": "Developing",
+   "readTime": "3 min",
+   "paras": [
+    "Beyond Meat (NASDAQ: BYND) disclosed in a Form 8-K dated 18 December that Brijesh Krishnaswamy, its chief operating officer, became interim president and chief executive on 17 December. Ethan Brown ceased to be president and chief executive on the same day, and his employment ends on 23 December, according to the Kalkine summary of the filing. We have not read the 8-K itself, so the details below come from that report. The filing says the departure was not due to any disagreement with the company.",
+    "Krishnaswamy joined as chief operating officer on a part-time basis from 24 August 2026 and full time from 30 September, after working at the food ingredients group ofi from 2000. The report gives his annualised base salary as $675,000 with a cash incentive target of 100% of base, prorated for the interim role. The board has started a search, internal and external, for a permanent chief executive.",
+    "Separately, a plan approved on 14 December cuts about 38 employees in North America, roughly 7% of the global workforce, as part of what the filing calls cost-reduction initiatives to lower cost of goods sold and operating expenses. Beyond Meat expects one-time cash charges of about $1.2 million to $1.6 million, mostly severance and benefits and largely in the fourth quarter, and cash compensation savings of about $5.0 million to $6.0 million over the next twelve months, plus roughly $0.9 million to $1.3 million of non-cash savings from unvested stock awards.",
+    "The numbers are small against the scale of the company's earlier problems, and the filing does not say what strategy the interim leadership will pursue. That is the part clients and investors will watch. The company's revenue, cash position and debt terms were not part of the report we read."
+   ],
+   "unknowns": [
+    "The company's own explanation of the leadership change beyond the filing wording",
+    "Strategy of the interim CEO",
+    "Cash and debt position",
+    "Single secondary source: the 8-K was not read"
+   ],
+   "questions": [
+    "A consumer brand cuts 7% of staff and changes CEO in the same week. What would you want to know before advising the board?",
+    "How would you structure a CEO search that runs alongside an interim appointment?"
+   ],
+   "sources": [
+    {
+     "stype": "Aggregator",
+     "src": "Kalkine (summary of Form 8-K)",
+     "url": "https://kalkine.com/news/announcements/beyond-meat-names-krishnaswamy-interim-ceo-cuts-38-jobs"
+    }
+   ]
+  },
+  {
+   "id": "chorus-aviation-buys-air-tindi-clairvest-149-million",
    "date": "Dec 17",
    "year": "2026",
    "isNew": true,
+   "firm": "Chorus Aviation",
+   "section": "Industrials & logistics",
+   "kicker": "M&A",
+   "desk": "Industrials & logistics",
+   "heat": 3,
+   "rel": 4,
+   "title": "Chorus Aviation to buy Air Tindi from Clairvest for about $149 million",
+   "summary": "Chorus Aviation will buy Air Tindi, Discovery Mining Services and Yellowknife aviation real estate from Clairvest for about $149 million in total, according to The Canadian Press. Closing is targeted for the first quarter of 2027.",
+   "facts": [
+    {
+     "k": "Air Tindi and Discovery Mining",
+     "v": "About $132M"
+    },
+    {
+     "k": "Yellowknife real estate",
+     "v": "About $17M"
+    },
+    {
+     "k": "Total",
+     "v": "About $149M (currency not stated; likely CAD)"
+    },
+    {
+     "k": "Expected close",
+     "v": "Q1 2027"
+    }
+   ],
+   "why": "The deal gives a TSX-listed aviation group a larger northern Canada services footprint while a private equity owner exits a regional carrier.",
+   "cs": "Aviation, defence and mining logistics clients; northern supply-chain and service-contract work; PE exit and integration planning.",
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "paras": [
+    "Chorus Aviation (TSX: CHR) has agreed to acquire Air Tindi, Discovery Mining Services and a portfolio of aviation-related real estate in Yellowknife from the private equity firm Clairvest Group, The Canadian Press reported on 17 December. About $132 million is for Air Tindi and Discovery Mining Services and about $17 million for the real estate, a total of about $149 million. The report does not state the currency, which is most likely Canadian dollars.",
+    "Chorus said the deal is expected to add to earnings and free cash flow immediately after closing, and that it widens its presence in northern Canada while diversifying its aviation, aerospace and defence businesses. Chief executive Colin Copp described essential northern services, operating experience and customer and Indigenous relationships as the attraction, as paraphrased by the news agency.",
+    "Closing is expected in the first quarter of 2027, subject to closing conditions and regulatory approvals that the report does not detail. Advisers, fleet size, employees and the revenue of the acquired businesses were not stated.",
+    "For clients, the deal is a reminder that regional and northern aviation, tied to mining and community supply, is a niche where scale and long-term contracts matter, and where private equity owners are now selling to strategic buyers."
+   ],
+   "unknowns": [
+    "Revenue and earnings of the businesses",
+    "Currency of the price",
+    "Which regulatory approvals are needed",
+    "Advisers"
+   ],
+   "questions": [
+    "How would you value a regional carrier whose revenue is tied to mining and community supply contracts?",
+    "What integration risks come with combining a northern carrier into a listed aviation group?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "The Canadian Press via Yahoo Finance Canada",
+     "url": "https://ca.finance.yahoo.com/news/chorus-aviation-agrees-acquire-air-235508888.html"
+    }
+   ]
+  },
+  {
+   "id": "ecb-raises-deposit-rate-2-75-december",
+   "date": "Dec 17",
+   "year": "2026",
+   "isNew": false,
    "firm": "European Central Bank",
    "section": "Financial services",
    "kicker": "Central banks",
@@ -158,7 +336,7 @@
    "id": "eu-fines-tiktok-1-91-billion-addictive-design",
    "date": "Dec 17",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "TikTok",
    "section": "Media & telecom",
    "kicker": "Regulation",
@@ -229,7 +407,7 @@
    "id": "optimum-prepackaged-chapter-11-cuts-17-9-billion",
    "date": "Dec 17",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Optimum Communications",
    "section": "Big Moves",
    "kicker": "Distress",
@@ -296,7 +474,7 @@
    "id": "bank-of-england-holds-4-percent-5-4-vote",
    "date": "Dec 17",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Bank of England",
    "section": "Financial services",
    "kicker": "Central banks",
@@ -357,7 +535,7 @@
    "id": "micron-25-billion-marcy-new-york-hbm-packaging",
    "date": "Dec 17",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Micron",
    "section": "Tech & AI",
    "kicker": "Capital investment",
@@ -421,7 +599,7 @@
    "id": "anthropic-17-billion-chip-financing-talks",
    "date": "Dec 16",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Anthropic",
    "section": "AI & Tools",
    "kicker": "AI & Tools",
@@ -495,7 +673,7 @@
    "id": "google-1-billion-ftc-coppa-gemini-settlement",
    "date": "Dec 16",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Google",
    "section": "Tech & AI",
    "kicker": "Regulation",
@@ -560,7 +738,7 @@
    "id": "astrazeneca-agrees-rhythm-11-2-billion",
    "date": "Dec 15",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "AstraZeneca",
    "section": "Big Moves",
    "kicker": "M&A",
@@ -623,7 +801,7 @@
   },
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "openai-frontier-firm-ai-gap-dec-2026",
    "date": "Dec 15",
    "firm": "OpenAI",
@@ -682,7 +860,7 @@
   },
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "france-armed-forces-consulting-framework-dec-2026",
    "date": "Dec 15",
    "firm": "Eurogroup Consulting",
@@ -9153,244 +9331,6 @@
    "isNew": false
   },
   {
-   "id": "nvidia-q3-fy27-results",
-   "date": "Nov 17",
-   "year": "2026",
-   "firm": "Nvidia",
-   "section": "AI & Tools",
-   "kicker": "Earnings",
-   "desk": "Tech & AI",
-   "heat": 5,
-   "rel": 4,
-   "title": "Nvidia posts $115.8B quarter and guides to $130B, minus China",
-   "pre": "Nvidia posts ",
-   "hl": "$115.8B quarter",
-   "post": " and guides to $130B, minus China",
-   "summary": "Nvidia reported revenue of $115.8B, up 103%, and guided next quarter to $130B with no China data-centre compute, in its first report since Jensen Huang resigned as CEO.",
-   "facts": [
-    {
-     "k": "Q3 FY27 revenue",
-     "v": "$115.8B, +103% y/y (company release)"
-    },
-    {
-     "k": "Data Center revenue",
-     "v": "$107.6B, +110% y/y"
-    },
-    {
-     "k": "Q4 guidance",
-     "v": "$130.0B ±3%, no China data-centre compute assumed"
-    },
-    {
-     "k": "GAAP gross margin",
-     "v": "74.8%; Q4 guided 71–72%"
-    }
-   ],
-   "why": "The biggest supplier of AI hardware is growing faster and guiding higher, but does so under an interim CEO and with China excluded from its outlook.",
-   "cs": "Data-centre, power and financing programmes, plus CEO-succession, continuity and export-control scenario work at Nvidia customers and suppliers.",
-   "confidence": "Confirmed",
-   "readTime": "5 min",
-   "paras": [
-    "Nvidia reported record results for its third fiscal quarter of 2027 on 17 November 2026, a quarter ended 25 October. According to the company's release, revenue was $115.8 billion, up 103% from a year earlier and 20% from the previous quarter. Data Center revenue, the segment that sells the accelerators and systems behind AI build-outs, was $107.6 billion, up 110% year on year. CBS News, citing FactSet, reported that Wall Street had expected revenue of nearly $109 billion.",
-    "Profitability was equally striking. Nvidia reports GAAP gross margin of 74.8% and GAAP operating income of $77.5 billion. GAAP net income was $65.3 billion, or $2.70 a diluted share. On those reported numbers, net income was about 56% of revenue (our computed figure), an unusually high ratio for a company that sells hardware at this scale.",
-    "The outlook is the part clients will study. For the fourth quarter, which Nvidia says contains an extra week, it guides to revenue of $130.0 billion, plus or minus 3%, with gross margin of 71.0% to 72.0%. The company says that guidance assumes no Data Center compute revenue from China. Gross margin is therefore guided below the third-quarter level, a point the release does not explain. Nvidia also reports returning $28.1 billion to shareholders in the quarter and says about $227.3 billion remains under its repurchase authorisation, after the board added $150 billion in September. The next quarterly dividend is $0.25 a share.",
-    "This was also Nvidia's first earnings report since a change at the top. In a filing dated 12 November, the company said Jensen Huang had resigned as president, chief executive and director, effective immediately. The filing gives no reason. Chief financial officer Colette Kress is interim CEO while keeping the CFO role, Harvey C. Jones has been appointed the board's first chair, and the board has begun a search that will consider internal and external candidates. Press outlets have reported on the circumstances; because they concern an individual's personal conduct and the company has not addressed them in its filings, we do not repeat them here. CBS reports, citing an unnamed source, that the board is against reinstating Huang; Nvidia has not said so on the record in the documents we reviewed.",
-    "Kress, quoted in the release, said the company's momentum is real and that its new Vera Rubin platform is off to an explosive start. CBS reported shares up almost 3% after hours, to $159.60. It also reported that the board formed a committee to oversee export-control compliance and that questions have been raised about whether advanced chips reached China in breach of rules; CBS does not say Nvidia is accused of any violation.",
-    "For consultants the numbers point in several directions. First, capital intensity: a $130 billion quarterly run-rate means customers' data-centre, power and cooling programmes are being sized in the tens of billions, and the advisory work that follows is site selection, financing structures, grid connection and supply-chain assurance. Second, concentration and governance: a company this central to AI supply chains now has an interim CEO who is also CFO, so boards and procurement teams at its largest customers will ask about continuity, key-person risk and contract terms. Third, trade policy: guidance that excludes China compute revenue shows how much planning now depends on export rules, and clients with exposure will want scenario work rather than a single forecast.",
-    "Context helps here. Nvidia's Data Center segment is now more than 90% of revenue on the company's own figures ($107.6 billion of $115.8 billion, our computed share of about 93%), so the group's results are in effect a read on AI infrastructure spending across hyperscalers, sovereign programmes and enterprises. Guidance of $130 billion for a quarter with an extra week implies further growth, but the release does not break down how much of the step-up comes from the additional week, which is why we list it as unknown. Analysts and clients will look for the company's quarterly report and call commentary for customer concentration, supply constraints and the pace of the Vera Rubin ramp.",
-    "Leadership continuity is the other thread. The 12 November filing describes an orderly structure on paper: an interim chief executive with 13 years at the company, a newly created independent board chair, and a stated search covering internal and external candidates. What it does not say is how long the search will take, which is the practical question for customers signing multi-year supply and capacity agreements.",
-    "Several things remain unknown: who the permanent CEO will be and when, why gross margin is guided down, how much of the Q4 guide is the extra week, and how customers' spending plans hold up if financing conditions tighten. We will update this item as the company files its quarterly report and as further sourced reporting appears."
-   ],
-   "unknowns": [
-    "Who the permanent CEO will be and when",
-    "Why gross margin is guided below Q3",
-    "How much of the Q4 guide comes from the extra week",
-    "Whether the reported export-control questions lead to any action"
-   ],
-   "questions": [
-    "A client plans a $5B AI data-centre build with Nvidia as sole supplier; how do you assess supplier risk during a CEO transition?"
-   ],
-   "sources": [
-    {
-     "stype": "Official",
-     "src": "Nvidia",
-     "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
-    },
-    {
-     "stype": "Official",
-     "src": "Nvidia 8-K (SEC)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm"
-    },
-    {
-     "stype": "Press",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/news/nvidia-earnings-jensen-huang-colette-kress/"
-    }
-   ],
-   "take": "The numbers say Nvidia's business is in excellent shape; the open question is whether a company this central can run on an interim chief executive who is also its CFO. Clients with large Nvidia commitments should ask about continuity and contract terms now, not after the permanent CEO is named.",
-   "isNew": false
-  },
-  {
-   "id": "home-depot-new-ceo-mcphail",
-   "date": "Nov 17",
-   "year": "2026",
-   "firm": "Home Depot",
-   "section": "Big Moves",
-   "kicker": "Leadership",
-   "desk": "Consumer & retail",
-   "heat": 4,
-   "rel": 4,
-   "title": "Home Depot promotes CFO Richard McPhail to CEO",
-   "pre": "Home Depot promotes CFO ",
-   "hl": "Richard McPhail",
-   "post": " to CEO",
-   "summary": "Home Depot named CFO Richard McPhail chief executive from 23 November, with Ted Decker staying as chair, on the day it reported third-quarter results.",
-   "facts": [
-    {
-     "k": "Effective",
-     "v": "23 November 2026"
-    },
-    {
-     "k": "New COO",
-     "v": "Ann-Marie Campbell"
-    },
-    {
-     "k": "New CFO",
-     "v": "Jordan Broggi"
-    },
-    {
-     "k": "Q3 sales",
-     "v": "Up about $2B, almost 5% (WSB-TV)"
-    }
-   ],
-   "why": "The nation's largest home-improvement retailer hands all three top roles to long-serving insiders.",
-   "cs": "CFO-office transition, investor-messaging and operating-model work at large retailers; housing-cycle scenario planning for suppliers.",
-   "confidence": "Confirmed",
-   "readTime": "3 min",
-   "paras": [
-    "Home Depot said on 17 November 2026 that chief financial officer Richard McPhail will become chief executive officer, effective 23 November, succeeding Ted Decker. According to the company's release, filed with the US Securities and Exchange Commission, McPhail, who joined Home Depot in 2005 and has been CFO since September 2019, will also be elected to the board. Decker will step down as president and CEO and continue as chair of the board.",
-    "The release names two further changes on the same date. Ann-Marie Campbell, described as a 41-year veteran of the company, becomes president and chief operating officer. Jordan Broggi, a 13-year veteran who was most recently executive vice president of interconnected retail, becomes executive vice president and CFO. In effect the top three roles all pass to long-serving insiders.",
-    "Asked about the reason, the company pointed to succession planning. The Atlanta Journal-Constitution quotes a spokesperson calling the change part of normal and ongoing succession planning, and WSB-TV quotes independent lead director Greg Brenneman referring to the board's ongoing, active succession planning. In the release, Decker says he looks forward to supporting the new team during the transition.",
-    "The announcement came on the morning Home Depot reported third-quarter results. WSB-TV reports that sales rose about $2 billion, almost 5%, from the same period in 2025, and quotes McPhail saying the quarter exceeded the company's expectations. Neither the release nor the two press reports we read gives earnings per share, comparable sales or guidance, so we do not report them here.",
-    "For advisers, a CFO-to-CEO promotion at a $100-billion-plus retailer tends to signal continuity in strategy and capital allocation rather than a reset. It also opens a sequence of work: the new CFO's finance organisation, the operating committee under a new COO, and any change in how the company talks to investors about housing-market sensitivity, professional customers and its acquisition-led supply-chain strategy. These are our readings of the structure, not company statements.",
-    "What we do not yet know: whether strategy, capital-return policy or the company's financial targets will change under McPhail; how investors reacted, since none of the sources we read reports a share-price move; and what Decker's role as chair will involve in practice."
-   ],
-   "unknowns": [
-    "Whether strategy or capital-return policy will change under McPhail",
-    "Investor reaction (not reported in sources read)",
-    "Third-quarter EPS, comparable sales and guidance (not in sources read)"
-   ],
-   "questions": [
-    "How would you advise a retailer whose CFO has just become CEO on structuring the new finance team?"
-   ],
-   "sources": [
-    {
-     "stype": "Official",
-     "src": "Home Depot (SEC 8-K exhibit 99.1)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0000354950/000035495026000182/exhibit991november2026.htm"
-    },
-    {
-     "stype": "Press",
-     "src": "Atlanta Journal-Constitution",
-     "url": "https://www.ajc.com/business/2026/11/home-depot-announces-richard-mcphail-as-new-ceo/"
-    },
-    {
-     "stype": "Press",
-     "src": "WSB-TV",
-     "url": "https://www.wsbtv.com/news/local/cobb-county/home-depot-ceo-steps-down-company-reports-strong-earnings-2-billion-sales-increase/BYSK37QIEBHNDNK5WMXGVFHXTA/"
-    }
-   ],
-   "isNew": false
-  },
-  {
-   "id": "jpmorgan-cfo-succession",
-   "date": "Nov 17",
-   "year": "2026",
-   "firm": "JPMorgan Chase",
-   "section": "Big Moves",
-   "kicker": "Leadership",
-   "desk": "Financial services",
-   "heat": 4,
-   "rel": 3,
-   "title": "JPMorgan names Bregje de Best to succeed CFO Jeremy Barnum",
-   "pre": "JPMorgan names ",
-   "hl": "Bregje de Best",
-   "post": " to succeed CFO Jeremy Barnum",
-   "summary": "JPMorgan says de Best, CFO of its investment bank, will take over as group CFO after first-quarter 2027 reporting; Barnum becomes Vice Chairman and stays until early 2028.",
-   "facts": [
-    {
-     "k": "Handover",
-     "v": "After Q1 2027 reporting"
-    },
-    {
-     "k": "Barnum",
-     "v": "Vice Chairman, staying to early 2028"
-    },
-    {
-     "k": "Tenure",
-     "v": "Six years as CFO"
-    }
-   ],
-   "why": "A staged succession at the largest US bank, announced alongside continuing speculation about CEO succession.",
-   "cs": "Finance-function and investor-relations work: succession planning, CFO-office transitions and capital-messaging prep at large banks.",
-   "confidence": "Confirmed",
-   "readTime": "3 min",
-   "paras": [
-    "JPMorgan Chase said on 17 November 2026 that Bregje de Best, currently chief financial officer of its Corporate & Investment Bank, will succeed Jeremy Barnum as the firm's chief financial officer. According to the company's release, the handover happens after the first-quarter 2027 financial reporting, at which point de Best joins the firmwide Operating Committee.",
-    "Barnum, who has held the role for six years, told the company he intends to conclude his tenure as CFO. The release says he will become a Vice Chairman at that point and has agreed to stay until early 2028. Until the handover he will lead the January and April earnings announcements and the February Investor Day, so the transition is staged rather than abrupt. In the release, chief executive Jamie Dimon said Barnum asked to transition leadership of Finance to another executive.",
-    "De Best currently oversees Finance, Business Management and Controls for the Corporate & Investment Bank's Global Banking, Markets, Payments and Securities Services businesses, and was previously co-head of Global Corporate Banking, according to JPMorgan. The company says it will name her successor as the investment bank's CFO early next year. American Banker, which also reported the news, gave her age as 43; the release does not state it, so that figure rests on one outlet.",
-    "American Banker framed the announcement against continuing speculation about when Dimon will eventually retire. Neither the company release nor the trade report says anything about a Dimon timetable, so that context is the publication's framing rather than a company statement.",
-    "For advisers, a large-bank CFO change matters less for the individual than for what follows it: the investor-day messaging on capital and expenses, the reshuffle of the investment-bank finance team, and the way peers present their own succession plans to shareholders and supervisors."
-   ],
-   "unknowns": [
-    "Who will succeed de Best as CFO of the Corporate & Investment Bank (to be named early next year)",
-    "Any change to the CEO succession timetable (not addressed in the release)"
-   ],
-   "questions": [
-    "How would you advise a bank preparing its investor day during a CFO handover?"
-   ],
-   "sources": [
-    {
-     "stype": "Official",
-     "src": "JPMorgan Chase",
-     "url": "https://www.jpmorganchase.com/newsroom/press-releases/2026/jpmorganchase-announces-bregje-de-best-will-succeed-jeremy-barnum-as-cfo"
-    },
-    {
-     "stype": "Press",
-     "src": "American Banker",
-     "url": "https://www.americanbanker.com/news/jpmorgan-s-cfo-plans-exit-company-names-internal-successor"
-    }
-   ],
-   "isNew": false
-  },
-  {
-   "id": "fabcon-barcelona-fabric-iq",
-   "date": "Sep 2026",
-   "title": "Microsoft pushes Fabric IQ into Copilot and agent-building into Power BI",
-   "summary": "At FabCon Barcelona, Microsoft made Fabric IQ in Copilot Chat generally available and announced Apps in Power BI in preview.",
-   "cs": "Governed Power BI data is becoming the layer AI assistants query. Consultants will be asked how to set up semantic models for that.",
-   "heat": 3,
-   "rel": 5,
-   "kicker": "Analytics tools",
-   "sources": [
-    {
-     "stype": "Primary",
-     "src": "Microsoft Azure blog",
-     "url": "https://azure.microsoft.com/blog/fabcon-and-sqlcon-2026-in-barcelona-building-the-data-foundation-for-microsoft-copilot-and-agents/"
-    },
-    {
-     "stype": "Press",
-     "src": "CIO",
-     "url": "https://cio.com/article/4228492/microsoft-is-pivoting-toward-a-unified-data-and-ai-platform-with-fabric.html"
-    }
-   ],
-   "year": "2026",
-   "firm": "Industry",
-   "section": "AI & Tools",
-   "desk": "Tech & AI",
-   "confidence": "Reported",
-   "isNew": false
-  },
-  {
    "id": "celonis-context-model",
    "date": "2026",
    "title": "Celonis puts a Context Model at the centre of its platform",
@@ -9423,6 +9363,63 @@
   {
    "year": "2026",
    "isNew": true,
+   "id": "wire-week-in-60-seconds-2026-12-18",
+   "date": "Dec 18",
+   "tag": "Week in 60 seconds",
+   "desk": "Consulting industry",
+   "firm": "Industry",
+   "text": "The week in five stories: Accenture's $21.5B bookings, AstraZeneca's Rhythm deal, the ECB rate rise, the TikTok fine and Optimum's Chapter 11.",
+   "src": "The Consultant Times",
+   "url": "https://theconsultanttimes.com/#story-accenture-q1-fy27-bookings-21-5-billion",
+   "confidence": "Confirmed",
+   "heat": 3,
+   "rel": 3,
+   "paras": [
+    "Five stories shaped the week. [Accenture books $21.5 billion as consulting orders edge ahead](#story-accenture-q1-fy27-bookings-21-5-billion) gave the clearest public read on consulting demand, and [AstraZeneca agrees to buy Rhythm for up to $11.2 billion](#story-astrazeneca-agrees-rhythm-11-2-billion) showed big pharma still paying for rare-disease assets.",
+    "Policy and rates moved too: [ECB lifts rates to 2.75% as energy shock persists](#story-ecb-raises-deposit-rate-2-75-december) and [EU fines TikTok 1.91 billion euros over addictive design](#story-eu-fines-tiktok-1-91-billion-addictive-design). On the distress side, [Optimum files Chapter 11 to cut $17.9 billion of debt](#story-optimum-prepackaged-chapter-11-cuts-17-9-billion) kept restructuring advisers busy."
+   ]
+  },
+  {
+   "year": "2026",
+   "isNew": true,
+   "id": "wire-qualcomm-alphawave-layoffs-dec-2026",
+   "date": "Dec 18",
+   "tag": "Restructuring",
+   "desk": "Tech & AI",
+   "firm": "Qualcomm",
+   "text": "Qualcomm confirmed global job cuts, including about 5% of staff at Alphawave, the chip-link business it bought a year ago, according to a GuruFocus analysis on Yahoo Finance.",
+   "src": "GuruFocus via Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/qualcomms-latest-layoffs-expose-bigger-132723689.html",
+   "confidence": "Developing",
+   "heat": 2,
+   "rel": 3,
+   "paras": [
+    "Qualcomm has confirmed global layoffs, including roughly 5% of employees at Alphawave, the data-centre connectivity business it acquired at an initial valuation of $2.4 billion about a year ago, according to an analysis piece syndicated from GuruFocus on Yahoo Finance on 18 December. The total number of affected employees was not disclosed.",
+    "The piece links the cuts to Qualcomm's pivot to data centres: it cites a fiscal 2027 data-centre revenue target of $5 billion and a first-quarter forecast above $650 million, against handset revenue that fell 26% in the latest fiscal fourth quarter to $5.14 billion. It is an analysis article, not a company release, so the figures should be treated as reported. What is not known: the full scale and timing of the cuts, and the company's own statement."
+   ]
+  },
+  {
+   "year": "2026",
+   "isNew": true,
+   "id": "wire-agnico-eagle-w2-critical-minerals-stake-2026",
+   "date": "Dec 18",
+   "tag": "Canada",
+   "desk": "Energy & resources",
+   "firm": "Agnico Eagle",
+   "text": "Agnico Eagle took a C$1 million stake in W2 Critical Minerals, converting 4 million subscription receipts at C$0.25 and gaining board and top-up rights.",
+   "src": "Agnico Eagle via PR Newswire",
+   "url": "https://www.prnewswire.com/news-releases/agnico-eagle-announces-investment-in-w2-critical-minerals-corp-302971714.html",
+   "confidence": "Reported",
+   "heat": 1,
+   "rel": 3,
+   "paras": [
+    "Agnico Eagle Mines said on 18 December that 4,000,000 subscription receipts it bought in a C$1,000,000 private placement at C$0.25 each converted into common shares of Toronto-based W2 Critical Minerals on 17 December. It now holds about 12.4 million shares and has an investor rights agreement allowing it to keep its stake, rise to 19.99% on a partially diluted basis, and nominate a director, though it says it has no present intention to do so.",
+    "The release frames the purchase as a strategic position in a prospective critical-minerals opportunity. Our fetch of the release was truncated, so the percentage figures should be checked against the original. The stake is small, but a senior gold producer taking exploration positions in critical minerals is a pattern for resources clients."
+   ]
+  },
+  {
+   "year": "2026",
+   "isNew": false,
    "id": "wire-us-industrial-production-november-2026",
    "date": "Dec 16",
    "tag": "Economy",
@@ -9442,7 +9439,7 @@
   },
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "wire-us-retail-sales-november-census-2026",
    "date": "Dec 16",
    "tag": "Economy",
@@ -9463,7 +9460,7 @@
   },
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "wire-costar-canada-retail-rents-2028",
    "date": "Dec 16",
    "tag": "Property",
@@ -9483,7 +9480,7 @@
   },
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "wire-crtc-channel-dispute-timelines-2026",
    "date": "Dec 16",
    "tag": "Regulation",
@@ -9504,7 +9501,7 @@
   },
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "wire-ofcom-streaming-codes-2027",
    "date": "Dec 16",
    "tag": "Regulation",
@@ -9525,7 +9522,7 @@
   },
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "wire-eurogroup-ai-outcome-pricing-2026",
    "date": "Dec 15",
    "tag": "Consulting",
@@ -9545,7 +9542,7 @@
   },
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "wire-gallagher-ai-workplace-disputes-uk-2026",
    "date": "Dec 17",
    "tag": "Workforce",
@@ -10695,10 +10692,230 @@
   }
  ],
  "caseOfDay": {
-  "q": "Accenture's bookings reached $21.5 billion while revenue grew 4%. As a strategy lead at a rival firm, how would you judge whether demand is turning, and which service lines would you invest in?",
-  "basedOn": "accenture-q1-fy27-bookings-21-5-billion"
+  "q": "Renesas is paying $2.25 billion, about 13 times revenue, for Aras. As an adviser to Renesas, how would you test the price and plan integration with Altium?",
+  "basedOn": "renesas-to-buy-aras-2-25-billion"
  },
  "bigMoves": [
+  {
+   "id": "bm-brightspeed-chapter-11-2-5-billion-dip",
+   "type": "Distress",
+   "co": "Brightspeed",
+   "firm": "Brightspeed",
+   "desk": "Media & telecom",
+   "date": "Dec 15",
+   "year": 2026,
+   "heat": 4,
+   "rel": 5,
+   "value": "$2.5B",
+   "vlabel": "DIP financing",
+   "title": "Brightspeed files Chapter 11 with $2.5 billion of new financing and a planned sale",
+   "cs": "Turnaround and restructuring advisory, telecom asset-sale and carve-out preparation, BEAD-program compliance and customer-continuity planning.",
+   "stype": "Trade press",
+   "src": "Light Reading",
+   "url": "https://lightreading.com/broadband/brightspeed-files-chapter-11-with-2-5b-lifeline",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "The Apollo-backed US fibre broadband operator filed voluntary Chapter 11 in Texas with about $12 billion of funded debt, a restructuring support agreement and $2.5 billion of new financing.",
+   "paras": [
+    "Brightspeed, the Apollo-backed fibre and copper broadband provider, filed for voluntary Chapter 11 protection in the US Bankruptcy Court for the Southern District of Texas on 15 December, according to Light Reading, Data Center Dynamics and Fierce Network. The company carries about $12 billion of funded debt, Light Reading reports, quoting the company.",
+    "It has a restructuring support agreement with holders of 83% of its first-lien first-out secured debt and commitments for $2.5 billion of new debtor-in-possession financing, per Fierce and DCD. Most of the money is to fund fibre build-out. Under the financing terms the company will run a court-supervised sale process. Lenders and advisers were not named in the reports.",
+    "Brightspeed serves about 1.4 million customers across 20 states, passes more than 7.3 million homes and businesses, and employs about 3,500 people, according to Light Reading. Operations continue in the ordinary course and the company has asked the court to approve wage and vendor payments. Chief executive Shawn O'Donnell, named last month, called the financing a strong endorsement of the network and its people.",
+    "Analyst commentary cited by Light Reading names Verizon as a logical buyer and suggests a sale could take until late 2027 or early 2028; that timing is the publication's own estimate, not a company statement."
+   ],
+   "unknowns": [
+    "Identity of DIP lenders",
+    "Bid process timetable",
+    "Treatment of BEAD obligations",
+    "Advisers"
+   ],
+   "questions": [
+    "How would you size the value of a fibre footprint in a sale process?",
+    "What customer-continuity risks matter most in a telecom Chapter 11?"
+   ],
+   "sources": [
+    {
+     "stype": "Trade press",
+     "src": "Light Reading",
+     "url": "https://lightreading.com/broadband/brightspeed-files-chapter-11-with-2-5b-lifeline"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Data Center Dynamics",
+     "url": "https://www.datacenterdynamics.com/en/news/brightspeed-files-for-chapter-11-bankruptcy-secures-25bn-loan/"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Fierce Network",
+     "url": "https://www.fierce-network.com/broadband/brightspeed-declares-bankruptcy-will-continue-operations-during-chapter-11"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-renesas-aras-2-25-billion",
+   "type": "M&A",
+   "co": "Renesas / Aras",
+   "firm": "Renesas",
+   "desk": "Tech & AI",
+   "date": "Dec 18",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "$2.25B",
+   "vlabel": "Cash price",
+   "title": "Renesas agrees to buy Aras from GI Partners for $2.25 billion",
+   "cs": "PLM and digital-thread integration, post-merger integration, data-model migration and software valuation work.",
+   "stype": "Official",
+   "src": "Renesas release via Business Wire / Yahoo Finance",
+   "url": "https://ca.finance.yahoo.com/news/renesas-acquire-aras-connect-product-030000933.html",
+   "confidence": "Confirmed",
+   "readTime": "2 min",
+   "body": "Renesas will pay $2.25 billion in cash for Aras, a PLM software maker with $175 million of 2025 revenue; close expected in the first half of 2027.",
+   "paras": [
+    "Renesas Electronics will acquire Aras Corporation from GI Partners for US$2.25 billion in cash, the companies said. Aras had 2025 revenue of US$175 million and more than 500 customers. Renesas bought Altium in 2024 and says Aras extends it into product lifecycle management. Closing is expected in the first half of 2027, subject to regulatory approvals. See the full story in the front-page section for context and figures."
+   ],
+   "unknowns": [
+    "Financing",
+    "Synergy targets",
+    "Regulators involved"
+   ],
+   "questions": [
+    "Why would a chipmaker pay software multiples for PLM?",
+    "How would you structure integration with Altium?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Renesas release via Business Wire / Yahoo Finance",
+     "url": "https://ca.finance.yahoo.com/news/renesas-acquire-aras-connect-product-030000933.html"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-beyond-meat-ceo-change-job-cuts",
+   "type": "Leadership",
+   "co": "Beyond Meat",
+   "firm": "Beyond Meat",
+   "desk": "Consumer & retail",
+   "date": "Dec 18",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "38 jobs",
+   "vlabel": "About 7% of workforce",
+   "title": "Beyond Meat names interim CEO as Ethan Brown steps down and 38 jobs go",
+   "cs": "Interim management, cost programmes and CEO-search support for consumer food companies under margin pressure.",
+   "stype": "Aggregator",
+   "src": "Kalkine (Form 8-K summary)",
+   "url": "https://kalkine.com/news/announcements/beyond-meat-names-krishnaswamy-interim-ceo-cuts-38-jobs",
+   "confidence": "Developing",
+   "readTime": "2 min",
+   "body": "Brijesh Krishnaswamy is interim CEO from 17 December; the company will cut about 38 North American jobs and save about $5-6 million in cash pay over 12 months.",
+   "paras": [
+    "According to a Kalkine summary of a 18 December Form 8-K, Beyond Meat made chief operating officer Brijesh Krishnaswamy interim president and chief executive from 17 December, after Ethan Brown left the role. Brown's employment ends on 23 December and the filing says his departure was not due to a disagreement with the company. A plan approved on 14 December cuts about 38 North American jobs, about 7% of the global workforce, with one-time cash charges of $1.2 million to $1.6 million. We have not read the filing itself."
+   ],
+   "unknowns": [
+    "Reasons beyond the filing wording",
+    "Strategy",
+    "Single secondary source"
+   ],
+   "questions": [
+    "What would you ask the board before backing an interim CEO?",
+    "How do you size savings against revenue decline?"
+   ],
+   "sources": [
+    {
+     "stype": "Aggregator",
+     "src": "Kalkine (Form 8-K summary)",
+     "url": "https://kalkine.com/news/announcements/beyond-meat-names-krishnaswamy-interim-ceo-cuts-38-jobs"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-chorus-air-tindi-clairvest",
+   "type": "M&A",
+   "co": "Chorus Aviation / Air Tindi",
+   "firm": "Chorus Aviation",
+   "desk": "Industrials & logistics",
+   "date": "Dec 17",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "~$149M",
+   "vlabel": "Total price (currency not stated)",
+   "title": "Chorus Aviation buys Air Tindi and northern assets from Clairvest",
+   "cs": "Integration planning, northern logistics and aviation-services strategy, and PE exit and carve-out support.",
+   "stype": "Press",
+   "src": "The Canadian Press via Yahoo Finance Canada",
+   "url": "https://ca.finance.yahoo.com/news/chorus-aviation-agrees-acquire-air-235508888.html",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "Chorus will pay about $132 million for Air Tindi and Discovery Mining Services and about $17 million for Yellowknife real estate; close targeted Q1 2027.",
+   "paras": [
+    "The Canadian Press reports that Chorus Aviation will acquire Air Tindi, Discovery Mining Services and Yellowknife aviation real estate from Clairvest Group for about $149 million in total, with the price split about $132 million and $17 million. Chorus expects the deal to add to earnings and free cash flow right after closing, and to close in the first quarter of 2027 subject to regulatory approvals. The report gives no currency, revenue or adviser details."
+   ],
+   "unknowns": [
+    "Currency",
+    "Revenue of acquired units",
+    "Approvals"
+   ],
+   "questions": [
+    "How would you test the accretion claim?",
+    "What does northern aviation demand depend on?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "The Canadian Press via Yahoo Finance Canada",
+     "url": "https://ca.finance.yahoo.com/news/chorus-aviation-agrees-acquire-air-235508888.html"
+    }
+   ],
+   "isNew": true,
+   "canada": true
+  },
+  {
+   "id": "bm-xplor-golf-genius",
+   "type": "M&A",
+   "co": "Xplor Technologies / Golf Genius",
+   "firm": "Xplor Technologies",
+   "desk": "Tech & AI",
+   "date": "Dec 17",
+   "year": 2026,
+   "heat": 2,
+   "rel": 3,
+   "value": "Undisclosed",
+   "vlabel": "Terms not disclosed",
+   "title": "Xplor Technologies to acquire Golf Genius, adding nearly 11,000 clubs",
+   "cs": "Software roll-up integration, product-portfolio rationalisation and AI roadmap work for vertical software platforms.",
+   "stype": "Official",
+   "src": "Xplor release via PR Newswire / Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/articles/xplor-technologies-acquire-golf-genius-140000739.html",
+   "confidence": "Confirmed",
+   "readTime": "2 min",
+   "body": "Xplor, which already serves more than 3,500 golf courses and clubs, will add Golf Genius, which serves nearly 11,000 in 63 countries; close expected early 2027.",
+   "paras": [
+    "Xplor Technologies said on 17 December it will acquire Golf Genius, expanding its golf and club software that already includes Clubessential, foreUP, BlueGolf and taskTracker and serves more than 3,500 courses and clubs. Golf Genius serves nearly 11,000 clubs, courses, academies and resorts in 63 countries. Financial terms were not disclosed, closing is expected in early 2027 subject to customary conditions including regulatory clearances, and the companies operate separately until then. Golf Genius continues under chief executive Chris Kallmeyer."
+   ],
+   "unknowns": [
+    "Price",
+    "Revenue overlap",
+    "Regulators"
+   ],
+   "questions": [
+    "How would you size cross-sell between two club-software bases?",
+    "What integration approach suits vertical software roll-ups?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Xplor release via PR Newswire / Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/articles/xplor-technologies-acquire-golf-genius-140000739.html"
+    }
+   ],
+   "isNew": true
+  },
   {
    "id": "bm-astrazeneca-rhythm-agreed",
    "type": "M&A",
@@ -10746,7 +10963,7 @@
      "url": "https://beinsure.com/news/astrazeneca-to-acquire-rhythm-pharmaceuticals/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-first-majestic-endeavour-silver",
@@ -10795,7 +11012,7 @@
      "url": "https://canadianminingjournal.com/news/first-majestic-to-buy-endeavour-silver-for-2-6b"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "canada": true
   },
   {
@@ -10840,7 +11057,7 @@
      "url": "https://www.stocktitan.net/news/RSVR/reservoir-media-to-be-acquired-by-wesbild-and-richmond-hill-for-1-2-a64qkk6f6vjw.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-gsk-clement-therapeutics",
@@ -10884,7 +11101,7 @@
      "url": "https://www.fiercebiotech.com/biotech/gsk-caps-2026-ma-run-14b-respiratory-bispecific-deal"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-kbr-trinzic-spinoff-approved",
@@ -10927,7 +11144,7 @@
      "url": "https://www.stocktitan.net/news/KBR/kbr-board-of-directors-approves-spin-off-of-bme4qh8fz3kh.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-canfor-georgia-sawmills-tenure-sales",
@@ -10976,7 +11193,7 @@
      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422661/0/en/canfor-to-sell-forest-tenure-to-tano-t-enneh-limited-partnership.html"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "canada": true
   },
   {
@@ -11020,7 +11237,7 @@
      "url": "https://www.businesswire.com/news/home/20261216288540/en/Ingevity-Announces-Agreement-to-Sell-Advanced-Polymer-Technologies-Business-to-Pacific-Avenue-Capital-Partners"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-nog-texas-delaware-divestitures",
@@ -11063,7 +11280,7 @@
      "url": "https://www.stocktitan.net/news/NOG/nog-advances-portfolio-optimization-with-406-million-of-non-core-ooe3n6cgmwx5.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-armani-15-percent-loreal-essilorluxottica",
@@ -11107,7 +11324,7 @@
      "url": "https://www.stocktitan.net/news/ESLOY/essilor-luxottica-fondazione-giorgio-armani-announces-the-sale-of-a-2c8x71dvwwa9.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-optimum-chapter-11",
@@ -11156,7 +11373,7 @@
      "url": "https://www.kalb.com/2026/12/17/optimum-files-chapter-11-bankruptcy-it-seeks-cut-billions-debt/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-icahn-enterprises-moodys-b3",
@@ -11200,7 +11417,7 @@
      "url": "https://247wallst.com/investing/2026/12/16/icahn-enterprises-stock-plunges-25-after-moodys-cuts-it-2-notches-deeper-into-junk/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-fg-bradleys-creditor-protection",
@@ -11245,7 +11462,7 @@
      "url": "https://www.newswire.ca/news-releases/iconic-canadian-games-and-billiards-retailer-f-g-bradley-s-enters-creditor-protection-after-38-years-in-business-826322001.html"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "canada": true
   },
   {
@@ -11289,7 +11506,7 @@
      "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-goodfire-200-million-series-c",
@@ -11332,7 +11549,7 @@
      "url": "https://thenextweb.com/news/goodfire-200m-series-c-2-1b-valuation-interpretability"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-crux-100-million-series-c",
@@ -11375,7 +11592,7 @@
      "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-all-purpose-180-million-agent-swarms",
@@ -11418,7 +11635,7 @@
      "url": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-aquitaine-metals-ipo-tsxv",
@@ -11467,7 +11684,7 @@
      "url": "https://www.northernminer.com/news/aquitaine-targets-100m-ipo-for-french-gold/1003902917/"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "canada": true
   },
   {
@@ -11512,7 +11729,7 @@
      "url": "https://finance.yahoo.com/markets/stocks/articles/openai-could-ipo-filing-public-123239219.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-accenture-q1-fy27-bookings",
@@ -11563,7 +11780,7 @@
      "url": "https://qz.com/accenture-earnings-beat-revenue-bookings-climb-121726"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-lennar-q4-2026-orders-margins",
@@ -11608,7 +11825,7 @@
      "url": "https://investors.lennar.com/press-releases/2026/12-16-2026-213047809"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-general-mills-q2-fy27",
@@ -11653,7 +11870,7 @@
      "url": "https://www.sec.gov/Archives/edgar/data/0000040704/000162828026079908/a20261217ex99.htm"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-transat-q4-2026-going-concern",
@@ -11698,7 +11915,7 @@
      "url": "https://www.newswire.ca/news-releases/transat-a-t-inc-reports-results-for-the-fourth-quarter-of-fiscal-2026-837554943.html"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "canada": true
   },
   {
@@ -11744,7 +11961,7 @@
      "url": "https://www.sec.gov/Archives/edgar/data/0001620737/000162828026079479/finalpr-disclosurecommitte.htm"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "canada": true
   },
   {
@@ -11789,7 +12006,7 @@
      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423151/0/en/cenovus-announces-retirement-of-chief-operating-officer.html"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "canada": true
   },
   {
@@ -11835,7 +12052,7 @@
      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423205/0/en/gran-tierra-energy-inc-announces-leadership-appointments-and-right-sized-g-a-to-deliver-its-canada-and-azerbaijan-growth-portfolio.html"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "canada": true
   },
   {
@@ -11878,7 +12095,7 @@
      "url": "https://www.sec.gov/Archives/edgar/data/0000946673/000094667326000208/bannercorppressreleaselead.htm"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-westjet-cuts-winter-flights",
@@ -11923,7 +12140,7 @@
      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/17/westjet-to-cut-flights-citing-fuel-costs-and-government-loans-to-rivals-reuters-exclusive"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "canada": true
   },
   {
@@ -11968,7 +12185,7 @@
      "url": "https://americanbazaaronline.com/2026/12/16/vanta-lays-off-16-of-workforce-despite-hitting-revenue-milestone-494699/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-eyepoint-cuts-59-percent",
@@ -12012,7 +12229,7 @@
      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422453/0/en/eyepoint-implements-additional-restructuring-to-sharpen-focus-on-pivotal-program-in-diabetic-macular-edema-dme.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-essilorluxottica-armani-licence-2042",
@@ -12056,7 +12273,7 @@
      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422989/0/en/essilorluxottica-and-armani-group-extend-their-partnership-through-2042.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-premier-energies-heliene",
@@ -12100,7 +12317,7 @@
      "url": "https://www.financialcontent.com/article/gnwcq-2026-12-16-premier-energies-enters-into-a-strategic-partnership-with-heliene-inc-of-usa"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-team-bilfinger-nuclear-valves",
@@ -12143,7 +12360,7 @@
      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423152/0/en/team-inc-announces-multi-year-valve-inspection-agreement-with-bilfinger-for-uk-nuclear-project.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-dunkin-canada-return-foodtastic",
@@ -12187,7 +12404,7 @@
      "url": "https://www.cp24.com/news/canada/2026/12/16/dunkin-confirms-first-locations-in-quebec-and-ontario-ahead-of-canadian-comeback/"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "canada": true
   },
   {
@@ -12233,7 +12450,7 @@
      "url": "https://retail-insider.com/retail-insider/2026/12/bandai-namco-brings-multi-brand-retail-concept-to-west-edmonton-mall/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-chevron-iraq-term-sheets",
@@ -12276,7 +12493,7 @@
      "url": "https://qz.com/chevron-iraq-term-sheets-west-qurna-nasiriyah-121626"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-eu-fines-tiktok-dsa",
@@ -12320,7 +12537,7 @@
      "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "juris": "EU",
    "take": "Consultant's lens: the order reaches the product itself, so the work is redesign and revenue modelling as much as legal defence. Platforms should test what engagement they lose without endless scroll before a regulator sets the terms."
   },
@@ -12367,7 +12584,7 @@
      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/16/google-says-it-will-let-schools-using-its-search-tool-opt-out-of-ai-following-a-1b-settlement/"
     }
    ],
-   "isNew": true,
+   "isNew": false,
    "juris": "US"
   },
   {
@@ -12413,7 +12630,7 @@
      "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/16/ai-companies-sued-by-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-altria-jt-imperial",
@@ -22009,231 +22226,6 @@
    "isNew": false
   },
   {
-   "id": "tasty-chickn-chapter-11",
-   "type": "Distress",
-   "co": "Tasty Chick'n",
-   "firm": "Tasty Chick'n",
-   "desk": "Consumer & retail",
-   "date": "Nov 17",
-   "year": 2026,
-   "heat": 3,
-   "rel": 4,
-   "value": "84 restaurants",
-   "vlabel": "across 10 states; sale process planned",
-   "title": "KFC franchisee Tasty Chick'n files Chapter 11 with 84 restaurants",
-   "cs": "Turnaround, franchise-system and real-estate advisory: franchisee distress, remodel mandates and royalty disputes are a pattern franchisors and lenders must plan for.",
-   "stype": "Trade press",
-   "src": "Nation's Restaurant News",
-   "url": "https://www.nrn.com/quick-service/kfc-franchisee-tasty-chick-n-files-for-chapter-11-bankruptcy",
-   "updated": "2026-11-17",
-   "confidence": "Reported",
-   "readTime": "3 min",
-   "body": "Tasty Chick'n, a KFC and Taco Bell franchisee, filed for Chapter 11 on 16 November in Texas, citing falling sales, thin margins and franchisor demands, and plans a court-supervised sale.",
-   "paras": [
-    "Tasty Chick'n LLC and three affiliates filed for Chapter 11 protection on 16 November 2026 in the US Bankruptcy Court for the Southern District of Texas, according to National Restaurant News and TheStreet (via Yahoo). The operator runs 84 restaurants in ten states: 75 KFC units and nine KFC/Taco Bell co-branded units.",
-    "The filings put numbers on the squeeze. NRN reports nearly $73 million of funded debt. TheStreet, citing court papers, reports assets of $50 million to $100 million and liabilities of $100 million to $500 million. The company's papers say sales fell 11.4% in fiscal 2024, 1.4% in 2025 and 2.8% so far in 2026, while restaurant-level margin dropped from 11.8% in fiscal 2023 to 4% this year. Trailing restaurant EBITDA was about $7.1 million against $12.4 million a year earlier, per TheStreet.",
-    "The papers also describe a dispute with the franchisor. Royalty deferrals began in mid-2025, a notice of breach followed in December 2025, and a notice of intent to terminate was issued on 15 September 2026, with unpaid royalties and fees cited at roughly $15.6 million to $15.7 million. The company also points to franchisor-required remodels at nearly 40 restaurants through 2029 as a cost it says it cannot carry.",
-    "To fund the case, the company has arranged a debtor-in-possession facility of up to $20 million from its prepetition lender, MidCap Financial Trust: $5 million of new money and a $15 million roll-up. No reorganisation plan has been described; the stated aim is a court-supervised sale, either as one portfolio or market by market. These are the company's claims in court filings, and the franchisor's position has not been reported in the sources we read.",
-    "For advisers, the case is a template: a mid-size franchisee squeezed between falling traffic, rising costs and brand-mandated capital spending. It points to work for lenders and landlords valuing a sale by market, for franchisors deciding how hard to enforce remodel schedules, and for other multi-unit operators stress-testing their own covenants."
-   ],
-   "unknowns": [
-    "Whether Yum Brands or the franchisor will comment or support the sale",
-    "Bid timeline and the buyer pool",
-    "Final creditor list and recoveries"
-   ],
-   "questions": [
-    "A multi-unit franchisee misses royalty payments while a brand demands remodels; how do you advise its lender?"
-   ],
-   "sources": [
-    {
-     "stype": "Trade press",
-     "src": "Nation's Restaurant News",
-     "url": "https://www.nrn.com/quick-service/kfc-franchisee-tasty-chick-n-files-for-chapter-11-bankruptcy"
-    },
-    {
-     "stype": "Press",
-     "src": "TheStreet (via Yahoo Finance)",
-     "url": "https://finance.yahoo.com/small-business/articles/major-fried-chicken-chain-franchisee-161700582.html"
-    }
-   ],
-   "isNew": false
-  },
-  {
-   "id": "merck-kgaa-rapid-micro-biosystems",
-   "type": "M&A",
-   "co": "Merck KGaA",
-   "firm": "Merck KGaA",
-   "desk": "Health",
-   "date": "Nov 17",
-   "year": 2026,
-   "heat": 2,
-   "rel": 3,
-   "value": "$0.75",
-   "vlabel": "per share, all-cash tender offer",
-   "title": "Merck KGaA agrees to buy Rapid Micro Biosystems at $0.75 a share",
-   "cs": "Deal-readiness, integration and carve-in work for life-science tools buyers; distressed small-cap targets are being absorbed by strategics.",
-   "stype": "Official",
-   "src": "Rapid Micro Biosystems (GlobeNewswire)",
-   "url": "https://www.globenewswire.com/news-release/2026/11/16/3403664/33206/en/rapid-micro-biosystems-signs-definitive-agreement-to-be-acquired-by-merck-kgaa-darmstadt-germany.html",
-   "updated": "2026-11-17",
-   "confidence": "Confirmed",
-   "readTime": "3 min",
-   "body": "Merck KGaA signed a definitive agreement on 16 November to buy Rapid Micro Biosystems through a cash tender offer at $0.75 a share, with closing expected in December.",
-   "paras": [
-    "Rapid Micro Biosystems said on 16 November 2026 that it signed a definitive agreement to be acquired by Merck KGaA, Darmstadt, Germany. Under the agreement, a Merck KGaA subsidiary, EMD Holdings NewCo II, Inc., will launch a tender offer for all shares at $0.75 in cash, followed by a merger.",
-    "The company's release says closing is expected in December 2026, subject to a minimum tender condition and customary conditions; it does not specify regulatory approvals. Perella Weinberg Partners is the company's financial adviser and Goodwin Procter LLP its legal counsel. InsideArbitrage, an event-driven deal newsletter, puts the premium at 15.38% and the deal value at about $39 million; the release itself does not state either figure, so we treat them as the newsletter's calculation.",
-    "The deal is small by value but it is a clear pattern: a strategic buyer in life-science tools picking up a quality-control automation business at a low absolute price. For consultants, the work is in integration of manufacturing-quality products into a larger life-science portfolio, customer-overlap analysis and the buyer's own technology roadmap. What the release does not say is why Merck KGaA wants the business or what it plans for the product line, so those are unknowns."
-   ],
-   "unknowns": [
-    "Merck KGaA's strategic rationale and integration plans",
-    "Regulatory approvals required",
-    "Final tender acceptance level"
-   ],
-   "questions": [
-    "A strategic buyer acquires a small automation-tools business at a low price; how do you size the integration opportunity?"
-   ],
-   "sources": [
-    {
-     "stype": "Official",
-     "src": "Rapid Micro Biosystems (GlobeNewswire)",
-     "url": "https://www.globenewswire.com/news-release/2026/11/16/3403664/33206/en/rapid-micro-biosystems-signs-definitive-agreement-to-be-acquired-by-merck-kgaa-darmstadt-germany.html"
-    },
-    {
-     "stype": "Newsletter",
-     "src": "InsideArbitrage",
-     "url": "https://www.insidearbitrage.com/2026/11/insidearbitrage-event-driven-monitor-november-17-2026/"
-    }
-   ],
-   "isNew": false
-  },
-  {
-   "id": "rosemont-aytu-biopharma",
-   "type": "M&A",
-   "co": "Rosemont Pharmaceuticals",
-   "firm": "Rosemont Pharmaceuticals",
-   "desk": "Health",
-   "date": "Nov 17",
-   "year": 2026,
-   "heat": 2,
-   "rel": 3,
-   "value": "$2.70",
-   "vlabel": "per share, all-cash tender offer",
-   "title": "Rosemont Pharmaceuticals agrees to buy Aytu BioPharma at $2.70 a share",
-   "cs": "Specialty-pharma integration, portfolio-fit and commercial-model work for acquirers of small branded-drug companies.",
-   "stype": "Official",
-   "src": "Aytu BioPharma (SEC exhibit 99.1)",
-   "url": "https://www.sec.gov/Archives/edgar/data/1385818/000143774926037155/ex_1046254.htm",
-   "updated": "2026-11-17",
-   "confidence": "Confirmed",
-   "readTime": "3 min",
-   "body": "Rosemont Pharmaceuticals Holdings agreed on 16 November to buy Aytu BioPharma for $2.70 a share in cash via a tender offer, with closing expected by the end of 2026.",
-   "paras": [
-    "Aytu BioPharma announced on 16 November 2026 that it will be acquired by Rosemont Pharmaceuticals Holdings, based in Leeds in the UK, for $2.70 per share in cash. The deal is structured as a tender offer, to be launched within ten business days, followed by a second-step merger at the same price, according to an exhibit filed with the SEC.",
-    "The company's release says the price is a 41.1% premium to the 30-day volume-weighted average price and 51.7% to the 13 November close. InsideArbitrage reports a premium of 48.35%, so the basis differs between sources; we use the company's figures. Aytu's board approved unanimously, and holders including Nantahala Capital Management and Stonepine Capital Management, plus Aytu's officers and directors, signed support agreements. Conditions include a majority tender and the exercise or termination of certain warrants, and closing is expected in late December.",
-    "Canaccord Genuity and Dorsey & Whitney advised Aytu; Bourne Partners and Ropes & Gray advised Rosemont. For advisers, the transaction shows a private specialty-pharma buyer taking a listed small cap private, which typically creates work in commercial integration, supply-chain rationalisation and financing. The release does not describe Rosemont's plans for Aytu's products, so we cannot say more."
-   ],
-   "unknowns": [
-    "Rosemont's plans for the product portfolio",
-    "Financing details",
-    "Final tender acceptance"
-   ],
-   "questions": [
-    "How do you test portfolio fit when a private pharma company acquires a listed specialty-drug business?"
-   ],
-   "sources": [
-    {
-     "stype": "Official",
-     "src": "Aytu BioPharma (SEC exhibit 99.1)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1385818/000143774926037155/ex_1046254.htm"
-    },
-    {
-     "stype": "Newsletter",
-     "src": "InsideArbitrage",
-     "url": "https://www.insidearbitrage.com/2026/11/insidearbitrage-event-driven-monitor-november-17-2026/"
-    }
-   ],
-   "isNew": false
-  },
-  {
-   "id": "nvidia-probe",
-   "type": "Legal & Governance",
-   "co": "Nvidia",
-   "firm": "Industry",
-   "desk": "Tech & AI",
-   "date": "Nov 8–10",
-   "heat": 5,
-   "rel": 4,
-   "value": "−9.5%",
-   "vlabel": "share drop over two sessions",
-   "title": "Nvidia's board opens a probe into CEO Jensen Huang",
-   "body": "Independent directors launched an investigation into reports that Huang was targeted by a foreign intelligence effort. The board says it has no reason to believe company information was compromised, and the allegations have not been established.",
-   "cs": "A live case of key-person risk at a $4.5 trillion company. Boards and their advisers will be stress-testing succession plans.",
-   "take": "Whatever the probe finds, every board just got a reminder to have a real succession plan.",
-   "stype": "Press",
-   "src": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/11/9/nvidia-shares-slump-amid-investigation-into-ceo-jensen-huang",
-   "isNew": false
-  },
-  {
-   "id": "marvell-lumentum",
-   "type": "M&A",
-   "co": "Marvell · Lumentum",
-   "firm": "Industry",
-   "desk": "Tech & AI",
-   "date": "Nov",
-   "heat": 4,
-   "rel": 4,
-   "value": "$121B",
-   "vlabel": "AI deals, Nov 1–11 (mostly this one)",
-   "title": "Marvell's Lumentum deal dwarfs every other AI acquisition this month",
-   "cs": "Chip supply chains are consolidating. Integration at this scale is huge advisory work.",
-   "stype": "Aggregator",
-   "src": "FourWeekMBA",
-   "url": "https://fourweekmba.com/ai-13-ai-deals-in-november-openai-and-meta-named-no-price/",
-   "isNew": false
-  },
-  {
-   "id": "cohere-canada",
-   "type": "Funding",
-   "co": "Cohere",
-   "firm": "Industry",
-   "desk": "Public sector",
-   "date": "Nov",
-   "heat": 3,
-   "rel": 4,
-   "value": "$1.14B",
-   "vlabel": "Canadian equity stake (up to)",
-   "title": "Ottawa agrees to invest up to $1.14B in Cohere",
-   "cs": "Sovereign AI is now industrial policy. Expect public-sector AI strategy work in Canada.",
-   "stype": "Aggregator",
-   "src": "AI Tools Recap",
-   "url": "https://aitoolsrecap.com/Blog/ai-news-november-09-2026",
-   "juris": "Canada",
-   "canada": true,
-   "isNew": false
-  },
-  {
-   "id": "bell-towerco",
-   "type": "Partnerships",
-   "co": "BCE / La Caisse",
-   "firm": "BCE",
-   "desk": "Media & telecom",
-   "date": "Oct 2026",
-   "heat": 3,
-   "rel": 4,
-   "value": "C$2.45B",
-   "vlabel": "for a 49.9% stake",
-   "title": "BCE sells almost half of a new wireless-tower company to La Caisse",
-   "body": "The new TowerCo holds more than 5,000 Bell tower sites. BCE keeps control and says the sale supports its goal of cutting net debt leverage to 3.5 times by the end of 2027.",
-   "cs": "A pension fund buys stable infrastructure cash flow while the telco funds AI data centres and fibre. A template for other carriers.",
-   "take": "BCE keeps control but monetizes the asset.",
-   "stype": "Press",
-   "src": "BNN Bloomberg",
-   "url": "https://www.bnnbloomberg.ca/business/company-news/2026/11/05/bce-reports-q3-profit-down-from-year-ago-revenue-edged-higher/",
-   "canada": true,
-   "isNew": false
-  },
-  {
    "id": "bm-walmart-q3-raise",
    "type": "Earnings",
    "co": "Walmart",
@@ -22558,7 +22550,7 @@
    "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/17/google-urges-quebecs-energy-regulator-to-reject-proposed-data-centre-rate-hike/",
    "heat": 2,
    "rel": 4,
-   "isNew": true,
+   "isNew": false,
    "confidence": "Reported",
    "paras": [
     "Google has asked Quebec's energy regulator to reject a higher electricity price for data centres, The Canadian Press reports. The hearing is due to wrap up this week.",
@@ -22590,7 +22582,7 @@
    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/17/porter-pilots-reach-deal-with-airline-averting-strike/",
    "heat": 2,
    "rel": 4,
-   "isNew": true,
+   "isNew": false,
    "confidence": "Reported",
    "paras": [
     "Porter Airlines and the union representing its roughly 920 pilots reached a tentative agreement late on 16 December, less than a day before a strike could have started during holiday travel. The Canadian Press reports that no flights were cancelled because of the uncertainty.",
@@ -22700,19 +22692,6 @@
     }
    ],
    "isNew": false
-  },
-  {
-   "desk": "Public sector",
-   "firm": "Industry",
-   "date": "Nov",
-   "title": "Australia plans an AI regulator after an agent got into a government portal",
-   "cs": "Governments will need AI-agent governance and access controls, so expect public-sector AI risk mandates.",
-   "stype": "Newsletter",
-   "src": "Women in AI",
-   "url": "https://womeninaibythemarketeergroup.substack.com/p/she-read-it-so-you-dont-have-to-ai-76a",
-   "id": "radar-australia-plans-an-ai-regulator-after-an-agent-got",
-   "juris": "Rest of world",
-   "isNew": false
   }
  ],
  "vancouver": {
@@ -22735,7 +22714,7 @@
     "rel": 5,
     "confidence": "Confirmed",
     "readTime": "2 min",
-    "isNew": true,
+    "isNew": false,
     "paras": [
      "First Majestic Silver has agreed to buy Endeavour Silver in a share deal valued at about US$2.6 billion, the companies said on 16 December in a release datelined Vancouver.",
      "Each Endeavour share would be exchanged for 0.752 of a First Majestic share plus a nominal C$0.0001 in cash. The companies put that at US$8.85 a share, a 32% premium to the 15 December closing prices. Endeavour shareholders would end up owning about 31% of the enlarged company.",
@@ -22770,7 +22749,7 @@
     "rel": 4,
     "confidence": "Confirmed",
     "readTime": "2 min",
-    "isNew": true,
+    "isNew": false,
     "paras": [
      "Canfor announced two asset sales on 16 December as it reshapes its sawmill portfolio.",
      "The first is the sale of its Thomasville and Moultrie sawmills in Georgia to Langdale Forest Products for US$60 million, including working capital. The two mills run on a single shift and can produce about 200 million board feet a year between them. Canfor expects to close in the first quarter of 2027, subject to customary conditions, after which its capacity would be about 5.5 billion board feet, 2.0 billion of it in the U.S. South. Chief executive Susan Yurkovich said the company is concentrating production in high-capacity facilities.",
@@ -22809,7 +22788,7 @@
     "rel": 3,
     "confidence": "Confirmed",
     "readTime": "2 min",
-    "isNew": true,
+    "isNew": false,
     "paras": [
      "The federal government named the recipients of its Kelowna funding on 16 December: $8.6 million across three organisations, delivered through Pacific Economic Development Canada.",
      "The largest share, $6 million, goes to Okanagan College to expand its aircraft maintenance engineering programmes and build a training facility at Kelowna International Airport with the BPL Legacy Association. Castanet reports that the money covers aircraft, engines, simulators and training equipment, as well as additional instructors.",
@@ -22849,7 +22828,7 @@
     "rel": 3,
     "confidence": "Confirmed",
     "readTime": "2 min",
-    "isNew": true,
+    "isNew": false,
     "paras": [
      "Rakovina Therapeutics, a Vancouver biotech developing cancer drugs with artificial intelligence, set out its progress and 2027 plans in a year-end shareholder letter on 16 December. The figures below are the company's own claims.",
      "Its lead programme, kt-5000AI, targets a protein called ATR that cancer cells use to repair DNA damage. Working with Variational AI, the company says it ran five rounds of compound optimisation in about two years, synthesising 122 compounds for about US$1 million in direct external costs. It compares that with a modelled conventional programme of 600 to 1,700 compounds over about 4.5 years at about US$7.6 million. That comparison is a model, not a controlled test.",
@@ -23546,18 +23525,6 @@
     "isNew": false
    },
    {
-    "tag": "Real estate",
-    "date": "Oct data",
-    "num": "$1,075,900",
-    "title": "Metro Vancouver home prices are down 5.5% from a year ago",
-    "cs": "Developers, lenders and builders are under margin pressure. Expect restructuring, cost and portfolio work.",
-    "stype": "Press",
-    "src": "Castanet",
-    "url": "https://www.castanetkamloops.net/edition/news-story-633101-6-.htm",
-    "id": "van-metro-vancouver-home-prices-are-down-5-5-from-a-ye",
-    "isNew": false
-   },
-   {
     "tag": "Life sciences",
     "date": "Recent",
     "num": "~$100M",
@@ -24225,7 +24192,7 @@
     }
    ],
    "dates": [],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "pol-uk-cma-meta-whatsapp-ai-agents",
@@ -24266,7 +24233,7 @@
     }
    ],
    "dates": [],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "pol-bc-fall-fiscal-update-14b-deficit",
@@ -24307,7 +24274,7 @@
     }
    ],
    "dates": [],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "pol-canada-competition-bureau-sme-lending",
@@ -24348,7 +24315,7 @@
     }
    ],
    "dates": [],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "pol-canada-us-trade-talks-auto-tariffs-g20",
@@ -26016,7 +25983,7 @@
  "deskNews": [
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "desk-isg-google-cloud-partners-us-2026",
    "kicker": "Industry desk",
    "firm": "Industry",
@@ -26066,7 +26033,7 @@
   },
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "desk-tcs-mistral-crash-simulation",
    "kicker": "Industry desk",
    "firm": "TCS",
@@ -26116,7 +26083,7 @@
   },
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "desk-pembina-13-billion-project-pipeline",
    "kicker": "Industry desk",
    "firm": "Pembina Pipeline",
@@ -26170,7 +26137,7 @@
   },
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "desk-rbc-black-friday-canada-2026",
    "kicker": "Industry desk",
    "firm": "Industry",
@@ -26224,7 +26191,7 @@
   },
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "desk-us-health-spending-5-7-trillion-2025",
    "kicker": "Industry desk",
    "firm": "Industry",
@@ -26278,7 +26245,7 @@
   },
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "desk-cms-wiser-early-results-dec-2026",
    "kicker": "Industry desk",
    "firm": "Industry",
@@ -26332,7 +26299,7 @@
   },
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "desk-cass-truckload-rates-november-2026",
    "kicker": "Industry desk",
    "firm": "Industry",
@@ -26386,7 +26353,7 @@
   },
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "desk-streaming-revenue-passes-pay-tv-2026",
    "kicker": "Industry desk",
    "firm": "Industry",
@@ -26440,7 +26407,7 @@
   },
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "desk-uk-public-services-ai-safeguards-dec-2026",
    "kicker": "Industry desk",
    "firm": "Industry",
@@ -26490,7 +26457,7 @@
   },
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "desk-nucleo-ireland-uk-ai-deployment",
    "kicker": "Industry desk",
    "firm": "Industry",
@@ -29703,70 +29670,6 @@
    "isNew": false
   },
   {
-   "id": "fs-stablecoin-volume",
-   "kicker": "Industry desk",
-   "firm": "Industry",
-   "desk": "Financial services",
-   "date": "Nov",
-   "year": "2026",
-   "confidence": "Developing",
-   "readTime": "3 min read",
-   "lens": "Market size & growth",
-   "title": "Stablecoin payments reach about $482 billion in nine months as card networks and banks plug in",
-   "summary": "One analytics firm counts roughly $482 billion of stablecoin payments in the first nine months of 2026, up 45% on a year earlier. Mastercard, Visa and Stripe are all building products that connect stablecoins to ordinary payments.",
-   "cs": "Payments strategy is moving from 'will stablecoins matter' to 'where do we sit in the chain'. Banks, processors and large merchants will want help choosing between building, partnering and staying out.",
-   "paras": [
-    "Figures reported this month attribute the $482 billion payments total and 45% growth to Allium, a blockchain analytics firm. The same coverage says Mastercard launched a platform that combines fiat and stablecoin balances, and Stripe partnered with the Plasma network on cards that span currencies.",
-    "Trackers put the overall stablecoin market at roughly $280 billion at the start of September, though the number depends on methodology. Separately, Coinbase received conditional approval in April for a national trust bank charter from the US Office of the Comptroller of the Currency, a sign regulators are bringing stablecoin infrastructure inside the banking perimeter.",
-    "Treat the payments total with care: analytics firms define 'payments' differently and some volume is trading activity. The direction of travel, incumbents wrapping stablecoins rather than fighting them, is better supported than the exact number."
-   ],
-   "facts": [
-    {
-     "k": "Stablecoin payments, Jan to Sep 2026",
-     "v": "About $482B (Allium, via aggregator)"
-    },
-    {
-     "k": "Growth vs 2025",
-     "v": "+45%"
-    },
-    {
-     "k": "Total market, early Sep 2026",
-     "v": "About $280B (trackers vary)"
-    },
-    {
-     "k": "Coinbase",
-     "v": "Conditional OCC trust charter, Apr 2026"
-    }
-   ],
-   "questions": [
-    "How much of the volume is real commerce versus trading and treasury movement?",
-    "Which layer captures the margin: issuer, network, bank or wallet?",
-    "What does a bank's compliance model look like when settlement is on-chain?"
-   ],
-   "unknowns": [
-    "The payments figure comes from one analytics firm reported by an aggregator; we could not check the method.",
-    "Share of volume that is consumer or business payments."
-   ],
-   "sources": [
-    {
-     "stype": "Aggregator",
-     "src": "KuCoin news flash (citing Allium)",
-     "url": "https://www.kucoin.com/news/flash/mastercard-visa-stripe-expand-stablecoin-payment-services-as-usage-grows"
-    },
-    {
-     "stype": "Press",
-     "src": "Motley Fool research",
-     "url": "https://www.fool.com/research/banks-payment-processors-stablecoins"
-    },
-    {
-     "stype": "Press",
-     "src": "Crypto Briefing",
-     "url": "https://cryptobriefing.com/banks-shift-stablecoin-payment-rails/"
-    }
-   ],
-   "isNew": false
-  },
-  {
    "id": "he-medicare-glp1-bridge",
    "kicker": "Industry desk",
    "firm": "Industry",
@@ -30212,73 +30115,6 @@
     {
      "iso": "2027-05-28",
      "label": "STB: final briefs due"
-    }
-   ],
-   "isNew": false
-  },
-  {
-   "id": "cr-grocery-capacity-q3",
-   "desk": "Consumer & retail",
-   "date": "Oct 2026",
-   "lens": "Structure & competition",
-   "confidence": "Reported",
-   "readTime": "3 min read",
-   "title": "Canadian grocers keep adding stores and capital spending while real supermarket volumes stay soft",
-   "summary": "Loblaw alone plans $2.4 billion of 2026 spending, with discount formats and e-commerce taking the investment.",
-   "cs": "Overbuilding capacity into flat volume squeezes the weakest chains. Format, location and price-position decisions decide share.",
-   "paras": [
-    "Retail Insider's Q3 grocery report says Canada's largest grocers kept adding and repositioning capacity even as supermarket data showed limited volume growth. Loblaw announced $2.4 billion of planned Canadian capital spending for 2026 and said in September that about $1.2 billion remained to be deployed. Discount expansion is being adapted to local markets.",
-    "Loblaw also completed the sale of PC Financial on 1 July for total consideration of $1,234 million, including 7.2 million EQB shares valued at $963 million, leaving it with about 19.9% of EQB. Loblaw's third-quarter results are due on 19 November."
-   ],
-   "facts": [
-    {
-     "k": "Loblaw 2026 capex plan",
-     "v": "$2.4 billion, about $1.2bn left as of Sept"
-    },
-    {
-     "k": "PC Financial sale",
-     "v": "$1,234 million, closed 1 Jul 2026"
-    },
-    {
-     "k": "Stake in EQB",
-     "v": "About 19.9%"
-    },
-    {
-     "k": "Loblaw Q3 results",
-     "v": "19 Nov 2026"
-    }
-   ],
-   "questions": [
-    "Which regions are overserved by new grocery space?",
-    "Does discount expansion cannibalize Loblaw's own stores?"
-   ],
-   "unknowns": [
-    "Loblaw's Q3 figures were not out at the time of writing."
-   ],
-   "sources": [
-    {
-     "stype": "Research",
-     "src": "Retail Insider: Q3 2026 grocery report",
-     "url": "https://retail-insider.com/reports/2026/10/q3-2026-grocery-capacity-expands-as-competition-for-the-basket-intensifies/"
-    },
-    {
-     "stype": "Primary",
-     "src": "Loblaw: Q2 2026 report to shareholders (PDF)",
-     "url": "https://dis-prod.assetful.loblaw.ca/content/dam/loblaw-companies-limited/creative-assets/loblaw-ca/investor-relations-reports/annual/2026/LCL_Q2%202026_RTS.pdf"
-    },
-    {
-     "stype": "Primary",
-     "src": "Loblaw: Q3 earnings release timing (GlobeNewswire)",
-     "url": "https://www.globenewswire.com/news-release/2026/10/22/3386201/0/en/index.html"
-    }
-   ],
-   "kicker": "Industry desk",
-   "year": "2026",
-   "firm": "Loblaw",
-   "dates": [
-    {
-     "iso": "2026-11-19",
-     "label": "Loblaw releases Q3 2026 results"
     }
    ],
    "isNew": false

@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-18T10:00:00-08:00",
+ "last_run": "2026-12-19T10:00:00-08:00",
  "result": "ok",
- "edition": "2026-12-18-1000",
+ "edition": "2026-12-19-1000",
  "held": 0,
  "counts": {
   "desks": {
@@ -33,5 +33,5 @@
   },
   "canada": 52
  },
- "note": "Fri 18 Dec: direct feed fetches again returned PROVENANCE_REQUIRED (GlobeNewswire, TechCrunch, Fortune, B.C. gov, consultancy.org, Accounting Today, Reuters, CNBC, CBC, BNN, BI, PR Newswire); only pages returned by WebSearch could be read. Low-news day: lead stays Accenture (Dec 17, about 24-26h old, 72h fallback per 17c); cards are Renesas-Aras, Beyond Meat CEO change (single secondary source, 8-K not read, Developing) and Chorus-Air Tindi. New: Brightspeed Ch.11 (Dec 15), Xplor-Golf Genius, Qualcomm and Agnico wire items. Card articles are 300-400 words: verified facts did not support 800. No new items found for Health, Public sector, Policy, Vancouver or Energy desks beyond carried items. 15 items older than 30 days archived. Gmail: no new suggestions. Friday: Week in 60 seconds added; LinkedIn draft saved in Gmail. No How It Works (not Monday). No headline-only items."
+ "note": "Sat 19 Dec: refresh edition, no new items. Direct fetches of consultancy.org returned PROVENANCE_REQUIRED; Benzinga/Intellizence/Bloomberg Law pages read held nothing dated Dec 18-19 (Optimum Ch.11 Dec 17, Samsung-Modexus Dec 9 already covered or older). Searches for Dec 18-19 news (M&A, Chapter 11, consulting, B.C. business, Reuters) returned only undated or older headlines. Front page, desks, policy, Big Moves and Vancouver carried forward unchanged (counts as in the Dec 18 edition); lead stays Accenture (now about 48h old, Developing-level fallback under 17c; no fresher verified item). Careers board checked: no postings expired (earliest close 2027-01-10). Gmail: no new suggestions. No How It Works (not Monday). No headline-only items. Held: 0."
 }
