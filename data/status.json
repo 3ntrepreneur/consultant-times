@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-19T10:00:00-08:00",
+ "last_run": "2026-12-20T10:00:00-08:00",
  "result": "ok",
- "edition": "2026-12-19-1000",
+ "edition": "2026-12-20-1000",
  "held": 0,
  "counts": {
   "desks": {
@@ -33,5 +33,5 @@
   },
   "canada": 52
  },
- "note": "Sat 19 Dec: refresh edition, no new items. Direct fetches of consultancy.org returned PROVENANCE_REQUIRED; Benzinga/Intellizence/Bloomberg Law pages read held nothing dated Dec 18-19 (Optimum Ch.11 Dec 17, Samsung-Modexus Dec 9 already covered or older). Searches for Dec 18-19 news (M&A, Chapter 11, consulting, B.C. business, Reuters) returned only undated or older headlines. Front page, desks, policy, Big Moves and Vancouver carried forward unchanged (counts as in the Dec 18 edition); lead stays Accenture (now about 48h old, Developing-level fallback under 17c; no fresher verified item). Careers board checked: no postings expired (earliest close 2027-01-10). Gmail: no new suggestions. No How It Works (not Monday). No headline-only items. Held: 0."
+ "note": "Sun 20 Dec: refresh edition, no new items. 11 of 12 core feeds returned PROVENANCE_REQUIRED (only the consultancy.org listing opened; its one 19 Dec item, a BCG Middle East UAE wealth report, sits on consultancy-me.com which also failed). Searches for 19-20 Dec M&A, Chapter 11, consulting and B.C. news returned only items dated 14-18 Dec (Brightspeed Ch.11 Dec 15 already covered; Riveron/Nova and Mill Point/Aceable Dec 14, paywalled, older). Everything carried forward unchanged; lead stays Accenture (about 72h old, 17c fallback, no fresher verified item). Careers board checked: nothing expired (earliest close 2027-01-10). Gmail: no new suggestions. No How It Works (Monday run next). No headline-only items. Held: 0."
 }
