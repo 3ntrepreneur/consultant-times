@@ -1,10 +1,6 @@
 {
  "industry": [
   {
-   "topic": "Insurance",
-   "hook": "Float, underwriting and claims"
-  },
-  {
    "topic": "Hospitals and health systems",
    "hook": "Payer mix and staffing"
   },
@@ -93,10 +89,6 @@
   {
    "topic": "Starbucks",
    "hook": "Stores, loyalty and the turnaround"
-  },
-  {
-   "topic": "Canada Goose",
-   "hook": "Premium brand and wholesale vs direct"
   },
   {
    "topic": "Duolingo",
@@ -211,10 +203,6 @@
   {
    "topic": "McKinsey 7S",
    "hook": "Aligning an organisation"
-  },
-  {
-   "topic": "Helmer's 7 Powers",
-   "hook": "What makes a moat"
   },
   {
    "topic": "Pricing strategy",

@@ -1,6 +1,486 @@
 {
  "items": [
   {
+   "id": "how-banking-works",
+   "type": "Industry",
+   "sector": "Banking",
+   "title": "How Canadian banks make money, one revenue dollar at a time",
+   "body": "A bank earns a spread on money and fees on services, then pays for staff, bad loans and the capital regulators require. At RBC in fiscal 2026, about 41 cents of each revenue dollar survived expenses and provisions before tax (computed).",
+   "summary": "RBC kept C$35 billion of net interest income and earned more than that from everything else. Here is how spreads, fees, loan losses, capital rules and the efficiency ratio decide who makes money.",
+   "ai": "RBC says AI produced C$330 million of value in fiscal 2026 and targets C$700 million to C$1 billion by the end of fiscal 2027, counting revenue and savings. That 2026 figure is under 0.5% of revenue (computed).",
+   "caseq": "A Canadian regional bank has an efficiency ratio of 63% and a return on equity below its peers. The chief executive wants to cut the ratio to 55% in three years, mainly with AI. The board asks whether that is realistic. How would you answer?",
+   "caseAnswer": "Break return on equity into revenue, cost, credit and capital, then test each separately. 1) Revenue: split net interest income (volume, asset yield, funding cost, mix) from fees; benchmark margin by product, the share of cheap deposits and wealth and commercial fee penetration, and stress rates up and down. 2) Cost: split expenses into people, technology, premises and risk and compliance; map the processes with the most manual hours; count AI savings only where a budget line, hiring plan or volume capacity changes, net of technology spend and required control work. 3) Credit: compare impaired and performing provisions, concentrations and underwriting by vintage; confirm that growth or cost cuts do not weaken lending or monitoring. 4) Capital: find CET1 headroom over requirements, the return on risk-weighted assets by business and the option to reprice, exit or return capital. Bridge 63% to 55% explicitly, since the eight points can come from revenue as well as cost. Show the arithmetic: at flat revenue it needs about a 13% expense cut (computed); at flat expenses, about 15% revenue growth (computed). Recommend a staged target with a downside case, quarterly gates on realised savings and no cuts to money-laundering or credit controls.",
+   "cheat": [
+    "RBC fiscal 2026: revenue C$72.2B = C$35.0B net interest income + C$37.2B non-interest income; net income C$23.1B.",
+    "RBC interest and dividend income C$105.1B less interest expense C$70.1B = net interest income.",
+    "Efficiency ratio = non-interest expense / revenue: RBC 53.6% (computed), CIBC 53.8%, BMO 59.8% reported and 55.6% adjusted.",
+    "RBC provisions for credit losses: C$3.9B, 0.36% of loans, against C$4.4B and 0.43% in fiscal 2025.",
+    "Big Six CET1 expectation: 11.0% = 4.5% minimum + 2.5% conservation + 1% surcharge + 3.0% stability buffer (OSFI).",
+    "RBC CET1 13.3% and ROE 17.4%; each point of CET1 is about C$7.9B (computed).",
+    "Bank of Canada policy rate: 2.75% after a quarter-point rise on 9 December 2026.",
+    "RBC AI value: C$330M in fiscal 2026; target C$700M to C$1B by the end of fiscal 2027."
+   ],
+   "kicker": "How It Works",
+   "firm": "Banking",
+   "date": "Dec 14",
+   "year": "2026",
+   "confidence": "Confirmed",
+   "readTime": "8 min read",
+   "read": 8,
+   "status": "8 min read · deep dive",
+   "facts": [
+    {
+     "k": "RBC net interest income, fiscal 2026",
+     "v": "C$35.0B"
+    },
+    {
+     "k": "RBC efficiency ratio, fiscal 2026 (computed)",
+     "v": "53.6%"
+    },
+    {
+     "k": "RBC provisions for credit losses, fiscal 2026",
+     "v": "C$3.9B"
+    },
+    {
+     "k": "OSFI CET1 expectation for the six largest banks",
+     "v": "11.0%"
+    }
+   ],
+   "cs": "Banks are pairing AI targets with cost discipline, anti-money-laundering remediation and decisions on surplus capital. Expect demand for deposit and loan pricing, process redesign with measured savings, credit-risk stress testing, financial-crime controls and capital allocation work.",
+   "sections": [
+    {
+     "h": "The short version",
+     "paras": [
+      "A bank rents money. It pays depositors and lenders for funds, charges borrowers more, and keeps the difference. Then it sells services on top: managing investments, processing cards, underwriting share and bond issues, trading and insurance. Out of that revenue come two big deductions, the cost of running the place and the money set aside for loans that will not be repaid. What is left is measured against the capital regulators make the bank hold.",
+      "Royal Bank of Canada shows the whole machine in one set of numbers. In the year to 31 October 2026, its fourth-quarter release reports revenue of C$72,196 million, non-interest expense of C$38,682 million, provisions for credit losses of C$3,915 million and net income of C$23,103 million. Put another way, of each revenue dollar about 54 cents went on expenses and 5 cents on provisions, leaving about 41 cents before tax (computed).",
+      "Data as of 14 December 2026. Bank figures are for fiscal years ended 31 October. The Bank of Canada raised its policy rate by a quarter point to 2.75% on 9 December, after those books had closed."
+     ]
+    },
+    {
+     "h": "How it makes money",
+     "paras": [
+      "Start with interest. RBC collected C$105,121 million in interest and dividend income in fiscal 2026 and paid out C$70,111 million in interest expense. The C$35,010 million left over is net interest income. About two-thirds of what came in went straight back out as the price of funding (computed). That is why cheap, stable deposits are so valuable. RBC held C$1,677 billion of deposits at year end, of which C$535 billion were personal deposits, against C$1,129 billion of net loans.",
+      "Net interest margin expresses that spread as a percentage of interest-earning assets. RBC's was 1.54% for the year, down from 1.62%, even as net interest income rose from C$33,000 million to C$35,010 million, helped by a bigger balance sheet. CIBC moved the other way, with its margin rising from 1.55% to 1.64% and net interest income up to C$17,728 million from C$15,769 million. Margins also differ sharply inside one bank. In the fourth quarter, RBC reported 2.67% in Personal Banking and 3.94% in Commercial Banking.",
+      "Rates feed through with a lag. On RBC's earnings call, according to a published transcript, management said its structural hedging strategy benefits from the recent rise in rates and guided to mid-to-high single-digit growth in net interest income, excluding trading, for fiscal 2027. The same call noted that higher rates are straining some households. A rate rise can lift the spread and raise losses at once.",
+      "The second half of revenue is everything else, and at RBC it is the larger half: C$37,186 million, or about 52% of the total (computed). Investment management and custodial fees brought in C$12,208 million, mutual funds C$5,894 million and securities brokerage C$2,142 million. Together those three are about 28% of all revenue (computed). Underwriting and advisory fees added C$3,415 million, trading C$3,259 million, service charges C$2,329 million and card services C$1,274 million.",
+      "The mix is different elsewhere. Net interest income was about 57% of revenue at BMO, 55% at TD and 54% at CIBC in fiscal 2026 (computed from their releases). A lending-heavy bank feels rates and credit more; a wealth-heavy one feels markets."
+     ]
+    },
+    {
+     "h": "The economics",
+     "paras": [
+      "Costs are mostly people. RBC's human resources expense was C$24,838 million, about 64% of non-interest expense (computed). Equipment was C$3,004 million and communications C$1,600 million. A bank has no fuel bill or raw materials in the usual sense: the cost of its raw material, money, is already netted out in net interest income.",
+      "Profit pools are spread across businesses. RBC's segment net income was C$7,725 million in Personal Banking, C$5,905 million in Capital Markets, C$5,286 million in Wealth Management, C$3,555 million in Commercial Banking and C$831 million in Insurance. Capital Markets and Wealth Management together produced roughly as much as 48% of the five segments' combined total (computed), before corporate support items.",
+      "Then comes credit. A provision is an expense booked for expected losses, and it has two parts: money against loans already impaired and money against performing loans that might sour. BMO's total fell to C$2,925 million from C$3,617 million. The impaired portion was C$2,876 million against C$3,147 million, while the performing portion dropped to C$49 million from C$470 million. So about 421 million of the 692 million improvement came from building less reserve for the future, not from smaller current losses (computed).",
+      "Elsewhere the picture was mostly calmer too. RBC's provisions fell to C$3,915 million from C$4,362 million and TD's to C$4,012 million from C$4,506 million, while CIBC's were nearly flat at C$2,362 million. RBC's ratio of provisions to loans was 0.36%, against 0.43% a year earlier. Its gross impaired loans still stood at 0.88% of loans and acceptances. For fiscal 2027, management expects provisions on impaired loans of 32 to 36 basis points (hundredths of a percentage point), around this year's 35.",
+      "Credit is what turns a steady business into a cyclical one. Expenses move slowly and fee income follows markets, but provisions can jump when unemployment rises, because accounting rules require banks to reserve before the losses arrive. The Bank of Canada put unemployment at around 6.5% in its December statement, with inflation at 3.1% in October. It judged that inflation was too high, which is the sort of setting in which lenders watch borrowers closely.",
+      "Capital sets the ceiling on returns. Regulators do not let a bank lend without its own money at risk. Assets are weighted by risk, giving risk-weighted assets, and Common Equity Tier 1 (CET1) capital, mainly shareholders' equity after deductions, must be a set share of them. For the six largest Canadian banks, OSFI's expectation is 11.0%: a 4.5% minimum, a 2.5% conservation buffer, a 1% surcharge for domestic systemic importance and a Domestic Stability Buffer of 3.0%.",
+      "The layers bite differently. Under OSFI's capital guideline, falling into the conservation buffer or surcharge automatically limits dividends, buybacks and discretionary bonuses. A breach of the stability buffer instead requires a remediation plan. In June 2026 OSFI cut that buffer from 3.5% to 3.0%, saying the six banks then held about C$74 billion above the new expectation, enough to support C$673 billion more risk-weighted assets. It reviews the buffer in June and December."
+     ]
+    },
+    {
+     "h": "The number that runs the business",
+     "paras": [
+      "The efficiency ratio is non-interest expense divided by revenue. Lower is better: it says how many cents it costs to produce a dollar. RBC's works out to 53.6%, or about 53% after removing acquisition-related intangible amortization (computed, and matching what management said on its call). CIBC reported 53.8%, improved from 54.4%.",
+      "Definitions matter. BMO reported 59.8%, but 55.6% on an adjusted basis that strips out items including divestiture losses. TD reported 52.1%, while its adjusted figure, calculated on revenue net of insurance service expenses, was 56.8%. TD looks like the leanest of the four on one basis and not on the other. Before ranking banks, check what sits in the top and bottom of the fraction.",
+      "Small moves are large. One point of RBC's ratio is about C$722 million of pre-tax profit on fiscal 2026 revenue (computed). The related idea is operating leverage, meaning revenue growth minus expense growth. RBC reported 2.7% for the year across the bank, though it was slightly negative in the fourth quarter. BMO's reported figure was negative 3.1%, but positive 1.5% adjusted.",
+      "Read it beside return on equity. RBC earned 17.4% on common equity against a medium-term objective of 17% or more. CIBC earned 16.6%, TD 14.5% and BMO 11.3% reported, or 13.3% adjusted. Extra capital makes a bank safer but dilutes this figure. At RBC's risk-weighted assets of C$792 billion, each point of CET1 is about C$7.9 billion (computed). Its 13.3% ratio is therefore roughly C$18 billion above the 11.0% expectation (computed). Management says it expects the ratio to drift toward the middle of a 12.5% to 13.5% range, with buybacks continuing. It bought back C$6,688 million of common shares in fiscal 2026."
+     ]
+    },
+    {
+     "h": "Where AI and automation hit",
+     "paras": [
+      "Banking is largely the handling of information, so the cost base is exposed. RBC's chief executive said on the call that AI initiatives produced C$330 million of enterprise value in fiscal 2026, against a target of C$700 million to C$1 billion by the end of fiscal 2027, and that AI-assisted coding had freed more than a million hours. American Banker reported in March that the target counts both revenue and cost savings. The C$330 million equals less than half of one percent of revenue (computed), so it is a start, not a new cost structure.",
+      "Other banks describe specific tools or aims. CIBC says its generative AI assistant for advisors cuts administrative time by up to 50%. TD says it is ahead of pace on adoption and aims to lower unit costs, without giving a dollar target in the part of its release we read. RBC plans agent-style advisors for personal banking and AI-enabled treasury tools for business clients.",
+      "Freed hours are not profit. They show up in the efficiency ratio only if the bank grows revenue with the same staff or spends less. Controls pull the other way: TD expects to put US$350 million to US$400 million, before tax, into anti-money-laundering remediation and governance in fiscal 2027. Good targets for automation include onboarding, lending files, fraud and money-laundering alerts, and service calls, though the releases we read do not quantify savings for each."
+     ]
+    },
+    {
+     "h": "Who wins and why",
+     "paras": [
+      "The winner has cheap deposits, a large fee business, disciplined costs and careful lending. Scale helps because technology and compliance cost much the same whether spread over a small book or a large one. Regulation and capital requirements make entry hard, and switching accounts, a mortgage and investments is a chore. That supports the incumbents, though it does not protect any one of them from a bad loan cycle or a failure of controls.",
+      "The structure also caps the upside. A bank can add leverage only as far as capital rules allow, so returns come from mix, price, cost and credit. Wealth management is attractive because it earns fees on client assets; RBC reported about C$1.70 trillion of assets under management. Commercial lending carries a wider margin but more concentrated credit risk. Trading and underwriting can be lucrative and lumpy.",
+      "For consultants, the work follows the four levers: deposit and loan pricing, growth in wealth and commercial fees, cost programmes that prove AI savings in the ledger, and risk, capital and money-laundering controls. The one-line case answer: banking is a spread-plus-fees business on borrowed money, so the winner earns its cost of equity by funding cheaply, running lean and losing little when the cycle turns."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Royal Bank of Canada, fourth quarter 2026 earnings release",
+     "url": "https://www.rbc.com/investor-relations/_assets-custom/pdf/2026q4release.pdf"
+    },
+    {
+     "stype": "Official",
+     "src": "TD Bank Group, fourth quarter and fiscal 2026 results",
+     "url": "https://td.mediaroom.com/2026-12-03-TD-Bank-Group-Reports-Fourth-Quarter-and-Fiscal-2026-Results"
+    },
+    {
+     "stype": "Official",
+     "src": "BMO Financial Group, fourth quarter and fiscal 2026 results",
+     "url": "https://newsroom.bmo.com/2026-12-02-BMO-Financial-Group-Reports-Fourth-Quarter-and-Fiscal-2026-Results"
+    },
+    {
+     "stype": "Official",
+     "src": "CIBC, fourth quarter and fiscal 2026 results",
+     "url": "https://www.cibc.com/content/dam/cibc-public-assets/about-cibc/investor-relations/pdfs/quarterly-results/2026/q426newsrelease-en.pdf"
+    },
+    {
+     "stype": "Official",
+     "src": "OSFI, Domestic Stability Buffer",
+     "url": "https://www.osfi-bsif.gc.ca/index%2ephp/en/supervision/financial-institutions/banks/domestic-stability-buffer"
+    },
+    {
+     "stype": "Official",
+     "src": "OSFI, June 2026 Domestic Stability Buffer announcement",
+     "url": "https://www.osfi-bsif.gc.ca/en/node/3382"
+    },
+    {
+     "stype": "Official",
+     "src": "OSFI, Capital Adequacy Requirements (2027), chapter 1",
+     "url": "https://www.osfi-bsif.gc.ca/sites/default/files/documents/2027-car-nfp-ch1-en.pdf"
+    },
+    {
+     "stype": "Official",
+     "src": "Bank of Canada, policy rate decision, 9 December 2026",
+     "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/?theme_mode=light"
+    },
+    {
+     "stype": "Trade press",
+     "src": "The Singju Post, RBC Q4 2026 earnings call transcript",
+     "url": "https://singjupost.com/royal-bank-of-canada-rbc-q4-2026-earnings-call-transcript/"
+    },
+    {
+     "stype": "Trade press",
+     "src": "American Banker, RBC says its focus on AI is paying dividends",
+     "url": "https://www.americanbanker.com/news/rbc-says-its-focus-on-ai-is-paying-dividends"
+    }
+   ]
+  },
+  {
+   "id": "how-tim-hortons-works",
+   "type": "Business",
+   "sector": "Quick-service restaurants and franchising",
+   "title": "How Tim Hortons works",
+   "body": "Franchisees run almost every Tim Hortons, so the company earns mainly by supplying them, renting them their buildings and taking a royalty. The segment made $1.08 billion of adjusted operating income in 2025, about 42% of its parent's total (computed).",
+   "summary": "Tim Hortons sells supplies to its franchisees, rents them most of their sites and takes a royalty. We separate the three engines, their margins, the franchisee profit figure that supports them, and where automation could matter.",
+   "ai": "Digital sales were nearly 40% of the mix in Q1 2026, and kiosks were in more than 800 restaurants. We found no Tim Hortons AI ordering system disclosed in the material read. A 2026 drive-thru study found staff courtesy fell where AI took orders.",
+   "caseq": "A coffee chain's franchisor earns from supply sales, rent and royalties. Franchisee profit per restaurant dipped last year, commodity costs are high and same-store sales are barely growing. How would you lift franchisor profit over three years without weakening franchisees?",
+   "caseAnswer": "Define the goal as franchisor profit dollars subject to a floor on average and bottom-group franchisee profit. Split franchisor profit into (restaurants x sales per restaurant x royalty and rent rate) plus (supply volume x margin per unit), less overhead. 1) Sales per restaurant: visits by daypart (morning defence, afternoon and cold drinks) and ticket (food attach, price), tested store by store. 2) Restaurant count: map under-served areas such as Western Canada and Quebec, and net new sales against cannibalisation of nearby stores. 3) Rent and royalty: hold rates and link any new charge or required remodel to a shown franchisee payback. 4) Supply: separate commodity pass-through from true margin, then cut waste, routing and purchasing cost, sharing gains with operators. 5) Outside the restaurant: grow packaged goods and check its marketing cost against profit. 6) Franchisee economics (the constraint): bridge C$305,000 to C$295,000 into sales, food, labour, rent and other, by region and quartile. Prioritise sales per restaurant and supply efficiency, since both can help franchisor and operator. Track four-wall profit, Canadian comparable sales and supply margin.",
+   "cheat": [
+    "2025: system-wide sales $7.57B, segment revenue $4.25B, adjusted operating income $1.08B (Q4 2025 release).",
+    "Revenue mix, 2025 (computed): supply chain 68.5%, franchise and property 23.4%, advertising 7.0%, company restaurants 1.1%.",
+    "Franchise and property revenue, 2025: property $627M, royalties $339M, fees and other $29M (10-K).",
+    "Margins, 2025 (computed): supply chain 18.8%; franchise and property about 67% after segment expenses.",
+    "Sites: 765 company-owned and 2,769 leased then subleased to franchisees; 1,021 held by franchisees (10-K).",
+    "Canadian franchisee four-wall profit: C$280,000 (2023), C$305,000 (2024), C$295,000 (2025).",
+    "Canada comparable sales: 2.8% in 2025; 1.5%, 0.1% and 1.8% in Q1 to Q3 2026.",
+    "2026 Canadian plan: C$400M, of which owners C$270M and company C$130M, for 80 openings and 400 renovations."
+   ],
+   "kicker": "How It Works",
+   "firm": "Tim Hortons",
+   "date": "Dec 14",
+   "year": "2026",
+   "confidence": "Confirmed",
+   "readTime": "10 min read",
+   "read": 10,
+   "status": "10 min read · deep dive",
+   "facts": [
+    {
+     "k": "System-wide sales, 2025",
+     "v": "$7.57B"
+    },
+    {
+     "k": "Adjusted operating income, 2025",
+     "v": "$1.08B"
+    },
+    {
+     "k": "Supply chain share of revenue (computed)",
+     "v": "68.5%"
+    },
+    {
+     "k": "Canada franchisee four-wall profit, 2025",
+     "v": "C$295K"
+    }
+   ],
+   "cs": "Tim Hortons shows that a franchisor's profit rests on its operators' economics. Franchisors, franchisee groups and investors hire consultants for unit-economics diagnosis, supply chain and procurement, network planning, pricing, and drive-thru and digital operations.",
+   "sections": [
+    {
+     "h": "The short version",
+     "paras": [
+      "Tim Hortons looks like a coffee chain. Read the filings and it looks like a landlord and a wholesaler that also owns a brand. Its restaurants are run almost entirely by franchisees: 4,555 of the brand's 4,586 restaurants in the US and Canada were franchised at the end of 2025, with 31 run by the company, according to the annual report of its parent, Restaurant Brands International (RBI).",
+      "Customers spent $7.57 billion in those restaurants in 2025, a figure RBI calls system-wide sales. The Tim Hortons segment booked $4.25 billion of revenue from a different set of transactions: goods sold to franchisees and retailers, rent, royalties, fees and advertising contributions. It earned $1.08 billion of adjusted operating income, RBI's main profit measure, which was 41.7% of the group's $2.58 billion (computed). Amounts here are US dollars unless marked C$.",
+      "RBI also owns Burger King, Popeyes and Firehouse Subs, but Tim Hortons is its largest segment by profit. The master question for a company piece is where the profit comes from. The answer is not the till at the counter. That money belongs to the franchisee. Tim Hortons collects from the franchisee three ways: it sells the supplies, it charges rent on most of the buildings and it takes a royalty on sales."
+     ]
+    },
+    {
+     "h": "How it makes money",
+     "paras": [
+      "Supply chain is the biggest line by revenue: $2.91 billion in 2025, or 68.5% of the segment (computed). RBI roasts most of the brand's coffee at two of its own roasting plants and makes glazes, fondants, fills and syrups at a manufacturing site. Nine distribution centres serve restaurants in Canada, five of them owned and run by RBI, alongside a fleet of trucks and trailers. Most other products for Canadian restaurants are bought from suppliers and sold on to franchisees. In the United States, third-party distributors handle delivery. The same line also includes packaged goods sold through retailers, which the company calls CPG, and equipment sold to franchisees.",
+      "Rent is the second engine, and the least visible. Property revenue was $627 million in 2025. At year end the segment counted 765 sites that the company owns and leases to franchisees and 2,769 that it leases and then subleases to them, against 1,021 that franchisees own or lease directly. So RBI stood in the property chain for about 78% of franchised sites (computed). Across RBI's brands, franchisees who rent from the company typically pay 8.5% to 10.0% of monthly gross sales, a fixed rent, or both.",
+      "Royalties are third: $339 million, about 4.5% of system-wide sales (computed). The annual report gives a range of 3.0% to 6.0% of gross sales for standard restaurants across the company, not a single Tim Hortons rate. Franchise agreements generally run 10 or 20 years. Franchise fees and other revenue added $29 million.",
+      "Advertising is mostly a pass-through. Franchisees contribute a share of sales, between 2.0% and 5.0% across RBI's brands, and the money is spent on marketing. The segment booked $298 million of advertising and service revenue and $312 million of expense in 2025, so it was not a profit source. RBI also says the expense line includes CPG marketing paid for by the company.",
+      "Put through the quick business-model test: the franchisee pays, and pays repeatedly, for beans, baked-good inputs, rent and the right to use the name. The locked-in consumable is the supply order. RBI owns or controls a good deal of property and some manufacturing and logistics, so this is less asset-light than a pure royalty franchisor. What would break it is a franchisee base that stops making enough money to reinvest."
+     ]
+    },
+    {
+     "h": "The economics",
+     "paras": [
+      "Take the two large profit streams in turn. Supply chain sales of $2.91 billion carried $2.36 billion of cost of sales, leaving $546 million, a margin of 18.8% (both computed). Franchise and property revenue of $995 million carried $330 million of segment expenses, leaving $665 million, about 67% (computed). The supply business is nearly three times the size in revenue yet contributes less profit than rent and royalties.",
+      "A rough bridge shows how the pieces add up. Add the $546 million from supply to the $665 million from franchise and property, allow a $14 million shortfall on advertising and $6 million from company restaurants, and subtract $140 million of segment general and administrative cost. Adding $16 million of cash distributions from equity-method investments gives about $1.08 billion (computed, rounded).",
+      "Commodity prices show the difference between the engines. Supply chain sales rose $201 million in 2025, which RBI attributed to higher commodity prices, packaged-goods sales and equipment sales. Cost of sales rose $183 million (computed). Profit dollars went up by only $18 million and the margin slipped from 19.5% to 18.8% (computed). The annual report says commodity cost changes are largely passed to franchisees, although margins can still be affected. Coffee purchases by the Canadian business are priced in US dollars, and RBI uses forward contracts to hedge that exposure.",
+      "The same pattern appeared in 2026. In the second quarter, supply chain sales climbed to $788 million from $732 million while system-wide sales were almost flat at $2.00 billion. The third quarter was stronger: segment revenue of $1.14 billion, supply chain margin of 20.8% (computed) and adjusted operating income of $317 million, up from $304 million. RBI credited the profit gain mainly to tariff refunds and higher system-wide sales. On the call, the finance chief cited about $11 million of refunds tied to the US packaged-goods business and said full-year supply chain margins should be roughly in line with 2025.",
+      "For the first nine months of 2026, the segment earned $833 million of adjusted operating income against $803 million a year earlier, up about 3.7% (computed). Capital needs are modest for a business of this size: the segment's capital spending was $58 million in 2025. Franchisees carry much of the investment in their own restaurants."
+     ]
+    },
+    {
+     "h": "The number that runs the business",
+     "paras": [
+      "Franchisee profit per restaurant. RBI reports average four-wall profitability for Canadian Tim Hortons franchisees, meaning earnings at the restaurant level. It was C$280,000 in 2023, C$305,000 in 2024 and C$295,000 in 2025, a 3.3% fall in the latest year (computed). It is an average, so it says little about the weakest stores, and it is not the owner's final take-home.",
+      "This number sits under every revenue line. A franchisee who earns well keeps ordering, pays rent, renovates and opens another site. A squeezed franchisee delays the remodel, resists new equipment and may take the dispute to court. RBI's own risk factors note regular litigation with franchisees and warn that disputes can damage the brand and the relationship. There is history here: two Canadian class actions filed in 2017 alleged, among other things, mismanagement of the advertising fund. A 2019 settlement proposal included C$10 million for local advertising and closer franchisee review of fund spending. The company said at the time that the agreement let it move forward with all franchisees focused on the same goal.",
+      "The growth plan depends on the same figure. Tim Hortons said in 2026 that it and 340 Canadian owners would put a combined C$400 million into 80 new restaurants and 400 renovations, with owners paying C$270 million and the company C$130 million. About 1,500 owners run nearly 4,000 Canadian shops, roughly 2.7 each (computed). RBI says new drive-thru restaurants can pay back in under three years.",
+      "Comparable sales, the change at restaurants open long enough to compare, feed that profit. In Canada they grew 4.3% in 2024 and 2.8% in 2025, then 1.5%, 0.1% and 1.8% in the first three quarters of 2026. RBI's chief executive cited lower consumer confidence, weather and gas prices among first-quarter headwinds."
+     ]
+    },
+    {
+     "h": "Where AI and automation hit",
+     "paras": [
+      "The visible change is in ordering. Digital sales were nearly 40% of the mix in the first quarter of 2026, according to the earnings call. Tims Rewards had more than 7 million active members and digital kiosks were in more than 800 restaurants, the company said, with more planned. Each moves an order away from a cashier and gives the brand data about what was bought and when.",
+      "The drive-thru is the next pressure point. The 2026 QSR Drive-Thru Report, produced with Intouch Insight, ranked Tim Hortons fastest on average total time, at 4 minutes 20 seconds. The same study found that courtesy from staff fell sharply where AI took orders, a warning for any chain tempted to automate the greeting.",
+      "In the material we read, RBI disclosed no AI ordering system for Tim Hortons. Its sister brand Burger King said it would bring an AI-based voice coach to Canada in 2026. That makes a shared-learning route possible, but it is not a Tim Hortons announcement.",
+      "Our judgment, labelled as such: the larger value may sit behind the counter. Forecasting how much to bake, scheduling staff, planning truck routes and buying coffee all affect either franchisee profit or supply margin. The test for any tool is who pays and who gains. If the franchisee buys the equipment and the benefit mainly lifts sales-linked rent and royalties, expect resistance unless restaurant profit rises too."
+     ]
+    },
+    {
+     "h": "Who wins and why",
+     "paras": [
+      "Scale and habit are the strongest defences. A dense network puts a restaurant on the way to work, a daily coffee repeats, and packaged coffee puts the name in the kitchen. The finance chief told analysts the brand is first on Canadian retail shelves in its packaged-goods business. Control of sites and supply raises switching costs for franchisees, who cannot easily take the building or the recipe elsewhere.",
+      "Those controls also create the tension. Higher supply prices or rents help the franchisor in the short run and hurt the operator who must sell the coffee. Tim Hortons raised coffee prices by an average of three cents a cup in 2025, its first increase in about three years, according to The Canadian Press.",
+      "Competition is real. RBI's filing lists independent operators, chains, grocery and convenience stores, with delivery aggregators competing for dining dollars. Dunkin', which left Canada in 2018, plans to return through a master franchise, with a first location expected in late 2026 or early 2027. RBI executives said they were not especially concerned. Concentration is the other risk: the brand's strength is Canadian, so a weak Canadian consumer or a weaker Canadian dollar shows up in results reported in US dollars.",
+      "Growth has to come from more visits and more places. Management points to under-served areas in Western Canada and Quebec, afternoon and cold-drink sales, and loyalty partnerships such as Canadian Tire. Cold beverages rose nearly 5% in the third quarter of 2026. Watch four things: Canadian comparable sales, franchisee four-wall profit, supply chain margin and net restaurant growth, which was 1.0% in 2025.",
+      "For a case interview: this is a franchise business where the franchisee sells the coffee and Tim Hortons earns as supplier, landlord and brand owner, so its profit is only as healthy as the franchisee's."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "stype": "Primary",
+     "src": "Restaurant Brands International, Form 10-K for 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1618756/000161875626000017/qsr-20251231.htm"
+    },
+    {
+     "stype": "Primary",
+     "src": "RBI, fourth quarter and full year 2025 results",
+     "url": "https://s26.q4cdn.com/317237604/files/doc_financials/2025/q4/QSR_2025-12-31_Press-Release-vFinal.pdf"
+    },
+    {
+     "stype": "Primary",
+     "src": "RBI, Form 10-Q for the quarter to June 30, 2026",
+     "url": "https://s26.q4cdn.com/317237604/files/doc_financials/2026/q2/7d8640ea-a59a-476e-b1cf-a51f707f34f8.pdf"
+    },
+    {
+     "stype": "Primary",
+     "src": "RBI, third quarter 2026 results, SEC Form 8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001618756/000161875626000051/qsr_2026930xpressrelease.htm"
+    },
+    {
+     "stype": "Primary",
+     "src": "Tim Hortons, five priorities for 2026",
+     "url": "https://news.timhortons.ca/en/articles/what-s-brewing-for-2026--five-tim-hortons-priorities-for-serving"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Webull, RBI Q3 2026 earnings call transcript",
+     "url": "https://www.webull.com/news/15832782361818112"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Benzinga, RBI Q1 2026 earnings call transcript",
+     "url": "https://cdn2.benzinga.com/insights/news/26/05/52322293/full-transcript-restaurant-brands-intl-q1-2026-earnings-call"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Daily Coffee News, Tim Hortons' C$400 million plan",
+     "url": "https://dailycoffeenews.com/2026/05/26/tim-hortons-outlines-ca400-million-investment-in-canadian-stores/"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Retail Insider, Tim Hortons Canadian growth plans",
+     "url": "https://retail-insider.com/retail-insider/2026/08/tim-hortons-targets-stronger-canadian-growth-with-new-stores-beverages-and-loyalty/"
+    },
+    {
+     "stype": "Major press",
+     "src": "Global News (Canadian Press), franchisee settlement, 2019",
+     "url": "https://globalnews.ca/news/5035450/tim-hortons-franchisees-settlement-class-actions"
+    },
+    {
+     "stype": "Major press",
+     "src": "BNN Bloomberg (Canadian Press), menu changes and coffee price",
+     "url": "https://www.bnnbloomberg.ca/business/company-news/2026/02/13/tim-hortons-guests-might-soon-notice-a-few-changes-at-the-cafe-chain/"
+    },
+    {
+     "stype": "Trade press",
+     "src": "PR Newswire via Webull, 2026 QSR Drive-Thru Report",
+     "url": "https://www.webull.com/news/15707106279703552"
+    },
+    {
+     "stype": "Major press",
+     "src": "CTV News, Burger King AI voice coach",
+     "url": "https://www.ctvnews.ca/sci-tech/article/burger-king-to-bring-ai-based-voice-coach-to-canada-later-this-year/"
+    },
+    {
+     "stype": "Trade press",
+     "src": "Finviz, RBI Investor Day 2026 release",
+     "url": "https://finviz.com/news/323176/rbi-reaffirms-growth-algorithm-including-8-organic-adjusted-operating-income-growth-and-5-net-restaurant-growth-by-2028-with-plans-to-return-16-billion-of-capital-to-shareholders-in-2026"
+    }
+   ]
+  },
+  {
+   "id": "how-the-profitability-framework-works",
+   "type": "Strategy",
+   "sector": "Strategy framework",
+   "title": "The profitability framework: how Starbucks grew profit 26%",
+   "body": "Profit is revenue minus cost, but the useful work is in the drivers underneath. We build the tree for Starbucks fiscal 2026, where sales rose 2% and operating income rose 25.7%, and find a story of traffic, store conversions, one-off charges and costs.",
+   "summary": "Starbucks grew revenue 2% and operating income 25.7% in fiscal 2026. How to build a profit driver tree, reconcile it to the dollar, separate one-offs and turn it into choices.",
+   "ai": "AI is good at building the statement table, computing ratios and checking that the profit bridge adds up; it is weaker at spotting store conversions, one-off items and cost splits the accounts never published.",
+   "caseq": "A coffee chain's operating income rose 26% while revenue rose 2%. The board asks whether the improvement will last. How would you structure the answer?",
+   "caseAnswer": "Verdict: part is durable, but do not extrapolate 26% until the bridge is split. 1) Frame: operating income, year on year, consolidated and by segment. 2) Revenue: company-operated sales (stores x transactions x ticket), licensed income and other revenue; separate like-for-like demand from conversions, openings and closures. 3) Operating costs: product and distribution; coffeehouse operations; other operating, depreciation and overhead; test each against the right revenue base. 4) Other operating profit: joint venture income. 5) Quality of change: sort every movement in 2 to 4 into recurring, mix or ownership change, and one-off or timing (restructuring, tariff refunds). 6) Stress test: traffic flat, coffee costs up, savings delayed. 7) Recommend: protect traffic, bank verified savings, and track transactions, product cost ratio and labour ratio each quarter before raising the margin target.",
+   "cheat": [
+    "Profit = revenue minus cost; revenue splits into price times volume, by revenue stream.",
+    "Reconcile the tree: branch changes must add up exactly to the change in profit.",
+    "Starbucks FY2026: revenue US$37.91 billion, up 2.0%; operating income US$3.69 billion, up 25.7%.",
+    "Comparable sales up 6.2%: transactions 3.2%, average ticket 3.0%.",
+    "China conversion: company-operated revenue up only 0.6%, while licensed revenue rose.",
+    "Product and distribution costs rose from 31.4% to 32.3% of revenue.",
+    "Computed: one point of product and distribution cost is worth about US$379 million.",
+    "Separate one-offs: non-GAAP margin was 11.9% against 9.7% GAAP."
+   ],
+   "kicker": "How It Works",
+   "firm": "Starbucks",
+   "date": "Dec 14",
+   "year": "2026",
+   "confidence": "Confirmed",
+   "readTime": "10 min read",
+   "read": 10,
+   "status": "10 min read · deep dive",
+   "facts": [
+    {
+     "k": "Net revenue, fiscal 2026",
+     "v": "US$37.91 billion, up 2.0% (Starbucks)"
+    },
+    {
+     "k": "Operating income",
+     "v": "US$3.69 billion, up 25.7% (Starbucks)"
+    },
+    {
+     "k": "Operating margin",
+     "v": "9.7% GAAP, 11.9% non-GAAP (Starbucks)"
+    },
+    {
+     "k": "Comparable sales",
+     "v": "Up 6.2% globally (Starbucks)"
+    }
+   ],
+   "cs": "Case-interview use: name the profit measure and period, split revenue by stream and cost by reported line, reconcile to the dollar, then separate one-offs and mix before recommending.",
+   "sections": [
+    {
+     "h": "The short version",
+     "paras": [
+      "Profit is revenue minus cost. Everyone knows that, which is why the framework is easy to recite and easy to do badly. Its value is in breaking each side into drivers, the things a manager can count and change, then finding which driver moved, why it moved and whether it will keep moving. The result is a driver tree: profit at the top, revenue and cost below it, and under each of those the prices, volumes, store counts and cost lines that produce them.",
+      "Our test case is Starbucks in fiscal 2026, the 52 weeks to 27 September 2026. Net revenue rose 2.0% to US$37.91 billion. Operating income, the profit left after running the business and before interest and tax, rose 25.7% to US$3.69 billion, and the operating margin went from 7.9% to 9.7%.",
+      "A profit line growing about thirteen times as fast as sales (computed) is the kind of gap the framework exists to explain. The answer turns out to involve more customers, a change in who runs thousands of coffeehouses, a smaller head office, lower one-off charges and a product cost line that moved the wrong way."
+     ]
+    },
+    {
+     "h": "How to do it properly",
+     "paras": [
+      "Start by pinning down the question. Which profit: gross, operating or net? Which period, compared with what? Which part of the company? A common consulting guide, from Management Consulted, advises clarifying the measure, the amount and the timeline before building anything. We use consolidated operating income, fiscal 2026 against fiscal 2025. Net earnings would pull in interest, tax and a gain on a business sale, which say little about how well coffee is being sold.",
+      "Next, build the revenue branch. The textbook split is price times volume, with price covering list price, discounts and mix, and volume covering customers and how often they buy. For a company with several ways of earning, split by revenue stream first, because each has its own drivers. Starbucks reports three: sales in coffeehouses it operates, income from licensed coffeehouses run by partners, and other revenue. Inside the company-operated stream, the tree runs as number of stores, times transactions per store, times average ticket.",
+      "Then build the cost branch. Classroom versions split costs into fixed and variable. Published accounts rarely do, and Starbucks does not, so use the lines the company reports: product and distribution, coffeehouse operating expenses, other operating expenses, depreciation and amortisation, general and administrative, and restructuring and impairments. You can then say which lines probably move with each extra cup and which move mainly with the number of stores, but label that split as your assumption.",
+      "Keep the branches MECE, meaning mutually exclusive and collectively exhaustive: nothing counted twice, nothing left out. The practical test is reconciliation. Add up your branch movements and you should land exactly on the change in profit. If you do not, something is missing, and it is often a small line such as income from joint ventures.",
+      "Finally, look at each line two ways: in money and as a share of revenue. Money shows the size of the movement. Ratios show whether a cost grew faster or slower than sales. Then segment by geography or channel, because a consolidated average can hide two businesses moving in opposite directions. State a hypothesis early and spend time on the branches that could overturn it, rather than giving every box equal attention."
+     ]
+    },
+    {
+     "h": "A worked example (real company, sourced numbers)",
+     "paras": [
+      "Begin at the top of the tree. Operating income rose by US$754.5 million (computed). Revenue added US$726.2 million, total operating expenses rose only US$18.7 million, and income from equity investees, mostly shares in joint ventures, added US$47.0 million (all computed). Those three pieces sum to the full change.",
+      "Now the revenue branch. Company-operated coffeehouse revenue was US$30.94 billion, up US$195.4 million or 0.6%. Licensed revenue was US$4.62 billion, up US$265.4 million, and other revenue was US$2.35 billion, also up US$265.4 million (changes computed). Most of the growth therefore came from outside the company's own counters.",
+      "That looks odd beside a strong sales year. Global comparable coffeehouse sales rose 6.2%, built from a 3.2% gain in transactions and a 3.0% gain in average ticket. North America rose 6.6% and International 3.7%. The missing link is store count. Starbucks moved its China retail business into a licensed joint venture, converting about 7,991 company-operated coffeehouses. Their full sales no longer appear in company-operated revenue; Starbucks instead records income from the licensing arrangement and its 40% share of joint venture economics.",
+      "At year end there were 41,607 coffeehouses, of which 13,397 were company-operated and 28,210 licensed. Working back from the reported changes, the company-operated count a year earlier was about 21,514 (computed). Total stores grew by 617 net while the ownership mix flipped. Comparable sales and reported revenue answer different questions, and a driver tree has to carry both.",
+      "On the cost side, the biggest problem was product and distribution: US$12.24 billion, up US$577.0 million or 4.9%, rising from 31.4% of revenue to 32.3%. Coffeehouse operating expenses, which include the cost of staffing the shops, were US$17.19 billion, up only US$130.9 million, and fell from 45.9% of total revenue to 45.3%. Measured against company-operated revenue alone, the fairer base, they edged up from 55.5% to 55.6%. The apparent improvement is largely a mix effect.",
+      "Four other lines fell: other operating expenses by US$40.1 million, depreciation and amortisation by US$201.4 million, general and administrative by US$244.3 million and restructuring and impairments by US$203.4 million (all computed). Together that is US$689.2 million of lower cost (computed). The release does not say how much of the depreciation fall relates to China, so treat that link as a question to ask rather than a finding.",
+      "Now segment. North America, with US$28.90 billion of revenue, lifted operating income 9.4% to US$3.45 billion and its margin from 11.5% to 12.0%. International revenue fell 13.8% to US$6.74 billion, yet operating income rose 25.4% to US$1.19 billion and margin went from 12.1% to 17.7%, a change the China conversion helps to explain. Channel Development, which covers business outside the coffeehouses, such as packaged and ready-to-drink products, earned US$1.02 billion on US$2.17 billion, a 46.8% margin. Corporate and other costs took away US$1.97 billion.",
+      "Here is the counter-intuitive fact. Channel Development supplied about 5.7% of revenue but about 18% of the profit earned by the three operating segments before corporate costs (computed). Anyone who treats Starbucks only as a chain of cafes misses a small, very profitable branch of the tree."
+     ]
+    },
+    {
+     "h": "From analysis to choices",
+     "paras": [
+      "A driver tree earns its keep when it ranks what to do next. Start by separating recurring performance from items that may not repeat. Restructuring, China transaction costs and transformation costs totalled US$821.6 million in fiscal 2026 (computed). Excluding them gives the company's non-GAAP operating income of US$4.51 billion, up 22.2%, and a margin of 11.9% against 9.9%. Non-GAAP is management's own definition, so read both versions.",
+      "Then price each lever. One percentage point on product and distribution costs is worth about US$379 million at fiscal 2026 revenue (computed). One point on coffeehouse operating expenses, measured against company-operated revenue, is worth about US$309 million (computed). A 1% gain in company-operated sales is also about US$309 million of revenue (computed), but only part of it reaches profit. If 40% flowed through, an assumption for illustration, it would add about US$124 million (computed). This is why the line-by-line view matters: a single point of cost can outweigh several points of extra sales.",
+      "The choices Starbucks has described map onto the tree. On volume and ticket, it put money into staffing and service through its Green Apron Service model. In July 2025, CNBC reported that it would invest more than US$500 million in labour hours at company-owned cafes over the following year. That raises a cost line in order to move a revenue driver. Comparable transactions rose in fiscal 2026, which is consistent with the bet working, though one year of data cannot isolate the cause from menu, marketing or store closures. Management said closures and the resulting sales transfer added about 2 points to fourth-quarter comparable sales.",
+      "On cost, the company is running a US$2 billion gross savings programme, of which Chief Financial Officer Cathy Smith said more than half had been achieved. Early savings leaned on general and administrative costs; she expects operating expenses next, then cost of goods, with work continuing through fiscal 2028. On price, she said increases in fiscal 2027 would stay well below consumer inflation.",
+      "The guidance puts the tree into one forecast. For fiscal 2027, a 53-week year, Starbucks expects revenue down about 1% because of the China change, North American comparable sales up about 4%, and non-GAAP operating margin of 13.5% to 14.0%. At the midpoint that implies roughly US$5.2 billion of non-GAAP operating income, about US$650 million more than in fiscal 2026 (computed from the rounded guidance). The longer target, set in January 2026, is a 13.5% to 15% margin in fiscal 2028.",
+      "For an outside adviser, the next questions are specific. How much of the margin gain comes from sales leverage, which reverses if traffic stalls? How much comes from savings that stay? What happens if coffee, which management expects to help modestly in 2027, turns the other way?",
+      "The sentence to take into a case interview: \"Profit rose far faster than sales, so I would split recurring cost and traffic gains from mix changes and one-offs before recommending anything.\""
+     ]
+    },
+    {
+     "h": "Common mistakes",
+     "paras": [
+      "Stopping at revenue minus cost. \"Sales are up and costs are flat\" describes the result without explaining it. Keep asking what each number is made of until you reach something a manager can act on.",
+      "Confusing comparable sales with revenue. A 6.2% comparable sales gain sat beside a 0.6% rise in company-operated revenue. Store conversions, openings and closures sit between the two.",
+      "Taking one quarter as the trend. Fourth-quarter operating margin jumped from 2.9% to 10.8%, but restructuring and impairment charges fell by US$482.2 million against an operating income increase of US$713.6 million (both computed). That was about two-thirds of the rise.",
+      "Missing a timing effect. In the third quarter, Starbucks booked tariff refunds in product and distribution costs that largely offset tariffs incurred in the first three quarters. The quarter's ratio of 30.3% is a poor guide to the underlying run rate, compared with 32.3% for the full year.",
+      "Reading ratios without checking the denominator. When 8,000 stores change from operated to licensed, cost as a share of total revenue can fall even if nothing improves inside a shop. Choose a base that matches the cost.",
+      "Treating every cost cut as good. Labour is a cost and also part of what customers buy. The better question is what a dollar of cost does to transactions, ticket and retention.",
+      "Offering a recommendation the tree does not support. \"Raise prices\" or \"cut head office\" should follow from a sized driver, with the risk and the next test stated alongside it."
+     ]
+    },
+    {
+     "h": "Where AI and automation hit",
+     "paras": [
+      "AI makes the mechanical part much faster. It can pull two years of statements into a table, compute changes and ratios, check that the bridge reconciles and propose a first driver tree. It can also scan call transcripts for management's explanations.",
+      "Judgement is still needed where this example was hard. A tool may treat comparable sales and reported revenue as the same growth, miss the China conversion, mix GAAP with non-GAAP figures or invent a fixed and variable split that the accounts never published. Ask it to show each source and formula, and to separate what the company said from what it inferred. Then check the totals yourself.",
+      "AI also appears inside the Starbucks tree. Chief Executive Brian Niccol told investors the company is testing AI to help baristas enter drive-thru orders accurately, exploring it for search and ordering in the app, and testing demand forecasting and replenishment in the supply chain. Fiscal 2027 also brings new staffing, scheduling and point-of-sale systems. Each one should be tied to a driver: transactions per hour, waste, stockouts or labour cost. Management did not put a profit figure on these tools in what we read, so we do not either."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Starbucks Q4 and fiscal 2026 earnings release (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000829224/000082922426000154/sbux-09272026xearningsrele.htm"
+    },
+    {
+     "stype": "Official",
+     "src": "Starbucks Q4 fiscal 2026 earnings call transcript",
+     "url": "https://s203.q4cdn.com/326826266/files/content_files/Q4-FY26-SBUX-Transcript.pdf"
+    },
+    {
+     "stype": "Official",
+     "src": "Starbucks Q3 fiscal 2026 results",
+     "url": "https://investor.starbucks.com/news/financial-releases/news-details/2026/Starbucks-Reports-Q3-Fiscal-Year-2026-Results/default.aspx"
+    },
+    {
+     "stype": "Official",
+     "src": "Starbucks Investor Day targets (Jan 2026)",
+     "url": "https://about.starbucks.com/press/2026/starbucks-is-back-turning-momentum-into-long-term-sustainable-growth/"
+    },
+    {
+     "stype": "Press",
+     "src": "CNBC via NBC DFW: Green Apron Service investment",
+     "url": "https://www.nbcdfw.com/news/business/money-report/starbucks-doubles-down-on-hospitality-with-green-apron-service-strategy/3895723/"
+    },
+    {
+     "stype": "Research",
+     "src": "Management Consulted: profitability framework",
+     "url": "https://managementconsulted.com/profitability-framework/"
+    }
+   ]
+  },
+  {
    "id": "how-mining-works",
    "type": "Industry",
    "sector": "Mining",

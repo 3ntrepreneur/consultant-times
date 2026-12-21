@@ -1,11 +1,11 @@
 {
- "last_run": "2026-12-20T10:00:00-08:00",
+ "last_run": "2026-12-21T10:00:00-08:00",
  "result": "ok",
- "edition": "2026-12-20-1000",
+ "edition": "2026-12-21-1000",
  "held": 0,
  "counts": {
   "desks": {
-   "Consulting industry": 82,
+   "Consulting industry": 83,
    "Tech & AI": 136,
    "Consumer & retail": 69,
    "Industrials & logistics": 76,
@@ -33,5 +33,5 @@
   },
   "canada": 52
  },
- "note": "Sun 20 Dec: refresh edition, no new items. 11 of 12 core feeds returned PROVENANCE_REQUIRED (only the consultancy.org listing opened; its one 19 Dec item, a BCG Middle East UAE wealth report, sits on consultancy-me.com which also failed). Searches for 19-20 Dec M&A, Chapter 11, consulting and B.C. news returned only items dated 14-18 Dec (Brightspeed Ch.11 Dec 15 already covered; Riveron/Nova and Mill Point/Aceable Dec 14, paywalled, older). Everything carried forward unchanged; lead stays Accenture (about 72h old, 17c fallback, no fresher verified item). Careers board checked: nothing expired (earliest close 2027-01-10). Gmail: no new suggestions. No How It Works (Monday run next). No headline-only items. Held: 0."
+ "note": "Mon 21 Dec: Monday How It Works run. Three new deep dives (Industry: insurance, Business: Canada Goose, Strategy: Helmer's 7 Powers on Visa); previous three moved to library.json; backlog topics removed (lists now 20/21/22). News: 11 of 12 core feeds returned PROVENANCE_REQUIRED again; only consultancy.org listing opened (five 21 Dec items; the four consultancy.uk articles also returned PROVENANCE_REQUIRED). Searches found no verifiable new items dated 20-21 Dec (Poundland sale, Optimum Chapter 11, Samsung/Modexus are 9-17 Dec and already covered or older). One headline-only Wire item added (Flint Global CEO, listing summary only). Front-page slots: lead Accenture (Dec 17, about 4 days old) and cards are STALE beyond 72h; no fresher verified lead exists. Gmail: no new suggestions. Careers board unchanged (earliest close 2027-01-10). Held: 0."
 }
