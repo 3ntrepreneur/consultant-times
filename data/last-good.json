@@ -1,13 +1,209 @@
 {
  "schema": 1,
  "edition": {
-  "id": "2026-12-21-1000",
-  "label": "MONDAY 21 DECEMBER 2026",
-  "published": "2026-12-21T10:00:00-08:00",
-  "next": "TUE 10:00 AM PT"
+  "id": "2026-12-22-1000",
+  "label": "TUESDAY 22 DECEMBER 2026",
+  "published": "2026-12-22T10:00:00-08:00",
+  "next": "WED 10:00 AM PT"
  },
- "lead": "accenture-q1-fy27-bookings-21-5-billion",
+ "lead": "trane-to-buy-baltimore-aircoil-6-75-billion",
  "stories": [
+  {
+   "id": "trane-to-buy-baltimore-aircoil-6-75-billion",
+   "date": "Dec 21",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Trane Technologies",
+   "section": "Industrials & logistics",
+   "kicker": "M&A",
+   "desk": "Industrials & logistics",
+   "heat": 5,
+   "rel": 4,
+   "title": "Trane to buy data-centre cooling maker BAC for $6.75 billion",
+   "summary": "Trane Technologies will buy Baltimore Aircoil Company from Amsted Industries for $6.75 billion ($6.23 billion net of tax benefits), adding cooling towers and coolers for data centres. Closing is expected late in the second quarter of 2027.",
+   "facts": [
+    {
+     "k": "Price",
+     "v": "US$6.75B (US$6.23B net of tax benefits)"
+    },
+    {
+     "k": "Net multiple",
+     "v": "16.3x FY2027E adjusted EBITDA (company)"
+    },
+    {
+     "k": "BAC FY2027E revenue",
+     "v": "about US$1.8B vs about US$1.2B in FY2026"
+    },
+    {
+     "k": "Backlog",
+     "v": "about US$1.5B"
+    },
+    {
+     "k": "Expected close",
+     "v": "late Q2 2027"
+    }
+   ],
+   "why": "A thermal-management leader is paying a mid-teens EBITDA multiple for a business whose revenue the company projects to grow about 50% in a year, driven by data centres.",
+   "cs": "Industrial and building-technology groups sizing data-centre cooling plays; commercial due diligence on backlog quality, integration of heat-rejection products with HVAC and controls, supply-chain and capacity planning for 10+ plants, and sponsors pricing thermal assets.",
+   "confidence": "Confirmed",
+   "readTime": "4 min",
+   "paras": [
+    "Trane Technologies said on 21 December that it has agreed to acquire Baltimore Aircoil Company (BAC) from Amsted Industries for US$6.75 billion. The company puts the price at US$6.23 billion net of tax benefits, and says it will pay with a mix of cash on hand and new debt. Amsted is an employee-owned (ESOP) industrial group; BAC, founded in 1938 and based near Baltimore, is one of its units.",
+    "BAC makes the equipment that rejects heat from buildings and industrial plants: packaged dry and adiabatic coolers, hybrid and fluid coolers, cooling towers and industrial condensers. According to Trane's release, it has more than 3,500 employees and over ten manufacturing sites across the Americas, Europe, the Middle East and Africa, and Asia-Pacific.",
+    "The numbers in Trane's investor presentation explain the price. The company shows BAC with revenue of about US$1.2 billion in its fiscal 2026 (unaudited) and about US$1.8 billion expected in fiscal 2027, a rise of roughly 50% (computed from those two figures). Adjusted EBITDA is shown at about US$250 million, rising to about US$380 million, a margin near 21% in both years. Trane says the net price is 16.3 times fiscal 2027 estimated adjusted EBITDA. These are the company's own projections, not audited results.",
+    "The growth is concentrated in one customer type. The deck splits expected fiscal 2027 revenue 61% data centres, 28% commercial and industrial, and 11% aftermarket, which implies roughly US$1.1 billion from data centres (computed). Trane also cites a customer backlog of about US$1.5 billion. By region, 70% of revenue is in the Americas, 17% in EMEA and 13% in Asia-Pacific.",
+    "Trane's stated logic is to add BAC's heat-rejection products to its existing mechanical cooling and controls, and to widen its thermal-management offer for data centres, industry and commercial buildings. Chief executive Dave Regnery pointed in the release to rising cooling loads and energy needs. The company says it sees meaningful synergy opportunities but does not quantify them. It expects the deal to add to adjusted earnings per share in the first full year after closing, which its deck puts at calendar 2028 on a second-quarter 2027 close, and expects returns above its cost of capital in year four. Pro forma net debt is expected to be about 1.9 times adjusted EBITDA at closing, with no change to credit ratings expected.",
+    "The transaction is expected to close late in the second quarter of 2027, subject to customary conditions and regulatory approvals, which the release does not name. Morgan Stanley is Trane's financial adviser and Latham & Watkins its legal counsel. J.P. Morgan Securities is Amsted's and BAC's financial adviser, Raymond James advised on ESOP matters, and Ropes & Gray is legal counsel.",
+    "For consultants the deal is a data point on how the market values cooling capacity. A buyer is paying for backlog and growth that depends on data-centre construction continuing; the same dependency is the main diligence question."
+   ],
+   "unknowns": [
+    "Which regulatory approvals are required and how long they will take",
+    "How much of the US$1.5B backlog is firm orders versus framework agreements",
+    "Size of the synergies Trane expects",
+    "Audited BAC results (the figures shown are unaudited)"
+   ],
+   "questions": [
+    "Trane is paying 16.3x forward EBITDA for a business forecast to grow about 50% on data-centre demand. How would you test whether that forecast is bankable?",
+    "If you were running integration, how would you combine BAC cooling towers with Trane controls without disrupting a US$1.5B backlog?",
+    "What happens to BAC's value if data-centre construction slows for two quarters?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Trane Technologies press release (SEC 8-K exhibit)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm"
+    },
+    {
+     "stype": "Official",
+     "src": "Trane Technologies investor presentation (SEC 8-K exhibit)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacinvestorde.htm"
+    }
+   ],
+   "take": "Consultant's lens: read the revenue bridge before the headline. A 50% forecast jump in one year is the claim to diligence; the price is only as good as the data-centre backlog behind it."
+  },
+  {
+   "id": "capital-one-to-buy-cars-com-993-million",
+   "date": "Dec 21",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Capital One",
+   "section": "Financial services",
+   "kicker": "M&A",
+   "desk": "Financial services",
+   "heat": 4,
+   "rel": 4,
+   "title": "Capital One to buy Cars.com for about $993 million",
+   "summary": "Capital One will acquire the car-listings marketplace Cars.com for $17 a share in cash, about $993 million, through a tender offer. It builds on Capital One Auto and its dealer software. Closing is expected in the first quarter of 2027.",
+   "facts": [
+    {
+     "k": "Price",
+     "v": "US$17.00 per share, about US$993M equity value"
+    },
+    {
+     "k": "Structure",
+     "v": "Cash tender offer then second-step merger"
+    },
+    {
+     "k": "Cars.com audience",
+     "v": "24M+ people a month; nearly 20,000 dealers"
+    },
+    {
+     "k": "Expected close",
+     "v": "Q1 2027"
+    }
+   ],
+   "why": "A large bank-style lender is buying the place where car shoppers search, to sit closer to the point of sale in auto finance.",
+   "cs": "Lenders and fintechs weighing marketplace ownership; antitrust and Competition Act review, dealer-network integration, data and consent design for lending at the point of search, and valuation work for listings platforms.",
+   "confidence": "Confirmed",
+   "readTime": "3 min",
+   "paras": [
+    "Capital One Financial said it has agreed to buy Cars.com Inc. for US$17.00 per share in cash, an equity value of about US$993 million, according to a release the bank filed with the US Securities and Exchange Commission. Cars.com's board unanimously approved the agreement and recommends that shareholders tender their shares.",
+    "The deal is structured as a tender offer by a Capital One subsidiary for all outstanding Cars.com shares, followed promptly by a second-step merger for any shares not tendered. The offer had not yet opened when the release was issued. It is conditional on a majority of outstanding shares being tendered, expiry of the US Hart-Scott-Rodino waiting period, and approval under Canada's Competition Act. Capital One expects to close in the first quarter of 2027. The release does not state a financing source or a revenue multiple.",
+    "Cars.com runs an online marketplace for automotive sales that the release says reaches more than 24 million people a month, plus website, digital marketing, wholesale listing and trade-in technology products for nearly 20,000 dealers and links to vehicle manufacturers. Capital One's own auto business already offers Auto Navigator for shoppers and Dealer Navigator, which the bank says is used by more than 15,000 dealers.",
+    "Capital One says the combination joins its financing technology with Cars.com's consumer audience and dealer software. Richard Fairbank, its chairman and chief executive, said the aim is to transform how cars are bought. Cars.com will keep operating its marketplace and dealer suite alongside Capital One Auto, and chief executive Tobi Hartmann will continue to lead it, reporting to Sanjiv Yajnik at Capital One.",
+    "Advisers: Morgan Stanley and Wachtell, Lipton, Rosen & Katz for Capital One; Evercore and Latham & Watkins for Cars.com.",
+    "The risk to watch is neutrality. Rival lenders advertise on marketplaces like Cars.com, and a lender-owned listings site invites questions from dealers and competitors, which is why the Competition Act review is a named condition."
+   ],
+   "unknowns": [
+    "How the bid will be funded",
+    "Cars.com revenue and profit, which the release does not state",
+    "Synergy targets",
+    "Whether competing lenders will keep advertising on the platform"
+   ],
+   "questions": [
+    "A lender buys a car-listings marketplace. How would you assess whether the deal creates value or just moves marketing spend inside the group?",
+    "What dealer-trust risks would you plan for if rival lenders see Cars.com as owned by a competitor?",
+    "How would you value a marketplace when the buyer's main gain is loan origination, not listing fees?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Capital One press release (SEC 8-K exhibit 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm"
+    }
+   ]
+  },
+  {
+   "id": "amgen-souffle-rna-delivery-deal-up-to-7-1-billion",
+   "date": "Dec 21",
+   "year": "2026",
+   "isNew": true,
+   "firm": "Amgen",
+   "section": "Health",
+   "kicker": "Partnerships",
+   "desk": "Health",
+   "heat": 4,
+   "rel": 3,
+   "title": "Amgen signs RNA delivery deal with Soufflé worth up to $7.1 billion",
+   "summary": "Amgen will pay Soufflé Therapeutics $500 million upfront and invest $150–200 million in a research and licence deal worth up to $7.1 billion including milestones, to deliver RNA medicines beyond the liver.",
+   "facts": [
+    {
+     "k": "Upfront payment",
+     "v": "US$500M"
+    },
+    {
+     "k": "Equity investment",
+     "v": "US$150M to US$200M, subject to conditions"
+    },
+    {
+     "k": "Milestones",
+     "v": "up to US$6.35B"
+    },
+    {
+     "k": "Total potential value",
+     "v": "up to US$7.1B excluding royalties"
+    }
+   ],
+   "why": "Most of the headline value is contingent: only the upfront payment and equity stake are near-certain, which is how large biotech licensing deals are usually built.",
+   "cs": "Biopharma business development and portfolio strategy; deal-structure and valuation work on milestone-heavy licences; R&D productivity, clinical-operations and HSR antitrust preparation.",
+   "confidence": "Confirmed",
+   "readTime": "3 min",
+   "paras": [
+    "Amgen and Soufflé Therapeutics announced on 21 December a multiyear strategic research collaboration and licence agreement, which Amgen filed with the SEC. It expands an existing relationship between the two companies and is a licensing deal, not an acquisition.",
+    "The economics, as the release states them: Amgen pays US$500 million upfront, plus a separate equity investment in Soufflé of at least US$150 million and up to US$200 million, subject to conditions. Soufflé is also eligible for up to US$6.35 billion in milestone payments, and the companies put total potential value at up to US$7.1 billion, excluding royalties. Each side pays royalties on net sales of products it commercialises from the other's work. The upfront and milestone figures alone add to US$6.85 billion, and the release does not itemise how the rest of the US$7.1 billion headline is reached.",
+    "The science is about delivery. Soufflé's REMEDY (Receptor Mediated Delivery) platform is designed to carry small interfering RNA (siRNA) to specific cell types. The collaboration targets cell-specific receptors across multiple cell types outside the liver, excluding cardiac and skeletal muscle. Each company can choose targets and advance programmes independently. Amgen's Howard Chang said RNA medicines can address disease at its genetic source; Soufflé chief executive Amir Nashat described tissues that have so far been out of reach of oligonucleotide therapies.",
+    "The agreement is subject to customary closing conditions including Hart-Scott-Rodino clearance, with no timing given. No advisers are named in the release, and neither revenue nor headcount is stated for Soufflé.",
+    "For advisers, the pattern is familiar: a small upfront share, a large pool of milestones, and the real value depending on clinical results years away."
+   ],
+   "unknowns": [
+    "Which targets and diseases are covered first",
+    "Timing of HSR clearance",
+    "How the US$7.1B total is built up in full",
+    "Soufflé financials"
+   ],
+   "questions": [
+    "A licence is announced at up to US$7.1B but US$500M is upfront. How would you value it for Amgen's board?",
+    "What milestone-risk tools would you use to compare this with an outright acquisition?",
+    "How would you prioritise targets in a platform deal where each company picks independently?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Amgen press release (SEC 8-K exhibit 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000318154/000119312526504465/amgn-ex99_1.htm"
+    }
+   ]
+  },
   {
    "id": "accenture-q1-fy27-bookings-21-5-billion",
    "date": "Dec 17",
@@ -92,7 +288,7 @@
    "id": "renesas-to-buy-aras-2-25-billion",
    "date": "Dec 18",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Renesas",
    "section": "Tech & AI",
    "kicker": "M&A",
@@ -152,7 +348,7 @@
    "id": "beyond-meat-ceo-ethan-brown-exits-38-jobs-cut",
    "date": "Dec 18",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Beyond Meat",
    "section": "Consumer & retail",
    "kicker": "Leadership",
@@ -211,7 +407,7 @@
    "id": "chorus-aviation-buys-air-tindi-clairvest-149-million",
    "date": "Dec 17",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Chorus Aviation",
    "section": "Industrials & logistics",
    "kicker": "M&A",
@@ -10711,10 +10907,233 @@
   }
  ],
  "caseOfDay": {
-  "q": "Renesas is paying $2.25 billion, about 13 times revenue, for Aras. As an adviser to Renesas, how would you test the price and plan integration with Altium?",
-  "basedOn": "renesas-to-buy-aras-2-25-billion"
+  "q": "Trane is paying about 16.3x forward EBITDA for Baltimore Aircoil, forecast to grow about 50% on data-centre demand. As an adviser, how would you test the forecast and the price?",
+  "basedOn": "trane-to-buy-baltimore-aircoil-6-75-billion"
  },
  "bigMoves": [
+  {
+   "id": "bm-trane-baltimore-aircoil-6-75-billion",
+   "type": "M&A",
+   "co": "Trane Technologies",
+   "firm": "Trane Technologies",
+   "desk": "Industrials & logistics",
+   "date": "Dec 21",
+   "year": 2026,
+   "heat": 5,
+   "rel": 4,
+   "value": "$6.75B",
+   "vlabel": "price",
+   "title": "Trane agrees to buy Baltimore Aircoil from Amsted for $6.75 billion",
+   "cs": "Industrial and building-technology groups sizing data-centre cooling plays; commercial due diligence on backlog quality, integration of heat-rejection products with HVAC and controls, supply-chain and capacity planning for 10+ plants, and sponsors pricing thermal assets.",
+   "stype": "Official",
+   "src": "Trane press release (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm",
+   "confidence": "Confirmed",
+   "readTime": "2 min",
+   "body": "Trane will pay $6.75 billion ($6.23 billion net of tax benefits) for the cooling-equipment maker, which it says is 61% data-centre driven in fiscal 2027.",
+   "paras": [
+    "Trane Technologies agreed on 21 December to acquire Baltimore Aircoil Company from Amsted Industries for US$6.75 billion, or US$6.23 billion net of tax benefits, using cash and debt. The company says the net price is 16.3 times fiscal 2027 estimated adjusted EBITDA, and that it expects to close late in the second quarter of 2027.",
+    "BAC makes cooling towers, dry and adiabatic coolers and condensers. Trane's presentation shows about US$1.8 billion of expected fiscal 2027 revenue, 61% from data centres, and a backlog of about US$1.5 billion. These are unaudited company figures. See the full article for detail."
+   ],
+   "unknowns": [
+    "Required regulatory approvals",
+    "Synergy size"
+   ],
+   "questions": [
+    "How would you diligence a forecast of about 50% revenue growth in one year?",
+    "What integration risks come with combining heat-rejection and HVAC controls?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Trane Technologies press release (SEC 8-K exhibit)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm"
+    },
+    {
+     "stype": "Official",
+     "src": "Trane Technologies investor presentation (SEC 8-K exhibit)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacinvestorde.htm"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-capital-one-cars-com-993-million",
+   "type": "M&A",
+   "co": "Capital One",
+   "firm": "Capital One",
+   "desk": "Financial services",
+   "date": "Dec 21",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "$993M",
+   "vlabel": "equity value",
+   "title": "Capital One to buy Cars.com for about $993 million in cash",
+   "cs": "Lenders and fintechs weighing marketplace ownership; antitrust and Competition Act review, dealer-network integration, data and consent design for lending at the point of search, and valuation work for listings platforms.",
+   "stype": "Official",
+   "src": "Capital One release (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm",
+   "confidence": "Confirmed",
+   "readTime": "2 min",
+   "body": "Capital One will launch a $17-a-share cash tender offer for the car marketplace, expected to close in the first quarter of 2027.",
+   "paras": [
+    "Capital One Financial agreed on 21 December to acquire Cars.com for US$17.00 per share in cash, about US$993 million, through a tender offer followed by a second-step merger. Cars.com's board unanimously approved it.",
+    "Conditions include a majority tender, the US HSR waiting period and approval under Canada's Competition Act. Capital One expects to close in the first quarter of 2027. Morgan Stanley and Wachtell Lipton advise Capital One; Evercore and Latham & Watkins advise Cars.com."
+   ],
+   "unknowns": [
+    "Funding source",
+    "Cars.com profit"
+   ],
+   "questions": [
+    "What would make a lender-owned marketplace still attractive to rival lenders?",
+    "How would you value the deal beyond listing revenue?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Capital One press release (SEC 8-K exhibit 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-amgen-souffle-up-to-7-1-billion",
+   "type": "Partnerships",
+   "co": "Amgen",
+   "firm": "Amgen",
+   "desk": "Health",
+   "date": "Dec 21",
+   "year": 2026,
+   "heat": 4,
+   "rel": 3,
+   "value": "$7.1B",
+   "vlabel": "potential value",
+   "title": "Amgen and Soufflé sign RNA delivery pact worth up to $7.1 billion",
+   "cs": "Biopharma business development and portfolio strategy; deal-structure and valuation work on milestone-heavy licences; R&D productivity, clinical-operations and HSR antitrust preparation.",
+   "stype": "Official",
+   "src": "Amgen press release (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000318154/000119312526504465/amgn-ex99_1.htm",
+   "confidence": "Confirmed",
+   "readTime": "2 min",
+   "body": "$500 million upfront, a $150–200 million equity stake and up to $6.35 billion in milestones for siRNA delivery beyond the liver.",
+   "paras": [
+    "Amgen filed a licence and research collaboration with Soufflé Therapeutics on 21 December: US$500 million upfront, an equity investment of at least US$150 million and up to US$200 million, and up to US$6.35 billion in milestones, for up to US$7.1 billion in total excluding royalties.",
+    "The deal targets cell-specific receptors outside the liver, excluding cardiac and skeletal muscle, and is subject to HSR clearance. See the full article for detail."
+   ],
+   "unknowns": [
+    "Targets chosen first",
+    "Full breakdown of the total"
+   ],
+   "questions": [
+    "How would you value a milestone-heavy licence?",
+    "What portfolio logic favours licensing over acquiring?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Amgen press release (SEC 8-K exhibit 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000318154/000119312526504465/amgn-ex99_1.htm"
+    }
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bm-cgi-aubay-1-billion-euro-tender",
+   "type": "M&A",
+   "co": "CGI",
+   "firm": "CGI",
+   "desk": "Consulting industry",
+   "date": "Dec 17",
+   "year": 2026,
+   "heat": 4,
+   "rel": 5,
+   "value": "€1.0B",
+   "vlabel": "equity value",
+   "title": "CGI agrees to buy French IT services firm Aubay for about €1 billion",
+   "cs": "IT-services and consulting integration work in France, Spain, Portugal and Italy; merger-control and foreign-investment clearance; talent retention for 9,500 staff; sponsors and peers benchmarking European IT-services multiples.",
+   "stype": "Press",
+   "src": "BNN Bloomberg (Canadian Press)",
+   "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/17/cgi-signs-deal-to-acquire-european-firm-aubay-valued-at-about-one-billion-euros/",
+   "confidence": "Reported",
+   "readTime": "2 min",
+   "body": "CGI offers €80 a share in cash for Aubay, a 42.6% premium, with founders committing 44.3% of the shares and completion expected in the second quarter of 2027.",
+   "paras": [
+    "CGI, the Montréal-based IT and consulting group, announced on 17 December a recommended all-cash tender offer for Aubay at €80.00 per share, valuing the French IT services firm at about €1.0 billion, according to BNN Bloomberg (Canadian Press) and a summary of CGI's announcement published by Pulse 2.0. The price is a 42.6% premium to the 16 December close. Aubay has more than 9,500 staff; the deal doubles CGI's presence in Spain and Portugal and adds to France, Italy, Belgium and Luxembourg.",
+    "Founders and top managers have committed to tender about 44.3% of the share capital (5,563,222 shares), per the Pulse summary. Conditions listed there include merger-control, foreign-investment and foreign-subsidy clearances, acceptance of at least 50% of the capital, and clearance from France's AMF markets regulator; CGI expects to file in the first quarter of 2027 and complete in the second quarter. Aubay would owe CGI a 2% break fee in specified circumstances. A2EF was appointed independent expert to opine on fairness. BNN's wording differs slightly (it mentions shareholder approvals) and CGI's own release was not read for this item.",
+    "Advisers: Société Générale and Bredin Prat for CGI; BNP Paribas and Darrois Villey Maillot Brochier for Aubay (per Pulse 2.0). Aubay's board has welcomed the offer in principle, pending its reasoned opinion."
+   ],
+   "unknowns": [
+    "Aubay board's formal opinion and the independent expert's view",
+    "Exact approval list (sources differ)",
+    "Synergy targets"
+   ],
+   "questions": [
+    "What would you check first in diligence on an IT-services target with 9,500 staff?",
+    "How would you plan retention for a services workforce after a takeout?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "BNN Bloomberg (Canadian Press)",
+     "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/17/cgi-signs-deal-to-acquire-european-firm-aubay-valued-at-about-one-billion-euros/"
+    },
+    {
+     "stype": "Aggregator",
+     "src": "Pulse 2.0 (summary of CGI announcement)",
+     "url": "https://pulse2.com/cgi-proposes-all-cash-offer-for-aubay-at-e80-per-share-a-42-6-premium/"
+    }
+   ],
+   "isNew": true,
+   "canada": true
+  },
+  {
+   "id": "bm-pkf-oconnor-davies-pkf-littlejohn-combine",
+   "type": "M&A",
+   "co": "PKF O'Connor Davies",
+   "firm": "PKF O'Connor Davies",
+   "desk": "Consulting industry",
+   "date": "Dec 16",
+   "year": 2026,
+   "heat": 3,
+   "rel": 5,
+   "value": "$700M+",
+   "vlabel": "combined revenue",
+   "title": "PKF O'Connor Davies and PKF Littlejohn agree to combine",
+   "cs": "Professional-services consolidation: private-equity-backed accounting and advisory roll-ups, cross-border integration, financial-services advisory practices and partner-economics design.",
+   "stype": "Official",
+   "src": "PKF O'Connor Davies release",
+   "url": "https://www.pkfod.com/insights/pkf-oconnor-davies-and-pkf-littlejohn-to-combine-creating-a-transatlantic-accounting-and-advisory-firm/",
+   "confidence": "Confirmed",
+   "readTime": "2 min",
+   "body": "The US and UK PKF firms plan a transatlantic combination with more than 2,500 people and over $700 million of combined annual revenue, expected to complete in early 2027.",
+   "paras": [
+    "PKF O'Connor Davies of the United States and PKF Littlejohn of the United Kingdom said on 16 December they have agreed to combine, creating a transatlantic accounting and advisory firm with more than 2,500 people and combined annual revenue above US$700 million (£539 million). Completion is expected in early 2027 after final approvals; the two firms operate independently until then. Financial terms were not disclosed.",
+    "PKF O'Connor Davies, founded in 1891, has more than 1,800 professionals and 23 US offices, and has been backed by the investors Investcorp and PSP Investments since November 2024. PKF Littlejohn was founded in 1874 and is described in the release as the UK's largest auditor of AIM-listed companies. The firms plan to expand across the US, UK and Europe and build a joint New York and London financial services practice. CPA Practice Advisor reports that Kevin Keane, CEO of PKF O'Connor Davies, called it a first step, not the last, and, citing the Financial Times, that partners will hold a controlling interest with the investors holding about 40%; that ownership detail is the FT's, not the firms'."
+   ],
+   "unknowns": [
+    "Deal terms and advisers",
+    "Final ownership split"
+   ],
+   "questions": [
+    "How would you structure governance in a partner-owned firm with private-equity investors?",
+    "What integration risks come with a cross-border audit-and-advisory merger?"
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "PKF O'Connor Davies press release",
+     "url": "https://www.pkfod.com/insights/pkf-oconnor-davies-and-pkf-littlejohn-to-combine-creating-a-transatlantic-accounting-and-advisory-firm/"
+    },
+    {
+     "stype": "Trade press",
+     "src": "CPA Practice Advisor",
+     "url": "https://www.cpapracticeadvisor.com/2026/12/16/pkf-oconnor-davies-to-combine-with-u-k-counterpart-pkf-littlejohn-in-transatlantic-deal/196218/"
+    }
+   ],
+   "isNew": true
+  },
   {
    "id": "bm-brightspeed-chapter-11-2-5-billion-dip",
    "type": "Distress",
