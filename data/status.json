@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-23T10:00:00-08:00",
+ "last_run": "2026-12-24T10:00:00-08:00",
  "result": "ok",
- "edition": "2026-12-23-1000",
+ "edition": "2026-12-24-1000",
  "held": 0,
  "counts": {
   "desks": {
@@ -18,7 +18,7 @@
   "policy": 42,
   "vancouver": 29,
   "bigMoves": {
-   "M&A": 67,
+   "M&A": 68,
    "Partnerships": 17,
    "Distress": 14,
    "Leadership": 27,
@@ -33,5 +33,5 @@
   },
   "canada": 53
  },
- "note": "Wed 23 Dec: Not Monday, How It Works unchanged. All direct feed fetches (consultancy.org, GlobeNewswire, PR Newswire) returned PROVENANCE_REQUIRED; only WebSearch-returned pages could be read. Added 3 new items from pages read: GTCR/Applied Systems (Reuters via Yahoo, 22 Dec, Developing, single source), Accenture NHS e-Referral rectification plan (Consultancy.uk, 22 Dec), Accenture/IAV 70% stake (Consultancy.eu, 30 Nov, new to site). Lead unchanged (Trane/BAC, 21 Dec, within 48h). Careers board not re-checked (fetches blocked); validator confirms no expired closing dates. Gmail: no new suggestions. Other desks, Policy, Vancouver, AI & Tools carried forward unchanged; no fresh verifiable items found. Held: 0."
+ "note": "Thu 24 Dec (Christmas Eve, low news): direct feed fetches (8) all PROVENANCE_REQUIRED; WebSearch pages read. Only one verified item newer than the last edition's carry: DuPont/Nelipak $1.625B (21 Dec, Packaging Dive + Manufacturing Dive), added to Big Moves M&A (Health desk). Samsung/Modexus (9 Dec) and Saks (Jan) judged too old; Beyond Meat already published. Front slots unchanged: lead Trane/BAC (21 Dec) uses the 72-hour fallback (\u00a717c) as no fresher verified item was found. Not Monday, How It Works unchanged. Careers board not re-checked (fetches blocked). Gmail: no new suggestions. Held: 0."
 }
