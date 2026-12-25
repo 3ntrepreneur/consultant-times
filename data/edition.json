@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "edition": {
-  "id": "2026-12-24-1000",
-  "label": "THURSDAY 24 DECEMBER 2026",
-  "published": "2026-12-24T10:00:00-08:00",
-  "next": "FRI 10:00 AM PT"
+  "id": "2026-12-25-1000",
+  "label": "FRIDAY 25 DECEMBER 2026",
+  "published": "2026-12-25T10:00:00-08:00",
+  "next": "SAT 10:00 AM PT"
  },
  "lead": "trane-to-buy-baltimore-aircoil-6-75-billion",
  "stories": [
@@ -9676,6 +9676,83 @@
   }
  ],
  "wire": [
+  {
+   "year": "2026",
+   "isNew": true,
+   "id": "wire-week-in-60-seconds-2026-12-25",
+   "date": "Dec 25",
+   "tag": "Week in 60 seconds",
+   "desk": "Consulting industry",
+   "firm": "Industry",
+   "text": "The week in five stories: Trane's $6.75B BAC deal, GTCR and Applied Systems, Accenture's NHS e-Referral miss, Capital One and Cars.com, and Amgen's RNA deal.",
+   "src": "The Consultant Times",
+   "url": "https://theconsultanttimes.com/#story-trane-to-buy-baltimore-aircoil-6-75-billion",
+   "confidence": "Confirmed",
+   "heat": 3,
+   "rel": 3,
+   "paras": [
+    "A quiet Christmas week still carried large deals. [Trane to buy data-centre cooling maker BAC for $6.75 billion](#story-trane-to-buy-baltimore-aircoil-6-75-billion) tied industrial cooling to AI demand, and [GTCR nears deal for Applied Systems at up to $10 billion, Reuters says](#story-gtcr-nears-applied-systems-deal-up-to-10-billion) showed private equity still chasing insurance software.",
+    "On delivery risk, [Accenture misses a third of NHS e-Referral targets; plan demanded](#story-accenture-nhs-e-referral-misses-targets-rectification-plan) is a reminder that public-sector programmes carry reputational exposure. Also worth reading: [Capital One to buy Cars.com for about $993 million](#story-capital-one-to-buy-cars-com-993-million) and [Amgen signs RNA delivery deal with Soufflé worth up to $7.1 billion](#story-amgen-souffle-rna-delivery-deal-up-to-7-1-billion)."
+   ]
+  },
+  {
+   "year": "2026",
+   "isNew": true,
+   "id": "wire-io-scales-claude-practice-benelux-nordics",
+   "date": "Dec 23",
+   "tag": "Consulting",
+   "desk": "Consulting industry",
+   "firm": "iO",
+   "text": "Digital agency iO is scaling up its Claude practice across the Benelux and Nordics, according to a Consultancy.eu headline of 23 December.",
+   "src": "Consultancy.org network (listing headline)",
+   "url": "https://www.consultancy.eu/news/14887/io-scales-up-claude-practice-across-the-benelux-and-nordics",
+   "confidence": "Developing",
+   "heat": 2,
+   "rel": 3,
+   "paras": [
+    "According to a 23 December 2026 headline on Consultancy.eu, iO is scaling up its Claude practice across the Benelux and Nordic regions.",
+    "This item rests on the listing headline alone: the full article could not be opened in this run because the fetch was refused. Not yet known: how many staff or clients are involved, which services the practice covers and whether iO has an Anthropic partnership agreement. For consultants, a regional integrator building a dedicated practice around one AI assistant signals demand for implementation, change-management and governance work around generative AI."
+   ]
+  },
+  {
+   "year": "2026",
+   "isNew": true,
+   "id": "wire-amco-cpm-acquires-agile-advisory",
+   "date": "Dec 23",
+   "tag": "Consulting",
+   "desk": "Consulting industry",
+   "firm": "AMCO | CPM",
+   "text": "AMCO | CPM has acquired French finance consulting firm Agile Advisory, according to a Consultancy.eu headline of 23 December.",
+   "src": "Consultancy.org network (listing headline)",
+   "url": "https://www.consultancy.eu/news/14890/amco-cpm-acquires-french-finance-consulting-firm-agile-advisory",
+   "confidence": "Developing",
+   "heat": 2,
+   "rel": 3,
+   "paras": [
+    "According to a 23 December 2026 headline on Consultancy.eu, AMCO | CPM has acquired Agile Advisory, a French finance consulting firm.",
+    "This item rests on the listing headline alone: the full article could not be opened in this run. Not yet known: the price, Agile Advisory's size, and how the two firms will combine. The deal is one more example of mid-sized consultancies buying specialist finance-function practices to broaden their offer in Europe.",
+    "Source: Consultancy.eu headline."
+   ]
+  },
+  {
+   "year": "2026",
+   "isNew": true,
+   "id": "wire-turner-townsend-names-vanessa-bold-market-management",
+   "date": "Dec 24",
+   "tag": "Consulting",
+   "desk": "Consulting industry",
+   "firm": "Turner & Townsend",
+   "text": "Turner & Townsend appoints Vanessa Bold as global strategic market management lead, according to a Consultancy.uk headline of 24 December.",
+   "src": "Consultancy.org network (listing headline)",
+   "url": "https://www.consultancy.uk/news/46636/turner-townsend-appoints-vanessa-bold-as-global-strategic-market-management-lead",
+   "confidence": "Developing",
+   "heat": 2,
+   "rel": 2,
+   "paras": [
+    "According to a 24 December 2026 headline on Consultancy.uk, Turner & Townsend has appointed Vanessa Bold as its global strategic market management lead.",
+    "This item rests on the listing headline alone: the full article could not be opened in this run. Not yet known: Bold's previous role, the scope of the position and any change to the firm's market structure. Such appointments show how project and cost consultancies organise around sector markets."
+   ]
+  },
   {
    "year": "2026",
    "isNew": true,

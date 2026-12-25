@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-24T10:00:00-08:00",
+ "last_run": "2026-12-25T10:00:00-08:00",
  "result": "ok",
- "edition": "2026-12-24-1000",
+ "edition": "2026-12-25-1000",
  "held": 0,
  "counts": {
   "desks": {
@@ -33,5 +33,5 @@
   },
   "canada": 53
  },
- "note": "Thu 24 Dec (Christmas Eve, low news): direct feed fetches (8) all PROVENANCE_REQUIRED; WebSearch pages read. Only one verified item newer than the last edition's carry: DuPont/Nelipak $1.625B (21 Dec, Packaging Dive + Manufacturing Dive), added to Big Moves M&A (Health desk). Samsung/Modexus (9 Dec) and Saks (Jan) judged too old; Beyond Meat already published. Front slots unchanged: lead Trane/BAC (21 Dec) uses the 72-hour fallback (\u00a717c) as no fresher verified item was found. Not Monday, How It Works unchanged. Careers board not re-checked (fetches blocked). Gmail: no new suggestions. Held: 0."
+ "note": "Fri 25 Dec (Christmas Day, very low news). Direct fetches of consulting.ca, accountingtoday, news.gov.bc.ca, GlobeNewswire and newswire.ca, and of four consultancy article pages, all PROVENANCE_REQUIRED; consultancy.org listing read. Added 3 headline-only wire items from the verbatim listing (iO Claude practice, AMCO|CPM/Agile Advisory, Turner & Townsend appointment; cap of 3 per 17b) and the Friday 'Week in 60 seconds'. No fresher verified item for the front page: lead Trane/BAC (21 Dec, about 96h old) and cards are STALE beyond the 72-hour fallback; kept because nothing newer could be verified. Not Monday, How It Works unchanged. Careers board not re-checked (fetches blocked). Gmail: no new suggestions. LinkedIn draft saved to Gmail. Held: 0."
 }
