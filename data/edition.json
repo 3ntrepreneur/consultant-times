@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "edition": {
-  "id": "2026-12-25-1000",
-  "label": "FRIDAY 25 DECEMBER 2026",
-  "published": "2026-12-25T10:00:00-08:00",
-  "next": "SAT 10:00 AM PT"
+  "id": "2026-12-26-1000",
+  "label": "SATURDAY 26 DECEMBER 2026",
+  "published": "2026-12-26T10:00:00-08:00",
+  "next": "SUN 10:00 AM PT"
  },
  "lead": "trane-to-buy-baltimore-aircoil-6-75-billion",
  "stories": [
@@ -85,7 +85,7 @@
    "id": "gtcr-nears-applied-systems-deal-up-to-10-billion",
    "date": "Dec 22",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "GTCR",
    "section": "Financial services",
    "kicker": "M&A",
@@ -145,7 +145,7 @@
    "id": "accenture-nhs-e-referral-misses-targets-rectification-plan",
    "date": "Dec 22",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Accenture",
    "section": "Consulting industry",
    "kicker": "Consulting",
@@ -9678,7 +9678,7 @@
  "wire": [
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "wire-week-in-60-seconds-2026-12-25",
    "date": "Dec 25",
    "tag": "Week in 60 seconds",
@@ -9697,7 +9697,7 @@
   },
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "wire-io-scales-claude-practice-benelux-nordics",
    "date": "Dec 23",
    "tag": "Consulting",
@@ -9716,7 +9716,7 @@
   },
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "wire-amco-cpm-acquires-agile-advisory",
    "date": "Dec 23",
    "tag": "Consulting",
@@ -9736,7 +9736,7 @@
   },
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "wire-turner-townsend-names-vanessa-bold-market-management",
    "date": "Dec 24",
    "tag": "Consulting",
@@ -9755,7 +9755,7 @@
   },
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "wire-flint-global-names-christian-norris-ceo",
    "date": "Dec 21",
    "tag": "Consulting",
@@ -9774,7 +9774,7 @@
   },
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "wire-week-in-60-seconds-2026-12-18",
    "date": "Dec 18",
    "tag": "Week in 60 seconds",
@@ -9793,7 +9793,7 @@
   },
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "wire-qualcomm-alphawave-layoffs-dec-2026",
    "date": "Dec 18",
    "tag": "Restructuring",
@@ -9812,7 +9812,7 @@
   },
   {
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "id": "wire-agnico-eagle-w2-critical-minerals-stake-2026",
    "date": "Dec 18",
    "tag": "Canada",
@@ -11109,6 +11109,55 @@
  },
  "bigMoves": [
   {
+   "id": "bm-sifco-arcline-230-million",
+   "type": "M&A",
+   "co": "SIFCO Industries",
+   "firm": "Arcline Investment Management",
+   "desk": "Industrials & logistics",
+   "date": "Dec 22",
+   "year": 2026,
+   "heat": 3,
+   "rel": 4,
+   "value": "$230M",
+   "vlabel": "enterprise value",
+   "title": "Arcline to take aerospace forger SIFCO private at $230 million",
+   "cs": "Aerospace and defence suppliers and sponsors weighing forging and casting roll-ups: commercial due diligence on forging capacity and customer concentration, value-creation and operations plans for a take-private, and carve-in integration with Arcline's casting businesses.",
+   "stype": "Primary",
+   "src": "Business Wire (SIFCO release)",
+   "url": "https://www.businesswire.com/news/home/20261222294455/en/SIFCO-to-Be-Acquired-by-Arcline-Investment-Management-for-Approximately-$230-Million",
+   "confidence": "Confirmed",
+   "readTime": "3 min",
+   "body": "SIFCO Industries agreed to be acquired by Arcline Investment Management for $32.34 a share in cash, an enterprise value of about $230 million. The company says the price is roughly a 90% premium to its 30-day average and expects closing by the end of March 2027.",
+   "paras": [
+    "SIFCO Industries, a Cleveland-based maker of forged and machined components for aerospace and defence, said on 22 December that it has agreed to be acquired by funds managed by Arcline Investment Management. According to the joint press release, which was also filed with the SEC, Arcline will pay US$32.34 per share in cash, valuing the business at an enterprise value of about US$230 million. The company puts the price at roughly a 90% premium to its 30-day volume-weighted average price of US$17.02 as of 18 December. The release does not state an equity value.",
+    "SIFCO says it supplies forgings and machined components mainly to aerospace and defence, energy and commercial space customers, using forging, heat-treating and machining. Arcline describes itself as a private investment firm with more than US$30 billion in assets under management that builds what it calls industrial compounders. It already owns casting and forging businesses, including American Casting Company and Thompson Aluminum Company, and said SIFCO would strengthen that portfolio. SIFCO chief executive George Scherff called the deal an exciting milestone for the company.",
+    "The board approved the agreement unanimously and recommends that shareholders vote in favour. Mark Silk and affiliated holders, with 805,969 shares between them, have agreed to support it. There is no financing condition. The parties expect to close by the end of March 2027, subject to the shareholder vote, unspecified regulatory approvals and customary conditions, and SIFCO would then stop trading. A proxy statement will be filed with the SEC. Lincoln International advised SIFCO and Kroll Investment Banking advised Arcline.",
+    "For consultants the deal fits a familiar pattern: private capital buying small, specialised aerospace suppliers whose forging capacity is scarce, then combining them with sister businesses. The release gives no revenue, earnings or plant details, so the multiple paid cannot be computed from it. Work to watch includes operational improvement at the forging sites, supply-chain and capacity planning for engine and airframe customers, and add-on acquisition screening."
+   ],
+   "unknowns": [
+    "SIFCO revenue and EBITDA, and so the multiple paid",
+    "Which regulatory approvals are required",
+    "Arcline's integration plan for SIFCO's plants"
+   ],
+   "questions": [
+    "How would you test whether a 90% premium to a 30-day average is justified for a small aerospace forger?",
+    "What would you check in a commercial due diligence on forging capacity and customer concentration?"
+   ],
+   "sources": [
+    {
+     "stype": "Primary",
+     "src": "Business Wire (SIFCO release)",
+     "url": "https://www.businesswire.com/news/home/20261222294455/en/SIFCO-to-Be-Acquired-by-Arcline-Investment-Management-for-Approximately-$230-Million"
+    },
+    {
+     "stype": "Primary",
+     "src": "SEC Form 8-K, Exhibit 99.1",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000090168/000162828026080771/ex991jointpressrelease.htm"
+    }
+   ],
+   "isNew": true
+  },
+  {
    "id": "bm-dupont-nelipak-1-625-billion",
    "type": "M&A",
    "co": "DuPont",
@@ -11155,7 +11204,7 @@
      "url": "https://www.manufacturingdive.com/news/dupont-acquire-nelipak-2b-all-cash-healthcare-packaging-deal/886431/"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-trane-baltimore-aircoil-6-75-billion",
@@ -11245,7 +11294,7 @@
      "url": "https://au.finance.yahoo.com/news/gtcr-nears-deal-acquire-applied-021320663.html"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-accenture-iav-70-percent-volkswagen",
@@ -11289,7 +11338,7 @@
      "url": "https://www.consultancy.eu/news/14857/volkswagen-group-and-accenture-join-forces-in-ai-driven-engineering-venture"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-accenture-nhs-e-referral-rectification",
@@ -11332,7 +11381,7 @@
      "url": "https://www.consultancy.uk/news/46595/accenture-misses-nhs-targets-provoking-calls-for-turnaround-plan"
     }
    ],
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "bm-capital-one-cars-com-993-million",
