@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-27T10:00:00-08:00",
+ "last_run": "2026-12-28T10:00:00-08:00",
  "result": "ok",
- "edition": "2026-12-27-1000",
+ "edition": "2026-12-28-1000",
  "held": 0,
  "counts": {
   "desks": {
@@ -33,5 +33,5 @@
   },
   "canada": 53
  },
- "note": "Sun 27 Dec (post-Christmas, very low news). Direct feed fetches not available unattended; used WebSearch plus web-fetch on returned pages. Candidates checked and rejected as already published or older than the last edition: DuPont/Nelipak (Dec 21, published), Samsung/Modexus (published), Sportsman's Warehouse (Dec 14-15, published), SIFCO/Arcline (published), Amplifon/GN Hearing (Mar 2026), Lycra (Mar 2026), Pieology (Dec 2025), Humana/Familiehjelpgruppen (Dec 2025), DataMEDS/MD Healthcare (Dec 16, non-binding microcap, skipped), CO-RO/Power Horse (Dec 21, single minor outlet, price undisclosed, skipped). No new verified item since 26 Dec, so the edition is a refresh with content carried forward unchanged. Lead Trane/BAC (21 Dec) and cards remain STALE beyond the 72-hour fallback because nothing newer could be verified. Not Monday: How It Works unchanged (new three tomorrow). Careers board not re-checked (fetches blocked). Gmail: no new suggestions. All desks, Policy, AI and Vancouver remain at 10+. Held: 0."
+ "note": "Mon 28 Dec (post-Christmas, very low news). Direct feed fetches not available unattended; used WebSearch plus web-fetch. One new verified item: DAZN explores sale/IPO (Reuters via Jamaica Gleaner, 27 Dec; single source, Developing; Reuters original could not be opened) became the lead. Cards 2-4 (Trane/BAC Dec 21, GTCR/Applied Dec 22, Accenture NHS Dec 22) are STALE beyond 72h: no newer verified items found. Rejected as already published or old: SoftBank/DigitalBridge (Dec 2025), Optimum Ch.11 (Dec 17), Brightspeed Ch.11 (Dec 15), Bamboo Purchaser (Aug). Monday: three new How It Works (how-railways-work Industry, how-air-canada-works Business, how-deal-math-works Strategy; deal-math primary Trane SEC pages could not be opened, figures from existing edition story plus CityBiz and RTTNews) and previous three moved to library. Careers board: closing dates checked only, links not re-fetched. Gmail: no new suggestions. All desks, Policy, AI and Vancouver remain at 10+. Held: 0."
 }

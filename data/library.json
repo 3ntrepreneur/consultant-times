@@ -1,6 +1,470 @@
 {
  "items": [
   {
+   "id": "how-insurance-works",
+   "type": "Industry",
+   "sector": "Insurance (property and casualty)",
+   "title": "How insurance works: float, the combined ratio and a cycle that turns on catastrophes",
+   "body": "An insurer collects premiums first and pays claims later, so it earns twice: on the underwriting margin and on investing the money in between. In 2025 Intact Financial ran an 88.2% combined ratio, then 94.0% in the third quarter of 2026 as storms hit.",
+   "summary": "How a property and casualty insurer makes money, why the combined ratio matters, how catastrophes and the reinsurance cycle move margins, and how Intact Financial shows all of it in Canadian numbers.",
+   "ai": "Intact says machine learning now prices 94% of its Canadian personal lines and about 75% of commercial lines, and that AI adds roughly C$250 million a year of recurring earnings (call commentary, secondary source). Those figures come from investor material, so treat them as company claims.",
+   "kicker": "How It Works",
+   "firm": "Intact Financial",
+   "date": "Dec 21",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "11 min read",
+   "read": 11,
+   "status": "11 min read · deep dive",
+   "cs": "Case-interview use: split an insurer's profit into underwriting and investment income, test the combined ratio against catastrophe load and pricing cycle, then ask what a client can control: pricing sophistication, claims cost, reinsurance and expense.",
+   "facts": [
+    {
+     "k": "Intact operating premiums, 2025",
+     "v": "C$25,067 million, up 4%, combined ratio 88.2% (Intact Q4 2025 release)"
+    },
+    {
+     "k": "Intact combined ratio, Q3 2026",
+     "v": "94.0% versus 89.8% a year earlier; Canada personal property 105.0% including 33 points of catastrophes (Intact Q3 2026 release)"
+    },
+    {
+     "k": "Canadian insured catastrophe losses",
+     "v": "About C$37 billion in 2016 to 2025 versus about C$14 billion in 2006 to 2015 (IBC)"
+    },
+    {
+     "k": "Berkshire insurance earnings, 2025",
+     "v": "US$12.5 billion investment income versus US$7.3 billion underwriting earnings (Berkshire release)"
+    }
+   ],
+   "sections": [
+    {
+     "h": "The short version",
+     "paras": [
+      "An insurance company sells a promise. The customer pays a premium today, and the insurer pays a claim later if something goes wrong. That gap in time is the whole business. Between collecting the premium and paying the claim, the insurer holds the cash and invests it. The pool of other people's money it holds is called float.",
+      "So an insurer has two engines. The first is underwriting: do premiums collected exceed claims and running costs? The second is investing: what does the float earn while it waits? Berkshire Hathaway's 2025 results show the pattern clearly. Its insurance operations earned US$7.26 billion from underwriting but US$12.51 billion from investment income, according to the company's February 2026 earnings release. Float at the end of 2025 was about US$176 billion, per the same release.",
+      "This explainer uses property and casualty (P&C) insurance, meaning home, auto and commercial cover, because that is where the Canadian numbers are clearest. Life insurance works differently, with decades-long contracts and heavier investment risk. Globally, Swiss Re Institute counts US$8.48 trillion of premiums in 2025, of which non-life was US$4.77 trillion (Swiss Re sigma, July 2026). The life share is about US$3.7 trillion by our subtraction (computed).",
+      "The master question for the industry is this: what does its structure say about the margin ceiling? Insurance is a commodity promise sold in a regulated, cyclical market, so the ceiling is set by price discipline across the cycle, not by any single insurer's cleverness. The firms that win are the ones that price risk better than rivals and survive the bad years."
+     ]
+    },
+    {
+     "h": "How it makes money",
+     "paras": [
+      "A P&C insurer's revenue is premiums earned. Its costs are claims paid (plus the cost of handling them) and the expenses of selling and running the business, mainly broker commissions, salaries and technology. The sum of those costs divided by premiums earned is the combined ratio. Verisk, the industry data provider, defines it as incurred losses, loss adjustment expenses and underwriting expenses over earned premiums. Under 100% means an underwriting profit.",
+      "The investing side adds a second line of income. Intact Financial reported operating direct premiums written of C$25.07 billion in 2025, up 4%, a combined ratio of 88.2% and operating net investment income of C$1.63 billion (Intact Q4 2025 results, 10 February 2026). Its net operating income per share rose 33% to C$19.21, and operating return on equity was 19.5% on a trailing basis.",
+      "Premiums are not set by a single price list. Insurers group customers into risk classes, estimate expected claims for each, add expenses and a margin, and file rates where the regulator requires it. In Ontario, auto insurers need approval from the Financial Services Regulatory Authority before changing rates, which must be 'fair and reasonable, not excessive' and cover claims, costs and a reasonable profit (FSRA). British Columbia runs public basic auto cover through ICBC, which says its basic rates have not risen for seven consecutive years (ICBC annual report message, 2025/26).",
+      "Insurers also buy insurance. Reinsurance lets a company pass part of its risk, especially catastrophe risk, to larger balance sheets. Reinsurers hold capital against the tail events that a single insurer cannot absorb, and they price on their own cycle."
+     ]
+    },
+    {
+     "h": "The economics",
+     "paras": [
+      "The cost structure is mostly claims. Auto claims expenses for Canadian P&C insurers were C$22.1 billion in 2025, after C$23.0 billion in 2024 and C$19.3 billion in 2023, according to Statistics Canada (June 2026). Homeowners' insurance expenses were C$11.7 billion in 2025, down from C$13.2 billion in 2024. Because claims dominate, small changes in claims cost move profit far more than changes in expenses.",
+      "Premiums have risen faster than prices in general. Between December 2019 and December 2025, Statistics Canada reports that home and mortgage insurance premiums rose 45.0% and passenger vehicle insurance premiums rose 23.9%, against 21.0% for the all-items consumer price index. Auto repair and parts costs rose 22.6% over the same window. That is the mechanism: premiums chase claims inflation with a lag.",
+      "The industry's profit is cyclical. S&P Global Market Intelligence figures reported by Insurance Business put the combined ratio of the 15 largest insurers reporting to the regulator at 92.4% in 2025, down 4.6 points as catastrophe losses eased. Alberta auto was the outlier, with a gross insurance service ratio of 113.3% versus 87.4% in the rest of Canada, a gap the article links to a cap on rate increases for good drivers. In the United States, Verisk and APCIA put the 2025 P&C combined ratio at 92.9%, down from 96.6%, with an underwriting gain of about US$63 billion on US$971 billion of net written premiums.",
+      "Capital supply sets the cycle. When losses are low, capital flows in and prices fall; after big losses, capital leaves and prices rise. Swiss Re Institute forecasts non-life real premium growth of 0.6% in 2026, a cyclical low, with the industry underwriting margin falling from 3.2% of net premiums earned in 2026 to about zero in 2027. In reinsurance, Insurance Business reports that property catastrophe rates fell about 12% at January 2026, and that rates are expected to fall at least 10% at 1 January 2027 with reinsurance capital at a record US$688 billion (Gallagher Re figures)."
+     ]
+    },
+    {
+     "h": "The number that runs the business",
+     "paras": [
+      "The number is the combined ratio, read together with catastrophe load. A combined ratio of 94% means that for every dollar of premium earned, six cents are left before investment income and tax. That sounds thin, but it is a good result when float is large.",
+      "Intact shows how quickly the number moves. Its combined ratio was 85.9% in the fourth quarter of 2025 and 94.0% in the third quarter of 2026, against 89.8% a year before, according to its Q3 2026 results. The company said the consolidated figure included four points of higher-than-expected catastrophe losses, and Canada personal property ran at 105.0% including 33 points from catastrophes. Operating net investment income of C$422 million cushioned the quarter, but net operating income per share still fell 19% to C$3.63.",
+      "The catastrophe load is rising structurally. The Insurance Bureau of Canada, citing CatIQ estimates, reports insured severe-weather losses of more than C$2.4 billion in 2025, a quieter year, yet about C$37 billion across 2016 to 2025 against about C$14 billion across 2006 to 2015. Summer 2026 alone cost more than C$3.7 billion, the third-costliest summer on record, with Prairie storms at C$1.8 billion and British Columbia wildfires about C$550 million (IBC, via Insurance Business).",
+      "One counter-intuitive fact explains the sector: an insurer can lose money on underwriting and still be a good business, and a good underwriter can earn most of its money from investing. Berkshire's 2025 investment income was larger than its underwriting earnings (US$12.5 billion versus US$7.3 billion). The skill is in collecting float at a cost below what it earns, which means a combined ratio near or under 100%."
+     ]
+    },
+    {
+     "h": "Where AI and automation hit",
+     "paras": [
+      "Pricing is where AI has the clearest hold. Better risk selection moves the loss ratio, which is the largest cost line. Intact's Q4 2025 release cites global leadership in data and AI for pricing and risk selection. According to a summary of its November 2026 investor call on actuary.info, a secondary source, machine learning prices 94% of its Canadian personal lines and about 75% of commercial lines, with more than 600 proprietary models in production, and management expects AI to deliver about C$250 million a year of recurring pre-tax earnings, doubling within 24 months. Those are company claims from investor material and are not independently verified.",
+      "Claims handling is the second hit. The same source says Intact handles more than 95% of claims in-house and that automated broker quoting cut commercial turnaround by 70%. Generative tools help adjusters summarise files, read photos and draft letters, though large and contested claims still need people.",
+      "AI also cuts the other way. Faster pricing lets every insurer segment risk more finely, which raises the bar for rivals and can leave less sophisticated insurers with the worst risks. Climate models, not generic AI, matter most for catastrophe exposure, because the risk is changing faster than historic data can show.",
+      "For consultants, the work sits in claims operating models, pricing and underwriting analytics, reinsurance strategy, and integrating acquisitions. The numbers above are the starting evidence for each."
+     ]
+    },
+    {
+     "h": "Who wins and why",
+     "paras": [
+      "Scale matters because insurance is a law-of-large-numbers business. A bigger book spreads random losses, and a bigger company spreads fixed technology and compliance costs. Intact reported a 19.5% operating return on equity at the end of 2025, and it sets targets of 500 basis points of return on equity above the industry and 10% annual growth in operating income per share over ten years (Intact Q4 2025 release).",
+      "Distribution is the second edge: Intact's release speaks of deploying technology for its brokers, which suggests broker relationships and quoting tools matter. Data is the third: more years of claims data, and better models, mean better pricing. Regulation is the fourth, because rate approvals, solvency rules and public auto systems shape what an insurer can charge and where.",
+      "The losers are insurers that grow in soft markets by underpricing, then meet a catastrophe year with thin capital. The cycle rewards discipline: refuse business at bad prices, and keep reserves honest.",
+      "The sentence a student can say in a case interview: this is a float business with a cyclical margin, so judge an insurer by its combined ratio through the cycle, its catastrophe load and the quality of its pricing, not by one good year."
+     ]
+    }
+   ],
+   "caseq": "A Canadian home and auto insurer's combined ratio has risen from 89% to 94% in a year, driven by storm losses, while premium growth is 5%. The CEO wants to restore underwriting profit without losing broker share. How would you approach it?",
+   "caseAnswer": "Define the goal as a target combined ratio across a full weather cycle, not one quarter. Split the 94% into loss ratio (attritional, catastrophe, prior-year reserves) and expense ratio, by line, province and peril. 1) Pricing: compare filed and achieved rate with claims inflation (repair, rebuild, parts); identify segments where rate is below expected loss. 2) Catastrophe exposure: map concentration by postal code against wildfire, flood and hail; test reinsurance attachment points and cost against retained volatility; adjust underwriting appetite. 3) Claims: cycle time, leakage, repair network, fraud, and what share can be automated safely. 4) Expenses: broker commission structure, technology spend, and servicing cost per policy. 5) Distribution: protect broker relationships through service and quote speed rather than price cuts. 6) Capital and investing: confirm that investment income and capital cushion the cycle without taking on credit risk. Prioritise pricing and exposure first because they act fastest. Track combined ratio ex-catastrophe, rate versus claims inflation, retention and catastrophe load.",
+   "cheat": [
+    "Combined ratio = (incurred losses + loss adjustment expenses + underwriting expenses) / earned premiums; under 100% is an underwriting profit (Verisk).",
+    "Intact 2025: operating DPW C$25,067M, combined ratio 88.2%, NOIPS C$19.21, operating ROE 19.5% (Q4 2025 release).",
+    "Intact Q3 2026: combined ratio 94.0% versus 89.8%; Canada personal property 105.0% with 33 points of catastrophes.",
+    "Canadian premiums, Dec 2019 to Dec 2025: home +45.0%, auto +23.9%, CPI +21.0% (Statistics Canada).",
+    "Insured catastrophe losses: about C$37B in 2016 to 2025 versus about C$14B in 2006 to 2015; more than C$3.7B in summer 2026 (IBC, CatIQ).",
+    "Berkshire 2025: float about US$176B; investment income US$12.5B versus underwriting earnings US$7.3B.",
+    "World premiums 2025: US$8,479B, non-life US$4,772B; non-life real growth forecast 0.6% in 2026 (Swiss Re sigma).",
+    "Reinsurance: property catastrophe rates fell about 12% at Jan 2026 and are expected to fall at least 10% at Jan 2027 (Insurance Business, Gallagher Re data)."
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Intact Financial Q4 2025 results (Newswire.ca)",
+     "url": "https://www.newswire.ca/news-releases/intact-financial-corporation-reports-q4-2025-results-828793217.html"
+    },
+    {
+     "stype": "Official",
+     "src": "Intact Financial Q3 2026 results (Cantech Letter newswire)",
+     "url": "https://www.cantechletter.com/newswires/intact-financial-corporation-reports-q3-2026-results/"
+    },
+    {
+     "stype": "Official",
+     "src": "Berkshire Hathaway 2025 results release (Business Wire)",
+     "url": "https://www.businesswire.com/news/home/20260228505745/en/"
+    },
+    {
+     "stype": "Official",
+     "src": "Statistics Canada, insurance premiums and claims, June 2026",
+     "url": "https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2026026-eng.htm"
+    },
+    {
+     "stype": "Official",
+     "src": "Insurance Bureau of Canada, 2025 insured severe-weather losses",
+     "url": "https://www.ibc.ca/news-insights/news/severe-weather-related-insured-losses-in-canada-exceed-2-4-billion-in-2025"
+    },
+    {
+     "stype": "Research",
+     "src": "Swiss Re Institute sigma 2/2026, world insurance",
+     "url": "https://www.swissre.com/dam/jcr:409c0f6b-ae4a-4de3-aec1-9864abb3fa62/2026-07-sri-world-insurance-sigma.pdf"
+    },
+    {
+     "stype": "Research",
+     "src": "Verisk, 2025 US property and casualty results",
+     "url": "https://www.verisk.com/company/newsroom/strong-2025-underwriting-income-masks-persistent-propertycasualty-insurance-pressures/"
+    },
+    {
+     "stype": "Press",
+     "src": "Insurance Business, reinsurance prices set to fall again in 2027",
+     "url": "https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/reinsurance-prices-set-to-fall-again-in-2027-600826.aspx"
+    },
+    {
+     "stype": "Press",
+     "src": "Insurance Business, Canada P&C market rebounds in 2025",
+     "url": "https://www.insurancebusinessmag.com/ca/news/breaking-news/canada-pandc-market-rebounds-in-2025-as-cat-losses-ease--alberta-auto-still-under-water-571026.aspx"
+    },
+    {
+     "stype": "Aggregator",
+     "src": "actuary.info, summary of Intact's Q3 2026 call",
+     "url": "https://actuary.info/insights/intact-q3-2026-ai-pricing-94-percent-personal-lines-250m-recurring-earnings-double-24-months-combined-ratio-94"
+    }
+   ]
+  },
+  {
+   "id": "how-canada-goose-works",
+   "type": "Business",
+   "sector": "Premium outerwear and luxury apparel",
+   "title": "How Canada Goose works: a winter brand that earns its year in one season",
+   "body": "Canada Goose sells about three-quarters of its revenue directly to consumers at a 69.7% gross margin, but earns nearly all its profit in the second half of the year. In fiscal 2026 it made C$1.53 billion of revenue and C$148.0 million of adjusted EBIT.",
+   "summary": "How Canada Goose makes money from direct sales and wholesale, why seasonality and inventory decide its cash, what 2026 tariffs and China do to the model, and what the company discloses on AI.",
+   "ai": "We found no AI or automation disclosure in the Canada Goose filings and releases we read. That is not proof none exists: much of the 20-F was not read, and the sustainability report could not be opened. The clearest automation levers are demand planning and inventory, given seasonal stock of C$496.6 million at the second quarter of fiscal 2027.",
+   "kicker": "How It Works",
+   "firm": "Canada Goose",
+   "date": "Dec 21",
+   "year": "2026",
+   "confidence": "Confirmed",
+   "readTime": "11 min read",
+   "read": 11,
+   "status": "11 min read · deep dive",
+   "cs": "Case-interview use: for a seasonal luxury brand, split revenue by channel, read gross margin by channel, then test cash through the cycle: inventory, seasonal borrowing and tariffs.",
+   "facts": [
+    {
+     "k": "Revenue, fiscal 2026",
+     "v": "C$1,528.2 million, up 13.3%; DTC C$1,157.4 million, wholesale C$291.2 million (Q4 FY26 release)"
+    },
+    {
+     "k": "Gross margin, fiscal 2026",
+     "v": "69.7% (Q4 FY26 release); year-to-date FY27 DTC 72.8% versus wholesale 60.8% (Q2 FY27 MD&A)"
+    },
+    {
+     "k": "Q2 fiscal 2027",
+     "v": "Revenue C$274.0 million up 5.9%; DTC comparable sales down 7.5%; adjusted EBIT loss C$21.6 million (Q2 FY27 release)"
+    },
+    {
+     "k": "US tariff effect",
+     "v": "About 100 basis points off fiscal 2027 adjusted EBIT margin (company, Q2 FY27 release)"
+    }
+   ],
+   "sections": [
+    {
+     "h": "The short version",
+     "paras": [
+      "Canada Goose is a luxury outerwear brand that sells most of its products itself. In its fiscal year ended 29 March 2026, the company reported revenue of C$1,528.2 million, up 13.3%, according to its fourth-quarter earnings release filed with the SEC. Direct-to-consumer (DTC) revenue, from its own stores and e-commerce, was C$1,157.4 million. Wholesale was C$291.2 million, and a smaller other line was C$79.6 million. By our arithmetic DTC was about 76% of revenue and wholesale about 19% (computed).",
+      "The 60-second test gives a clean answer. Who pays? Consumers who want an expensive Canadian-made parka. Is revenue recurring? Mostly no: a parka is a one-off purchase by nature, which helps explain why the company keeps adding categories (our inference). Is there a locked-in consumable? No. Who owns the assets? The company owns its brand, six manufacturing facilities (five in Canada and one in Romania at fiscal year-end, per the 20-F) and a growing store estate, so it is asset-heavy for a fashion firm. What would break it? A cold-weather shortfall, a collapse in demand in China, or a tariff that makes the product too expensive in the United States.",
+      "The master question for a Business piece is where profit comes from. For Canada Goose it comes from brand heat turned into pricing power: a jacket sells at a price far above its production cost, and the company keeps the margin by selling it directly. Profit is also concentrated in one season. First-quarter results are a loss every year, and the second quarter in fiscal 2027 was a loss too."
+     ]
+    },
+    {
+     "h": "How it makes money",
+     "paras": [
+      "There are two channels. In DTC, the company sells through its own retail stores and its e-commerce sites in 57 markets, and it books the full retail price. It had 88 permanent stores at the end of fiscal 2026, nine more than a year earlier, and 94 at the end of the second quarter of fiscal 2027 (company releases). In wholesale, it sells to retail partners at a lower price and takes less margin, but with less capital tied up.",
+      "The company is steering toward DTC. Its second-quarter MD&A says it is streamlining wholesale partners, and the 20-F says a majority of wholesale revenue came from about 25% of traditional wholesale partners. Wholesale is no sideshow, though: in the second quarter of fiscal 2027 it grew 4.6% to C$128.2 million, helped by the Asia Pacific order book, re-orders and travel retail.",
+      "A third engine is recommerce and brand protection. Canada Goose Generations, its resale platform, sits inside the DTC segment, and the company has sewn a hologram into every jacket since 2011 to fight counterfeits (20-F). The extra range matters more: windwear, rainwear, knitwear, fleece, footwear and accessories exist to make the brand relevant in months other than the winter peak. The company's own priorities in its release are to deepen brand desire, build a repeatable product engine across seasons and improve channel productivity.",
+      "Ownership shapes the model. Bain Capital held about 60.5% of the multiple voting shares at 29 March 2026, equal to about 55.5% of combined voting power, and chairman and chief executive Dani Reiss held about 39.5% of them (20-F). The shares trade on the NYSE and the TSX."
+     ]
+    },
+    {
+     "h": "The economics",
+     "paras": [
+      "Gross margin is the headline. Fiscal 2026 gross margin was 69.7%, on gross profit of C$1,065.5 million. Channel mix explains why. In the second quarter of fiscal 2027, DTC gross margin was 74.0% and wholesale 62.4%; year to date it was 72.8% versus 60.8% (MD&A). DTC therefore runs about twelve points of gross margin above wholesale (computed from the year-to-date figures), though DTC also carries the store and marketing costs.",
+      "Selling costs eat much of it. Selling, general and administrative (SG&A) expenses rose to C$976.7 million from C$779.0 million, so operating income fell to C$88.8 million from C$164.1 million. Adjusted EBIT, which excludes a C$43.8 million arbitration payment to a former supplier, was C$148.0 million, a 9.7% margin against 12.7% a year earlier. Net income attributable to shareholders was C$22.5 million, or C$0.23 a share, versus C$94.8 million.",
+      "The cost base is made of stores, people and marketing, and manufacturing in Canada. The 20-F says most goods were made in Canada, including nearly all down-filled outerwear, and more than 80% of down-filled outerwear was made in the company's own facilities. By units, 65% of production was in North America, 34% in Europe and 1% in Asia. About 39% of employees are unionised.",
+      "Fiscal 2027 has not been kind so far. Revenue in the second quarter was C$274.0 million, up 5.9%, but DTC comparable sales fell 7.5% and adjusted EBIT was a loss of C$21.6 million. EMEA revenue fell 14.0%, and EMEA DTC comparable sales fell 26.9%. Greater China was the offset, up 32.5% to C$68.5 million. The company repeated its full-year outlook of low-single-digit revenue growth and an adjusted EBIT margin of 11% to 12%."
+     ]
+    },
+    {
+     "h": "The number that runs the business",
+     "paras": [
+      "For Canada Goose the number is not margin but working capital through the season. The company builds inventory through spring and summer, sells it in the autumn and winter, and funds the gap with debt and cash. Inventory was C$496.6 million at the end of the second quarter, up 8% on a year earlier, and inventory turnover was 1.0 times for the period (Q2 FY27 release). Net debt was C$781.9 million at that point, against C$383.2 million at the March year-end, which the company attributes mainly to higher lease liabilities. Cash dropped from C$408.2 million at March to C$87.1 million.",
+      "Seasonality sets the rhythm. In fiscal 2026, 76.8% of wholesale revenue fell in the second and third quarters, and 82.4% of DTC revenue fell in the third and fourth quarters (MD&A). First-quarter fiscal 2027 showed what the off-season looks like: revenue of C$118.9 million and an adjusted EBIT loss of C$103.8 million, per coverage of the results by Retail Insider, a secondary source.",
+      "That makes the third quarter, which ends in late December and has not yet been reported at the time of writing, the make-or-break quarter. A mild winter, a stock-out, or a markdown cycle in the quarter can move the full-year margin by points. The year-to-date operating cash outflow was C$286.1 million at the second quarter, and net debt leverage was 2.6 times adjusted EBITDA (MD&A), so the company is leaning on the third and fourth quarters to repay the season's borrowing.",
+      "The counter-intuitive fact: a brand with a 70% gross margin has a thin net margin. Net income was C$22.5 million on C$1.53 billion of revenue in fiscal 2026, about 1.5% (computed). The gap is stores, marketing and people, which is the price of selling directly."
+     ]
+    },
+    {
+     "h": "Where AI and automation hit",
+     "paras": [
+      "We found no AI or automation disclosure in the Canada Goose releases, MD&A and parts of the 20-F that we read. That is a statement about our reading, not about the company, because most of the 20-F and the fiscal 2026 impact report could not be read.",
+      "The logical places are those that decide cash. Demand forecasting sets how much down-filled outerwear to make, months before the weather is known; a poor forecast leaves unsold stock, and a good one reduces markdowns. Store and e-commerce allocation, returns and clienteling are other candidates. Marketing mix, where brand heat is the asset, is a third, though creative judgement cannot be automated away.",
+      "The limits are physical. Making a down parka takes skilled sewing in company-run plants, and the company's pitch is the made-in-Canada story. Automation can help planning and logistics far more than it can change the product. A consultant would start with the inventory and markdown data and ask how much of the C$496.6 million second-quarter stock was sold at full price."
+     ]
+    },
+    {
+     "h": "Who wins and why",
+     "paras": [
+      "The moat is brand, backed by a short supply chain. Canada Goose has pricing power because the product is scarce and associated with extreme cold, and its gross margin held near 70% in fiscal 2026. Its advantage is also its weakness: brand heat can cool. DTC comparable sales fell in both the first and second quarters of fiscal 2027, a warning sign.",
+      "Tariffs are the new test. The company says US tariffs announced on 20 July 2026 and effective 22 August 2026 will cut about 100 basis points from fiscal 2027 adjusted EBIT margin, and that they apply even to goods that qualify under the Canada-United States-Mexico Agreement (MD&A). Axios reported that the stock fell to a low of US$8.225 on 24 August 2026, against a high of US$14.28 on 6 January 2026. About three-quarters of products are made in Canada, per the chief operating officer in the same report.",
+      "The company is also reshaping itself. It sold Baffin, its footwear unit, to L.P. Royer Inc. on 10 August 2026 for net cash proceeds of C$15.1 million, and has renewed a buyback of up to 3,156,958 shares through November 2027. In January 2026 it named a new head of Asia Pacific and a senior vice-president of global stores.",
+      "The sentence a student could say in a case interview: Canada Goose is a brand-led, direct-to-consumer business with high gross margin and a seasonal cash cycle, so the questions are channel mix, inventory and whether the brand holds its price as it widens its range."
+     ]
+    }
+   ],
+   "caseq": "A premium Canadian outerwear brand earns 70% gross margin but 10% adjusted EBIT margin. Direct sales are weakening in Europe, growing fast in China, and a new 50% US tariff applies to its Canadian-made goods. How would you protect profit over two years?",
+   "caseAnswer": "Define the goal as adjusted EBIT dollars and margin by year, subject to protecting brand pricing. Build the profit bridge: revenue by region and channel x gross margin by channel, less SG&A, less tariff cost. 1) Tariffs: quantify exposure (share of US revenue from Canadian-made goods), then test price increases against elasticity, product mix, production shifts and duty relief options; the company's own estimate is about 100 basis points. 2) Europe: diagnose store traffic, conversion and wholesale mix; decide between fix and shrink. 3) China: check store productivity and risk of dependence; Greater China was C$498.3 million of FY26 revenue. 4) Channel mix: keep moving sales toward DTC where gross margin is about 12 points higher, but protect wholesale where it is cash-efficient. 5) Working capital: improve forecasting to cut inventory and markdowns; test seasonal borrowing needs. 6) Range extension: judge whether non-winter categories earn enough to cover their cost. Prioritise tariffs and inventory first. Track DTC comparable sales, gross margin by channel, inventory turnover and net debt after the third quarter.",
+   "cheat": [
+    "FY2026 (to 29 Mar 2026): revenue C$1,528.2M (+13.3%); DTC C$1,157.4M; wholesale C$291.2M; other C$79.6M.",
+    "Gross margin 69.7%; adjusted EBIT C$148.0M (9.7%); net income C$22.5M; adjusted EPS C$0.78.",
+    "Channel gross margin, FY27 year to date: DTC 72.8%, wholesale 60.8% (Q2 FY27 MD&A).",
+    "Q2 FY27: revenue C$274.0M (+5.9%); DTC comparable sales -7.5%; adjusted EBIT -C$21.6M; inventory C$496.6M.",
+    "Stores: 88 at FY26 year-end, 94 at Q2 FY27. Greater China FY26 revenue C$498.3M (20-F).",
+    "Seasonality: 76.8% of wholesale revenue in Q2 and Q3; 82.4% of DTC revenue in Q3 and Q4 (FY26).",
+    "Production by units FY26: North America 65%, Europe 34%, Asia 1% (20-F).",
+    "Tariffs: about 100 bps off FY27 adjusted EBIT margin; guidance 11% to 12% reiterated (Q2 FY27)."
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Canada Goose Q4 and fiscal 2026 earnings release (SEC 6-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001690511/000169051126000010/exhibit991q42026.htm"
+    },
+    {
+     "stype": "Official",
+     "src": "Canada Goose fiscal 2026 annual report on Form 20-F (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001690511/000169051126000012/goos-20260329.htm"
+    },
+    {
+     "stype": "Official",
+     "src": "Canada Goose Q2 fiscal 2027 earnings release (SEC 6-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001690511/000169051126000021/pressreleaseq22027.htm"
+    },
+    {
+     "stype": "Official",
+     "src": "Canada Goose Q2 fiscal 2027 MD&A (SEC 6-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001690511/000169051126000021/cg6-kmdaq22027.htm"
+    },
+    {
+     "stype": "Official",
+     "src": "Canada Goose executive management changes, 8 January 2026",
+     "url": "https://www.nasdaq.com/press-release/canada-goose-announces-executive-management-changes-2026-01-08"
+    },
+    {
+     "stype": "Press",
+     "src": "Axios, Canada Goose and US tariffs, 25 August 2026",
+     "url": "https://www.axios.com/2026/08/25/canada-goose-tariffs-stock"
+    },
+    {
+     "stype": "Press",
+     "src": "The Logic, Canada Goose weathering tariffs, 30 July 2026",
+     "url": "https://thelogic.co/news/canada-goose-weathering-tariffs/"
+    },
+    {
+     "stype": "Press",
+     "src": "Retail Insider, Canada Goose Q1 fiscal 2027 results",
+     "url": "https://retail-insider.com/retail-insider/2026/07/canada-goose-reports-q1-fiscal-2027-results-while-company-expands-year-round-relevance/"
+    }
+   ]
+  },
+  {
+   "id": "how-the-seven-powers-work",
+   "type": "Strategy",
+   "sector": "Strategy framework",
+   "title": "Helmer's 7 Powers: why Visa keeps a 61% operating margin",
+   "body": "Helmer's 7 Powers asks one question: what lets a company keep above-average returns while rivals chase it? We apply it to Visa, which turned US$45.9 billion of net revenue into US$28.1 billion of operating income in fiscal 2026.",
+   "summary": "Hamilton Helmer's 7 Powers explained as benefit plus barrier, then tested on Visa's fiscal 2026 numbers, its regulatory exposure and the AI and stablecoin threats, with common mistakes and a case-interview use.",
+   "ai": "AI helps with the evidence work: reading filings, building the margin and incentive tables and comparing rivals' numbers. It is weaker at the judgement that matters, whether a claimed barrier will survive a determined competitor or a regulator, and it can repeat a framework label without testing it.",
+   "kicker": "How It Works",
+   "firm": "Visa",
+   "date": "Dec 21",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "11 min read",
+   "read": 11,
+   "status": "11 min read · deep dive",
+   "cs": "Case-interview use: do not list all seven powers. Name the one or two that plausibly apply, state the benefit and the barrier for each, show the margin evidence, and say what would erode it.",
+   "facts": [
+    {
+     "k": "Visa net revenue, fiscal 2026",
+     "v": "US$45,903 million, up 15%; GAAP operating income US$28,110 million (Visa Q4 FY2026 release)"
+    },
+    {
+     "k": "Operating margin (computed)",
+     "v": "61.2% GAAP, from operating income divided by net revenue"
+    },
+    {
+     "k": "Client incentives",
+     "v": "US$18,317 million, about 28.5% of gross revenue (computed from the release)"
+    },
+    {
+     "k": "Scale versus Mastercard, calendar 2025",
+     "v": "Payments volume US$14,567 billion versus US$8,812 billion (Visa 10-K)"
+    }
+   ],
+   "sections": [
+    {
+     "h": "The short version",
+     "paras": [
+      "Hamilton Helmer's 7 Powers framework asks a narrower question than most strategy tools: why does a company keep earning more than its rivals, and will it still do so in ten years? Helmer defines power, in a phrase quoted by the Commoncog summary, as 'the set of conditions creating the potential for persistent differential returns'. The frame is simple. A power needs a benefit, something that makes the company's economics better, and a barrier, something that stops competitors from copying or neutralising it (Lenny's Newsletter summary).",
+      "The seven powers are scale economies, network economies, counter-positioning, switching costs, branding, cornered resource and process power. Edison Group's summary paraphrases them as: unit costs that fall with size; value that rises with each user; a new model that incumbents cannot copy without damaging their own business; a loss of value from changing supplier; higher perceived value; preferential access to a valuable resource; and embedded processes that are hard to copy. These are our paraphrases of secondary summaries, because we could not open Helmer's own site. Check his book for exact definitions.",
+      "The master question for a Strategy piece is why this business would still be winning in ten years. We test it on Visa, the largest card network by payments volume. In the competition table of its 10-K, Visa reports US$14,567 billion of payments volume for calendar 2025 against US$8,812 billion for Mastercard (Mastercard excluding Maestro and Cirrus), and 5,142 million cards against 3,377 million.",
+      "The short answer: Visa has a strong network economy, helped by scale, and the evidence is a very high margin. The threats are regulation and new payment rails, not another card network."
+     ]
+    },
+    {
+     "h": "How to do it properly",
+     "paras": [
+      "Start with the evidence of power, which is margin, not the story. Helmer's thesis is that power shows up as margins that stay above what competitors earn. So first collect the company's margin and compare it with rivals and with its own history. If the margin is ordinary, searching for a power will produce a story, not a finding.",
+      "Second, name the benefit in numbers. What is better for the company: lower unit cost, higher price, higher volume, lower churn? Third, name the barrier. Why can't a competitor with money and talent do the same? A barrier is a reason that holds even when the rival tries, such as customers who would lose value by switching, or a cost advantage that needs scale the rival lacks.",
+      "Fourth, test each power against each competitor, because power is relative. A brand that beats one rival may not beat another. Commoncog's summary stresses that power is found by trial and error as well as analysis. Fifth, ask what would erode it: regulation, a technology shift, a customer group that no longer needs the product.",
+      "A good test is to ask what the company could do that a rival could not. If the answer is 'work harder' or 'spend more', there is no power, only effort. This links to the moat checklist used elsewhere on this site: network effects, switching costs, scale, brand, cost advantage, regulation and intangible assets."
+     ]
+    },
+    {
+     "h": "A worked example (real company, sourced numbers)",
+     "paras": [
+      "Visa's fiscal year ended 30 September 2026, and its earnings release of 27 October 2026 gives the evidence. Net revenue was US$45,903 million, up 15%. GAAP operating expenses were US$17,793 million, leaving operating income of US$28,110 million. That is a GAAP operating margin of 61.2% (computed). GAAP net income was US$23,504 million, up 17%.",
+      "The benefit. Visa's model is a four-party network. A card issuer holds the cardholder, an acquirer holds the merchant, and Visa runs the network between them. Visa says it does not generally receive the interchange fee itself; that fee is paid by acquirers to issuers (10-K). Visa's revenue is service fees, data processing fees, international transaction fees and other revenue. Data processing revenue was US$23,374 million and service revenue US$19,918 million in fiscal 2026. The network processed 281.3 billion transactions, up 9%. The fixed cost of running the network is spread over those transactions, which is the scale benefit.",
+      "The barrier. Network economies: a card is valuable if merchants accept it, and merchants accept it because cardholders carry it. The 10-K cites more than 400 million seller locations and more than 14,000 financial institutions. A new network would need both sides at once. Scale: Visa processed more transactions than any rival in the 10-K table. Switching costs: issuers and acquirers embed Visa's tokens, rules and systems in their products, so leaving is costly. Those last two are our analysis, not Visa's claims.",
+      "What does not apply. Counter-positioning is weak: Visa is the incumbent, so it is more likely the target than the attacker. Cornered resource and process power are not obvious. Branding helps with consumers but is not the main barrier, because most consumers choose a card, not a network.",
+      "The cost of the power is visible too. Client incentives, payments to issuers and merchants to win and keep volume, were US$18,317 million in fiscal 2026, up 16%. Against gross revenue of US$64,220 million (the sum of the four revenue lines) that is about 28.5% (computed). A power that costs 28.5 cents on each dollar of gross revenue to defend is real but not free."
+     ]
+    },
+    {
+     "h": "From analysis to choices",
+     "paras": [
+      "For a manager, the next step is to decide which powers to invest in and what threatens them. Visa's choices show three kinds.",
+      "First, widen the network. Visa's value-added services, such as risk, data and advisory products sold on top of the network, were about US$14 billion in fiscal 2026, up about 30%, according to the earnings call as summarised by sec-api, a secondary source; the company reported US$10.9 billion in fiscal 2025. These are not filed numbers, so treat them as call-based.",
+      "Second, defend against regulation. In June 2026 a US court granted preliminary approval to a settlement of the merchant interchange litigation. Visa says the combined average effective US credit interchange falls by 10 basis points for five years, standard consumer credit rates are capped at 125 basis points, and merchants gain more surcharging options and the ability to accept or refuse cards by category. American Banker reported that analysts expect the settlement may not be fully finalised until 2029 and that retail lobbyists objected quickly. The risk is not that the network breaks but that its fee base is trimmed.",
+      "Third, prepare for new rails. Visa's chief executive letter reports US$10 billion of stablecoin-linked card purchases in fiscal 2026 and a stablecoin settlement run-rate above US$25 billion annualised. Visa Intelligent Commerce, launched on 30 April 2025 with partners that include OpenAI, Anthropic, Microsoft and Stripe, aims to let AI agents pay using tokenised cards. The company says nearly 50 AI partners are live. It has told investors it does not expect material fiscal 2027 revenue from it, per the sec-api summary.",
+      "For Canadian readers, the regulatory pressure is local as well: the Canadian trade group NCFA reports that Visa cut small-merchant interchange from 24 October 2026, raising the eligibility threshold from C$300,000 to C$750,000 of Visa sales (secondary source)."
+     ]
+    },
+    {
+     "h": "Common mistakes",
+     "paras": [
+      "Mistaking a benefit for power. A better product is a benefit, but if rivals can match it, there is no barrier. The Lenny's summary lists this as the first error.",
+      "Confusing network effects with network economies. More users making a product more valuable is not enough; the value must turn into an advantage competitors cannot match, as Visa's two-sided acceptance does. Edison's summary adds a related warning: early movers are not automatically protected, and market share is not proof of power.",
+      "Overrating brand and data. Companies often claim a brand moat or a data moat when customers would switch for a better price. Test it by asking whether the brand lets the company charge more, which should show in the margin.",
+      "Ignoring regulation and technology shifts. Powers decay; Edison notes Kodak and Nokia as examples of assumed durability. For Visa, a regulator can cap the fee or open the rails without any competitor beating its product.",
+      "Treating the framework as a checklist. Name one or two powers, prove them with numbers, and say what would break them. Listing all seven is a sign you have not decided."
+     ]
+    },
+    {
+     "h": "Where AI and automation hit",
+     "paras": [
+      "AI affects the framework in two ways. As an analytic tool, it speeds up evidence: extracting margins from filings, comparing rivals, drafting the benefit and barrier tables. It cannot replace the judgement of whether a barrier is real.",
+      "As a force in markets, it can create or destroy power. Agentic commerce is a case. If AI agents choose where and how to pay, the agent's builder could become a new gatekeeper, which would test Visa's network economies. Visa's response is to put its tokens and rules into the agent flow. The survey in its chief executive letter says only 23% of US consumers trust generative AI to handle payments, rising to 61% when Visa secures the transaction (company survey, July 2026), which suggests trust is part of the barrier it is selling.",
+      "For consulting work, AI makes it cheap to produce a Seven Powers slide. The skill that remains is deciding which power is real, quantifying it, and showing what it costs to defend, as the 28.5% incentive figure does for Visa.",
+      "The sentence a student could say in an interview: Visa's margin tells us it has power; its network and scale are the barrier; and its biggest risks are regulators and new payment rails, not another card network."
+     ]
+    }
+   ],
+   "caseq": "A payments network earns a 60% operating margin and pays about 28% of gross revenue to banks and merchants as incentives. Regulators are cutting card fees, and stablecoins are growing. The board asks whether its advantage will last. How would you answer?",
+   "caseAnswer": "Define the question: will the network keep above-average margins for ten years, and what would change that? Use Helmer's test of benefit plus barrier. 1) Evidence: compare margin with peers and history; separate the effect of incentives. 2) Network economies: acceptance on both sides, cost for a new network to reach critical mass, share of volume by region. 3) Scale: unit cost per transaction versus rivals. 4) Switching costs: how deeply issuers and acquirers embed tokens and rules; contract terms. 5) Threats by type: regulation (fee caps, routing choice, litigation), alternative rails (account-to-account, stablecoins, wallets), and AI agents as new gatekeepers. For each, estimate the revenue at risk and the response available. 6) Choices: widen into value-added services, shape regulation, partner with new rails. Conclude with which powers hold and which are most exposed. Track margin, incentives as a share of gross revenue, volume share by region and the speed of stablecoin and agent payments.",
+   "cheat": [
+    "Helmer: power is a benefit plus a barrier; it shows up as persistent differential returns.",
+    "The seven: scale, network economies, counter-positioning, switching costs, branding, cornered resource, process power.",
+    "Visa FY2026: net revenue US$45,903M (+15%); GAAP operating income US$28,110M; margin 61.2% (computed); net income US$23,504M.",
+    "Visa processed 281.3 billion transactions in FY2026 (+9%); 400+ million seller locations; 14,000+ financial institutions (10-K).",
+    "Calendar 2025 payments volume: Visa US$14,567B vs Mastercard US$8,812B; cards 5,142M vs 3,377M (Visa 10-K).",
+    "Client incentives US$18,317M, about 28.5% of gross revenue (computed); revenue lines total US$64,220M.",
+    "US interchange settlement (preliminary approval 9 June 2026): average effective credit interchange down 10 bps for five years; standard consumer credit capped at 125 bps.",
+    "Stablecoin-linked card purchases US$10B in FY2026; settlement run-rate above US$25B annualised (Visa CEO letter)."
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Visa Q4 and fiscal 2026 earnings release (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001403161/000140316126000126/q42026earningsrelease.htm"
+    },
+    {
+     "stype": "Official",
+     "src": "Visa fiscal 2026 annual report on Form 10-K (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001403161/000140316126000134/v-20260930.htm"
+    },
+    {
+     "stype": "Official",
+     "src": "Visa statement on the US interchange settlement, 9 June 2026",
+     "url": "https://corporate.visa.com/en/sites/visa-perspectives/company-news/visa-statement-mdl-settlement.html"
+    },
+    {
+     "stype": "Official",
+     "src": "Visa fiscal 2026 Chairman and CEO message",
+     "url": "https://annualreport.visa.com/chairman-and-ceo-message/"
+    },
+    {
+     "stype": "Official",
+     "src": "Visa Intelligent Commerce launch release, 30 April 2025",
+     "url": "https://corporate.visa.com/en/sites/visa-perspectives/press-releases/product-drop-intelligent-commerce.html"
+    },
+    {
+     "stype": "Research",
+     "src": "Commoncog, 7 Powers summary",
+     "url": "https://commoncog.com/7-powers-summary/"
+    },
+    {
+     "stype": "Research",
+     "src": "Lenny's Newsletter, Hamilton Helmer on the 7 Powers",
+     "url": "https://www.lennysnewsletter.com/p/hamilton-helmer"
+    },
+    {
+     "stype": "Research",
+     "src": "Edison Group, seven strategic powers explained",
+     "url": "https://www.edisongroup.com/thematic/edison-explains-seven-strategic-powers-understanding-sustainable-competitive-advantage/"
+    },
+    {
+     "stype": "Press",
+     "src": "American Banker, judge approves card network fee settlement, 10 June 2026",
+     "url": "https://www.americanbanker.com/payments/news/judge-approves-card-network-fee-settlement-with-merchants"
+    },
+    {
+     "stype": "Aggregator",
+     "src": "sec-api.io, Visa Q4 FY2026 earnings analysis",
+     "url": "https://sec-api.io/insights/visa-v-q4-fy2026-earnings-sec-filing-analysis"
+    },
+    {
+     "stype": "Press",
+     "src": "NCFA Canada, Visa interchange fees for Canadian small business 2026",
+     "url": "https://ncfacanada.org/visa-interchange-fees-canada-small-business-2026/"
+    }
+   ]
+  },
+  {
    "id": "how-banking-works",
    "type": "Industry",
    "sector": "Banking",
