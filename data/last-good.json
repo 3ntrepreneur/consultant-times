@@ -1,13 +1,80 @@
 {
  "schema": 1,
  "edition": {
-  "id": "2026-12-27-1000",
-  "label": "SUNDAY 27 DECEMBER 2026",
-  "published": "2026-12-27T10:00:00-08:00",
-  "next": "MON 10:00 AM PT"
+  "id": "2026-12-28-1000",
+  "label": "MONDAY 28 DECEMBER 2026",
+  "published": "2026-12-28T10:00:00-08:00",
+  "next": "TUE 10:00 AM PT"
  },
- "lead": "trane-to-buy-baltimore-aircoil-6-75-billion",
+ "lead": "dazn-explores-sale-ipo-and-disney-tie-up-reuters",
  "stories": [
+  {
+   "id": "dazn-explores-sale-ipo-and-disney-tie-up-reuters",
+   "date": "Dec 27",
+   "year": "2026",
+   "isNew": true,
+   "firm": "DAZN",
+   "section": "Media & telecom",
+   "kicker": "M&A",
+   "desk": "Media & telecom",
+   "heat": 4,
+   "rel": 4,
+   "title": "DAZN explores sale, IPO and tie-ups, Reuters reports",
+   "summary": "Sports streamer DAZN, controlled by Len Blavatnik, is exploring options including a sale to a rival, per Reuters sources. An IPO is also still under consideration. DAZN declined to comment.",
+   "facts": [
+    {
+     "k": "Reported valuation (August)",
+     "v": "about £16B (US$20.42B), per a fifth Reuters source"
+    },
+    {
+     "k": "Owner funding",
+     "v": "more than US$7B from Blavatnik (Reuters)"
+    },
+    {
+     "k": "2025 revenue (DAZN Sports Media Group)",
+     "v": "US$3.8B, up 22.2%"
+    },
+    {
+     "k": "2025 net loss",
+     "v": "US$979.7M (vs US$914.1M)"
+    },
+    {
+     "k": "CEO EBITDA target 2026",
+     "v": "about US$250M (told City AM, Sept)"
+    }
+   ],
+   "why": "A loss-making sports streamer valued at about £16B in August is testing whether scale through a sale, merger or listing beats going alone.",
+   "cs": "Media, sports-rights and streaming clients weighing consolidation: commercial due diligence on subscriber churn and rights costs, valuation and carve-out work, merger integration planning, and IPO-readiness support for a loss-making but fast-growing platform.",
+   "confidence": "Developing",
+   "readTime": "3 min",
+   "paras": [
+    "DAZN, the sports streaming platform controlled by billionaire Len Blavatnik, is exploring strategic options that could include selling the business, according to a Reuters report dated 27 December that cites three people familiar with the matter. The report says a sale to a rival is among the options being considered (two sources), and that a merger or partnerships could also be on the table (one source). It adds that there is no certainty DAZN will pursue any transaction, and that an initial public offering is still under consideration (two sources). DAZN told Reuters it does not comment on market speculation; no denial was reported.",
+    "The reasoning, as Reuters frames it, is consolidation: a buyer would combine DAZN with other platforms to gain scale against rising sports-rights costs and competition. A fifth source told Reuters DAZN was valued at about £16 billion (US$20.42 billion) in August, when it bought the sports platform Everpass to enter the US market. Blavatnik controls DAZN through Access Industries and, per the report, has put in more than US$7 billion. Other shareholders named are SURJ Sports Investment, backed by Saudi Arabia's Public Investment Fund, and News Corp.",
+    "The report also describes other live conversations. A fourth source said DAZN is in talks with Walt Disney about a commercial partnership; Disney did not respond to a request for comment. Reuters had earlier reported a possible tie-up with DirecTV Latin America. It also notes that Blavatnik has agreed to buy a significant voting stake in Versant, owner of MS NOW and CNBC, which it says could point to a distribution partnership with DAZN.",
+    "On the numbers, the report cites DAZN's chief executive, Shay Segev, telling City AM in September that the group would earn more than US$100 million of EBITDA in 2025 and about US$250 million in 2026. It also cites DAZN Sports Media Group results reported in October: 2025 revenue up 22.2% to US$3.8 billion, and a net loss that widened to US$979.7 million from US$914.1 million. Those figures are the report's, not ours, and we have not checked them against the company's filings.",
+    "This item rests on one outlet's account relayed through a second site. We have not seen the Reuters original, no advisers are named, and no price or bidder has been reported. We will update it if a second source or a company statement appears."
+   ],
+   "unknowns": [
+    "Who the potential buyers are and whether any approach has been made",
+    "Price or valuation a sale would target",
+    "Whether the IPO route would run in parallel with a sale",
+    "Whether the Disney talks involve equity or only a commercial partnership",
+    "Which advisers, if any, are hired"
+   ],
+   "questions": [
+    "DAZN has lost about US$980 million on US$3.8 billion of revenue. If you were advising a buyer, what would you need to see to value it?",
+    "What are the three strongest synergies from combining two sports streamers, and which would a regulator challenge?",
+    "Sale, merger or IPO: how would you help the board choose among DAZN's options?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "Reuters report republished by The Jamaica Gleaner",
+     "url": "https://jamaica-gleaner.com/article/business/20261227/sports-streamer-dazn-explores-sale-other-options-sources-say"
+    }
+   ],
+   "take": "Consultant's lens: a US$980 million loss on US$3.8 billion of revenue makes the path to profit, not the headline valuation, the thing any buyer or IPO investor will diligence first."
+  },
   {
    "id": "trane-to-buy-baltimore-aircoil-6-75-billion",
    "date": "Dec 21",
@@ -11104,10 +11171,58 @@
   }
  ],
  "caseOfDay": {
-  "q": "Trane is paying about 16.3x forward EBITDA for Baltimore Aircoil, forecast to grow about 50% on data-centre demand. As an adviser, how would you test the forecast and the price?",
-  "basedOn": "trane-to-buy-baltimore-aircoil-6-75-billion"
+  "q": "DAZN lost about US$980M on US$3.8B revenue and is reportedly exploring a sale or IPO. As an adviser, how would you decide between selling, merging and listing?",
+  "basedOn": "dazn-explores-sale-ipo-and-disney-tie-up-reuters"
  },
  "bigMoves": [
+  {
+   "id": "bm-dazn-explores-sale",
+   "type": "M&A",
+   "co": "DAZN",
+   "firm": "DAZN",
+   "desk": "Media & telecom",
+   "date": "Dec 27",
+   "year": 2026,
+   "heat": 4,
+   "rel": 4,
+   "value": "£16B",
+   "vlabel": "reported August valuation",
+   "title": "DAZN explores sale or IPO, Reuters reports",
+   "cs": "Media, sports-rights and streaming clients weighing consolidation: commercial due diligence on subscriber churn and rights costs, valuation and carve-out work, merger integration planning, and IPO-readiness support for a loss-making but fast-growing platform.",
+   "stype": "Press",
+   "src": "Reuters via The Jamaica Gleaner",
+   "url": "https://jamaica-gleaner.com/article/business/20261227/sports-streamer-dazn-explores-sale-other-options-sources-say",
+   "confidence": "Developing",
+   "readTime": "3 min",
+   "body": "DAZN is exploring strategic options, including a sale to a rival, a merger or an IPO, according to Reuters sources. No bidder or price has been reported.",
+   "paras": [
+    "DAZN, the sports streaming platform controlled by billionaire Len Blavatnik, is exploring strategic options that could include selling the business, according to a Reuters report dated 27 December that cites three people familiar with the matter. The report says a sale to a rival is among the options being considered (two sources), and that a merger or partnerships could also be on the table (one source). It adds that there is no certainty DAZN will pursue any transaction, and that an initial public offering is still under consideration (two sources). DAZN told Reuters it does not comment on market speculation; no denial was reported.",
+    "The reasoning, as Reuters frames it, is consolidation: a buyer would combine DAZN with other platforms to gain scale against rising sports-rights costs and competition. A fifth source told Reuters DAZN was valued at about £16 billion (US$20.42 billion) in August, when it bought the sports platform Everpass to enter the US market. Blavatnik controls DAZN through Access Industries and, per the report, has put in more than US$7 billion. Other shareholders named are SURJ Sports Investment, backed by Saudi Arabia's Public Investment Fund, and News Corp.",
+    "The report also describes other live conversations. A fourth source said DAZN is in talks with Walt Disney about a commercial partnership; Disney did not respond to a request for comment. Reuters had earlier reported a possible tie-up with DirecTV Latin America. It also notes that Blavatnik has agreed to buy a significant voting stake in Versant, owner of MS NOW and CNBC, which it says could point to a distribution partnership with DAZN.",
+    "On the numbers, the report cites DAZN's chief executive, Shay Segev, telling City AM in September that the group would earn more than US$100 million of EBITDA in 2025 and about US$250 million in 2026. It also cites DAZN Sports Media Group results reported in October: 2025 revenue up 22.2% to US$3.8 billion, and a net loss that widened to US$979.7 million from US$914.1 million. Those figures are the report's, not ours, and we have not checked them against the company's filings.",
+    "This item rests on one outlet's account relayed through a second site. We have not seen the Reuters original, no advisers are named, and no price or bidder has been reported. We will update it if a second source or a company statement appears."
+   ],
+   "unknowns": [
+    "Who the potential buyers are and whether any approach has been made",
+    "Price or valuation a sale would target",
+    "Whether the IPO route would run in parallel with a sale",
+    "Whether the Disney talks involve equity or only a commercial partnership",
+    "Which advisers, if any, are hired"
+   ],
+   "questions": [
+    "DAZN has lost about US$980 million on US$3.8 billion of revenue. If you were advising a buyer, what would you need to see to value it?",
+    "What are the three strongest synergies from combining two sports streamers, and which would a regulator challenge?",
+    "Sale, merger or IPO: how would you help the board choose among DAZN's options?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "Reuters report republished by The Jamaica Gleaner",
+     "url": "https://jamaica-gleaner.com/article/business/20261227/sports-streamer-dazn-explores-sale-other-options-sources-say"
+    }
+   ],
+   "isNew": true
+  },
   {
    "id": "bm-sifco-arcline-230-million",
    "type": "M&A",
@@ -24534,466 +24649,464 @@
  },
  "howItWorks": [
   {
-   "id": "how-insurance-works",
+   "id": "how-railways-work",
    "type": "Industry",
-   "sector": "Insurance (property and casualty)",
-   "title": "How insurance works: float, the combined ratio and a cycle that turns on catastrophes",
-   "body": "An insurer collects premiums first and pays claims later, so it earns twice: on the underwriting margin and on investing the money in between. In 2025 Intact Financial ran an 88.2% combined ratio, then 94.0% in the third quarter of 2026 as storms hit.",
-   "summary": "How a property and casualty insurer makes money, why the combined ratio matters, how catastrophes and the reinsurance cycle move margins, and how Intact Financial shows all of it in Canadian numbers.",
-   "ai": "Intact says machine learning now prices 94% of its Canadian personal lines and about 75% of commercial lines, and that AI adds roughly C$250 million a year of recurring earnings (call commentary, secondary source). Those figures come from investor material, so treat them as company claims.",
+   "sector": "Freight railways (Canada: CN and CPKC)",
+   "title": "How freight railways work: a 62% operating ratio, a private road and capex that eats half the profit",
+   "body": "A freight railway owns a hard-to-copy network, so it can run a margin most industries envy, then spends about a fifth of revenue keeping the track alive. CN ran a 61.9% operating ratio in 2025 and turned about half its operating income into free cash flow.",
+   "summary": "How Canada's two big freight railways make money, what the operating ratio measures, how the cycle, regulation and heavy capital spending cap the margin, and where automation and labour matter.",
+   "ai": "CN uses AI and machine vision in railcar inspection (company website), and workforce productivity drives margin gains per Oliver Wyman, but neither CN nor CPKC gave a dollar figure for AI savings in the releases read. Treat any such figure as unverified.",
    "kicker": "How It Works",
-   "firm": "Intact Financial",
-   "date": "Dec 21",
-   "year": "2026",
-   "confidence": "Reported",
-   "readTime": "11 min read",
-   "read": 11,
-   "status": "11 min read · deep dive",
-   "cs": "Case-interview use: split an insurer's profit into underwriting and investment income, test the combined ratio against catastrophe load and pricing cycle, then ask what a client can control: pricing sophistication, claims cost, reinsurance and expense.",
-   "facts": [
-    {
-     "k": "Intact operating premiums, 2025",
-     "v": "C$25,067 million, up 4%, combined ratio 88.2% (Intact Q4 2025 release)"
-    },
-    {
-     "k": "Intact combined ratio, Q3 2026",
-     "v": "94.0% versus 89.8% a year earlier; Canada personal property 105.0% including 33 points of catastrophes (Intact Q3 2026 release)"
-    },
-    {
-     "k": "Canadian insured catastrophe losses",
-     "v": "About C$37 billion in 2016 to 2025 versus about C$14 billion in 2006 to 2015 (IBC)"
-    },
-    {
-     "k": "Berkshire insurance earnings, 2025",
-     "v": "US$12.5 billion investment income versus US$7.3 billion underwriting earnings (Berkshire release)"
-    }
-   ],
-   "sections": [
-    {
-     "h": "The short version",
-     "paras": [
-      "An insurance company sells a promise. The customer pays a premium today, and the insurer pays a claim later if something goes wrong. That gap in time is the whole business. Between collecting the premium and paying the claim, the insurer holds the cash and invests it. The pool of other people's money it holds is called float.",
-      "So an insurer has two engines. The first is underwriting: do premiums collected exceed claims and running costs? The second is investing: what does the float earn while it waits? Berkshire Hathaway's 2025 results show the pattern clearly. Its insurance operations earned US$7.26 billion from underwriting but US$12.51 billion from investment income, according to the company's February 2026 earnings release. Float at the end of 2025 was about US$176 billion, per the same release.",
-      "This explainer uses property and casualty (P&C) insurance, meaning home, auto and commercial cover, because that is where the Canadian numbers are clearest. Life insurance works differently, with decades-long contracts and heavier investment risk. Globally, Swiss Re Institute counts US$8.48 trillion of premiums in 2025, of which non-life was US$4.77 trillion (Swiss Re sigma, July 2026). The life share is about US$3.7 trillion by our subtraction (computed).",
-      "The master question for the industry is this: what does its structure say about the margin ceiling? Insurance is a commodity promise sold in a regulated, cyclical market, so the ceiling is set by price discipline across the cycle, not by any single insurer's cleverness. The firms that win are the ones that price risk better than rivals and survive the bad years."
-     ]
-    },
-    {
-     "h": "How it makes money",
-     "paras": [
-      "A P&C insurer's revenue is premiums earned. Its costs are claims paid (plus the cost of handling them) and the expenses of selling and running the business, mainly broker commissions, salaries and technology. The sum of those costs divided by premiums earned is the combined ratio. Verisk, the industry data provider, defines it as incurred losses, loss adjustment expenses and underwriting expenses over earned premiums. Under 100% means an underwriting profit.",
-      "The investing side adds a second line of income. Intact Financial reported operating direct premiums written of C$25.07 billion in 2025, up 4%, a combined ratio of 88.2% and operating net investment income of C$1.63 billion (Intact Q4 2025 results, 10 February 2026). Its net operating income per share rose 33% to C$19.21, and operating return on equity was 19.5% on a trailing basis.",
-      "Premiums are not set by a single price list. Insurers group customers into risk classes, estimate expected claims for each, add expenses and a margin, and file rates where the regulator requires it. In Ontario, auto insurers need approval from the Financial Services Regulatory Authority before changing rates, which must be 'fair and reasonable, not excessive' and cover claims, costs and a reasonable profit (FSRA). British Columbia runs public basic auto cover through ICBC, which says its basic rates have not risen for seven consecutive years (ICBC annual report message, 2025/26).",
-      "Insurers also buy insurance. Reinsurance lets a company pass part of its risk, especially catastrophe risk, to larger balance sheets. Reinsurers hold capital against the tail events that a single insurer cannot absorb, and they price on their own cycle."
-     ]
-    },
-    {
-     "h": "The economics",
-     "paras": [
-      "The cost structure is mostly claims. Auto claims expenses for Canadian P&C insurers were C$22.1 billion in 2025, after C$23.0 billion in 2024 and C$19.3 billion in 2023, according to Statistics Canada (June 2026). Homeowners' insurance expenses were C$11.7 billion in 2025, down from C$13.2 billion in 2024. Because claims dominate, small changes in claims cost move profit far more than changes in expenses.",
-      "Premiums have risen faster than prices in general. Between December 2019 and December 2025, Statistics Canada reports that home and mortgage insurance premiums rose 45.0% and passenger vehicle insurance premiums rose 23.9%, against 21.0% for the all-items consumer price index. Auto repair and parts costs rose 22.6% over the same window. That is the mechanism: premiums chase claims inflation with a lag.",
-      "The industry's profit is cyclical. S&P Global Market Intelligence figures reported by Insurance Business put the combined ratio of the 15 largest insurers reporting to the regulator at 92.4% in 2025, down 4.6 points as catastrophe losses eased. Alberta auto was the outlier, with a gross insurance service ratio of 113.3% versus 87.4% in the rest of Canada, a gap the article links to a cap on rate increases for good drivers. In the United States, Verisk and APCIA put the 2025 P&C combined ratio at 92.9%, down from 96.6%, with an underwriting gain of about US$63 billion on US$971 billion of net written premiums.",
-      "Capital supply sets the cycle. When losses are low, capital flows in and prices fall; after big losses, capital leaves and prices rise. Swiss Re Institute forecasts non-life real premium growth of 0.6% in 2026, a cyclical low, with the industry underwriting margin falling from 3.2% of net premiums earned in 2026 to about zero in 2027. In reinsurance, Insurance Business reports that property catastrophe rates fell about 12% at January 2026, and that rates are expected to fall at least 10% at 1 January 2027 with reinsurance capital at a record US$688 billion (Gallagher Re figures)."
-     ]
-    },
-    {
-     "h": "The number that runs the business",
-     "paras": [
-      "The number is the combined ratio, read together with catastrophe load. A combined ratio of 94% means that for every dollar of premium earned, six cents are left before investment income and tax. That sounds thin, but it is a good result when float is large.",
-      "Intact shows how quickly the number moves. Its combined ratio was 85.9% in the fourth quarter of 2025 and 94.0% in the third quarter of 2026, against 89.8% a year before, according to its Q3 2026 results. The company said the consolidated figure included four points of higher-than-expected catastrophe losses, and Canada personal property ran at 105.0% including 33 points from catastrophes. Operating net investment income of C$422 million cushioned the quarter, but net operating income per share still fell 19% to C$3.63.",
-      "The catastrophe load is rising structurally. The Insurance Bureau of Canada, citing CatIQ estimates, reports insured severe-weather losses of more than C$2.4 billion in 2025, a quieter year, yet about C$37 billion across 2016 to 2025 against about C$14 billion across 2006 to 2015. Summer 2026 alone cost more than C$3.7 billion, the third-costliest summer on record, with Prairie storms at C$1.8 billion and British Columbia wildfires about C$550 million (IBC, via Insurance Business).",
-      "One counter-intuitive fact explains the sector: an insurer can lose money on underwriting and still be a good business, and a good underwriter can earn most of its money from investing. Berkshire's 2025 investment income was larger than its underwriting earnings (US$12.5 billion versus US$7.3 billion). The skill is in collecting float at a cost below what it earns, which means a combined ratio near or under 100%."
-     ]
-    },
-    {
-     "h": "Where AI and automation hit",
-     "paras": [
-      "Pricing is where AI has the clearest hold. Better risk selection moves the loss ratio, which is the largest cost line. Intact's Q4 2025 release cites global leadership in data and AI for pricing and risk selection. According to a summary of its November 2026 investor call on actuary.info, a secondary source, machine learning prices 94% of its Canadian personal lines and about 75% of commercial lines, with more than 600 proprietary models in production, and management expects AI to deliver about C$250 million a year of recurring pre-tax earnings, doubling within 24 months. Those are company claims from investor material and are not independently verified.",
-      "Claims handling is the second hit. The same source says Intact handles more than 95% of claims in-house and that automated broker quoting cut commercial turnaround by 70%. Generative tools help adjusters summarise files, read photos and draft letters, though large and contested claims still need people.",
-      "AI also cuts the other way. Faster pricing lets every insurer segment risk more finely, which raises the bar for rivals and can leave less sophisticated insurers with the worst risks. Climate models, not generic AI, matter most for catastrophe exposure, because the risk is changing faster than historic data can show.",
-      "For consultants, the work sits in claims operating models, pricing and underwriting analytics, reinsurance strategy, and integrating acquisitions. The numbers above are the starting evidence for each."
-     ]
-    },
-    {
-     "h": "Who wins and why",
-     "paras": [
-      "Scale matters because insurance is a law-of-large-numbers business. A bigger book spreads random losses, and a bigger company spreads fixed technology and compliance costs. Intact reported a 19.5% operating return on equity at the end of 2025, and it sets targets of 500 basis points of return on equity above the industry and 10% annual growth in operating income per share over ten years (Intact Q4 2025 release).",
-      "Distribution is the second edge: Intact's release speaks of deploying technology for its brokers, which suggests broker relationships and quoting tools matter. Data is the third: more years of claims data, and better models, mean better pricing. Regulation is the fourth, because rate approvals, solvency rules and public auto systems shape what an insurer can charge and where.",
-      "The losers are insurers that grow in soft markets by underpricing, then meet a catastrophe year with thin capital. The cycle rewards discipline: refuse business at bad prices, and keep reserves honest.",
-      "The sentence a student can say in a case interview: this is a float business with a cyclical margin, so judge an insurer by its combined ratio through the cycle, its catastrophe load and the quality of its pricing, not by one good year."
-     ]
-    }
-   ],
-   "caseq": "A Canadian home and auto insurer's combined ratio has risen from 89% to 94% in a year, driven by storm losses, while premium growth is 5%. The CEO wants to restore underwriting profit without losing broker share. How would you approach it?",
-   "caseAnswer": "Define the goal as a target combined ratio across a full weather cycle, not one quarter. Split the 94% into loss ratio (attritional, catastrophe, prior-year reserves) and expense ratio, by line, province and peril. 1) Pricing: compare filed and achieved rate with claims inflation (repair, rebuild, parts); identify segments where rate is below expected loss. 2) Catastrophe exposure: map concentration by postal code against wildfire, flood and hail; test reinsurance attachment points and cost against retained volatility; adjust underwriting appetite. 3) Claims: cycle time, leakage, repair network, fraud, and what share can be automated safely. 4) Expenses: broker commission structure, technology spend, and servicing cost per policy. 5) Distribution: protect broker relationships through service and quote speed rather than price cuts. 6) Capital and investing: confirm that investment income and capital cushion the cycle without taking on credit risk. Prioritise pricing and exposure first because they act fastest. Track combined ratio ex-catastrophe, rate versus claims inflation, retention and catastrophe load.",
-   "cheat": [
-    "Combined ratio = (incurred losses + loss adjustment expenses + underwriting expenses) / earned premiums; under 100% is an underwriting profit (Verisk).",
-    "Intact 2025: operating DPW C$25,067M, combined ratio 88.2%, NOIPS C$19.21, operating ROE 19.5% (Q4 2025 release).",
-    "Intact Q3 2026: combined ratio 94.0% versus 89.8%; Canada personal property 105.0% with 33 points of catastrophes.",
-    "Canadian premiums, Dec 2019 to Dec 2025: home +45.0%, auto +23.9%, CPI +21.0% (Statistics Canada).",
-    "Insured catastrophe losses: about C$37B in 2016 to 2025 versus about C$14B in 2006 to 2015; more than C$3.7B in summer 2026 (IBC, CatIQ).",
-    "Berkshire 2025: float about US$176B; investment income US$12.5B versus underwriting earnings US$7.3B.",
-    "World premiums 2025: US$8,479B, non-life US$4,772B; non-life real growth forecast 0.6% in 2026 (Swiss Re sigma).",
-    "Reinsurance: property catastrophe rates fell about 12% at Jan 2026 and are expected to fall at least 10% at Jan 2027 (Insurance Business, Gallagher Re data)."
-   ],
-   "sources": [
-    {
-     "stype": "Official",
-     "src": "Intact Financial Q4 2025 results (Newswire.ca)",
-     "url": "https://www.newswire.ca/news-releases/intact-financial-corporation-reports-q4-2025-results-828793217.html"
-    },
-    {
-     "stype": "Official",
-     "src": "Intact Financial Q3 2026 results (Cantech Letter newswire)",
-     "url": "https://www.cantechletter.com/newswires/intact-financial-corporation-reports-q3-2026-results/"
-    },
-    {
-     "stype": "Official",
-     "src": "Berkshire Hathaway 2025 results release (Business Wire)",
-     "url": "https://www.businesswire.com/news/home/20260228505745/en/"
-    },
-    {
-     "stype": "Official",
-     "src": "Statistics Canada, insurance premiums and claims, June 2026",
-     "url": "https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2026026-eng.htm"
-    },
-    {
-     "stype": "Official",
-     "src": "Insurance Bureau of Canada, 2025 insured severe-weather losses",
-     "url": "https://www.ibc.ca/news-insights/news/severe-weather-related-insured-losses-in-canada-exceed-2-4-billion-in-2025"
-    },
-    {
-     "stype": "Research",
-     "src": "Swiss Re Institute sigma 2/2026, world insurance",
-     "url": "https://www.swissre.com/dam/jcr:409c0f6b-ae4a-4de3-aec1-9864abb3fa62/2026-07-sri-world-insurance-sigma.pdf"
-    },
-    {
-     "stype": "Research",
-     "src": "Verisk, 2025 US property and casualty results",
-     "url": "https://www.verisk.com/company/newsroom/strong-2025-underwriting-income-masks-persistent-propertycasualty-insurance-pressures/"
-    },
-    {
-     "stype": "Press",
-     "src": "Insurance Business, reinsurance prices set to fall again in 2027",
-     "url": "https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/reinsurance-prices-set-to-fall-again-in-2027-600826.aspx"
-    },
-    {
-     "stype": "Press",
-     "src": "Insurance Business, Canada P&C market rebounds in 2025",
-     "url": "https://www.insurancebusinessmag.com/ca/news/breaking-news/canada-pandc-market-rebounds-in-2025-as-cat-losses-ease--alberta-auto-still-under-water-571026.aspx"
-    },
-    {
-     "stype": "Aggregator",
-     "src": "actuary.info, summary of Intact's Q3 2026 call",
-     "url": "https://actuary.info/insights/intact-q3-2026-ai-pricing-94-percent-personal-lines-250m-recurring-earnings-double-24-months-combined-ratio-94"
-    }
-   ]
-  },
-  {
-   "id": "how-canada-goose-works",
-   "type": "Business",
-   "sector": "Premium outerwear and luxury apparel",
-   "title": "How Canada Goose works: a winter brand that earns its year in one season",
-   "body": "Canada Goose sells about three-quarters of its revenue directly to consumers at a 69.7% gross margin, but earns nearly all its profit in the second half of the year. In fiscal 2026 it made C$1.53 billion of revenue and C$148.0 million of adjusted EBIT.",
-   "summary": "How Canada Goose makes money from direct sales and wholesale, why seasonality and inventory decide its cash, what 2026 tariffs and China do to the model, and what the company discloses on AI.",
-   "ai": "We found no AI or automation disclosure in the Canada Goose filings and releases we read. That is not proof none exists: much of the 20-F was not read, and the sustainability report could not be opened. The clearest automation levers are demand planning and inventory, given seasonal stock of C$496.6 million at the second quarter of fiscal 2027.",
-   "kicker": "How It Works",
-   "firm": "Canada Goose",
-   "date": "Dec 21",
+   "firm": "CN and CPKC",
+   "date": "Dec 28",
    "year": "2026",
    "confidence": "Confirmed",
-   "readTime": "11 min read",
-   "read": 11,
-   "status": "11 min read · deep dive",
-   "cs": "Case-interview use: for a seasonal luxury brand, split revenue by channel, read gross margin by channel, then test cash through the cycle: inventory, seasonal borrowing and tariffs.",
+   "readTime": "9 min read",
+   "read": 9,
+   "status": "9 min read · deep dive",
+   "cs": "Case-interview use: break a railway's operating ratio into labour, fuel, purchased services and depreciation, then test volume, price (within regulation), productivity and capex, and ask how much operating income becomes free cash flow.",
    "facts": [
     {
-     "k": "Revenue, fiscal 2026",
-     "v": "C$1,528.2 million, up 13.3%; DTC C$1,157.4 million, wholesale C$291.2 million (Q4 FY26 release)"
+     "k": "CN operating ratio, 2025",
+     "v": "61.9% reported on revenues of C$17,304 million; capex C$3,658 million, free cash flow C$3,336 million (CN Q4 2025 release)"
     },
     {
-     "k": "Gross margin, fiscal 2026",
-     "v": "69.7% (Q4 FY26 release); year-to-date FY27 DTC 72.8% versus wholesale 60.8% (Q2 FY27 MD&A)"
+     "k": "CPKC operating ratio, 2025",
+     "v": "62.8% reported, 59.9% core adjusted, a company record; revenues C$15,078 million (CPKC Q4 2025 release)"
     },
     {
-     "k": "Q2 fiscal 2027",
-     "v": "Revenue C$274.0 million up 5.9%; DTC comparable sales down 7.5%; adjusted EBIT loss C$21.6 million (Q2 FY27 release)"
+     "k": "Fuel shock, Q3 2026",
+     "v": "CN fuel C$662 million versus C$418 million; CPKC C$667 million versus C$415 million (company Q3 2026 releases)"
     },
     {
-     "k": "US tariff effect",
-     "v": "About 100 basis points off fiscal 2027 adjusted EBIT margin (company, Q2 FY27 release)"
+     "k": "Canadian network concentration",
+     "v": "CN 50.8% and CP 30.4% of 43,065 route-km, 81.2% together (computed; Transport Canada, year not stated)"
     }
    ],
    "sections": [
     {
      "h": "The short version",
      "paras": [
-      "Canada Goose is a luxury outerwear brand that sells most of its products itself. In its fiscal year ended 29 March 2026, the company reported revenue of C$1,528.2 million, up 13.3%, according to its fourth-quarter earnings release filed with the SEC. Direct-to-consumer (DTC) revenue, from its own stores and e-commerce, was C$1,157.4 million. Wholesale was C$291.2 million, and a smaller other line was C$79.6 million. By our arithmetic DTC was about 76% of revenue and wholesale about 19% (computed).",
-      "The 60-second test gives a clean answer. Who pays? Consumers who want an expensive Canadian-made parka. Is revenue recurring? Mostly no: a parka is a one-off purchase by nature, which helps explain why the company keeps adding categories (our inference). Is there a locked-in consumable? No. Who owns the assets? The company owns its brand, six manufacturing facilities (five in Canada and one in Romania at fiscal year-end, per the 20-F) and a growing store estate, so it is asset-heavy for a fashion firm. What would break it? A cold-weather shortfall, a collapse in demand in China, or a tariff that makes the product too expensive in the United States.",
-      "The master question for a Business piece is where profit comes from. For Canada Goose it comes from brand heat turned into pricing power: a jacket sells at a price far above its production cost, and the company keeps the margin by selling it directly. Profit is also concentrated in one season. First-quarter results are a loss every year, and the second quarter in fiscal 2027 was a loss too."
+      "A freight railway owns a private road, runs trains on it, and charges shippers to move heavy goods over long distances. The track is the asset and the moat: a railway that already serves a mine, a grain elevator or a port holds a position that is expensive for a rival to copy. The price of that position is a huge fixed investment that never stops: tracks, bridges, locomotives and yards must be renewed every year.",
+      "In Canada the business is dominated by two companies. CN reported 2025 revenues of C$17,304 million and CPKC reported C$15,078 million (company releases), which together come to about C$32.4 billion (computed). Both are cross-border networks. CN runs about 18,900 route miles across Canada and the United States, and CPKC runs about 20,000 route miles reaching into Mexico after the Kansas City Southern purchase.",
+      "The master question for an industry piece is what the structure says about the margin ceiling. For railways the ceiling is high, because the network is hard to duplicate, but it is capped by three forces: regulators who limit pricing in captive markets, a cycle that moves volumes, and capital needs that eat much of the cash the margin creates. CN's 2025 operating ratio was 61.9% reported, meaning 38 cents of every revenue dollar was operating profit before interest and tax. CPKC's was 62.8% reported and 59.9% on its core adjusted measure.",
+      "This explainer uses freight railways with a Canadian lens, using the latest full-year results (2025) and the latest quarter (the third quarter of 2026, reported in late October and early November)."
      ]
     },
     {
      "h": "How it makes money",
      "paras": [
-      "There are two channels. In DTC, the company sells through its own retail stores and its e-commerce sites in 57 markets, and it books the full retail price. It had 88 permanent stores at the end of fiscal 2026, nine more than a year earlier, and 94 at the end of the second quarter of fiscal 2027 (company releases). In wholesale, it sells to retail partners at a lower price and takes less margin, but with less capital tied up.",
-      "The company is steering toward DTC. Its second-quarter MD&A says it is streamlining wholesale partners, and the 20-F says a majority of wholesale revenue came from about 25% of traditional wholesale partners. Wholesale is no sideshow, though: in the second quarter of fiscal 2027 it grew 4.6% to C$128.2 million, helped by the Asia Pacific order book, re-orders and travel retail.",
-      "A third engine is recommerce and brand protection. Canada Goose Generations, its resale platform, sits inside the DTC segment, and the company has sewn a hologram into every jacket since 2011 to fight counterfeits (20-F). The extra range matters more: windwear, rainwear, knitwear, fleece, footwear and accessories exist to make the brand relevant in months other than the winter peak. The company's own priorities in its release are to deepen brand desire, build a repeatable product engine across seasons and improve channel productivity.",
-      "Ownership shapes the model. Bain Capital held about 60.5% of the multiple voting shares at 29 March 2026, equal to about 55.5% of combined voting power, and chairman and chief executive Dani Reiss held about 39.5% of them (20-F). The shares trade on the NYSE and the TSX."
+      "A railway sells transport by the revenue ton-mile: one ton of freight moved one mile. Revenue is volume (ton-miles) multiplied by price per ton-mile. CPKC reports freight revenue per revenue ton-mile at 6.73 for 2025, flat on the year (company release). Almost all revenue is freight. CN's 2025 freight revenue was C$16,681 million out of C$17,304 million in total, with C$623 million of other revenue.",
+      "The revenue mix is broad, which is why railways behave like an index on the whole economy. CN's 2025 freight revenue by group was: intermodal containers C$3,892 million, grain and fertilizers C$3,658 million, petroleum and chemicals C$3,478 million, metals and minerals C$1,962 million, forest products C$1,839 million, coal C$960 million and automotive C$892 million (CN Q4 2025 release). Intermodal, meaning containers and trailers moved by rail to and from ports, is the biggest single line. By computed share, grain and fertilizers are about 21% of CN's freight revenue and intermodal about 23%.",
+      "CPKC's profile tilts toward bulk and cross-border trade. For the first nine months of 2026, its grain revenue was C$2,700 million, intermodal C$2,228 million, energy, chemicals and plastics C$2,240 million, metals, minerals and consumer products C$1,494 million and automotive C$1,072 million (CPKC Q3 2026 release). Its Mexico network adds a third-country trade lane, and also a tax dispute: CPKC says a Mexican tax assessment is in litigation, with an arbitration request filed in March 2026.",
+      "There are three ways a railway grows revenue: more volume on the same network, a better mix of freight, or higher price per ton-mile. Volume on an existing network is the most profitable because the track, yards and crews are already paid for. Price is the second lever, but it is constrained by regulation in some traffic and by truck competition in others."
      ]
     },
     {
      "h": "The economics",
      "paras": [
-      "Gross margin is the headline. Fiscal 2026 gross margin was 69.7%, on gross profit of C$1,065.5 million. Channel mix explains why. In the second quarter of fiscal 2027, DTC gross margin was 74.0% and wholesale 62.4%; year to date it was 72.8% versus 60.8% (MD&A). DTC therefore runs about twelve points of gross margin above wholesale (computed from the year-to-date figures), though DTC also carries the store and marketing costs.",
-      "Selling costs eat much of it. Selling, general and administrative (SG&A) expenses rose to C$976.7 million from C$779.0 million, so operating income fell to C$88.8 million from C$164.1 million. Adjusted EBIT, which excludes a C$43.8 million arbitration payment to a former supplier, was C$148.0 million, a 9.7% margin against 12.7% a year earlier. Net income attributable to shareholders was C$22.5 million, or C$0.23 a share, versus C$94.8 million.",
-      "The cost base is made of stores, people and marketing, and manufacturing in Canada. The 20-F says most goods were made in Canada, including nearly all down-filled outerwear, and more than 80% of down-filled outerwear was made in the company's own facilities. By units, 65% of production was in North America, 34% in Europe and 1% in Asia. About 39% of employees are unionised.",
-      "Fiscal 2027 has not been kind so far. Revenue in the second quarter was C$274.0 million, up 5.9%, but DTC comparable sales fell 7.5% and adjusted EBIT was a loss of C$21.6 million. EMEA revenue fell 14.0%, and EMEA DTC comparable sales fell 26.9%. Greater China was the offset, up 32.5% to C$68.5 million. The company repeated its full-year outlook of low-single-digit revenue growth and an adjusted EBIT margin of 11% to 12%."
+      "Railways have a cost structure that is part fixed, part variable. CN's 2025 operating expenses were C$10,717 million on reported figures: labour and fringe benefits C$3,510 million, purchased services and materials C$2,306 million, depreciation and amortization C$1,938 million, fuel C$1,786 million, other C$745 million and equipment rents C$432 million (CN Q4 2025 release). As a share of revenue (computed), labour is 20.3%, purchased services and material 13.3%, depreciation 11.2%, fuel 10.3%, other 4.3% and equipment rents 2.5%. That leaves the 38% operating margin.",
+      "CPKC's 2025 cost lines look similar. Of C$9,469 million in operating expenses, compensation and benefits were C$2,581 million, purchased services and other C$2,256 million, depreciation C$2,019 million, fuel C$1,731 million, materials C$474 million and equipment rents C$408 million. As a share of its C$15,078 million revenue (computed): labour 17.1%, fuel 11.5%, depreciation 13.4%. The operating margin is 37.2% on the reported figures, computed from operating income of C$5,609 million.",
+      "Profit pools. Inside a railway, the profit sits in dense, high-volume corridors where trains run full and long. It is thinner on branch lines and light-density routes. Along the value chain, the railway competes with trucking for container and merchandise freight but has no real substitute for hauling bulk grain, coal, potash or crude over long distances. In grain, the regulator sets a revenue ceiling: the Canadian Transportation Agency's maximum revenue entitlement for the 2025-26 crop year was C$1.576 billion for CN and C$1.238 billion for CPKC, and both slightly exceeded it (CN by C$3.8 million, CPKC by about C$2.7 million), triggering small penalties of C$190,354 and C$135,317 (Railway Age, reporting the CTA determination). Western grain volume was 53.48 million tonnes, up 9.2%.",
+      "Concentration. Two companies own most of Canada's rail network. A Transport Canada rail overview (year not stated in the page, and before the CPKC and Kansas City Southern combination) puts CN at 50.8% of 43,065 route-kilometres and CP at 30.4%, so 81.2% together (computed), with all other railways at 18.8%. In North America, the Association of American Railroads names six Class I railroads: BNSF, CN, CPKC, CSX, Norfolk Southern and Union Pacific. The U.S. Surface Transportation Board has an application to merge Union Pacific and Norfolk Southern in front of it; in a May 2026 decision it accepted the revised application but paused the case pending supplemental information due by July 27, 2026 (STB release 26-13).",
+      "Cycle behaviour. Railways follow industrial output and trade. In 2020, CN revenues fell 7% to C$13,819 million and revenue ton-miles fell 5%, while the reported operating ratio worsened from 62.5% to 65.4%; the adjusted ratio moved only from 61.7% to 61.9% (CN Q4 2020 release). The real adjustment came through capital: gross property additions were cut by about 30%, from C$4,079 million to C$2,863 million. Operating expenses fell 3% to C$9,042 million. In this downturn, the lever that moved was capital, not the cost ratio.",
+      "Which segments counter the cycle? Grain depends on weather and harvests, not industrial output. Transport Canada says the 2025-26 crop year began with the largest harvest in Canadian history, about 107 million tonnes, and CPKC's nine-month 2026 grain revenue is up 21% (computed from C$2,700 million against C$2,233 million). Automotive and forest products are the weakest: CPKC's 2025 automotive revenue per revenue ton-mile fell 7% and its forest products revenue fell 3%. Trade shocks bite too: Transport Canada reports rail tonnes to the United States fell 9.5% in 2025."
      ]
     },
     {
      "h": "The number that runs the business",
      "paras": [
-      "For Canada Goose the number is not margin but working capital through the season. The company builds inventory through spring and summer, sells it in the autumn and winter, and funds the gap with debt and cash. Inventory was C$496.6 million at the end of the second quarter, up 8% on a year earlier, and inventory turnover was 1.0 times for the period (Q2 FY27 release). Net debt was C$781.9 million at that point, against C$383.2 million at the March year-end, which the company attributes mainly to higher lease liabilities. Cash dropped from C$408.2 million at March to C$87.1 million.",
-      "Seasonality sets the rhythm. In fiscal 2026, 76.8% of wholesale revenue fell in the second and third quarters, and 82.4% of DTC revenue fell in the third and fourth quarters (MD&A). First-quarter fiscal 2027 showed what the off-season looks like: revenue of C$118.9 million and an adjusted EBIT loss of C$103.8 million, per coverage of the results by Retail Insider, a secondary source.",
-      "That makes the third quarter, which ends in late December and has not yet been reported at the time of writing, the make-or-break quarter. A mild winter, a stock-out, or a markdown cycle in the quarter can move the full-year margin by points. The year-to-date operating cash outflow was C$286.1 million at the second quarter, and net debt leverage was 2.6 times adjusted EBITDA (MD&A), so the company is leaning on the third and fourth quarters to repay the season's borrowing.",
-      "The counter-intuitive fact: a brand with a 70% gross margin has a thin net margin. Net income was C$22.5 million on C$1.53 billion of revenue in fiscal 2026, about 1.5% (computed). The gap is stores, marketing and people, which is the price of selling directly."
+      "The number is the operating ratio: operating expenses divided by revenue. Lower is better. CN's was 61.9% in 2025, a ratio of 10,717 to 17,304, and CPKC's reported 62.8%. Each percentage point of operating ratio is worth about C$173 million of operating income at CN's 2025 revenue (computed). That is why railways measure everything from crew productivity to fuel burn to how long a car sits in a yard against it.",
+      "The ratio moves for reasons outside management control. In the third quarter of 2026, CN's fuel cost rose to C$662 million from C$418 million a year earlier (about 58% higher, computed) and CPKC's rose to C$667 million from C$415 million (about 61%, computed). Yet CN's adjusted operating ratio was 61.0%, 40 basis points better than a year earlier, and its adjusted operating income rose 16% on revenues up 15%. CPKC's core adjusted ratio worsened to 61.9% from 60.7%, and its reported ratio was 64.8% against 63.5%. CN's reported ratio, 63.7%, was 230 basis points worse, largely because it included C$118 million of asset impairments. The two companies faced the same fuel shock and got different results, which shows how much of the ratio is operational skill, mix and pricing.",
+      "Remember the reported and adjusted gap. Companies strip out one-off items, and analysts should too, but they should check what is stripped out.",
+      "Counter-intuitive fact: a railway with a 62% operating ratio is not nearly as cash-rich as the ratio suggests. CN's 2025 operating income was C$6,587 million but gross property additions were C$3,658 million, about 21% of revenue (computed), and free cash flow was C$3,336 million, roughly half of operating income (computed). Capex ran about 1.9 times depreciation (computed from C$3,658 million and C$1,938 million). CPKC's cash-flow additions to properties of C$3,102 million were about 21% of its revenue (computed). A high margin and a heavy capital bill coexist, which is why railways give capital guidance as carefully as earnings guidance: CN plans about C$2.8 billion net of customer reimbursements for 2026, and CPKC C$2.65 billion, about 15% below 2025 (company releases)."
      ]
     },
     {
      "h": "Where AI and automation hit",
      "paras": [
-      "We found no AI or automation disclosure in the Canada Goose releases, MD&A and parts of the 20-F that we read. That is a statement about our reading, not about the company, because most of the 20-F and the fiscal 2026 impact report could not be read.",
-      "The logical places are those that decide cash. Demand forecasting sets how much down-filled outerwear to make, months before the weather is known; a poor forecast leaves unsold stock, and a good one reduces markdowns. Store and e-commerce allocation, returns and clienteling are other candidates. Marketing mix, where brand heat is the asset, is a third, though creative judgement cannot be automated away.",
-      "The limits are physical. Making a down parka takes skilled sewing in company-run plants, and the company's pitch is the made-in-Canada story. Automation can help planning and logistics far more than it can change the product. A consultant would start with the inventory and markdown data and ask how much of the C$496.6 million second-quarter stock was sold at full price."
+      "Railways were early users of automation, so AI extends a long line of efficiency work. The clearest case is inspection. CN describes an Automated Inspection Portal that pairs high-resolution imaging with artificial intelligence and machine vision to check railcars; it says the system complements manual inspections by its carmen (CN website). The aim is safer, more reliable operation and fewer cars pulled for avoidable reasons. CN did not give savings figures on that page.",
+      "The larger effect so far is crew productivity. Oliver Wyman's fourth-quarter 2025 review of North American Class I railroads says margin gains came mainly from cost control rather than revenue, and that employee productivity from workforce cuts drove much of it. The reported numbers agree. For the first nine months of 2026, CN's average headcount was 23,685 against 24,679 a year earlier, down about 4% (computed), while revenue ton-miles grew 4%. At CPKC in the third quarter, average employees fell 1% to 19,857 while revenue ton-miles grew 6%.",
+      "The limits matter. Labour is still the largest cost for CN, at C$3,510 million in 2025, and engineers and conductors are unionized. After the 2024 shutdown, an arbitrator set a three-year deal for CN's engineers and conductors with 3% annual increases (CTV, April 2025). The Railway Association of Canada's 2025 report, with data to the end of 2024, says the sector employs 38,000 people at an average compensation of about C$110,000 (Railway Age). Neither company reports crew-less trains, and a labour stoppage reaches the whole economy at once.",
+      "For consultants, the AI work sits in train planning and scheduling, predictive maintenance, claims and customer-service automation, and the data work to show whether efficiency gains hold when volume turns. CN and CPKC did not publish any dollar figure for AI savings in the releases read, so any such number should be treated as unverified."
      ]
     },
     {
      "h": "Who wins and why",
      "paras": [
-      "The moat is brand, backed by a short supply chain. Canada Goose has pricing power because the product is scarce and associated with extreme cold, and its gross margin held near 70% in fiscal 2026. Its advantage is also its weakness: brand heat can cool. DTC comparable sales fell in both the first and second quarters of fiscal 2027, a warning sign.",
-      "Tariffs are the new test. The company says US tariffs announced on 20 July 2026 and effective 22 August 2026 will cut about 100 basis points from fiscal 2027 adjusted EBIT margin, and that they apply even to goods that qualify under the Canada-United States-Mexico Agreement (MD&A). Axios reported that the stock fell to a low of US$8.225 on 24 August 2026, against a high of US$14.28 on 6 January 2026. About three-quarters of products are made in Canada, per the chief operating officer in the same report.",
-      "The company is also reshaping itself. It sold Baffin, its footwear unit, to L.P. Royer Inc. on 10 August 2026 for net cash proceeds of C$15.1 million, and has renewed a buyback of up to 3,156,958 shares through November 2027. In January 2026 it named a new head of Asia Pacific and a senior vice-president of global stores.",
-      "The sentence a student could say in a case interview: Canada Goose is a brand-led, direct-to-consumer business with high gross margin and a seasonal cash cycle, so the questions are channel mix, inventory and whether the brand holds its price as it widens its range."
+      "Network density wins. Railways earn more per mile where traffic is concentrated, because the same track and the same terminal staff carry more freight. CN's 2025 revenue ton-miles were 238,159 million on about 18,900 route miles, or roughly 12.6 million ton-miles per route mile (computed from CN's release). Ton-miles per route mile is a simple way to rank networks, and to test whether a merger or a new customer will lift density.",
+      "Pricing power is real but bounded. Two companies hold most of the Canadian network, yet the Competition Bureau, in a 2025 submission to the Canadian Transportation Agency, argued that commercial rates may reflect market power and not competition, and that rates from captive markets should not be used as benchmarks. Regulated interswitching exists to let a shipper served by one railway reach another railway's network at a set rate. The Federal Court of Appeal's 2025 decision in CN v. CTA (2025 FCA 184) set aside the Agency's 2024 interswitching determination, so the rules are being reworked. The grain revenue cap and the interswitching regime limit how far price can go in captive traffic. CPKC's flat revenue per revenue ton-mile in 2025 is consistent with limited pricing room.",
+      "Operating discipline decides the margin. CPKC's 2025 core adjusted operating ratio of 59.9% was a company record low, and Oliver Wyman says both Canadian railways and Union Pacific reached 60% or below in the fourth quarter of 2025. Winners also keep capital in check without starving the network: CPKC's 2026 capex plan is lower than 2025, while CN keeps buying back shares (C$2,047 million repurchased in 2025 and C$1,999 million in the first nine months of 2026).",
+      "The losers are railways that chase volume at low prices, let service fall, or cut maintenance in a downturn and pay for it in derailments and customer defections. A network can look efficient for a few quarters and still be underinvested.",
+      "The sentence for a case interview: a railway is a high-fixed-cost network monopoly where density, pricing within regulation and capital discipline set the operating ratio, so judge it by its through-the-cycle operating ratio and by how much of its operating income survives as free cash flow after capex."
      ]
     }
    ],
-   "caseq": "A premium Canadian outerwear brand earns 70% gross margin but 10% adjusted EBIT margin. Direct sales are weakening in Europe, growing fast in China, and a new 50% US tariff applies to its Canadian-made goods. How would you protect profit over two years?",
-   "caseAnswer": "Define the goal as adjusted EBIT dollars and margin by year, subject to protecting brand pricing. Build the profit bridge: revenue by region and channel x gross margin by channel, less SG&A, less tariff cost. 1) Tariffs: quantify exposure (share of US revenue from Canadian-made goods), then test price increases against elasticity, product mix, production shifts and duty relief options; the company's own estimate is about 100 basis points. 2) Europe: diagnose store traffic, conversion and wholesale mix; decide between fix and shrink. 3) China: check store productivity and risk of dependence; Greater China was C$498.3 million of FY26 revenue. 4) Channel mix: keep moving sales toward DTC where gross margin is about 12 points higher, but protect wholesale where it is cash-efficient. 5) Working capital: improve forecasting to cut inventory and markdowns; test seasonal borrowing needs. 6) Range extension: judge whether non-winter categories earn enough to cover their cost. Prioritise tariffs and inventory first. Track DTC comparable sales, gross margin by channel, inventory turnover and net debt after the third quarter.",
+   "caseq": "A Canadian freight railway's operating ratio has risen from 61% to 64% in a year while volumes grew 4% and fuel cost rose by half. The CEO wants to get back to 61% without cutting maintenance. How would you approach it?",
+   "caseAnswer": "Define the goal as a through-the-cycle operating ratio plus free cash flow, not one quarter. Split the 3-point rise into: one-offs (impairments, advisory costs), fuel net of surcharge recovery, labour (wages and headcount against volume), purchased services and materials, and depreciation. 1) Price and mix: compare revenue per revenue ton-mile with fuel and cost inflation by commodity; check regulated grain and interswitching traffic separately; 2) Network productivity: train length, dwell, crew starts per car and fuel burn per gross ton-mile; target the densest corridors first; 3) Labour: headcount against volume growth, overtime and agreement terms; 4) Purchased services: contracts, repair outsourcing, inspection automation; 5) Capital: separate maintenance from growth capex, protect safety-critical work, test whether any growth project can be reimbursed by customers; 6) Cash: track free cash flow, not just the ratio. Prioritise price recovery and train-length and dwell gains because they act fastest. Track operating ratio ex-fuel, revenue per RTM, fuel per GTM, dwell, headcount per RTM and capex as a share of revenue.",
    "cheat": [
-    "FY2026 (to 29 Mar 2026): revenue C$1,528.2M (+13.3%); DTC C$1,157.4M; wholesale C$291.2M; other C$79.6M.",
-    "Gross margin 69.7%; adjusted EBIT C$148.0M (9.7%); net income C$22.5M; adjusted EPS C$0.78.",
-    "Channel gross margin, FY27 year to date: DTC 72.8%, wholesale 60.8% (Q2 FY27 MD&A).",
-    "Q2 FY27: revenue C$274.0M (+5.9%); DTC comparable sales -7.5%; adjusted EBIT -C$21.6M; inventory C$496.6M.",
-    "Stores: 88 at FY26 year-end, 94 at Q2 FY27. Greater China FY26 revenue C$498.3M (20-F).",
-    "Seasonality: 76.8% of wholesale revenue in Q2 and Q3; 82.4% of DTC revenue in Q3 and Q4 (FY26).",
-    "Production by units FY26: North America 65%, Europe 34%, Asia 1% (20-F).",
-    "Tariffs: about 100 bps off FY27 adjusted EBIT margin; guidance 11% to 12% reiterated (Q2 FY27)."
+    "Operating ratio = operating expenses / revenue; lower is better. CN 2025 61.9% reported; CPKC 62.8% reported, 59.9% core adjusted.",
+    "CN 2025: revenue C$17,304M, labour C$3,510M, fuel C$1,786M, depreciation C$1,938M, capex C$3,658M, free cash flow C$3,336M.",
+    "CPKC 2025: revenue C$15,078M, operating income C$5,609M, revenue per RTM 6.73 (flat), 2026 capex plan C$2.65B.",
+    "Q3 2026: CN adjusted OR 61.0% (reported 63.7%); CPKC core adjusted OR 61.9% (reported 64.8%); fuel up roughly 58-61% (computed).",
+    "2020 cycle test: CN revenue -7%, RTMs -5%, capex cut about 30%, adjusted OR 61.7% to 61.9% (CN Q4 2020 release).",
+    "Network: CN 50.8% and CP 30.4% of 43,065 route-km (Transport Canada); six Class I railroads in North America (AAR).",
+    "Regulation: 2025-26 grain revenue caps C$1.576B (CN) and C$1.238B (CPKC); both exceeded by under C$4M (CTA via Railway Age).",
+    "Labour: CN engineers and conductors got 3% annual raises by arbitration after the 2024 shutdown (CTV); sector pays about C$110,000 on average (RAC)."
    ],
    "sources": [
     {
      "stype": "Official",
-     "src": "Canada Goose Q4 and fiscal 2026 earnings release (SEC 6-K)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001690511/000169051126000010/exhibit991q42026.htm"
+     "src": "CN Q4 and full-year 2025 results (SEC Form 6-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/16868/000001686826000007/a2025q4pressreleasestatssu.htm"
     },
     {
      "stype": "Official",
-     "src": "Canada Goose fiscal 2026 annual report on Form 20-F (SEC)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001690511/000169051126000012/goos-20260329.htm"
+     "src": "CN Q3 2026 results (SEC Form 6-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000016868/000001686826000041/a2026q3pressreleasestatssu.htm"
     },
     {
      "stype": "Official",
-     "src": "Canada Goose Q2 fiscal 2027 earnings release (SEC 6-K)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001690511/000169051126000021/pressreleaseq22027.htm"
+     "src": "CPKC Q3 2026 earnings release (SEC Form 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000016875/000001687526000031/exhibit991-q32026earningsr.htm"
     },
     {
      "stype": "Official",
-     "src": "Canada Goose Q2 fiscal 2027 MD&A (SEC 6-K)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001690511/000169051126000021/cg6-kmdaq22027.htm"
+     "src": "CPKC full-year 2025 results release",
+     "url": "https://investor.cpkcr.com/news/press-release-details/2026/CPKC-showcases-strength-of-Precision-Scheduled-Railroading-delivers-record-margins/default.aspx"
     },
     {
      "stype": "Official",
-     "src": "Canada Goose executive management changes, 8 January 2026",
-     "url": "https://www.nasdaq.com/press-release/canada-goose-announces-executive-management-changes-2026-01-08"
+     "src": "CN Q4 and full-year 2020 results (SEC Form 6-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/16868/000001686821000006/a2020q4pressreleasestatssu.htm"
+    },
+    {
+     "stype": "Official",
+     "src": "Transport Canada, Transportation in Canada 2025",
+     "url": "https://tc.canada.ca/en/corporate-services/transparency/corporate-management-reporting/transportation-canada-annual-reports/transportation-canada-annual-report-2025"
+    },
+    {
+     "stype": "Official",
+     "src": "Transport Canada, Canada's rail network (Transportation in Canada 2020)",
+     "url": "https://tc.canada.ca/en/corporate-services/transparency/corporate-management-reporting/transportation-canada-annual-reports/2020-2021/canada-s-rail-network"
+    },
+    {
+     "stype": "Official",
+     "src": "U.S. Surface Transportation Board, release 26-13 on the UP-NS merger",
+     "url": "https://www.stb.gov/news-communications/latest-news/pr-26-13/"
+    },
+    {
+     "stype": "Official",
+     "src": "Competition Bureau submission to the CTA on interswitching, 2025",
+     "url": "https://otc-cta.gc.ca/sites/default/files/consultations/2025_interswitching_consultation_competition_bureau_submission_round_1_0.pdf"
+    },
+    {
+     "stype": "Official",
+     "src": "CN, Automated Inspection Portal",
+     "url": "https://www.cn.ca/Repository/Popups/Investors/Automated%20Inspection%20Portal"
+    },
+    {
+     "stype": "Official",
+     "src": "Association of American Railroads, data center",
+     "url": "https://www.aar.org/data-center/"
+    },
+    {
+     "stype": "Research",
+     "src": "Oliver Wyman, North American Class I freight rail performance, Q4 2025",
+     "url": "https://www.oliverwyman.com/our-expertise/insights/north-american-freight-rail-performance/2025-q4.html"
     },
     {
      "stype": "Press",
-     "src": "Axios, Canada Goose and US tariffs, 25 August 2026",
-     "url": "https://www.axios.com/2026/08/25/canada-goose-tariffs-stock"
+     "src": "Railway Age, CN and CPKC exceed grain revenue entitlements for 2025-26",
+     "url": "https://www.railwayage.com/regulatory/cn-cpkc-exceed-grain-revenue-entitlements-for-2025-2026-crop-year/"
     },
     {
      "stype": "Press",
-     "src": "The Logic, Canada Goose weathering tariffs, 30 July 2026",
-     "url": "https://thelogic.co/news/canada-goose-weathering-tariffs/"
+     "src": "Railway Age, RAC releases Rail Trends 2025 report",
+     "url": "https://www.railwayage.com/news/rac-releases-rail-trends-2025-report/"
     },
     {
      "stype": "Press",
-     "src": "Retail Insider, Canada Goose Q1 fiscal 2027 results",
-     "url": "https://retail-insider.com/retail-insider/2026/07/canada-goose-reports-q1-fiscal-2027-results-while-company-expands-year-round-relevance/"
+     "src": "CTV News, CN engineers and conductors get 3% raises by arbitration",
+     "url": "https://www.ctvnews.ca/business/article/cn-railroaders-get-3-wage-increase-per-year-in-ruling-after-shutdown-last-summer/"
     }
    ]
   },
   {
-   "id": "how-the-seven-powers-work",
-   "type": "Strategy",
-   "sector": "Strategy framework",
-   "title": "Helmer's 7 Powers: why Visa keeps a 61% operating margin",
-   "body": "Helmer's 7 Powers asks one question: what lets a company keep above-average returns while rivals chase it? We apply it to Visa, which turned US$45.9 billion of net revenue into US$28.1 billion of operating income in fiscal 2026.",
-   "summary": "Hamilton Helmer's 7 Powers explained as benefit plus barrier, then tested on Visa's fiscal 2026 numbers, its regulatory exposure and the AI and stablecoin threats, with common mistakes and a case-interview use.",
-   "ai": "AI helps with the evidence work: reading filings, building the margin and incentive tables and comparing rivals' numbers. It is weaker at the judgement that matters, whether a claimed barrier will survive a determined competitor or a regulator, and it can repeat a framework label without testing it.",
+   "id": "how-air-canada-works",
+   "type": "Business",
+   "sector": "Airlines and travel loyalty",
+   "title": "How Air Canada works: an airline that sells seats, freight and a loyalty currency",
+   "body": "Air Canada earned C$22.4 billion in 2025, 88% of it from passenger tickets, but its Aeroplan loyalty program was just valued at C$10 billion in a minority stake sale. In the third quarter of 2026 revenue rose 21% while operating margin fell to 3.7% on fuel.",
+   "summary": "How Air Canada makes money from passengers, cargo and Aeroplan, why fuel and labour set its margin, what the 2026 Aeroplan stake sale and lowered guidance show, and what the company discloses on AI.",
+   "ai": "The 2025 annual report lists AI as a strategic initiative and a risk, and says it is being integrated into the safety management system; the Q3 2026 release does not mention it. The likeliest levers, our inference only, are pricing, disruption recovery and Aeroplan personalisation.",
    "kicker": "How It Works",
-   "firm": "Visa",
-   "date": "Dec 21",
+   "firm": "Air Canada",
+   "date": "Dec 28",
    "year": "2026",
-   "confidence": "Reported",
-   "readTime": "11 min read",
-   "read": 11,
-   "status": "11 min read · deep dive",
-   "cs": "Case-interview use: do not list all seven powers. Name the one or two that plausibly apply, state the benefit and the barrier for each, show the margin evidence, and say what would erode it.",
+   "confidence": "Confirmed",
+   "readTime": "9 min read",
+   "read": 9,
+   "status": "9 min read · deep dive",
+   "cs": "Case-interview use: for an airline, split revenue into passenger, cargo and loyalty, then compare unit revenue with unit cost per seat-mile and stress-test fuel, labour and load factor.",
    "facts": [
     {
-     "k": "Visa net revenue, fiscal 2026",
-     "v": "US$45,903 million, up 15%; GAAP operating income US$28,110 million (Visa Q4 FY2026 release)"
+     "k": "Revenue, 2025",
+     "v": "C$22,372 million: passenger C$19,604 million, cargo C$1,033 million, other C$1,735 million (2025 annual report)"
     },
     {
-     "k": "Operating margin (computed)",
-     "v": "61.2% GAAP, from operating income divided by net revenue"
+     "k": "Q3 2026 (quarter to 30 Sep 2026)",
+     "v": "Revenue C$6,984 million, up 21%; operating income C$261 million (3.7% margin); adjusted EBITDA C$936 million (Q3 2026 release)"
     },
     {
-     "k": "Client incentives",
-     "v": "US$18,317 million, about 28.5% of gross revenue (computed from the release)"
+     "k": "Aeroplan stake sale",
+     "v": "25% for C$2.5 billion, implying C$10 billion valuation; more than 10 million active members (company release, 11 Aug 2026)"
     },
     {
-     "k": "Scale versus Mastercard, calendar 2025",
-     "v": "Payments volume US$14,567 billion versus US$8,812 billion (Visa 10-K)"
+     "k": "Fuel, Q3 2026",
+     "v": "C$2,118 million versus C$1,212 million a year earlier; 148.3 cents per litre versus 88.3 (Q3 2026 release)"
     }
    ],
    "sections": [
     {
      "h": "The short version",
      "paras": [
-      "Hamilton Helmer's 7 Powers framework asks a narrower question than most strategy tools: why does a company keep earning more than its rivals, and will it still do so in ten years? Helmer defines power, in a phrase quoted by the Commoncog summary, as 'the set of conditions creating the potential for persistent differential returns'. The frame is simple. A power needs a benefit, something that makes the company's economics better, and a barrier, something that stops competitors from copying or neutralising it (Lenny's Newsletter summary).",
-      "The seven powers are scale economies, network economies, counter-positioning, switching costs, branding, cornered resource and process power. Edison Group's summary paraphrases them as: unit costs that fall with size; value that rises with each user; a new model that incumbents cannot copy without damaging their own business; a loss of value from changing supplier; higher perceived value; preferential access to a valuable resource; and embedded processes that are hard to copy. These are our paraphrases of secondary summaries, because we could not open Helmer's own site. Check his book for exact definitions.",
-      "The master question for a Strategy piece is why this business would still be winning in ten years. We test it on Visa, the largest card network by payments volume. In the competition table of its 10-K, Visa reports US$14,567 billion of payments volume for calendar 2025 against US$8,812 billion for Mastercard (Mastercard excluding Maestro and Cirrus), and 5,142 million cards against 3,377 million.",
-      "The short answer: Visa has a strong network economy, helped by scale, and the evidence is a very high margin. The threats are regulation and new payment rails, not another card network."
+      "Air Canada is Canada's largest airline, and it runs three businesses under one roof: selling seats to travellers, flying freight, and running Aeroplan, a loyalty currency that other companies buy. In 2025 it reported operating revenues of C$22,372 million, made up of C$19,604 million of passenger revenue, C$1,033 million of cargo and C$1,735 million of other revenue (2025 annual report). By our arithmetic passenger revenue was about 88% of the total, cargo about 5% and other about 8% (computed). Operating income was C$918 million, or roughly 4% of revenue (computed from the annual report and the Q3 2026 release's full-year table).",
+      "Run the 60-second test. Who pays? Mostly travellers, but also businesses that buy Aeroplan points to give away to their own customers, and freight shippers. Is revenue recurring? A ticket is a one-off purchase, but a base of more than 10 million active Aeroplan members makes repeat purchase more likely, and points sold in advance sit on the balance sheet as a liability until redeemed. Is there a locked-in consumable? Not in the razorblade sense, but status and accumulated points create switching costs. Who owns the assets? The company is heavily asset-heavy: 358 aircraft in the operating fleet at 30 September 2026 and committed capital spending of C$12,644 million at the end of 2025 (annual report). What would break it? A fuel spike, a labour stoppage, a recession in travel demand, or a hole in the loyalty program.",
+      "The master question is where the profit comes from. If the seats stopped selling, would money still be made? Some would: Aeroplan and cargo are less tied to a given flight. But the programme is worth most because planes fill, so the three engines feed each other. The latest period we can state is the nine months and third quarter ended 30 September 2026, reported on 29 October 2026; the fourth quarter and full year 2026 had not been reported at the time of writing."
+     ]
+    },
+    {
+     "h": "How it makes money",
+     "paras": [
+      "The first engine is passenger revenue. The 2025 annual report splits it by market: Canada C$5,273 million, US transborder C$3,831 million, Atlantic C$5,979 million, Pacific C$2,703 million and other international C$1,818 million. The three long-haul groupings together were C$10,500 million (computed), more than half of passenger revenue. So Air Canada is as much a global long-haul carrier built on a Toronto, Montréal and Vancouver hub network as a domestic one. Transborder revenue fell 10.4% in 2025, the one big market that shrank sharply.",
+      "The second engine is cargo. Cargo revenue was C$1,033 million in 2025, up from C$991 million in 2024, and the airline had six Boeing 767 freighters in service at the end of 2025 and again at 30 September 2026. Cargo is small by share, but in the third quarter of 2026 the chief executive's remarks put growth at 33%, as relayed by PAX News. The freight business also gets a free ride in the bellies of passenger aircraft, a classic by-product model.",
+      "The third engine is Aeroplan, the loyalty currency. The program has more than 10 million active members and over 50 airline partners, plus hotel, car rental, merchandise and financial partners (company release, August 2026). The mechanism is simple: partners buy points from Aeroplan and hand them to their own customers; members redeem points for flights and other rewards. The annual report shows the liability side of that bargain. Aeroplan points deferred revenue was C$4,008 million at 31 December 2025, and a 1% change in the share of points expected to be redeemed moves revenue by about C$40 million. The company does not disclose Aeroplan's revenue or earnings.",
+      "This is a float business as well as a loyalty business: partners pay cash now, and Air Canada delivers a flight later or never. The 'never' is breakage, and it is an estimate. Other revenue, the fourth line, mixes Air Canada Vacations ground packages with non-air Aeroplan revenue and rose C$231 million, or 15%, to C$1,735 million in 2025.",
+      "Two supporting arrangements round out the model. Regional flying is bought rather than owned: Air Canada Express had 97 aircraft at the end of 2025 under capacity purchase agreements, with capacity purchase fees of C$208 million in the fourth quarter. And the airline sells ground packages through Air Canada Vacations, which carried C$872 million of ground package costs in 2025."
+     ]
+    },
+    {
+     "h": "The economics",
+     "paras": [
+      "The cost side is dominated by two lines. In 2025, aircraft fuel was C$4,731 million and wages, salaries and benefits were C$5,005 million. Against operating expenses of about C$21,454 million (revenue less operating income, computed), fuel was about 22% and wages about 23% (computed). Airport and navigation fees (C$1,587 million), aircraft maintenance (C$1,343 million), depreciation (C$2,012 million) and capacity purchase fees (C$863 million) follow.",
+      "Fuel is the line that moves. In the third quarter of 2026 fuel expense was C$2,118 million against C$1,212 million a year earlier, up C$906 million, because fuel cost 148.3 cents per litre versus 88.3 cents (Q3 2026 release). That makes fuel about 31% of third-quarter operating expenses (computed from C$2,118 million and C$6,723 million), against about 22% for all of 2025. Management said fuel came in 10 cents per litre above its own third-quarter expectation, and the company's 2025 filing estimated that a US$1 per barrel rise in jet fuel cuts operating income by C$47 million.",
+      "The third-quarter results show a business with strong demand and squeezed margins. Operating revenues were C$6,984 million, up 21% from C$5,774 million (Q3 2025 was hit by an August 2025 labour disruption that caused more than 3,200 cancellations, so the comparison is flattering). The load factor was 89.1% versus 86.5%, and yield rose 11.0%. Yet operating income was C$261 million versus C$284 million, a 3.7% margin, and adjusted EBITDA was C$936 million, a 13.4% margin versus 16.6%. Net income attributable to shareholders was C$139 million against C$264 million.",
+      "Labour is the second moving part. New four-year agreements with the machinists' union (IAMAW) and with Unifor were concluded in 2026, and they came with non-fuel charges: a C$131 million pension past-service cost in the third quarter, and C$132 million of pension cost plus other charges in the second. The 2024 pilots' agreement carried a C$490 million past-service cost. Labour peace is bought, and it shows up as a charge.",
+      "Management then cut its outlook. On 29 October 2026 it lowered 2026 adjusted EBITDA guidance to C$2.4 billion to C$2.7 billion from C$2.9 billion to C$3.2 billion, and moved free cash flow guidance to break-even, plus or minus C$150 million. The fourth-quarter jet fuel assumption rose to about C$1.72 per litre from C$1.29, and the company now expects to offset only about 70% of incremental fourth-quarter fuel cost, down from 100%."
+     ]
+    },
+    {
+     "h": "The number that runs the business",
+     "paras": [
+      "For an airline, the number is unit revenue against unit cost per available seat mile, and in the third quarter of 2026 the two moved together. Total revenue per available seat mile (TRASM) was 23.4 cents, up 14.4%. Cost per available seat mile (CASM) was 22.5 cents, up 15.9%. The gap is about 0.9 cents on each seat-mile flown (computed), which is the whole operating margin. Strip out fuel and the picture is calmer: adjusted CASM was 14.45 cents, up only 3.3%.",
+      "The second number is the load factor, because a flight's cost is largely fixed once the plane is scheduled. At 89.1% in the third quarter, the planes were nearly full. The airline carried 13.3 million passengers, up 9.6%, on capacity up 5.7%, so demand outran supply. A seat flown empty earns nothing and a seat sold at a high yield earns almost pure margin, which is why revenue management matters.",
+      "Seasonality sets the rhythm. The 2025 quarterly operating revenues were C$5,196 million, C$5,632 million, C$5,774 million and C$5,770 million (annual report), so the first quarter is the weakest. In 2026 the nine-month operating income was only C$163 million against C$594 million a year before, with the third quarter alone producing C$261 million. That means the first half of 2026 together was an operating loss of C$98 million (computed), and the summer carries the year.",
+      "The counter-intuitive fact: the loyalty program may be worth more than the airline that owns it. On 11 August 2026 Air Canada agreed to sell a 25% non-controlling stake in Aeroplan for C$2.5 billion to a group led by Blackstone and La Caisse, which implies a C$10 billion valuation for the program (company release). Skift reported that this exceeds Air Canada's own market capitalisation, which it put at roughly C$5.5 billion to C$7.5 billion, a reported figure we have not verified independently. Air Canada keeps 75% and control, and has the right to buy the stake back between the fifth and eighth anniversaries at a price giving investors a 6.5% internal rate of return.",
+      "The proceeds went to the balance sheet. The company used about C$1.7 billion (US$1.2 billion) to repay a bond and funded an issuer bid of up to C$800 million; shares outstanding fell about 10% to 252.7 million (Q3 release). Net debt was C$4,219 million at 30 September 2026 against C$5,411 million at the end of 2025, and leverage was 1.3 times versus 1.7 times. Total liquidity was C$8,018 million, including C$333 million of Air Canada Vacations trust funds."
+     ]
+    },
+    {
+     "h": "Where AI and automation hit",
+     "paras": [
+      "The 2025 annual report treats AI as both a tool and a risk. It lists implementing new technologies, including AI, among strategic initiatives. In the technology risk factor it warns that AI can create legal, operational and ethical risks such as bias, errors and data leaks, and that competitors may advance faster with it. Elsewhere it says AI is being adopted across business functions with privacy controls, and that AI is being integrated into the safety management system. The Q3 2026 release we read made no mention of AI.",
+      "The strongest levers are in decisions repeated millions of times. Pricing and revenue management set the yield on each seat, and with a load factor near 89% a small improvement in pricing is worth far more than a small cut in cost. Disruption recovery is a second lever: the August 2025 stoppage caused more than 3,200 cancellations, and rebooking and crew re-planning at scale is a natural job for optimisation. Aeroplan offers a third, personalised offers and partner marketing across a base of more than 10 million members, though we found no company statement that this is in use. Maintenance planning, fuel burn optimisation and customer service round out the list, and all of these are our inference, not company disclosures.",
+      "The limits are physical and contractual. Automation does not change the largest costs: fuel is priced by markets and wages are set by collective agreements that were just renewed. A tool that trims call-centre staffing does not move a line that is 23% of costs by much. The realistic prize is a point or two of yield and a few days of faster recovery after a storm, which on a C$22 billion revenue base is still real money."
+     ]
+    },
+    {
+     "h": "Who wins and why",
+     "paras": [
+      "The moat is a stack: scale at the three big Canadian hubs, a Star Alliance network, slots and airport access, and a loyalty program that makes members stay. Aeroplan is the least visible part and probably the most valuable. Partners pay for points because members value them, and members value them because Air Canada flies enough places to make points worth earning. The company's long-term targets are revenue of about C$30 billion by 2028 and an adjusted EBITDA margin of at least 17%, against a 13.4% margin in the latest quarter and guidance that implies a weaker full year (Q3 2026 release).",
+      "What would break it? Four things. First, fuel: the airline is exposed to a spike it can only partly hedge, and it hedged about 17% of first-half 2026 purchases at the time of the annual report. Second, labour: a stoppage, as in August 2025, costs both revenue and goodwill. Third, a travel recession, particularly in the high-yield long-haul and business markets that carry the margin. Fourth, a loyalty problem: the annual report says the program depends on attracting and keeping members and on enough accumulation and redemption partners.",
+      "Fleet adds a slow-moving risk. The operating fleet was 358 aircraft at 30 September 2026 versus 366 a year earlier. The airline has 30 Airbus A321XLR on order, 65 firm A220-300 orders, eight A350-1000 ordered in February 2026 with deliveries from 2030, and cut its Boeing 787-10 order from 18 to 14 in November 2025. Capital spending is lumpy and the company is using sale-and-leaseback deals, up to C$2 billion in agreements, to fund it.",
+      "For readers, the practical point is that the three engines are not equally cyclical. The airline engine is cyclical, thin-margin and fuel-exposed. Cargo adds a modest, partly independent stream. Aeroplan is the steadier one, which is why outside investors paid a price that looks high next to the airline itself.",
+      "The sentence a student could say in a case interview: Air Canada is an asset-heavy airline with thin margins and a fuel and labour cost base it cannot control, bolted to a capital-light loyalty currency, Aeroplan, whose value comes from filling the planes, so test unit revenue against unit cost first and treat Aeroplan as the profit and financing engine."
+     ]
+    }
+   ],
+   "caseq": "An airline with C$22 billion of revenue earns a 4% operating margin, while its loyalty program has just been valued at C$10 billion. Fuel is up about 68% per litre and guidance has been cut. How would you protect profit and funding over the next two years?",
+   "caseAnswer": "Define the goal as operating income and free cash flow over two years without weakening the network. Build the profit bridge: passenger revenue (capacity x load factor x yield) + cargo + other/Aeroplan, less fuel, labour, airport fees, maintenance, ownership cost. 1) Fuel: quantify the exposure (about C$47 million per US$1 a barrel per the 2025 annual report), then test hedging, fuel-surcharge pass-through via fares, fleet mix and route pruning; the company expects to offset about 70% of incremental Q4 cost. 2) Revenue: track unit revenue against unit cost per seat-mile, hold load factor near 89%, shift capacity to higher-yield long-haul markets, and review the weak US transborder market. 3) Labour and cost: new four-year agreements fix wage cost, so focus on non-fuel unit cost (adjusted CASM up 3.3% in Q3), disruption costs and productivity. 4) Aeroplan: protect member growth and partner value, and decide whether the 25% sale and the buy-back option is the right funding source versus debt or sale-and-leaseback. 5) Cargo: test growth of the freighter fleet against belly capacity. 6) Balance sheet: net debt C$4.2 billion and leverage 1.3x give room; sequence fleet capex against free cash flow guidance of break-even. Prioritise fuel and unit cost first, then Aeroplan economics. Track load factor, yield, adjusted CASM, fuel cost per litre and free cash flow.",
+   "cheat": [
+    "2025: revenue C$22,372M; passenger C$19,604M (about 88%), cargo C$1,033M, other C$1,735M; operating income C$918M.",
+    "2025 costs: fuel C$4,731M, wages C$5,005M, depreciation C$2,012M, airport and navigation C$1,587M.",
+    "Q3 2026: revenue C$6,984M (+21%); operating income C$261M; adjusted EBITDA C$936M (13.4% margin).",
+    "Q3 2026 unit economics: TRASM 23.4c (+14.4%), CASM 22.5c (+15.9%), adjusted CASM 14.45c (+3.3%), load factor 89.1%.",
+    "Fuel in Q3 2026: C$2,118M, 148.3 cents per litre versus 88.3; fuel about 31% of Q3 operating costs (computed).",
+    "Aeroplan: more than 10 million active members; points deferred revenue C$4,008M at 31 Dec 2025; 25% sold for C$2.5B (C$10B valuation).",
+    "2026 guidance (29 Oct): adjusted EBITDA C$2.4B to C$2.7B (cut from C$2.9B to C$3.2B); free cash flow about break-even.",
+    "Balance sheet at 30 Sep 2026: net debt C$4,219M; leverage 1.3x; liquidity C$8,018M; fleet 358 aircraft."
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "Air Canada Q3 2026 financial results release, 29 October 2026",
+     "url": "https://www.aircanada.com/media/aircanada-reports-third-quarter-2026-financial-results/"
+    },
+    {
+     "stype": "Official",
+     "src": "Air Canada 2025 annual report (including MD&A)",
+     "url": "https://content.presspage.com/uploads/3167/5101b9bd-8766-4720-9034-db9245b8c26c/2025_ar_en_final.pdf"
+    },
+    {
+     "stype": "Official",
+     "src": "Air Canada, C$2.5 billion minority equity investment in Aeroplan, 11 August 2026",
+     "url": "https://www.aircanada.com/media/air-canada-announces-25-billion-minority-equity-investment-in-aeroplan-led-by-blackstone-and-la-caisse/"
+    },
+    {
+     "stype": "Press",
+     "src": "Skift, Air Canada sold Aeroplan, bought it back, and has now sold a quarter of it again, 12 August 2026",
+     "url": "https://skift.com/2026/08/12/air-canada-sold-aeroplan-bought-it-back-and-has-now-sold-a-quarter-of-it-again/"
+    },
+    {
+     "stype": "Press",
+     "src": "PAX News, Air Canada cuts earnings outlook as fuel costs climb, 30 October 2026",
+     "url": "https://www.paxnews.com/news/airline/air-canada-cuts-earnings-outlook-fuel-costs-climb"
+    }
+   ]
+  },
+  {
+   "id": "how-deal-math-works",
+   "type": "Strategy",
+   "sector": "Deal math and valuation",
+   "title": "Deal math: what Trane's 16.3x multiple for Baltimore Aircoil really means",
+   "body": "A valuation multiple is a price divided by earnings, and the same deal can be quoted at 16x or 27x depending on the price and year used. We unpack enterprise value, EV/EBITDA and synergies using Trane Technologies' US$6.75 billion purchase of Baltimore Aircoil.",
+   "summary": "Enterprise value versus equity value, EV/EBITDA and synergies explained, with six steps for testing a price, applied to Trane's US$6.75 billion Baltimore Aircoil deal using the company's figures and our own sensitivity arithmetic.",
+   "ai": "AI is quick at building the equity-to-EV bridge, pulling comparables from filings and running sensitivity grids. It is weaker at judging whether a forecast or backlog is bankable, and it can repeat a quoted multiple without checking which price and which year of earnings it uses.",
+   "kicker": "How It Works",
+   "firm": "Trane Technologies",
+   "date": "Dec 28",
+   "year": "2026",
+   "confidence": "Reported",
+   "readTime": "11 min read",
+   "read": 11,
+   "status": "11 min read · deep dive",
+   "cs": "Case-interview use: for any price, say which price and which earnings year the multiple uses, rebuild it on a downside case, separate synergies from the standalone value, and state what the buyer must believe.",
+   "facts": [
+    {
+     "k": "Trane price for Baltimore Aircoil",
+     "v": "US$6.75 billion; US$6.23 billion net of tax benefits (Trane, announced 21 Dec 2026)"
+    },
+    {
+     "k": "Company multiple",
+     "v": "16.3x BAC's estimated fiscal 2027 adjusted EBITDA, on the net price (Trane)"
+    },
+    {
+     "k": "BAC forecast (unaudited)",
+     "v": "Revenue about US$1.2B to US$1.8B; adjusted EBITDA about US$250M to US$380M, fiscal 2026 to 2027 (Trane presentation)"
+    },
+    {
+     "k": "Same deal, other multiples (computed)",
+     "v": "17.8x gross price on 2027E; 24.9x net price on 2026 EBITDA; 20.5x net price if 2027E EBITDA is 20% lower"
+    }
+   ],
+   "sections": [
+    {
+     "h": "The short version",
+     "paras": [
+      "A valuation multiple is a price tag divided by a measure of what the business earns. In a deal, the price tag that matters is enterprise value: what it costs to own the operations, whoever funded them. Equity value is only the slice that belongs to common shareholders. Enterprise value (EV) equals equity value plus net debt, plus preferred stock and minority interests, according to Wall Street Prep's glossary; net debt is debt minus cash. BDC's glossary adds a point worth remembering: EV is a calculated measure, not the actual sale price.",
+      "EV/EBITDA divides that enterprise value by earnings before interest, tax, depreciation and amortisation. Because both the top and the bottom of the fraction belong to all capital providers, the ratio is neutral to how the company is financed, which is why Wall Street Prep says EV multiples dominate relative valuation in M&A. Read the multiple as a rough count: how many years of the current (or forecast) EBITDA the buyer is paying up front. A higher multiple means the buyer is paying for growth, safety, or both.",
+      "The master question for a deal is simple: what do I have to believe for this price to be right? A multiple does not answer that. It states the belief in compact form. Your job is to unpack it, test the earnings number it rests on, and decide whether the price still works when the belief is wrong. This piece walks through that method and applies it to Trane Technologies' announced US$6.75 billion purchase of Baltimore Aircoil Company (BAC), using the company's own figures.",
+      "A note on sourcing. The primary documents for the Trane deal are its press release and investor presentation, filed with the SEC. We could not open those two pages in this run, because the fetch tool was blocked. The deal figures below come from our earlier fact sheet built from them, and the headline price, net price, multiple, financing and closing date were re-confirmed in two secondary reports (CityBiz and RTTNews). Treat the unaudited BAC figures as company projections."
      ]
     },
     {
      "h": "How to do it properly",
      "paras": [
-      "Start with the evidence of power, which is margin, not the story. Helmer's thesis is that power shows up as margins that stay above what competitors earn. So first collect the company's margin and compare it with rivals and with its own history. If the margin is ordinary, searching for a power will produce a story, not a finding.",
-      "Second, name the benefit in numbers. What is better for the company: lower unit cost, higher price, higher volume, lower churn? Third, name the barrier. Why can't a competitor with money and talent do the same? A barrier is a reason that holds even when the rival tries, such as customers who would lose value by switching, or a cost advantage that needs scale the rival lacks.",
-      "Fourth, test each power against each competitor, because power is relative. A brand that beats one rival may not beat another. Commoncog's summary stresses that power is found by trial and error as well as analysis. Fifth, ask what would erode it: regulation, a technology shift, a customer group that no longer needs the product.",
-      "A good test is to ask what the company could do that a rival could not. If the answer is 'work harder' or 'spend more', there is no power, only effort. This links to the moat checklist used elsewhere on this site: network effects, switching costs, scale, brand, cost advantage, regulation and intangible assets."
+      "Step one is to be exact about which value you mean. Headline price, enterprise value and equity value are three different numbers. If a buyer takes over a company's debt, pays off its debt, or gets its cash, the equity cheque and the EV differ by exactly those items. Always write the bridge down: equity value, plus debt, minus cash, plus preferred stock and minority interest, equals EV. In a private carve-out such as a business sold by its parent, there is often no listed equity at all, so the price is quoted as a cash-free, debt-free enterprise price, and the buyer's job is to check what is excluded.",
+      "Step two is to choose the right earnings measure and the right year. Trailing EBITDA tells you what the business earned. Forward EBITDA tells you what the seller says it will earn. A multiple quoted on forecast numbers will always look lower than the same price on last year's numbers when earnings are growing, so compare like with like. Check how 'adjusted' EBITDA is defined, because add-backs flatter the denominator.",
+      "Step three is to adjust the price. Anything the buyer gets that reduces the real cost, such as tax benefits from the structure of the deal, belongs in the numerator. Anything the buyer must spend that the seller will not, such as integration costs or catch-up capital spending, belongs there too. EBITDA ignores capital spending, which Wall Street Prep flags as a distortion in asset-heavy businesses, so pair it with a look at capex and cash conversion.",
+      "Step four is to compare, with care. Compare against similar transactions and similar listed companies, with similar growth, margin and cyclicality. A multiple is only meaningful against a peer set that earns the same way. BDC's glossary lists comparable-transaction multiples as one of three valuation approaches, alongside discounted future cash flows and asset values, and a good analyst uses more than one.",
+      "Step five is to price the synergies separately. Synergies are the extra profit or savings that exist only because the two businesses combine: cost savings, cross-selling, procurement. The rule is that the buyer should not pay the seller for synergies the buyer creates. If you pay a price that already needs the synergies to work, you have handed the value to the seller. So build the case first without synergies, then show what share of them you are willing to pay away.",
+      "Step six is the test. Take the multiple, then change the assumptions that hold it up and watch what happens. If the earnings estimate falls 20%, what multiple are you effectively paying? If growth arrives a year late, what is the return? A price you can defend only in the base case is not a tested price."
      ]
     },
     {
      "h": "A worked example (real company, sourced numbers)",
      "paras": [
-      "Visa's fiscal year ended 30 September 2026, and its earnings release of 27 October 2026 gives the evidence. Net revenue was US$45,903 million, up 15%. GAAP operating expenses were US$17,793 million, leaving operating income of US$28,110 million. That is a GAAP operating margin of 61.2% (computed). GAAP net income was US$23,504 million, up 17%.",
-      "The benefit. Visa's model is a four-party network. A card issuer holds the cardholder, an acquirer holds the merchant, and Visa runs the network between them. Visa says it does not generally receive the interchange fee itself; that fee is paid by acquirers to issuers (10-K). Visa's revenue is service fees, data processing fees, international transaction fees and other revenue. Data processing revenue was US$23,374 million and service revenue US$19,918 million in fiscal 2026. The network processed 281.3 billion transactions, up 9%. The fixed cost of running the network is spread over those transactions, which is the scale benefit.",
-      "The barrier. Network economies: a card is valuable if merchants accept it, and merchants accept it because cardholders carry it. The 10-K cites more than 400 million seller locations and more than 14,000 financial institutions. A new network would need both sides at once. Scale: Visa processed more transactions than any rival in the 10-K table. Switching costs: issuers and acquirers embed Visa's tokens, rules and systems in their products, so leaving is costly. Those last two are our analysis, not Visa's claims.",
-      "What does not apply. Counter-positioning is weak: Visa is the incumbent, so it is more likely the target than the attacker. Cornered resource and process power are not obvious. Branding helps with consumers but is not the main barrier, because most consumers choose a card, not a network.",
-      "The cost of the power is visible too. Client incentives, payments to issuers and merchants to win and keep volume, were US$18,317 million in fiscal 2026, up 16%. Against gross revenue of US$64,220 million (the sum of the four revenue lines) that is about 28.5% (computed). A power that costs 28.5 cents on each dollar of gross revenue to defend is real but not free."
+      "On 21 December 2026 Trane Technologies said it would buy BAC from Amsted Industries for US$6.75 billion. Trane puts the price at US$6.23 billion net of tax benefits, and says it will fund the deal from cash on hand and debt financing (company release; confirmed by RTTNews and CityBiz). The tax benefit implied is about US$0.52 billion (computed: 6.75 minus 6.23). That gap is the first lesson: two prices, and the multiple depends on which one you use.",
+      "Now the multiple. Trane says the net price is 16.3 times BAC's estimated fiscal 2027 adjusted EBITDA. Its presentation shows BAC with revenue of about US$1.2 billion in fiscal 2026 (unaudited) and about US$1.8 billion expected in fiscal 2027, with adjusted EBITDA of about US$250 million rising to about US$380 million. Revenue growth is therefore about 50% (computed), and the margin is near 21% in both years (computed: 250/1,200 is 20.8%; 380/1,800 is 21.1%). Dividing the net price by forecast EBITDA gives roughly 16.4 times on those rounded inputs (computed), consistent with the company's 16.3 times.",
+      "Change the inputs and the story shifts. Using the full US$6.75 billion on fiscal 2027 estimated EBITDA of about US$380 million gives about 17.8 times (computed). Using the net price on fiscal 2026 EBITDA of about US$250 million gives about 24.9 times (computed). Using the full price on 2026 EBITDA gives 27 times (computed). All four numbers describe the same deal. The 16.3 times figure is the most flattering: net price, forecast year, and a forecast that assumes EBITDA grows by more than half.",
+      "What does the multiple depend on? Mostly the revenue jump. Trane's deck splits expected fiscal 2027 revenue 61% data centres, 28% commercial and industrial and 11% aftermarket; applied to US$1.8 billion, data centres are about US$1.1 billion (computed). The company cites a backlog of about US$1.5 billion. Those are the facts that make the forecast plausible, but they are the company's figures, and the BAC numbers are unaudited.",
+      "Now the test. Suppose fiscal 2027 EBITDA comes in 20% below the forecast, at about US$304 million (computed). The net price then equals about 20.5 times that EBITDA (computed), four turns higher than the headline. Suppose instead the growth is delayed and EBITDA sits at the fiscal 2026 level of US$250 million: the net price is nearly 25 times (computed). Neither case says the deal is bad; they show how much of the price is a bet on one year of growth. Trane itself says it expects the deal to add to adjusted earnings per share in the first full year after closing, with returns above its cost of capital in year four, and pro forma net debt of about 1.9 times adjusted EBITDA at closing. Trane says it sees synergy opportunities but does not quantify them, so there is no synergy number to subtract, which is itself a useful finding: the 16.3 times appears to stand without them.",
+      "The close is expected late in the second quarter of 2027, subject to customary conditions and regulatory approvals that the release does not name. Until then everything above is an announced plan, not a result. We did not add a second deal for contrast, because we could not read a second primary source in this run."
      ]
     },
     {
      "h": "From analysis to choices",
      "paras": [
-      "For a manager, the next step is to decide which powers to invest in and what threatens them. Visa's choices show three kinds.",
-      "First, widen the network. Visa's value-added services, such as risk, data and advisory products sold on top of the network, were about US$14 billion in fiscal 2026, up about 30%, according to the earnings call as summarised by sec-api, a secondary source; the company reported US$10.9 billion in fiscal 2025. These are not filed numbers, so treat them as call-based.",
-      "Second, defend against regulation. In June 2026 a US court granted preliminary approval to a settlement of the merchant interchange litigation. Visa says the combined average effective US credit interchange falls by 10 basis points for five years, standard consumer credit rates are capped at 125 basis points, and merchants gain more surcharging options and the ability to accept or refuse cards by category. American Banker reported that analysts expect the settlement may not be fully finalised until 2029 and that retail lobbyists objected quickly. The risk is not that the network breaks but that its fee base is trimmed.",
-      "Third, prepare for new rails. Visa's chief executive letter reports US$10 billion of stablecoin-linked card purchases in fiscal 2026 and a stablecoin settlement run-rate above US$25 billion annualised. Visa Intelligent Commerce, launched on 30 April 2025 with partners that include OpenAI, Anthropic, Microsoft and Stripe, aims to let AI agents pay using tokenised cards. The company says nearly 50 AI partners are live. It has told investors it does not expect material fiscal 2027 revenue from it, per the sec-api summary.",
-      "For Canadian readers, the regulatory pressure is local as well: the Canadian trade group NCFA reports that Visa cut small-merchant interchange from 24 October 2026, raising the eligibility threshold from C$300,000 to C$750,000 of Visa sales (secondary source)."
+      "A multiple analysis ends in decisions, not a number. For Trane's board the choices look like this, in our own framing and not the company's.",
+      "Walk-away price. Decide before the negotiation what the highest price is at which the deal still earns its cost of capital in a downside case. Trane's stated target of returns above its cost of capital in year four is a statement of this kind: it tells investors the deal needs time to pay back.",
+      "Structure. The gap between US$6.75 billion and US$6.23 billion shows that structure is part of price. Anything that moves value between the buyer and seller, such as tax treatment, deferred payments or earn-outs tied to delivered earnings, changes the effective multiple without changing the headline.",
+      "Diligence priorities. A forecast with 50% growth means the work goes into the revenue bridge: how much of the US$1.5 billion backlog is firm orders, what margin the backlog carries, what capacity the more than ten plants have, and how exposed the data-centre share is to a slowdown in construction. The edition's story on the deal lists backlog quality and synergy size as open questions.",
+      "Financing. Pro forma net debt of about 1.9 times EBITDA at closing is a decision about how much risk to carry. Debt is cheaper than equity but turns a miss in earnings into a balance-sheet problem.",
+      "Integration and what to do if the bet is wrong. Plan the first year around protecting the backlog and delivering the combined product offer; plan the downside around which assets could be redeployed and whether the plants can serve commercial customers if data-centre demand cools."
      ]
     },
     {
      "h": "Common mistakes",
      "paras": [
-      "Mistaking a benefit for power. A better product is a benefit, but if rivals can match it, there is no barrier. The Lenny's summary lists this as the first error.",
-      "Confusing network effects with network economies. More users making a product more valuable is not enough; the value must turn into an advantage competitors cannot match, as Visa's two-sided acceptance does. Edison's summary adds a related warning: early movers are not automatically protected, and market share is not proof of power.",
-      "Overrating brand and data. Companies often claim a brand moat or a data moat when customers would switch for a better price. Test it by asking whether the brand lets the company charge more, which should show in the margin.",
-      "Ignoring regulation and technology shifts. Powers decay; Edison notes Kodak and Nokia as examples of assumed durability. For Visa, a regulator can cap the fee or open the rails without any competitor beating its product.",
-      "Treating the framework as a checklist. Name one or two powers, prove them with numbers, and say what would break them. Listing all seven is a sign you have not decided."
+      "Comparing equity value to EBITDA. EBITDA belongs to everyone who funded the business, so the matching numerator is enterprise value. Dividing market cap by EBITDA understates the multiple for any company with debt.",
+      "Mixing years and definitions. A forward multiple for the target against trailing multiples for the comparables will make the deal look cheap. Align the year, and align what 'adjusted' means.",
+      "Forgetting cash and debt-like items. Net debt is debt minus cash, and preferred stock and minority interests are claims as well. Leases, pensions and unpaid taxes are also debt-like in practice; check how each is treated in the price.",
+      "Paying for synergies twice. If the headline multiple is justified only by synergies, the seller has been paid for value the buyer will do the work to create.",
+      "Treating EBITDA as cash. EBITDA skips capex, working capital and taxes. In a capacity-hungry growth business, cash conversion may be far below EBITDA, so check the cash flow before accepting the multiple.",
+      "Trusting one multiple. A single number hides the assumptions. Show the multiple on net and gross price, on trailing and forward earnings, and at a downside case, as the worked example does.",
+      "Using stale or unsourced benchmarks. 'Industrials trade at around X times' is not evidence unless it comes from a named, dated set of comparables. We do not quote sector averages here because we did not source any."
      ]
     },
     {
      "h": "Where AI and automation hit",
      "paras": [
-      "AI affects the framework in two ways. As an analytic tool, it speeds up evidence: extracting margins from filings, comparing rivals, drafting the benefit and barrier tables. It cannot replace the judgement of whether a barrier is real.",
-      "As a force in markets, it can create or destroy power. Agentic commerce is a case. If AI agents choose where and how to pay, the agent's builder could become a new gatekeeper, which would test Visa's network economies. Visa's response is to put its tokens and rules into the agent flow. The survey in its chief executive letter says only 23% of US consumers trust generative AI to handle payments, rising to 61% when Visa secures the transaction (company survey, July 2026), which suggests trust is part of the barrier it is selling.",
-      "For consulting work, AI makes it cheap to produce a Seven Powers slide. The skill that remains is deciding which power is real, quantifying it, and showing what it costs to defend, as the 28.5% incentive figure does for Visa.",
-      "The sentence a student could say in an interview: Visa's margin tells us it has power; its network and scale are the barrier; and its biggest risks are regulators and new payment rails, not another card network."
+      "AI is useful at the mechanical end of deal math. It can pull figures from filings, build the equity-to-EV bridge, line up comparable deals in a table and run the sensitivity grid in seconds. It can also catch inconsistencies, such as a multiple that uses a different EBITDA year from the one in the text.",
+      "It is weaker where judgement decides the price: whether a forecast is bankable, whether a backlog is firm, whether a comparable is really comparable, and what a seller left out of an 'adjusted' number. It can also repeat a quoted multiple without checking which price and year it was calculated on, which is the exact error this piece warns about. Every number an AI tool produces for a deal should be traced to a filing or release and recomputed.",
+      "AI also changes what is being valued. BAC's forecast growth rests on demand for data-centre cooling, which in turn depends on spending on AI computing. A deal multiple on such a business is partly a bet on the pace of AI investment, so scenarios for that spending belong in the model.",
+      "The case-interview sentence: A multiple is the price divided by earnings, so before judging it I would state which price and which year of earnings it uses, rebuild it on a downside case, and say what the buyer must believe for the price to work."
      ]
     }
    ],
-   "caseq": "A payments network earns a 60% operating margin and pays about 28% of gross revenue to banks and merchants as incentives. Regulators are cutting card fees, and stablecoins are growing. The board asks whether its advantage will last. How would you answer?",
-   "caseAnswer": "Define the question: will the network keep above-average margins for ten years, and what would change that? Use Helmer's test of benefit plus barrier. 1) Evidence: compare margin with peers and history; separate the effect of incentives. 2) Network economies: acceptance on both sides, cost for a new network to reach critical mass, share of volume by region. 3) Scale: unit cost per transaction versus rivals. 4) Switching costs: how deeply issuers and acquirers embed tokens and rules; contract terms. 5) Threats by type: regulation (fee caps, routing choice, litigation), alternative rails (account-to-account, stablecoins, wallets), and AI agents as new gatekeepers. For each, estimate the revenue at risk and the response available. 6) Choices: widen into value-added services, shape regulation, partner with new rails. Conclude with which powers hold and which are most exposed. Track margin, incentives as a share of gross revenue, volume share by region and the speed of stablecoin and agent payments.",
+   "caseq": "A manufacturer offers US$6.75 billion for a business with US$250 million of EBITDA this year and a forecast of US$380 million next year. The seller says the multiple is 16x. The board asks whether the price is sensible. How would you answer?",
+   "caseAnswer": "Define the question: what must the buyer believe for this price to earn its cost of capital? 1) Price: separate headline price, net price after tax benefits, and enterprise versus equity value; write the bridge (equity plus net debt plus preferred and minority interests). 2) Multiple: restate it on gross and net price, trailing and forward EBITDA; here the same deal ranges from about 16x to about 27x. 3) Earnings quality: how 'adjusted' EBITDA is defined, margin, capex and cash conversion. 4) Forecast: the revenue bridge, firm backlog versus framework agreements, customer concentration, capacity. 5) Comparables: similar growth and margin deals and listed peers, with like-for-like years. 6) Synergies: value them separately and decide what share to pay away. 7) Downside: cut EBITDA 20% and delay growth a year; recompute the multiple and the return. 8) Choices: walk-away price, structure (earn-out, deferral), financing and leverage, diligence list. Recommend proceed, renegotiate or walk, and name the metrics to track: backlog conversion, margin, leverage and delivered synergies.",
    "cheat": [
-    "Helmer: power is a benefit plus a barrier; it shows up as persistent differential returns.",
-    "The seven: scale, network economies, counter-positioning, switching costs, branding, cornered resource, process power.",
-    "Visa FY2026: net revenue US$45,903M (+15%); GAAP operating income US$28,110M; margin 61.2% (computed); net income US$23,504M.",
-    "Visa processed 281.3 billion transactions in FY2026 (+9%); 400+ million seller locations; 14,000+ financial institutions (10-K).",
-    "Calendar 2025 payments volume: Visa US$14,567B vs Mastercard US$8,812B; cards 5,142M vs 3,377M (Visa 10-K).",
-    "Client incentives US$18,317M, about 28.5% of gross revenue (computed); revenue lines total US$64,220M.",
-    "US interchange settlement (preliminary approval 9 June 2026): average effective credit interchange down 10 bps for five years; standard consumer credit capped at 125 bps.",
-    "Stablecoin-linked card purchases US$10B in FY2026; settlement run-rate above US$25B annualised (Visa CEO letter)."
+    "Enterprise value = equity value + net debt + preferred stock + minority interest (Wall Street Prep); EV is calculated, not the sale price (BDC).",
+    "EV/EBITDA is neutral to capital structure because numerator and denominator both belong to all capital providers.",
+    "Trane to buy BAC for US$6.75B (US$6.23B net of tax benefits), announced 21 Dec 2026; close expected late Q2 2027.",
+    "Trane quotes 16.3x BAC's estimated fiscal 2027 adjusted EBITDA on the net price.",
+    "BAC (unaudited, company): revenue about US$1.2B to US$1.8B; adjusted EBITDA about US$250M to US$380M; margin near 21% (computed).",
+    "Implied tax benefit about US$0.52B (computed: 6.75 minus 6.23).",
+    "Same deal: 17.8x gross on 2027E; 24.9x net on 2026; 20.5x net if 2027E EBITDA falls 20% (all computed).",
+    "Test a price by changing earnings, year and price basis; do not pay the seller for synergies you create."
    ],
    "sources": [
     {
      "stype": "Official",
-     "src": "Visa Q4 and fiscal 2026 earnings release (SEC 8-K)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001403161/000140316126000126/q42026earningsrelease.htm"
+     "src": "Trane Technologies press release (SEC 8-K exhibit)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm"
     },
     {
      "stype": "Official",
-     "src": "Visa fiscal 2026 annual report on Form 10-K (SEC)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001403161/000140316126000134/v-20260930.htm"
-    },
-    {
-     "stype": "Official",
-     "src": "Visa statement on the US interchange settlement, 9 June 2026",
-     "url": "https://corporate.visa.com/en/sites/visa-perspectives/company-news/visa-statement-mdl-settlement.html"
-    },
-    {
-     "stype": "Official",
-     "src": "Visa fiscal 2026 Chairman and CEO message",
-     "url": "https://annualreport.visa.com/chairman-and-ceo-message/"
-    },
-    {
-     "stype": "Official",
-     "src": "Visa Intelligent Commerce launch release, 30 April 2025",
-     "url": "https://corporate.visa.com/en/sites/visa-perspectives/press-releases/product-drop-intelligent-commerce.html"
-    },
-    {
-     "stype": "Research",
-     "src": "Commoncog, 7 Powers summary",
-     "url": "https://commoncog.com/7-powers-summary/"
-    },
-    {
-     "stype": "Research",
-     "src": "Lenny's Newsletter, Hamilton Helmer on the 7 Powers",
-     "url": "https://www.lennysnewsletter.com/p/hamilton-helmer"
-    },
-    {
-     "stype": "Research",
-     "src": "Edison Group, seven strategic powers explained",
-     "url": "https://www.edisongroup.com/thematic/edison-explains-seven-strategic-powers-understanding-sustainable-competitive-advantage/"
+     "src": "Trane Technologies investor presentation (SEC 8-K exhibit)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacinvestorde.htm"
     },
     {
      "stype": "Press",
-     "src": "American Banker, judge approves card network fee settlement, 10 June 2026",
-     "url": "https://www.americanbanker.com/payments/news/judge-approves-card-network-fee-settlement-with-merchants"
-    },
-    {
-     "stype": "Aggregator",
-     "src": "sec-api.io, Visa Q4 FY2026 earnings analysis",
-     "url": "https://sec-api.io/insights/visa-v-q4-fy2026-earnings-sec-filing-analysis"
+     "src": "CityBiz, Trane Technologies to acquire Baltimore Aircoil Company",
+     "url": "https://www.citybiz.co/article/949661/trane-technologies-to-acquire-baltimore-aircoil-company-for-6-75-billion/"
     },
     {
      "stype": "Press",
-     "src": "NCFA Canada, Visa interchange fees for Canadian small business 2026",
-     "url": "https://ncfacanada.org/visa-interchange-fees-canada-small-business-2026/"
+     "src": "RTTNews, Trane Technologies to acquire Baltimore Aircoil from Amsted",
+     "url": "https://www.rttnews.com/3724708/trane-technologies-to-acquire-baltimore-aircoil-from-amsted-industries-in-6-75-bln-deal.aspx"
+    },
+    {
+     "stype": "Research",
+     "src": "Wall Street Prep, enterprise value",
+     "url": "https://wallstreetprep.com/knowledge/enterprise-value"
+    },
+    {
+     "stype": "Research",
+     "src": "BDC, enterprise value glossary",
+     "url": "https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/templates-business-guides/glossary/enterprise-value"
     }
    ]
   }

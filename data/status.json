@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-28T10:00:00-08:00",
+ "last_run": "2026-12-29T10:00:00-08:00",
  "result": "ok",
- "edition": "2026-12-28-1000",
+ "edition": "2026-12-29-1000",
  "held": 0,
  "counts": {
   "desks": {
@@ -33,5 +33,5 @@
   },
   "canada": 53
  },
- "note": "Mon 28 Dec (post-Christmas, very low news). Direct feed fetches not available unattended; used WebSearch plus web-fetch. One new verified item: DAZN explores sale/IPO (Reuters via Jamaica Gleaner, 27 Dec; single source, Developing; Reuters original could not be opened) became the lead. Cards 2-4 (Trane/BAC Dec 21, GTCR/Applied Dec 22, Accenture NHS Dec 22) are STALE beyond 72h: no newer verified items found. Rejected as already published or old: SoftBank/DigitalBridge (Dec 2025), Optimum Ch.11 (Dec 17), Brightspeed Ch.11 (Dec 15), Bamboo Purchaser (Aug). Monday: three new How It Works (how-railways-work Industry, how-air-canada-works Business, how-deal-math-works Strategy; deal-math primary Trane SEC pages could not be opened, figures from existing edition story plus CityBiz and RTTNews) and previous three moved to library. Careers board: closing dates checked only, links not re-fetched. Gmail: no new suggestions. All desks, Policy, AI and Vancouver remain at 10+. Held: 0."
+ "note": "Tue 29 Dec (post-Christmas, very low news). Feeds: direct fetches of GlobeNewswire, consultancy.org, BIV, Bloomberg Government and techpolicy.press returned PROVENANCE_REQUIRED; investing.com rate-limited; used WebSearch plus web-fetch. Four new verified items: Anglo American Los Bronces halt (card, Reported, 4 sources), National Grid NY four-year rate plans (Policy, SEC 6-K), Big Moves entry for Los Bronces, and 3 wire items (Metlen, Jubilee Metals, Finimize deal volume; headline/summary-based, Developing). Lead stays DAZN (Dec 27, within 72h, Developing) because no fresher lead was verified; cards 3-4 (Trane/BAC Dec 21, GTCR/Applied Dec 22) are stale beyond 72h, no newer verified items found. No new How It Works (Monday only). Careers board: closing dates checked only. Gmail: no new suggestions. Big Moves Canada tab not refreshed. Held: 0."
 }
