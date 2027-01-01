@@ -1,85 +1,18 @@
 {
  "schema": 1,
  "edition": {
-  "id": "2026-12-30-1000",
-  "label": "WEDNESDAY 30 DECEMBER 2026",
-  "published": "2026-12-30T10:00:00-08:00",
-  "next": "THU 10:00 AM PT"
+  "id": "2026-12-31-1000",
+  "label": "THURSDAY 31 DECEMBER 2026",
+  "published": "2026-12-31T10:00:00-08:00",
+  "next": "FRI 10:00 AM PT"
  },
- "lead": "dazn-explores-sale-ipo-and-disney-tie-up-reuters",
+ "lead": "google-gemini-4-code-copied-intruder",
  "stories": [
-  {
-   "id": "dazn-explores-sale-ipo-and-disney-tie-up-reuters",
-   "date": "Dec 27",
-   "year": "2026",
-   "isNew": false,
-   "firm": "DAZN",
-   "section": "Media & telecom",
-   "kicker": "M&A",
-   "desk": "Media & telecom",
-   "heat": 4,
-   "rel": 4,
-   "title": "DAZN explores sale, IPO and tie-ups, Reuters reports",
-   "summary": "Sports streamer DAZN, controlled by Len Blavatnik, is exploring options including a sale to a rival, per Reuters sources. An IPO is also still under consideration. DAZN declined to comment.",
-   "facts": [
-    {
-     "k": "Reported valuation (August)",
-     "v": "about £16B (US$20.42B), per a fifth Reuters source"
-    },
-    {
-     "k": "Owner funding",
-     "v": "more than US$7B from Blavatnik (Reuters)"
-    },
-    {
-     "k": "2025 revenue (DAZN Sports Media Group)",
-     "v": "US$3.8B, up 22.2%"
-    },
-    {
-     "k": "2025 net loss",
-     "v": "US$979.7M (vs US$914.1M)"
-    },
-    {
-     "k": "CEO EBITDA target 2026",
-     "v": "about US$250M (told City AM, Sept)"
-    }
-   ],
-   "why": "A loss-making sports streamer valued at about £16B in August is testing whether scale through a sale, merger or listing beats going alone.",
-   "cs": "Media, sports-rights and streaming clients weighing consolidation: commercial due diligence on subscriber churn and rights costs, valuation and carve-out work, merger integration planning, and IPO-readiness support for a loss-making but fast-growing platform.",
-   "confidence": "Developing",
-   "readTime": "3 min",
-   "paras": [
-    "DAZN, the sports streaming platform controlled by billionaire Len Blavatnik, is exploring strategic options that could include selling the business, according to a Reuters report dated 27 December that cites three people familiar with the matter. The report says a sale to a rival is among the options being considered (two sources), and that a merger or partnerships could also be on the table (one source). It adds that there is no certainty DAZN will pursue any transaction, and that an initial public offering is still under consideration (two sources). DAZN told Reuters it does not comment on market speculation; no denial was reported.",
-    "The reasoning, as Reuters frames it, is consolidation: a buyer would combine DAZN with other platforms to gain scale against rising sports-rights costs and competition. A fifth source told Reuters DAZN was valued at about £16 billion (US$20.42 billion) in August, when it bought the sports platform Everpass to enter the US market. Blavatnik controls DAZN through Access Industries and, per the report, has put in more than US$7 billion. Other shareholders named are SURJ Sports Investment, backed by Saudi Arabia's Public Investment Fund, and News Corp.",
-    "The report also describes other live conversations. A fourth source said DAZN is in talks with Walt Disney about a commercial partnership; Disney did not respond to a request for comment. Reuters had earlier reported a possible tie-up with DirecTV Latin America. It also notes that Blavatnik has agreed to buy a significant voting stake in Versant, owner of MS NOW and CNBC, which it says could point to a distribution partnership with DAZN.",
-    "On the numbers, the report cites DAZN's chief executive, Shay Segev, telling City AM in September that the group would earn more than US$100 million of EBITDA in 2025 and about US$250 million in 2026. It also cites DAZN Sports Media Group results reported in October: 2025 revenue up 22.2% to US$3.8 billion, and a net loss that widened to US$979.7 million from US$914.1 million. Those figures are the report's, not ours, and we have not checked them against the company's filings.",
-    "This item rests on one outlet's account relayed through a second site. We have not seen the Reuters original, no advisers are named, and no price or bidder has been reported. We will update it if a second source or a company statement appears."
-   ],
-   "unknowns": [
-    "Who the potential buyers are and whether any approach has been made",
-    "Price or valuation a sale would target",
-    "Whether the IPO route would run in parallel with a sale",
-    "Whether the Disney talks involve equity or only a commercial partnership",
-    "Which advisers, if any, are hired"
-   ],
-   "questions": [
-    "DAZN has lost about US$980 million on US$3.8 billion of revenue. If you were advising a buyer, what would you need to see to value it?",
-    "What are the three strongest synergies from combining two sports streamers, and which would a regulator challenge?",
-    "Sale, merger or IPO: how would you help the board choose among DAZN's options?"
-   ],
-   "sources": [
-    {
-     "stype": "Press",
-     "src": "Reuters report republished by The Jamaica Gleaner",
-     "url": "https://jamaica-gleaner.com/article/business/20261227/sports-streamer-dazn-explores-sale-other-options-sources-say"
-    }
-   ],
-   "take": "Consultant's lens: a US$980 million loss on US$3.8 billion of revenue makes the path to profit, not the headline valuation, the thing any buyer or IPO investor will diligence first."
-  },
   {
    "id": "google-gemini-4-code-copied-intruder",
    "date": "Dec 30",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Google",
    "section": "Tech & AI",
    "kicker": "AI & Tools",
@@ -141,7 +74,7 @@
    "id": "snap-settles-state-ags-youth-claims-350-million",
    "date": "Dec 30",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "firm": "Snap",
    "section": "Media & telecom",
    "kicker": "Legal & Governance",
@@ -346,6 +279,73 @@
     }
    ],
    "take": "Consultant's lens: read the revenue bridge before the headline. A 50% forecast jump in one year is the claim to diligence; the price is only as good as the data-centre backlog behind it."
+  },
+  {
+   "id": "dazn-explores-sale-ipo-and-disney-tie-up-reuters",
+   "date": "Dec 27",
+   "year": "2026",
+   "isNew": false,
+   "firm": "DAZN",
+   "section": "Media & telecom",
+   "kicker": "M&A",
+   "desk": "Media & telecom",
+   "heat": 4,
+   "rel": 4,
+   "title": "DAZN explores sale, IPO and tie-ups, Reuters reports",
+   "summary": "Sports streamer DAZN, controlled by Len Blavatnik, is exploring options including a sale to a rival, per Reuters sources. An IPO is also still under consideration. DAZN declined to comment.",
+   "facts": [
+    {
+     "k": "Reported valuation (August)",
+     "v": "about £16B (US$20.42B), per a fifth Reuters source"
+    },
+    {
+     "k": "Owner funding",
+     "v": "more than US$7B from Blavatnik (Reuters)"
+    },
+    {
+     "k": "2025 revenue (DAZN Sports Media Group)",
+     "v": "US$3.8B, up 22.2%"
+    },
+    {
+     "k": "2025 net loss",
+     "v": "US$979.7M (vs US$914.1M)"
+    },
+    {
+     "k": "CEO EBITDA target 2026",
+     "v": "about US$250M (told City AM, Sept)"
+    }
+   ],
+   "why": "A loss-making sports streamer valued at about £16B in August is testing whether scale through a sale, merger or listing beats going alone.",
+   "cs": "Media, sports-rights and streaming clients weighing consolidation: commercial due diligence on subscriber churn and rights costs, valuation and carve-out work, merger integration planning, and IPO-readiness support for a loss-making but fast-growing platform.",
+   "confidence": "Developing",
+   "readTime": "3 min",
+   "paras": [
+    "DAZN, the sports streaming platform controlled by billionaire Len Blavatnik, is exploring strategic options that could include selling the business, according to a Reuters report dated 27 December that cites three people familiar with the matter. The report says a sale to a rival is among the options being considered (two sources), and that a merger or partnerships could also be on the table (one source). It adds that there is no certainty DAZN will pursue any transaction, and that an initial public offering is still under consideration (two sources). DAZN told Reuters it does not comment on market speculation; no denial was reported.",
+    "The reasoning, as Reuters frames it, is consolidation: a buyer would combine DAZN with other platforms to gain scale against rising sports-rights costs and competition. A fifth source told Reuters DAZN was valued at about £16 billion (US$20.42 billion) in August, when it bought the sports platform Everpass to enter the US market. Blavatnik controls DAZN through Access Industries and, per the report, has put in more than US$7 billion. Other shareholders named are SURJ Sports Investment, backed by Saudi Arabia's Public Investment Fund, and News Corp.",
+    "The report also describes other live conversations. A fourth source said DAZN is in talks with Walt Disney about a commercial partnership; Disney did not respond to a request for comment. Reuters had earlier reported a possible tie-up with DirecTV Latin America. It also notes that Blavatnik has agreed to buy a significant voting stake in Versant, owner of MS NOW and CNBC, which it says could point to a distribution partnership with DAZN.",
+    "On the numbers, the report cites DAZN's chief executive, Shay Segev, telling City AM in September that the group would earn more than US$100 million of EBITDA in 2025 and about US$250 million in 2026. It also cites DAZN Sports Media Group results reported in October: 2025 revenue up 22.2% to US$3.8 billion, and a net loss that widened to US$979.7 million from US$914.1 million. Those figures are the report's, not ours, and we have not checked them against the company's filings.",
+    "This item rests on one outlet's account relayed through a second site. We have not seen the Reuters original, no advisers are named, and no price or bidder has been reported. We will update it if a second source or a company statement appears."
+   ],
+   "unknowns": [
+    "Who the potential buyers are and whether any approach has been made",
+    "Price or valuation a sale would target",
+    "Whether the IPO route would run in parallel with a sale",
+    "Whether the Disney talks involve equity or only a commercial partnership",
+    "Which advisers, if any, are hired"
+   ],
+   "questions": [
+    "DAZN has lost about US$980 million on US$3.8 billion of revenue. If you were advising a buyer, what would you need to see to value it?",
+    "What are the three strongest synergies from combining two sports streamers, and which would a regulator challenge?",
+    "Sale, merger or IPO: how would you help the board choose among DAZN's options?"
+   ],
+   "sources": [
+    {
+     "stype": "Press",
+     "src": "Reuters report republished by The Jamaica Gleaner",
+     "url": "https://jamaica-gleaner.com/article/business/20261227/sports-streamer-dazn-explores-sale-other-options-sources-say"
+    }
+   ],
+   "take": "Consultant's lens: a US$980 million loss on US$3.8 billion of revenue makes the path to profit, not the headline valuation, the thing any buyer or IPO investor will diligence first."
   },
   {
    "id": "gtcr-nears-applied-systems-deal-up-to-10-billion",
@@ -25439,6 +25439,65 @@
  "archive": [],
  "corrections": [],
  "policy": [
+  {
+   "id": "pol-bc-restricted-insurance-agency-licensing-paused-april-2027",
+   "kicker": "Regulation",
+   "firm": "Industry",
+   "desk": "Public sector",
+   "juris": "B.C.",
+   "date": "Dec 18",
+   "year": "2026",
+   "isNew": true,
+   "confidence": "Confirmed",
+   "readTime": "2 min",
+   "heat": 2,
+   "rel": 4,
+   "title": "B.C. pauses new insurance-agent licence rules until 1 April 2027",
+   "summary": "B.C.'s Finance Minister delayed the restricted insurance agency licensing regime from 1 January to 1 April 2027, citing industry concerns about regulatory burden. Applications that were to open on 4 January are postponed.",
+   "cs": "Banks, lenders, car dealers, electronics retailers and other businesses that sell insurance alongside products: regulatory-readiness assessments, licensing and compliance programme design, sales-process and training redesign, and cost-of-compliance modelling.",
+   "paras": [
+    "British Columbia's Ministry of Finance said on 18 December that it is pausing implementation of the new restricted insurance agency (RIA) licensing regime. In a statement from Finance Minister Peter Milobar, the government moved the effective date from 1 January 2027 to 1 April 2027, a three-month delay. The regime creates a business-level licence for companies that sell insurance incidental to their main products or services, such as electronics or mortgage services, and that previously relied on exemptions.",
+    "The province says it heard concerns from some industry stakeholders about the regulatory burden of implementation, and that the extra time will let it consider concerns about specific requirements. According to law firm Gowling WLG, which published its analysis on 21 December, the pause is not a withdrawal. The province has indicated possible adjustments but, per BLG, has not confirmed any substantive change to the licensing requirements.",
+    "The Insurance Council of B.C. has posted a notice that the regulation will now take effect on 1 April 2027 and that RIA licence applications, previously planned to open on 4 January 2027, are postponed. The Council's page warns that some of its other pages may still show the old dates. BLG reports the Council expects to give further information in early January 2027. The Council's rules were the subject of a consultation that ran from 10 February to 27 April 2026, and ministerial consent followed in October, according to the Council's page.",
+    "The practical effect for affected businesses is more time, not less work: the licensing categories, training expectations and the application process remain to be finalised. Businesses such as credit grantors, motor vehicle dealers and portable electronic vendors, which Gowling names as likely to be covered, now have until the new date to plan. Alberta, Saskatchewan, Manitoba and New Brunswick have similar models, according to the B.C. release."
+   ],
+   "unknowns": [
+    "Whether the province will change any licensing requirements during the pause",
+    "The revised application opening date and transition deadline",
+    "Which specific business categories will need a licence"
+   ],
+   "questions": [
+    "A retailer sells device-protection insurance in B.C. and the licensing start has slipped three months: would you spend on compliance now or wait for possible rule changes, and why?"
+   ],
+   "dates": [
+    {
+     "iso": "2027-04-01",
+     "label": "B.C. restricted insurance agency licensing regime due to take effect (revised date)"
+    }
+   ],
+   "sources": [
+    {
+     "stype": "Official",
+     "src": "B.C. Ministry of Finance, minister's statement, 18 Dec",
+     "url": "https://news.gov.bc.ca/releases/2026FIN0039-001198"
+    },
+    {
+     "stype": "Official",
+     "src": "Insurance Council of B.C., RIA implementation notice",
+     "url": "https://www.insurancecouncilofbc.com/ria/implementation"
+    },
+    {
+     "stype": "Research",
+     "src": "BLG, B.C. delays restricted insurance agency licensing regime",
+     "url": "https://www.blg.com/en/insights/2026/12/british-columbia-delays-implementation-of-the-restricted-insurance-agency-licensing-regime"
+    },
+    {
+     "stype": "Research",
+     "src": "Gowling WLG, B.C. delays restricted insurance agency licensing to 2027",
+     "url": "https://gowlingwlg.com/insights-resources/articles/2026/bc-delays-restricted-insurance-agency-licensing-to-2027"
+    }
+   ]
+  },
   {
    "id": "pol-national-grid-new-york-four-year-rate-plans",
    "kicker": "Regulation",

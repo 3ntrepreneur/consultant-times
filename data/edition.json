@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "edition": {
-  "id": "2026-12-31-1000",
-  "label": "THURSDAY 31 DECEMBER 2026",
-  "published": "2026-12-31T10:00:00-08:00",
-  "next": "FRI 10:00 AM PT"
+  "id": "2027-01-01-1000",
+  "label": "FRIDAY 1 JANUARY 2027",
+  "published": "2027-01-01T10:00:00-08:00",
+  "next": "SAT 10:00 AM PT"
  },
  "lead": "google-gemini-4-code-copied-intruder",
  "stories": [
@@ -9943,8 +9943,46 @@
  ],
  "wire": [
   {
-   "year": "2026",
+   "year": "2027",
    "isNew": true,
+   "id": "wire-week-in-60-seconds-2027-01-01",
+   "date": "Jan 1",
+   "tag": "Week in 60 seconds",
+   "desk": "Consulting industry",
+   "firm": "Industry",
+   "text": "The week in five stories: Google's Gemini 4 code intruder, Snap's youth-safety settlement, Anglo American's Los Bronces halt, Trane's $6.75B BAC deal and DAZN's sale options.",
+   "src": "The Consultant Times",
+   "url": "https://theconsultanttimes.com/#story-google-gemini-4-code-copied-intruder",
+   "confidence": "Confirmed",
+   "heat": 3,
+   "rel": 3,
+   "paras": [
+    "A quiet holiday week still produced client-relevant stories. [Google says an intruder copied code for two Gemini 4 models](#story-google-gemini-4-code-copied-intruder) raised questions about code security at the largest AI labs, and [Snap settles youth-safety claims with 38 states for about $350 million](#story-snap-settles-state-ags-youth-claims-350-million) showed how youth-safety liability is being priced.",
+    "In resources, [Anglo American keeps Chile's Los Bronces copper mine shut after spills](#story-anglo-american-los-bronces-halt-extended-chile) is a supply and operations case. On deals, see [Trane to buy data-centre cooling maker BAC for $6.75 billion](#story-trane-to-buy-baltimore-aircoil-6-75-billion) and [DAZN explores sale, IPO and tie-ups, Reuters reports](#story-dazn-explores-sale-ipo-and-disney-tie-up-reuters)."
+   ]
+  },
+  {
+   "year": "2027",
+   "isNew": true,
+   "id": "wire-pwc-middle-east-data-ai-partner-ebrahim",
+   "date": "Dec 31",
+   "tag": "People",
+   "desk": "Consulting industry",
+   "firm": "PwC",
+   "text": "PwC appointed Muzammil Ebrahim as Partner for Data & AI in the Middle East, per a 31 December Consultancy-ME headline.",
+   "src": "Consultancy-ME (headline only)",
+   "url": "https://www.consultancy-me.com/news/15310/pwc-appoints-muzammil-ebrahim-as-partner-for-data-ai",
+   "confidence": "Developing",
+   "heat": 1,
+   "rel": 3,
+   "paras": [
+    "Consultancy-ME listed on 31 December that PwC has appointed Muzammil Ebrahim as Partner for Data & AI Middle East. This is a headline-only item: the page could not be opened in this run, so his prior role, start date and the scope of the job are unknown.",
+    "For consultants it is another sign that Big Four firms keep adding senior data and AI leadership in the Gulf, where clients in government and financial services are buying AI programmes. Treat it as a hiring signal, not a strategy change."
+   ]
+  },
+  {
+   "year": "2026",
+   "isNew": false,
    "id": "wire-nrg-gas-power-agreement-data-centre-texas",
    "date": "Dec 30",
    "tag": "Deal",
@@ -25440,6 +25478,55 @@
  "corrections": [],
  "policy": [
   {
+   "id": "pol-canada-carf-crypto-reporting-starts-jan-2027",
+   "kicker": "Regulation",
+   "firm": "Industry",
+   "desk": "Public sector",
+   "juris": "Canada",
+   "date": "Jan 1",
+   "year": "2027",
+   "isNew": true,
+   "confidence": "Reported",
+   "readTime": "3 min",
+   "heat": 3,
+   "rel": 4,
+   "title": "Canada's crypto-asset reporting rules start 1 January 2027",
+   "summary": "Bill C-31 received royal assent on 16 December, adding a Cryptoasset Reporting Framework and widening CRS rules for 2027. Exchanges, brokers and crypto ATM operators must collect user tax details, according to law firm Osler.",
+   "cs": "Crypto exchanges, brokers, stablecoin issuers, banks and payment firms: regulatory-readiness assessments, KYC and self-certification process design, data and reporting-system builds, product classification (CARF versus CRS) and penalty-exposure reviews.",
+   "paras": [
+    "Canada's Bill C-31, the Budget 2025 Implementation Act, No. 2, received royal assent on 16 December 2026, according to a 22 December analysis by law firm Osler. The Act adds a new Part XXI to the Income Tax Act creating the Cryptoasset Reporting Framework (CARF), and amends the existing Common Reporting Standard (CRS) in Part XIX to reach certain e-money products, central bank digital currencies and some cryptoasset investments. Osler says both regimes apply to calendar years from 2027, effective 1 January 2027.",
+    "Under CARF, reporting service providers, which Osler says include exchanges, brokers, dealers and crypto ATM operators, must obtain self-certifications that include a taxpayer identification number and file annual returns with the Canada Revenue Agency. Osler reports that new users must be onboarded under the rules from 1 January 2027, while due diligence on pre-existing users must be finished before 2028. Returns are due before 2 May each year, and records must be kept for at least six years.",
+    "Osler describes no de minimis threshold for fiat-to-crypto exchanges, while reportable retail payment transactions cover transfers above US$50,000 paid for goods or services. It also notes an anti-avoidance rule aimed at splitting payments to stay under that threshold. Fiat-backed stablecoins generally fall under CARF unless they qualify as a specified electronic money product, in which case CRS applies, so issuers must classify each token.",
+    "Penalties listed by Osler are $500 for each failure to provide a TIN on request, and $100 for each failure to file a CARF return, capped at $7,500. Budget 2026 proposals would raise the TIN penalty to $1,000 for failures after 2027, but Osler says those changes are not yet enacted. Financial institutions caught by both regimes have a coordination rule to avoid double reporting.",
+    "This item rests on one law-firm analysis; the Act's text and CRA guidance were not opened in this run."
+   ],
+   "unknowns": [
+    "The CRA's prescribed return form and filing portal",
+    "How the 2028 first-return timing applies to pre-existing users",
+    "Whether Budget 2026 penalty increases will be enacted as proposed"
+   ],
+   "questions": [
+    "A Canadian crypto exchange has until the end of 2027 to document existing users but must onboard new ones under CARF from 1 January: how would you sequence the build, and what would you deliver in the first 90 days?"
+   ],
+   "dates": [
+    {
+     "iso": "2027-01-01",
+     "label": "CARF and expanded CRS apply in Canada (calendar 2027 onward)"
+    },
+    {
+     "iso": "2028-05-02",
+     "label": "First annual CARF returns due before this date, per Osler"
+    }
+   ],
+   "sources": [
+    {
+     "stype": "Research",
+     "src": "Osler, Bill C-31 receives royal assent (22 Dec 2026)",
+     "url": "https://www.osler.com/en/insights/updates/bill-c-31-receives-royal-assent-canadas-cryptoasset-reporting-framework-and-expanded-common-reporting-standard-take-effect-january-1-2027/"
+    }
+   ]
+  },
+  {
    "id": "pol-bc-restricted-insurance-agency-licensing-paused-april-2027",
    "kicker": "Regulation",
    "firm": "Industry",
@@ -25447,7 +25534,7 @@
    "juris": "B.C.",
    "date": "Dec 18",
    "year": "2026",
-   "isNew": true,
+   "isNew": false,
    "confidence": "Confirmed",
    "readTime": "2 min",
    "heat": 2,
