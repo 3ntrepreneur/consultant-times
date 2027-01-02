@@ -1,7 +1,7 @@
 {
- "last_run": "2027-01-01T10:00:00-08:00",
+ "last_run": "2027-01-02T10:00:00-08:00",
  "result": "ok",
- "edition": "2027-01-01-1000",
+ "edition": "2027-01-02-1000",
  "held": 0,
  "counts": {
   "desks": {
@@ -33,5 +33,5 @@
   },
   "canada": 53
  },
- "note": "Fri 1 Jan (New Year's Day, very low news). Direct consultancy.uk/-me pages returned PROVENANCE_REQUIRED, so the PwC ME partner item is headline-only (1 of 3 allowed). One new verified policy item: Canada CARF/CRS from 1 Jan 2027 (Osler, read). MergerLinks OneStream and Lands' End items were January 2026, skipped as stale. Lead and cards unchanged from 31 Dec (Gemini 4 Dec 30 within 72h; card 4 Trane Dec 21 and card slot older than 72h, no fresh verified replacement found). Friday Week in 60 seconds added. No new How It Works. Careers: none expired. Gmail: no new suggestions. Held: 0."
+ "note": "Sat 2 Jan, very low news. All direct feed fetches (TechCrunch, Fortune, PR Newswire, B.C. gov, GlobeNewswire) returned PROVENANCE_REQUIRED (permission prompt unanswered on unattended run). ~8 WebSearches returned only stale or undated pages; no item from 1-2 Jan could be verified and read, so no new stories were added (nothing written from headlines). Refresh edition per RULES 2/17d: edition stamp, careers board checked (8 postings, none past closing date; links not re-fetched), all arrays carried forward. Lead Gemini 4 (Dec 30) is at the 72h limit; cards unchanged and stale (17c). Gmail: no new suggestions. No new How It Works (not Monday). Held: 0. All pages remain above 10."
 }

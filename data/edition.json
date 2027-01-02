@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "edition": {
-  "id": "2027-01-01-1000",
-  "label": "FRIDAY 1 JANUARY 2027",
-  "published": "2027-01-01T10:00:00-08:00",
-  "next": "SAT 10:00 AM PT"
+  "id": "2027-01-02-1000",
+  "label": "SATURDAY 2 JANUARY 2027",
+  "published": "2027-01-02T10:00:00-08:00",
+  "next": "SUN 10:00 AM PT"
  },
  "lead": "google-gemini-4-code-copied-intruder",
  "stories": [
